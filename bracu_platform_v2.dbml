@@ -456,6 +456,7 @@ Table calendar_connections {
 Table tags {
   id uuid [pk, default: `gen_random_uuid()`]
   name varchar(60) [unique]
+  is_active boolean [default: true, note: 'staff can retire a tag without deleting it']
 }
 
 Table questions {
@@ -474,7 +475,10 @@ Table questions {
   moderation moderation_status [default: 'approved']
   embedding vector(1024) [note: 'used to find similar questions and to route']
   created_at timestamptz [default: `now()`]
-  Note: 'RLS: public + approved questions are visible to verified users. Private questions are visible only to the author and alumni who hold an active route.'
+  edited_at timestamptz
+  deleted_at timestamptz [note: 'soft delete']
+  search tsvector [note: 'generated: title weight A, body weight B, simple config; GIN index']
+  Note: 'F6 (migration 0007): normal users read only through the views questions_public, answers_public and comments_public, which drop the author of an anonymous question. Base tables are staff-only. RLS: public + approved questions are visible to verified users. Private questions are visible only to the author and alumni who hold an active route.'
 }
 
 Table question_tags {
@@ -495,7 +499,10 @@ Table answers {
   approved_for_assistant boolean [default: false, note: 'F3: only approved answers feed the career assistant']
   approved_by uuid [ref: > users.id]
   approved_at timestamptz
+  moderation moderation_status [default: 'approved']
   created_at timestamptz [default: `now()`]
+  edited_at timestamptz
+  deleted_at timestamptz [note: 'soft delete']
 }
 
 Table question_routes {
@@ -531,8 +538,11 @@ Table comments {
   target_kind entity_kind
   target_id uuid
   author_id uuid [ref: > users.id]
-  body text
+  body text [note: '1 to 1000 characters']
+  moderation moderation_status [default: 'approved']
   created_at timestamptz [default: `now()`]
+  edited_at timestamptz
+  deleted_at timestamptz [note: 'soft delete']
 }
 
 // ============================================================
@@ -908,6 +918,11 @@ Table content_reports {
   detail text
   status moderation_status [default: 'pending']
   handled_by uuid [ref: > users.id]
+  created_at timestamptz [default: `now()`]
+  handled_at timestamptz
+  indexes {
+    (reporter_id, target_kind, target_id) [unique, note: 'one report per person per item']
+  }
 }
 
 Table jobs {
