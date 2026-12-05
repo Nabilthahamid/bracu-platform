@@ -35,11 +35,11 @@ cd apps/app
 flutter pub get
 flutter gen-l10n
 flutter analyze && flutter test
-flutter run -d chrome \
+flutter run -d chrome --web-port=8080 \
   --dart-define=SUPABASE_URL=http://127.0.0.1:54321 \
   --dart-define=SUPABASE_PUBLISHABLE_KEY=<publishable key from `supabase status`>
 ```
-Sign-up needs a BRACU address (`@g.bracu.ac.bd` or `@bracu.ac.bd`; ASSUMPTION, to confirm with OCSAR) and a password of 10+ characters with upper-case, lower-case and a digit. Confirmation emails land in the local inbox at http://127.0.0.1:54324 (Mailpit). Fake seed users (password `dev-only-password`): `student.one@example.test`, `alumna.one@example.test`, `staff.one@example.test`.
+Sign-up needs a BRACU address (`@g.bracu.ac.bd` or `@bracu.ac.bd`; ASSUMPTION, to confirm with OCSAR) and a password of 10+ characters with upper-case, lower-case and a digit. Always use `--web-port=8080`: after a person clicks the email confirmation link, Supabase sends the browser to http://127.0.0.1:8080 (set by `site_url` in `supabase/config.jsonc`). Confirmation emails land in the local inbox at http://127.0.0.1:54324 (Mailpit). Fake seed users (password `dev-only-password`): `student.one@example.test`, `alumna.one@example.test`, `staff.one@example.test`.
 
 Without both `--dart-define` values the app stops at start-up with a clear error. Use the publishable key only, never the `service_role`/secret key. Android: add `-d <emulator>`. iOS needs a Mac.
 
