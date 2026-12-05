@@ -41,7 +41,9 @@ GoRouter buildRouter(Ref ref) {
       GoRoute(path: '/', builder: (context, state) => const HomeView()),
       GoRoute(
         path: '/sign-in',
-        builder: (context, state) => const SignInView(),
+        builder: (context, state) => SignInView(
+          startCreating: state.uri.queryParameters['mode'] == 'create',
+        ),
       ),
       GoRoute(
         path: '/account',

@@ -7,7 +7,10 @@ import '../controllers/auth_controller.dart';
 import 'auth_messages.dart';
 
 class SignInView extends ConsumerStatefulWidget {
-  const SignInView({super.key});
+  const SignInView({super.key, this.startCreating = false});
+
+  /// Open the form in "create account" mode (used by the landing page button).
+  final bool startCreating;
 
   @override
   ConsumerState<SignInView> createState() => _SignInViewState();
@@ -17,7 +20,7 @@ class _SignInViewState extends ConsumerState<SignInView> {
   final _name = TextEditingController();
   final _email = TextEditingController();
   final _password = TextEditingController();
-  bool _creating = false;
+  late bool _creating = widget.startCreating;
 
   @override
   void dispose() {
