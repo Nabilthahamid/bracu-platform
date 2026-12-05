@@ -818,5 +818,80 @@
   "hubScam": "Scam keywords",
   "notifTitle": "Notifications",
   "notifEmpty": "No notifications yet.",
-  "notifMarkAll": "Mark all as read"
+  "notifMarkAll": "Mark all as read",
+  "evTitle": "Events",
+  "evUpcoming": "Upcoming",
+  "evPast": "Past",
+  "evEmpty": "No events here yet.",
+  "evGoing": "I'm going",
+  "evNotGoing": "Cancel my seat",
+  "evFull": "Full",
+  "evCancelled": "Cancelled",
+  "evJoinLink": "Join link",
+  "evNew": "New event",
+  "evCancelEvent": "Cancel event",
+  "evFormTitle": "New event",
+  "evFieldTitle": "Title",
+  "evFieldDescription": "Description",
+  "evFieldVenue": "Venue",
+  "evFieldCity": "City",
+  "evFieldUrl": "Online link (optional)",
+  "evFieldCapacity": "Capacity (optional)",
+  "evStarts": "Starts",
+  "evEnds": "Ends",
+  "evCreate": "Create event",
+  "evCreated": "Event created.",
+  "evIssueTitle": "The title must be 4 to 200 characters.",
+  "evIssueTime": "Pick a start in the future and an end after it.",
+  "evIssueCapacity": "Capacity must be between 1 and 10000.",
+  "evIssueLink": "The link must start with https://",
+  "anTitle": "Announcements",
+  "anEmpty": "No announcements right now.",
+  "anPost": "Post announcement",
+  "anFieldTitle": "Title",
+  "anFieldBody": "Message",
+  "anPosted": "Posted. Every active member got a notification.",
+  "anDelete": "Delete",
+  "imTitle": "Impact dashboard",
+  "imHelp": "Totals only, no names. Placements count only after staff have verified them.",
+  "imMembers": "Active members",
+  "imNew": "New members",
+  "imPlacements": "Verified placements",
+  "imOpps": "Open opportunities",
+  "imReferrals": "Referral requests",
+  "imQuestions": "Forum questions",
+  "imEvents": "Upcoming events",
+  "imRsvps": "Event sign-ups",
+  "imByStatus": "Referrals by status",
+  "imNoReferrals": "No referral requests yet.",
+  "hubEvents": "Events",
+  "hubEventsSub": "Meet the community",
+  "hubAnnouncements": "Announcements",
+  "hubAnnouncementsSub": "News from OCSAR",
+  "hubImpact": "Impact dashboard",
+  "hubImpactSub": "Verified outcomes and activity",
+  "evSpotsLeft": "{n} spots left",
+  "@evSpotsLeft": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "evGoingCount": "{n} going",
+  "@evGoingCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "imDaysLabel": "Last {n} days",
+  "@imDaysLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  }
 }

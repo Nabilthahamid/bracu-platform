@@ -103,6 +103,20 @@ class _AccountViewState extends ConsumerState<AccountView> {
         '/referrals/inbox',
       ),
       _Action(
+        'hubEvents',
+        Icons.event_outlined,
+        l.hubEvents,
+        l.hubEventsSub,
+        '/events',
+      ),
+      _Action(
+        'hubAnnouncements',
+        Icons.campaign_outlined,
+        l.hubAnnouncements,
+        l.hubAnnouncementsSub,
+        '/announcements',
+      ),
+      _Action(
         'hubOffers',
         Icons.volunteer_activism_outlined,
         l.hubOffers,
@@ -138,6 +152,13 @@ class _AccountViewState extends ConsumerState<AccountView> {
         l.hubPlacements,
         null,
         '/staff/placements',
+      ),
+      _Action(
+        'hubImpact',
+        Icons.insights_outlined,
+        l.hubImpact,
+        l.hubImpactSub,
+        '/staff/impact',
       ),
       _Action(
         'hubScam',

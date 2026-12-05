@@ -2149,4 +2149,175 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get notifMarkAll => 'সব পঠিত করুন';
+
+  @override
+  String get evTitle => 'ইভেন্ট';
+
+  @override
+  String get evUpcoming => 'আসন্ন';
+
+  @override
+  String get evPast => 'অতীত';
+
+  @override
+  String get evEmpty => 'এখনও কোনো ইভেন্ট নেই।';
+
+  @override
+  String get evGoing => 'আমি যাচ্ছি';
+
+  @override
+  String get evNotGoing => 'আমার সিট বাতিল';
+
+  @override
+  String get evFull => 'পূর্ণ';
+
+  @override
+  String get evCancelled => 'বাতিল';
+
+  @override
+  String get evJoinLink => 'যোগদানের লিংক';
+
+  @override
+  String get evNew => 'নতুন ইভেন্ট';
+
+  @override
+  String get evCancelEvent => 'ইভেন্ট বাতিল';
+
+  @override
+  String get evFormTitle => 'নতুন ইভেন্ট';
+
+  @override
+  String get evFieldTitle => 'শিরোনাম';
+
+  @override
+  String get evFieldDescription => 'বিবরণ';
+
+  @override
+  String get evFieldVenue => 'স্থান';
+
+  @override
+  String get evFieldCity => 'শহর';
+
+  @override
+  String get evFieldUrl => 'অনলাইন লিংক (ঐচ্ছিক)';
+
+  @override
+  String get evFieldCapacity => 'ধারণক্ষমতা (ঐচ্ছিক)';
+
+  @override
+  String get evStarts => 'শুরু';
+
+  @override
+  String get evEnds => 'শেষ';
+
+  @override
+  String get evCreate => 'ইভেন্ট তৈরি করুন';
+
+  @override
+  String get evCreated => 'ইভেন্ট তৈরি হয়েছে।';
+
+  @override
+  String get evIssueTitle => 'শিরোনাম ৪ থেকে ২০০ অক্ষরের হতে হবে।';
+
+  @override
+  String get evIssueTime =>
+      'ভবিষ্যতের একটি শুরুর সময় এবং তার পরের একটি শেষ সময় দিন।';
+
+  @override
+  String get evIssueCapacity => 'ধারণক্ষমতা ১ থেকে ১০০০০ এর মধ্যে হতে হবে।';
+
+  @override
+  String get evIssueLink => 'লিংক https:// দিয়ে শুরু হতে হবে';
+
+  @override
+  String get anTitle => 'ঘোষণা';
+
+  @override
+  String get anEmpty => 'এখন কোনো ঘোষণা নেই।';
+
+  @override
+  String get anPost => 'ঘোষণা দিন';
+
+  @override
+  String get anFieldTitle => 'শিরোনাম';
+
+  @override
+  String get anFieldBody => 'বার্তা';
+
+  @override
+  String get anPosted =>
+      'প্রকাশিত হয়েছে। প্রতিটি সক্রিয় সদস্য নোটিফিকেশন পেয়েছেন।';
+
+  @override
+  String get anDelete => 'মুছুন';
+
+  @override
+  String get imTitle => 'প্রভাব ড্যাশবোর্ড';
+
+  @override
+  String get imHelp =>
+      'শুধু মোট সংখ্যা, কোনো নাম নেই। স্টাফ যাচাই করার পরই প্লেসমেন্ট গণনা হয়।';
+
+  @override
+  String get imMembers => 'সক্রিয় সদস্য';
+
+  @override
+  String get imNew => 'নতুন সদস্য';
+
+  @override
+  String get imPlacements => 'যাচাই করা প্লেসমেন্ট';
+
+  @override
+  String get imOpps => 'খোলা সুযোগ';
+
+  @override
+  String get imReferrals => 'রেফারেল অনুরোধ';
+
+  @override
+  String get imQuestions => 'ফোরামের প্রশ্ন';
+
+  @override
+  String get imEvents => 'আসন্ন ইভেন্ট';
+
+  @override
+  String get imRsvps => 'ইভেন্টে নিবন্ধন';
+
+  @override
+  String get imByStatus => 'অবস্থা অনুযায়ী রেফারেল';
+
+  @override
+  String get imNoReferrals => 'এখনও কোনো রেফারেল অনুরোধ নেই।';
+
+  @override
+  String get hubEvents => 'ইভেন্ট';
+
+  @override
+  String get hubEventsSub => 'কমিউনিটির সাথে দেখা';
+
+  @override
+  String get hubAnnouncements => 'ঘোষণা';
+
+  @override
+  String get hubAnnouncementsSub => 'ওসিএসএআর থেকে খবর';
+
+  @override
+  String get hubImpact => 'প্রভাব ড্যাশবোর্ড';
+
+  @override
+  String get hubImpactSub => 'যাচাই করা ফলাফল ও কার্যক্রম';
+
+  @override
+  String evSpotsLeft(int n) {
+    return 'আর $nটি সিট বাকি';
+  }
+
+  @override
+  String evGoingCount(int n) {
+    return '$n জন যাচ্ছেন';
+  }
+
+  @override
+  String imDaysLabel(int n) {
+    return 'শেষ $n দিন';
+  }
 }

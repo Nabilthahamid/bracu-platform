@@ -2145,4 +2145,173 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get notifMarkAll => 'Mark all as read';
+
+  @override
+  String get evTitle => 'Events';
+
+  @override
+  String get evUpcoming => 'Upcoming';
+
+  @override
+  String get evPast => 'Past';
+
+  @override
+  String get evEmpty => 'No events here yet.';
+
+  @override
+  String get evGoing => 'I\'m going';
+
+  @override
+  String get evNotGoing => 'Cancel my seat';
+
+  @override
+  String get evFull => 'Full';
+
+  @override
+  String get evCancelled => 'Cancelled';
+
+  @override
+  String get evJoinLink => 'Join link';
+
+  @override
+  String get evNew => 'New event';
+
+  @override
+  String get evCancelEvent => 'Cancel event';
+
+  @override
+  String get evFormTitle => 'New event';
+
+  @override
+  String get evFieldTitle => 'Title';
+
+  @override
+  String get evFieldDescription => 'Description';
+
+  @override
+  String get evFieldVenue => 'Venue';
+
+  @override
+  String get evFieldCity => 'City';
+
+  @override
+  String get evFieldUrl => 'Online link (optional)';
+
+  @override
+  String get evFieldCapacity => 'Capacity (optional)';
+
+  @override
+  String get evStarts => 'Starts';
+
+  @override
+  String get evEnds => 'Ends';
+
+  @override
+  String get evCreate => 'Create event';
+
+  @override
+  String get evCreated => 'Event created.';
+
+  @override
+  String get evIssueTitle => 'The title must be 4 to 200 characters.';
+
+  @override
+  String get evIssueTime => 'Pick a start in the future and an end after it.';
+
+  @override
+  String get evIssueCapacity => 'Capacity must be between 1 and 10000.';
+
+  @override
+  String get evIssueLink => 'The link must start with https://';
+
+  @override
+  String get anTitle => 'Announcements';
+
+  @override
+  String get anEmpty => 'No announcements right now.';
+
+  @override
+  String get anPost => 'Post announcement';
+
+  @override
+  String get anFieldTitle => 'Title';
+
+  @override
+  String get anFieldBody => 'Message';
+
+  @override
+  String get anPosted => 'Posted. Every active member got a notification.';
+
+  @override
+  String get anDelete => 'Delete';
+
+  @override
+  String get imTitle => 'Impact dashboard';
+
+  @override
+  String get imHelp =>
+      'Totals only, no names. Placements count only after staff have verified them.';
+
+  @override
+  String get imMembers => 'Active members';
+
+  @override
+  String get imNew => 'New members';
+
+  @override
+  String get imPlacements => 'Verified placements';
+
+  @override
+  String get imOpps => 'Open opportunities';
+
+  @override
+  String get imReferrals => 'Referral requests';
+
+  @override
+  String get imQuestions => 'Forum questions';
+
+  @override
+  String get imEvents => 'Upcoming events';
+
+  @override
+  String get imRsvps => 'Event sign-ups';
+
+  @override
+  String get imByStatus => 'Referrals by status';
+
+  @override
+  String get imNoReferrals => 'No referral requests yet.';
+
+  @override
+  String get hubEvents => 'Events';
+
+  @override
+  String get hubEventsSub => 'Meet the community';
+
+  @override
+  String get hubAnnouncements => 'Announcements';
+
+  @override
+  String get hubAnnouncementsSub => 'News from OCSAR';
+
+  @override
+  String get hubImpact => 'Impact dashboard';
+
+  @override
+  String get hubImpactSub => 'Verified outcomes and activity';
+
+  @override
+  String evSpotsLeft(int n) {
+    return '$n spots left';
+  }
+
+  @override
+  String evGoingCount(int n) {
+    return '$n going';
+  }
+
+  @override
+  String imDaysLabel(int n) {
+    return 'Last $n days';
+  }
 }

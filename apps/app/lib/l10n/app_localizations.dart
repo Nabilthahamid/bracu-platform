@@ -4108,6 +4108,330 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Mark all as read'**
   String get notifMarkAll;
+
+  /// No description provided for @evTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Events'**
+  String get evTitle;
+
+  /// No description provided for @evUpcoming.
+  ///
+  /// In en, this message translates to:
+  /// **'Upcoming'**
+  String get evUpcoming;
+
+  /// No description provided for @evPast.
+  ///
+  /// In en, this message translates to:
+  /// **'Past'**
+  String get evPast;
+
+  /// No description provided for @evEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No events here yet.'**
+  String get evEmpty;
+
+  /// No description provided for @evGoing.
+  ///
+  /// In en, this message translates to:
+  /// **'I\'m going'**
+  String get evGoing;
+
+  /// No description provided for @evNotGoing.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel my seat'**
+  String get evNotGoing;
+
+  /// No description provided for @evFull.
+  ///
+  /// In en, this message translates to:
+  /// **'Full'**
+  String get evFull;
+
+  /// No description provided for @evCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled'**
+  String get evCancelled;
+
+  /// No description provided for @evJoinLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Join link'**
+  String get evJoinLink;
+
+  /// No description provided for @evNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New event'**
+  String get evNew;
+
+  /// No description provided for @evCancelEvent.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel event'**
+  String get evCancelEvent;
+
+  /// No description provided for @evFormTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'New event'**
+  String get evFormTitle;
+
+  /// No description provided for @evFieldTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Title'**
+  String get evFieldTitle;
+
+  /// No description provided for @evFieldDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Description'**
+  String get evFieldDescription;
+
+  /// No description provided for @evFieldVenue.
+  ///
+  /// In en, this message translates to:
+  /// **'Venue'**
+  String get evFieldVenue;
+
+  /// No description provided for @evFieldCity.
+  ///
+  /// In en, this message translates to:
+  /// **'City'**
+  String get evFieldCity;
+
+  /// No description provided for @evFieldUrl.
+  ///
+  /// In en, this message translates to:
+  /// **'Online link (optional)'**
+  String get evFieldUrl;
+
+  /// No description provided for @evFieldCapacity.
+  ///
+  /// In en, this message translates to:
+  /// **'Capacity (optional)'**
+  String get evFieldCapacity;
+
+  /// No description provided for @evStarts.
+  ///
+  /// In en, this message translates to:
+  /// **'Starts'**
+  String get evStarts;
+
+  /// No description provided for @evEnds.
+  ///
+  /// In en, this message translates to:
+  /// **'Ends'**
+  String get evEnds;
+
+  /// No description provided for @evCreate.
+  ///
+  /// In en, this message translates to:
+  /// **'Create event'**
+  String get evCreate;
+
+  /// No description provided for @evCreated.
+  ///
+  /// In en, this message translates to:
+  /// **'Event created.'**
+  String get evCreated;
+
+  /// No description provided for @evIssueTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'The title must be 4 to 200 characters.'**
+  String get evIssueTitle;
+
+  /// No description provided for @evIssueTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick a start in the future and an end after it.'**
+  String get evIssueTime;
+
+  /// No description provided for @evIssueCapacity.
+  ///
+  /// In en, this message translates to:
+  /// **'Capacity must be between 1 and 10000.'**
+  String get evIssueCapacity;
+
+  /// No description provided for @evIssueLink.
+  ///
+  /// In en, this message translates to:
+  /// **'The link must start with https://'**
+  String get evIssueLink;
+
+  /// No description provided for @anTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Announcements'**
+  String get anTitle;
+
+  /// No description provided for @anEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No announcements right now.'**
+  String get anEmpty;
+
+  /// No description provided for @anPost.
+  ///
+  /// In en, this message translates to:
+  /// **'Post announcement'**
+  String get anPost;
+
+  /// No description provided for @anFieldTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Title'**
+  String get anFieldTitle;
+
+  /// No description provided for @anFieldBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Message'**
+  String get anFieldBody;
+
+  /// No description provided for @anPosted.
+  ///
+  /// In en, this message translates to:
+  /// **'Posted. Every active member got a notification.'**
+  String get anPosted;
+
+  /// No description provided for @anDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get anDelete;
+
+  /// No description provided for @imTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Impact dashboard'**
+  String get imTitle;
+
+  /// No description provided for @imHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Totals only, no names. Placements count only after staff have verified them.'**
+  String get imHelp;
+
+  /// No description provided for @imMembers.
+  ///
+  /// In en, this message translates to:
+  /// **'Active members'**
+  String get imMembers;
+
+  /// No description provided for @imNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New members'**
+  String get imNew;
+
+  /// No description provided for @imPlacements.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified placements'**
+  String get imPlacements;
+
+  /// No description provided for @imOpps.
+  ///
+  /// In en, this message translates to:
+  /// **'Open opportunities'**
+  String get imOpps;
+
+  /// No description provided for @imReferrals.
+  ///
+  /// In en, this message translates to:
+  /// **'Referral requests'**
+  String get imReferrals;
+
+  /// No description provided for @imQuestions.
+  ///
+  /// In en, this message translates to:
+  /// **'Forum questions'**
+  String get imQuestions;
+
+  /// No description provided for @imEvents.
+  ///
+  /// In en, this message translates to:
+  /// **'Upcoming events'**
+  String get imEvents;
+
+  /// No description provided for @imRsvps.
+  ///
+  /// In en, this message translates to:
+  /// **'Event sign-ups'**
+  String get imRsvps;
+
+  /// No description provided for @imByStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Referrals by status'**
+  String get imByStatus;
+
+  /// No description provided for @imNoReferrals.
+  ///
+  /// In en, this message translates to:
+  /// **'No referral requests yet.'**
+  String get imNoReferrals;
+
+  /// No description provided for @hubEvents.
+  ///
+  /// In en, this message translates to:
+  /// **'Events'**
+  String get hubEvents;
+
+  /// No description provided for @hubEventsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Meet the community'**
+  String get hubEventsSub;
+
+  /// No description provided for @hubAnnouncements.
+  ///
+  /// In en, this message translates to:
+  /// **'Announcements'**
+  String get hubAnnouncements;
+
+  /// No description provided for @hubAnnouncementsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'News from OCSAR'**
+  String get hubAnnouncementsSub;
+
+  /// No description provided for @hubImpact.
+  ///
+  /// In en, this message translates to:
+  /// **'Impact dashboard'**
+  String get hubImpact;
+
+  /// No description provided for @hubImpactSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified outcomes and activity'**
+  String get hubImpactSub;
+
+  /// No description provided for @evSpotsLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} spots left'**
+  String evSpotsLeft(int n);
+
+  /// No description provided for @evGoingCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} going'**
+  String evGoingCount(int n);
+
+  /// No description provided for @imDaysLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Last {n} days'**
+  String imDaysLabel(int n);
 }
 
 class _AppLocalizationsDelegate

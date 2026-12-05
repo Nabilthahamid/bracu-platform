@@ -703,5 +703,80 @@
   "hubScam": "স্ক্যাম কীওয়ার্ড",
   "notifTitle": "নোটিফিকেশন",
   "notifEmpty": "এখনও কোনো নোটিফিকেশন নেই।",
-  "notifMarkAll": "সব পঠিত করুন"
+  "notifMarkAll": "সব পঠিত করুন",
+  "evTitle": "ইভেন্ট",
+  "evUpcoming": "আসন্ন",
+  "evPast": "অতীত",
+  "evEmpty": "এখনও কোনো ইভেন্ট নেই।",
+  "evGoing": "আমি যাচ্ছি",
+  "evNotGoing": "আমার সিট বাতিল",
+  "evFull": "পূর্ণ",
+  "evCancelled": "বাতিল",
+  "evJoinLink": "যোগদানের লিংক",
+  "evNew": "নতুন ইভেন্ট",
+  "evCancelEvent": "ইভেন্ট বাতিল",
+  "evFormTitle": "নতুন ইভেন্ট",
+  "evFieldTitle": "শিরোনাম",
+  "evFieldDescription": "বিবরণ",
+  "evFieldVenue": "স্থান",
+  "evFieldCity": "শহর",
+  "evFieldUrl": "অনলাইন লিংক (ঐচ্ছিক)",
+  "evFieldCapacity": "ধারণক্ষমতা (ঐচ্ছিক)",
+  "evStarts": "শুরু",
+  "evEnds": "শেষ",
+  "evCreate": "ইভেন্ট তৈরি করুন",
+  "evCreated": "ইভেন্ট তৈরি হয়েছে।",
+  "evIssueTitle": "শিরোনাম ৪ থেকে ২০০ অক্ষরের হতে হবে।",
+  "evIssueTime": "ভবিষ্যতের একটি শুরুর সময় এবং তার পরের একটি শেষ সময় দিন।",
+  "evIssueCapacity": "ধারণক্ষমতা ১ থেকে ১০০০০ এর মধ্যে হতে হবে।",
+  "evIssueLink": "লিংক https:// দিয়ে শুরু হতে হবে",
+  "anTitle": "ঘোষণা",
+  "anEmpty": "এখন কোনো ঘোষণা নেই।",
+  "anPost": "ঘোষণা দিন",
+  "anFieldTitle": "শিরোনাম",
+  "anFieldBody": "বার্তা",
+  "anPosted": "প্রকাশিত হয়েছে। প্রতিটি সক্রিয় সদস্য নোটিফিকেশন পেয়েছেন।",
+  "anDelete": "মুছুন",
+  "imTitle": "প্রভাব ড্যাশবোর্ড",
+  "imHelp": "শুধু মোট সংখ্যা, কোনো নাম নেই। স্টাফ যাচাই করার পরই প্লেসমেন্ট গণনা হয়।",
+  "imMembers": "সক্রিয় সদস্য",
+  "imNew": "নতুন সদস্য",
+  "imPlacements": "যাচাই করা প্লেসমেন্ট",
+  "imOpps": "খোলা সুযোগ",
+  "imReferrals": "রেফারেল অনুরোধ",
+  "imQuestions": "ফোরামের প্রশ্ন",
+  "imEvents": "আসন্ন ইভেন্ট",
+  "imRsvps": "ইভেন্টে নিবন্ধন",
+  "imByStatus": "অবস্থা অনুযায়ী রেফারেল",
+  "imNoReferrals": "এখনও কোনো রেফারেল অনুরোধ নেই।",
+  "hubEvents": "ইভেন্ট",
+  "hubEventsSub": "কমিউনিটির সাথে দেখা",
+  "hubAnnouncements": "ঘোষণা",
+  "hubAnnouncementsSub": "ওসিএসএআর থেকে খবর",
+  "hubImpact": "প্রভাব ড্যাশবোর্ড",
+  "hubImpactSub": "যাচাই করা ফলাফল ও কার্যক্রম",
+  "evSpotsLeft": "আর {n}টি সিট বাকি",
+  "@evSpotsLeft": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "evGoingCount": "{n} জন যাচ্ছেন",
+  "@evGoingCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "imDaysLabel": "শেষ {n} দিন",
+  "@imDaysLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  }
 }
