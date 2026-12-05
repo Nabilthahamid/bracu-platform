@@ -1,0 +1,1038 @@
+// BRACU Alumni & Student Platform - v2 (11 features, Flutter + Supabase)
+// Target DB: PostgreSQL 15+ on Supabase, with pgvector. Paste into dbdiagram.io.
+// Conventions: uuid PKs, timestamptz, soft delete via deleted_at where noted.
+// SAFETY RULE 1: every table in the public schema has Row Level Security (RLS) ON.
+//   Clients (Flutter) use the publishable key and can only do what a policy allows.
+//   The service_role key lives only on the server (FastAPI) and is never shipped in an app.
+// SAFETY RULE 2: state changes that matter (booking a slot, referral status, routing)
+//   happen through server-side functions, never by the client writing the status column.
+
+Project bracu_platform_v2 {
+  database_type: 'PostgreSQL'
+  Note: 'BRACU verified alumni & student platform: 11 features (F1-F11). Flutter app + Supabase Postgres + FastAPI AI service.'
+}
+
+// ============================================================
+// ENUMS
+// ============================================================
+Enum user_status {
+  pending
+  active
+  suspended
+  deactivated
+}
+Enum verification_method {
+  bracu_email
+  alumni_record
+  manual_review
+}
+Enum verification_status {
+  pending
+  approved
+  rejected
+}
+Enum visibility_level {
+  public
+  bracu_only
+  private
+}
+Enum opportunity_type {
+  job
+  internship
+  scholarship
+  fellowship
+  hackathon
+}
+Enum match_status {
+  suggested
+  requested
+  accepted
+  declined
+  expired
+}
+Enum booking_kind {
+  office_hour
+  mock_interview
+  mentoring
+}
+Enum booking_status {
+  requested
+  confirmed
+  completed
+  cancelled
+  no_show
+}
+Enum referral_status {
+  requested
+  referred
+  interview
+  outcome_offer
+  outcome_rejected
+  withdrawn
+}
+Enum review_kind {
+  resume
+  cv
+  sop
+  cover_letter
+}
+Enum review_status {
+  queued
+  ai_done
+  human_requested
+  human_in_review
+  human_done
+  failed
+}
+Enum moderation_status {
+  pending
+  approved
+  rejected
+  flagged
+  removed
+}
+Enum entity_kind {
+  question
+  answer
+  comment
+  opportunity
+  admission_result
+  business_listing
+  user
+}
+Enum question_visibility {
+  public
+  private
+}
+Enum question_status {
+  open
+  routed
+  answered
+  closed
+}
+Enum route_status {
+  offered
+  accepted
+  passed
+  expired
+  answered
+}
+Enum notification_channel {
+  push
+  email
+  sms
+  in_app
+}
+Enum job_status {
+  queued
+  running
+  done
+  failed
+}
+Enum suggestion_status {
+  pending
+  accepted
+  rejected
+}
+Enum source_approval {
+  draft
+  approved
+  retired
+}
+Enum request_kind {
+  access
+  correct
+  erase
+  withdraw_consent
+}
+Enum request_status {
+  open
+  in_progress
+  done
+  rejected
+}
+Enum ai_feature {
+  skill_extract
+  matching
+  ask_routing
+  rag_assistant
+  opportunity_ranking
+  scam_check
+  doc_review
+  duplicate_detect
+}
+
+// ============================================================
+// 1. IDENTITY, ROLES, VERIFICATION  (F1)
+// ============================================================
+Table users {
+  id uuid [pk, note: 'same value as auth.users.id (Supabase Auth). We never store passwords.']
+  email varchar(255) [unique, not null, note: '@g.bracu.ac.bd or verified alumni email']
+  phone varchar(20) [unique]
+  student_id varchar(20) [unique, note: 'BRACU student ID']
+  full_name varchar(150) [not null]
+  status user_status [not null, default: 'pending']
+  preferred_language varchar(5) [default: 'en', note: 'en | bn']
+  last_login_at timestamptz
+  created_at timestamptz [default: `now()`]
+  deleted_at timestamptz
+  Note: 'RLS: a user reads and updates only their own row. Staff read through a role check. Status and roles are never client-writable.'
+}
+
+Table roles {
+  id smallint [pk, increment]
+  code varchar(30) [unique, not null, note: 'student | alumni | club_admin | ocsar_staff | admin']
+  description varchar(255)
+}
+
+Table user_roles {
+  user_id uuid [ref: > users.id]
+  role_id smallint [ref: > roles.id]
+  scope_type varchar(30) [note: 'club | department | global']
+  scope_id uuid [note: 'e.g. club id for club_admin']
+  granted_by uuid [ref: > users.id]
+  granted_at timestamptz [default: `now()`]
+  indexes {
+    (user_id, role_id, scope_type, scope_id) [pk]
+  }
+  Note: 'RLS: read-only for the owner. Only admin functions grant roles, and each grant writes an audit_logs row.'
+}
+
+Table verifications {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id, not null]
+  method verification_method [not null]
+  status verification_status [default: 'pending']
+  evidence_file_id uuid [ref: > files.id]
+  reviewed_by uuid [ref: > users.id]
+  reviewed_at timestamptz
+  note text
+  created_at timestamptz [default: `now()`]
+  Note: 'RLS: the user sees their own; reviewers (ocsar_staff) see the pending queue. Evidence files are private.'
+}
+
+Table alumni_import_batches {
+  id uuid [pk, default: `gen_random_uuid()`]
+  source varchar(60) [note: 'Online Alumni Profile export']
+  imported_by uuid [ref: > users.id]
+  total_rows int
+  matched_rows int
+  created_at timestamptz [default: `now()`]
+}
+
+Table alumni_records {
+  id uuid [pk, default: `gen_random_uuid()`]
+  import_batch_id uuid [ref: > alumni_import_batches.id]
+  user_id uuid [ref: - users.id, note: 'linked when the alumnus claims the record']
+  student_id varchar(20)
+  full_name varchar(150)
+  personal_email varchar(255)
+  convocation_no smallint
+  department_id uuid [ref: > departments.id]
+  graduation_year smallint
+  claim_token_hash varchar(64) [unique, note: 'store only a hash of the claim token; one-time, expires']
+  claim_expires_at timestamptz
+  claimed_at timestamptz
+  Note: 'RLS: no client access at all. Claiming goes through a server function that checks the token.'
+}
+
+Table schools {
+  id uuid [pk, default: `gen_random_uuid()`]
+  name varchar(150) [not null]
+}
+
+Table departments {
+  id uuid [pk, default: `gen_random_uuid()`]
+  school_id uuid [ref: > schools.id]
+  code varchar(10) [unique]
+  name varchar(150) [not null]
+}
+
+Table devices {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id, not null]
+  platform varchar(10) [note: 'ios | android | web']
+  push_token varchar(500)
+  app_version varchar(20)
+  last_seen_at timestamptz
+}
+
+Table consents {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id, not null]
+  purpose varchar(60) [not null, note: 'ai_processing | admissions_sharing | profile_visibility | analytics | sms_announcements']
+  policy_version varchar(20) [not null, note: 'which privacy text the user agreed to']
+  granted boolean [not null]
+  granted_at timestamptz [default: `now()`]
+  revoked_at timestamptz
+  indexes {
+    (user_id, purpose)
+  }
+  Note: 'Consent is specific, per purpose, and can be withdrawn. AI features check ai_processing before reading a user document.'
+}
+
+Table data_subject_requests {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id, not null]
+  kind request_kind [not null]
+  status request_status [default: 'open']
+  detail text
+  requested_at timestamptz [default: `now()`]
+  completed_at timestamptz
+  handled_by uuid [ref: > users.id]
+  Note: 'Lets a person ask for their data, a correction, deletion, or to withdraw consent, with a record of what was done.'
+}
+
+// ============================================================
+// 2. PROFILE GRAPH  (F1 autofill, shared by AI features)
+// ============================================================
+Table profiles {
+  user_id uuid [pk, ref: - users.id]
+  headline varchar(200)
+  bio text
+  avatar_file_id uuid [ref: > files.id]
+  department_id uuid [ref: > departments.id]
+  batch_year smallint
+  current_cgpa numeric(3,2)
+  current_city varchar(100)
+  current_country varchar(60)
+  linkedin_url varchar(255)
+  github_url varchar(255)
+  visibility visibility_level [default: 'bracu_only']
+  is_alumni boolean [default: false]
+  embedding vector(768) [note: 'profile embedding for matching; built only if ai_processing consent is on']
+  embedding_updated_at timestamptz
+  updated_at timestamptz
+  Note: 'RLS: owner edits; others read only what visibility allows, and only verified (active) users can read at all.'
+}
+
+Table profile_suggestions {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id, not null]
+  source_file_id uuid [ref: > files.id]
+  suggested jsonb [note: 'skills, education, work history read from the CV by AI']
+  status suggestion_status [default: 'pending']
+  created_at timestamptz [default: `now()`]
+  decided_at timestamptz
+  Note: 'AI never edits the profile directly. The user reviews this row and only then are values copied across.'
+}
+
+Table skills {
+  id uuid [pk, default: `gen_random_uuid()`]
+  name varchar(100) [unique, not null]
+  category varchar(60)
+  embedding vector(768)
+}
+
+Table user_skills {
+  user_id uuid [ref: > users.id]
+  skill_id uuid [ref: > skills.id]
+  level smallint [note: '1-5']
+  source varchar(30) [note: 'self | ai_extracted']
+  indexes {
+    (user_id, skill_id) [pk]
+  }
+}
+
+Table companies {
+  id uuid [pk, default: `gen_random_uuid()`]
+  name varchar(150) [not null]
+  website varchar(255)
+  industry varchar(80)
+  country varchar(60)
+  is_verified boolean [default: false]
+}
+
+Table education_entries {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id]
+  institution varchar(200)
+  degree varchar(100)
+  field varchar(100)
+  start_year smallint
+  end_year smallint
+  gpa numeric(3,2)
+}
+
+Table work_entries {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id]
+  company_id uuid [ref: > companies.id]
+  title varchar(150)
+  start_date date
+  end_date date
+  is_current boolean
+  description text
+}
+
+Table user_goals {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id, not null]
+  goal_type varchar(30) [note: 'ms_abroad | software_job | research | fintech | startup | other']
+  target_text varchar(255)
+  target_date date
+  is_active boolean [default: true]
+  embedding vector(768)
+}
+
+// ============================================================
+// 3. MENTOR MATCHING  (F2)
+// ============================================================
+Table alumni_open_to {
+  user_id uuid [pk, ref: - users.id]
+  mentoring boolean [default: false]
+  referrals boolean [default: false]
+  talks boolean [default: false]
+  office_hours boolean [default: false]
+  resume_review boolean [default: false]
+  max_mentees smallint [default: 3]
+  ask_weekly_limit smallint [default: 3, note: 'F3: max routed questions per week']
+  ask_paused_until timestamptz [note: 'F3: no new routed questions until this date']
+  topics text[]
+}
+
+Table mentor_matches {
+  id uuid [pk, default: `gen_random_uuid()`]
+  student_id uuid [ref: > users.id, not null]
+  mentor_id uuid [ref: > users.id, not null]
+  goal_id uuid [ref: > user_goals.id]
+  fit_score numeric(5,4)
+  reasons jsonb [note: 'plain-language reasons shown to both sides']
+  request_message text
+  status match_status [default: 'suggested']
+  created_at timestamptz [default: `now()`]
+  responded_at timestamptz
+  indexes {
+    (student_id, mentor_id) [unique]
+  }
+  Note: 'RLS: only the student and the mentor see a row. The mentor answers requests; the cap in alumni_open_to.max_mentees is checked in the accept function.'
+}
+
+// ============================================================
+// 4. OFFICE HOURS & MOCK INTERVIEW BOOKING  (F7)
+// ============================================================
+Table availability_slots {
+  id uuid [pk, default: `gen_random_uuid()`]
+  host_id uuid [ref: > users.id, not null]
+  kind booking_kind [not null]
+  starts_at timestamptz [not null]
+  ends_at timestamptz [not null]
+  capacity smallint [default: 1]
+  meeting_url varchar(500) [note: 'video link, shown only to confirmed attendees']
+  is_open boolean [default: true]
+  indexes {
+    (host_id, starts_at)
+  }
+  Note: 'Capacity is enforced inside the book_slot() function with a row lock, so two students cannot take the last place.'
+}
+
+Table bookings {
+  id uuid [pk, default: `gen_random_uuid()`]
+  slot_id uuid [ref: > availability_slots.id]
+  booked_by uuid [ref: > users.id, not null]
+  kind booking_kind
+  status booking_status [default: 'requested']
+  topic varchar(255)
+  rating_by_student smallint [note: '1-5, set only after status = completed']
+  rating_comment text
+  reminder_sent_at timestamptz
+  created_at timestamptz [default: `now()`]
+  indexes {
+    (slot_id, booked_by) [unique]
+  }
+}
+
+Table calendar_connections {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id]
+  provider varchar(20) [note: 'google | outlook (phase 2: first release uses .ics files)']
+  external_calendar_id varchar(200)
+  token_ref varchar(200) [note: 'pointer to Supabase Vault / secrets store. Never store raw tokens here.']
+}
+
+// ============================================================
+// 5. Q&A FORUM + ASK ROUTER  (F6, F3)
+// ============================================================
+Table tags {
+  id uuid [pk, default: `gen_random_uuid()`]
+  name varchar(60) [unique]
+}
+
+Table questions {
+  id uuid [pk, default: `gen_random_uuid()`]
+  author_id uuid [ref: > users.id]
+  title varchar(250) [not null]
+  body text
+  accepted_answer_id uuid
+  is_anonymous boolean [default: false, note: 'author hidden from everyone but staff']
+  visibility question_visibility [default: 'public', note: 'private = only the asker and routed alumni']
+  status question_status [default: 'open']
+  origin varchar(20) [default: 'forum', note: 'forum | assistant (handed off by the career assistant)']
+  source_message_id uuid [ref: > assistant_messages.id, note: 'F5 handoff: the assistant message this came from']
+  view_count int [default: 0]
+  score int [default: 0]
+  moderation moderation_status [default: 'approved']
+  embedding vector(768) [note: 'used to find similar questions and to route']
+  created_at timestamptz [default: `now()`]
+  Note: 'RLS: public + approved questions are visible to verified users. Private questions are visible only to the author and alumni who hold an active route.'
+}
+
+Table question_tags {
+  question_id uuid [ref: > questions.id]
+  tag_id uuid [ref: > tags.id]
+  indexes {
+    (question_id, tag_id) [pk]
+  }
+}
+
+Table answers {
+  id uuid [pk, default: `gen_random_uuid()`]
+  question_id uuid [ref: > questions.id]
+  author_id uuid [ref: > users.id]
+  body text
+  score int [default: 0]
+  is_accepted boolean [default: false]
+  approved_for_assistant boolean [default: false, note: 'F3: only approved answers feed the career assistant']
+  approved_by uuid [ref: > users.id]
+  approved_at timestamptz
+  created_at timestamptz [default: `now()`]
+}
+
+Table question_routes {
+  id uuid [pk, default: `gen_random_uuid()`]
+  question_id uuid [ref: > questions.id, not null]
+  alumni_id uuid [ref: > users.id, not null]
+  round_no smallint [default: 1, note: 're-routing increments the round']
+  status route_status [default: 'offered']
+  fit_score numeric(5,4)
+  reason text [note: 'plain-language reason shown to the alumnus']
+  offered_at timestamptz [default: `now()`]
+  expires_at timestamptz [not null]
+  responded_at timestamptz
+  indexes {
+    (question_id, alumni_id) [unique]
+    (alumni_id, status)
+  }
+  Note: 'F3: AI picks 2-3 alumni who are under their weekly limit (count of offered/accepted routes in the last 7 days) and not paused. Expired offers move to the next person.'
+}
+
+Table votes {
+  user_id uuid [ref: > users.id]
+  target_kind entity_kind [note: 'question | answer']
+  target_id uuid
+  value smallint [note: '+1 / -1']
+  indexes {
+    (user_id, target_kind, target_id) [pk]
+  }
+}
+
+Table comments {
+  id uuid [pk, default: `gen_random_uuid()`]
+  target_kind entity_kind
+  target_id uuid
+  author_id uuid [ref: > users.id]
+  body text
+  created_at timestamptz [default: `now()`]
+}
+
+// ============================================================
+// 6. OPPORTUNITIES & REFERRALS  (F4)
+// ============================================================
+Table opportunities {
+  id uuid [pk, default: `gen_random_uuid()`]
+  type opportunity_type [not null]
+  title varchar(250) [not null]
+  organization varchar(200)
+  company_id uuid [ref: > companies.id]
+  posted_by uuid [ref: > users.id]
+  description text
+  requirements jsonb [note: 'AI-extracted: skills, min_cgpa, degree, funding']
+  location varchar(150)
+  is_remote boolean
+  has_referral boolean [default: false]
+  deadline_at timestamptz
+  apply_url varchar(500)
+  moderation moderation_status [default: 'pending', note: 'nothing is shown to students until approved']
+  scam_score numeric(4,3)
+  embedding vector(768)
+  created_at timestamptz [default: `now()`]
+  indexes {
+    (type, deadline_at)
+    moderation
+  }
+}
+
+Table opportunity_matches {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id]
+  opportunity_id uuid [ref: > opportunities.id]
+  score numeric(5,4)
+  missing_skills text[]
+  eligibility_ok boolean
+  notified_at timestamptz
+  dismissed_at timestamptz
+  indexes {
+    (user_id, opportunity_id) [unique]
+  }
+}
+
+Table referral_requests {
+  id uuid [pk, default: `gen_random_uuid()`]
+  opportunity_id uuid [ref: > opportunities.id]
+  student_id uuid [ref: > users.id]
+  alumni_id uuid [ref: > users.id]
+  resume_file_id uuid [ref: > files.id]
+  message text
+  status referral_status [default: 'requested']
+  updated_at timestamptz
+  Note: 'RLS: only the student and the alumnus see a row. Status changes only through referral_transition(), which checks who is allowed to make each move.'
+}
+
+Table referral_status_history {
+  id uuid [pk, default: `gen_random_uuid()`]
+  referral_id uuid [ref: > referral_requests.id]
+  from_status referral_status
+  to_status referral_status
+  changed_by uuid [ref: > users.id]
+  changed_at timestamptz [default: `now()`]
+  Note: 'Append-only. No update or delete policy exists for any client.'
+}
+
+Table scam_checks {
+  id uuid [pk, default: `gen_random_uuid()`]
+  target_kind entity_kind
+  target_id uuid
+  score numeric(4,3)
+  signals jsonb [note: 'upfront_fee, chat_app_only, unverified_company, ...']
+  decision moderation_status
+  checked_at timestamptz [default: `now()`]
+}
+
+// ============================================================
+// 7. ADMISSION RESULTS  (F9)
+// ============================================================
+Table admission_results {
+  id uuid [pk, default: `gen_random_uuid()`]
+  alumni_id uuid [ref: > users.id, not null]
+  university varchar(200) [not null]
+  program varchar(200)
+  degree_level varchar(20)
+  intake_term varchar(20)
+  country varchar(60)
+  cgpa numeric(3,2)
+  gre_total smallint
+  ielts_overall numeric(2,1)
+  toefl_total smallint
+  publications smallint
+  work_experience_months smallint
+  funding_type varchar(30) [note: 'full | partial | none']
+  funding_amount_usd int
+  is_anonymous boolean [default: false]
+  verified boolean [default: false]
+  created_at timestamptz [default: `now()`]
+  indexes {
+    (university, program)
+  }
+  Note: 'Students read through a view that drops alumni_id when is_anonymous is true. Posting needs the admissions_sharing consent.'
+}
+
+Table admission_proofs {
+  id uuid [pk, default: `gen_random_uuid()`]
+  result_id uuid [ref: > admission_results.id, not null]
+  file_id uuid [ref: > files.id, not null]
+  reviewed_by uuid [ref: > users.id]
+  decision verification_status [default: 'pending']
+  reviewed_at timestamptz
+  Note: 'RLS: only reviewers (ocsar_staff) and the uploader can see this. Students never see proof files.'
+}
+
+// ============================================================
+// 8. CAREER ASSISTANT (RAG)  (F5)
+// ============================================================
+Table knowledge_sources {
+  id uuid [pk, default: `gen_random_uuid()`]
+  kind varchar(30) [note: 'ocsar_guide | forum_answer | admissions | policy']
+  title varchar(250)
+  url varchar(500)
+  ref_table varchar(60)
+  ref_id uuid
+  approval source_approval [default: 'draft', note: 'only approved sources are ever retrieved']
+  approved_by uuid [ref: > users.id]
+  approved_at timestamptz
+  last_indexed_at timestamptz
+}
+
+Table knowledge_chunks {
+  id uuid [pk, default: `gen_random_uuid()`]
+  source_id uuid [ref: > knowledge_sources.id]
+  chunk_index int
+  content text
+  language varchar(5) [note: 'en | bn']
+  embedding vector(768)
+  token_count int
+}
+
+Table assistant_conversations {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id]
+  title varchar(200)
+  created_at timestamptz [default: `now()`]
+}
+
+Table assistant_messages {
+  id uuid [pk, default: `gen_random_uuid()`]
+  conversation_id uuid [ref: > assistant_conversations.id]
+  role varchar(10) [note: 'user | assistant']
+  content text
+  confidence numeric(4,3)
+  needs_handoff boolean [default: false, note: 'low confidence: the user can send it to the Ask Router']
+  created_at timestamptz [default: `now()`]
+}
+
+Table message_citations {
+  message_id uuid [ref: > assistant_messages.id]
+  chunk_id uuid [ref: > knowledge_chunks.id]
+  rank smallint
+  indexes {
+    (message_id, chunk_id) [pk]
+  }
+}
+
+Table message_feedback {
+  message_id uuid [ref: > assistant_messages.id]
+  user_id uuid [ref: > users.id]
+  value smallint [note: '+1 up / -1 down']
+  comment text
+  created_at timestamptz [default: `now()`]
+  indexes {
+    (message_id, user_id) [pk]
+  }
+}
+
+Table ai_usage_logs {
+  id bigint [pk, increment]
+  user_id uuid [ref: > users.id]
+  feature ai_feature [not null]
+  model varchar(80)
+  prompt_tokens int
+  completion_tokens int
+  latency_ms int
+  cost_usd numeric(10,6)
+  created_at timestamptz [default: `now()`]
+  indexes {
+    (feature, created_at)
+    (user_id, created_at)
+  }
+  Note: 'Used for per-user daily limits and cost control. Never store the full prompt or document text here.'
+}
+
+// ============================================================
+// 9. RESUME / SOP / CV REVIEW  (F8)
+// ============================================================
+Table business_categories {
+  id uuid [pk, default: `gen_random_uuid()`]
+  name varchar(80) [unique, not null]
+  slug varchar(80) [unique, not null]
+  sort_order smallint [default: 0]
+  is_active boolean [default: true]
+  Note: 'F11. The category list is managed by staff, for example Food, Fashion, Tech and gadgets, Services, Education, Design (examples only).'
+}
+
+Table business_listings {
+  id uuid [pk, default: `gen_random_uuid()`]
+  owner_id uuid [not null, ref: > users.id]
+  category_id uuid [not null, ref: > business_categories.id]
+  name varchar(120) [not null]
+  short_description varchar(280) [not null, note: 'shown on the card']
+  details text
+  link_url varchar(500) [not null, note: 'https only. Tapping the card opens this page outside the app, after a "you are leaving the app" notice']
+  logo_file_id uuid [ref: > files.id]
+  city varchar(100)
+  contact_email varchar(200)
+  contact_phone varchar(40)
+  show_contact boolean [default: false, note: 'contact details are shown only when the owner turns this on']
+  moderation moderation_status [default: 'pending', note: 'nothing is shown to others until staff approve']
+  reviewed_by uuid [ref: > users.id]
+  reviewed_at timestamptz
+  reject_reason varchar(300)
+  created_at timestamptz [default: `now()`]
+  updated_at timestamptz
+  deleted_at timestamptz
+  indexes {
+    (category_id, moderation)
+    owner_id
+  }
+  Note: 'F11 business showcase. One card per listing: logo, name, short description, category. Posted by verified students and alumni, approved by staff. Listed by a member, not verified by OCSAR. No payments, no ordering, no chat. Reports use content_reports with target_kind = business_listing.'
+}
+
+Table document_reviews {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id]
+  file_id uuid [ref: > files.id]
+  kind review_kind
+  target_opportunity_id uuid [ref: > opportunities.id]
+  ats_score smallint
+  skill_gaps text[]
+  ai_feedback jsonb
+  status review_status [default: 'queued']
+  human_reviewer_id uuid [ref: > users.id]
+  human_feedback text
+  queued_at timestamptz [default: `now()`]
+  created_at timestamptz [default: `now()`]
+  Note: 'RLS: only the owner and the chosen human reviewer. Needs ai_processing consent before the AI step runs.'
+}
+
+// ============================================================
+// 10. EVENTS, ANNOUNCEMENTS, IMPACT DASHBOARD  (F10)
+// ============================================================
+Table events {
+  id uuid [pk, default: `gen_random_uuid()`]
+  organizer_id uuid [ref: > users.id]
+  title varchar(200)
+  description text
+  starts_at timestamptz
+  ends_at timestamptz
+  venue varchar(200)
+  city varchar(100)
+  online_url varchar(500)
+  capacity int
+  audience_filter jsonb [note: 'batch, department, city segments']
+}
+
+Table event_registrations {
+  id uuid [pk, default: `gen_random_uuid()`]
+  event_id uuid [ref: > events.id]
+  user_id uuid [ref: > users.id]
+  qr_token_hash varchar(64) [unique, note: 'QR holds a signed token; we store its hash']
+  checked_in_at timestamptz
+  indexes {
+    (event_id, user_id) [unique]
+  }
+}
+
+Table announcements {
+  id uuid [pk, default: `gen_random_uuid()`]
+  author_id uuid [ref: > users.id]
+  title varchar(200)
+  body text
+  audience_filter jsonb
+  channels notification_channel[]
+  scheduled_at timestamptz
+  sent_at timestamptz
+  Note: 'Only ocsar_staff and club_admin (within their scope) can create. SMS is sent only to users with the sms_announcements consent.'
+}
+
+Table metrics_snapshots {
+  id bigint [pk, increment]
+  metric_key varchar(80) [note: 'active_users | mentor_response_hours | referral_to_interview | placements']
+  dimension_type varchar(30) [note: 'batch | department | city | global']
+  dimension_value varchar(80)
+  value numeric(14,4)
+  period_start date
+  period_end date
+  indexes {
+    (metric_key, period_start)
+  }
+  Note: 'Aggregates only. Groups smaller than 5 people are not shown, so nobody can be identified from the dashboard.'
+}
+
+Table placements {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id]
+  company_id uuid [ref: > companies.id]
+  opportunity_id uuid [ref: > opportunities.id]
+  referral_id uuid [ref: > referral_requests.id]
+  source varchar(30) [note: 'referral | ocsar_portal | self_reported']
+  role_title varchar(150)
+  start_date date
+  is_verified boolean [default: false]
+}
+
+// ============================================================
+// 11. PLATFORM CORE: FILES, NOTIFICATIONS, SAFETY, JOBS
+// ============================================================
+Table files {
+  id uuid [pk, default: `gen_random_uuid()`]
+  owner_id uuid [ref: > users.id]
+  bucket varchar(60) [note: 'private bucket name in Supabase Storage']
+  storage_key varchar(500) [not null]
+  mime_type varchar(100)
+  size_bytes bigint
+  checksum varchar(64)
+  scan_status varchar(20) [default: 'pending', note: 'pending | clean | infected. Files are not served until clean.']
+  created_at timestamptz [default: `now()`]
+  Note: 'All buckets are private. Files are opened only through short-lived signed links. Allowed types: pdf, docx, png, jpg. Size limit enforced on upload.'
+}
+
+Table notifications {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id]
+  type varchar(40)
+  title varchar(200)
+  body varchar(500)
+  deep_link varchar(300) [note: 'screen path in the Flutter app']
+  read_at timestamptz
+  created_at timestamptz [default: `now()`]
+  indexes {
+    (user_id, created_at)
+  }
+}
+
+Table notification_preferences {
+  user_id uuid [ref: > users.id]
+  type varchar(40)
+  channel notification_channel
+  enabled boolean [default: true]
+  quiet_hours jsonb
+  indexes {
+    (user_id, type, channel) [pk]
+  }
+}
+
+Table outbound_messages {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [ref: > users.id]
+  channel notification_channel
+  template_key varchar(60)
+  payload jsonb
+  status varchar(20) [default: 'queued']
+  sent_at timestamptz
+}
+
+Table content_reports {
+  id uuid [pk, default: `gen_random_uuid()`]
+  reporter_id uuid [ref: > users.id]
+  target_kind entity_kind
+  target_id uuid
+  reason varchar(60) [note: 'scam | spam | harassment | wrong_info | other']
+  detail text
+  status moderation_status [default: 'pending']
+  handled_by uuid [ref: > users.id]
+}
+
+Table jobs {
+  id uuid [pk, default: `gen_random_uuid()`]
+  type varchar(60) [not null, note: 'embed_profile | parse_cv | route_question | review_document | send_reminder | send_announcement']
+  payload jsonb
+  status job_status [default: 'queued']
+  run_at timestamptz [default: `now()`]
+  attempts smallint [default: 0]
+  last_error text
+  locked_at timestamptz
+  created_at timestamptz [default: `now()`]
+  indexes {
+    (status, run_at)
+  }
+  Note: 'A simple Postgres job queue (workers claim rows with FOR UPDATE SKIP LOCKED). No client access. This replaces a separate Redis queue for the first release.'
+}
+
+Table audit_logs {
+  id bigint [pk, increment]
+  actor_id uuid [ref: > users.id]
+  action varchar(80)
+  entity_type varchar(60)
+  entity_id uuid
+  ip inet
+  meta jsonb
+  created_at timestamptz [default: `now()`]
+  indexes {
+    (entity_type, entity_id)
+  }
+  Note: 'Append-only. Written for role grants, moderation, verification decisions, data requests and every staff read of private data.'
+}
+
+// Deferred FK (circular): questions.accepted_answer_id -> answers.id
+Ref: questions.accepted_answer_id - answers.id
+
+// ============================================================
+// TABLE GROUPS (module view in dbdiagram.io)
+// ============================================================
+TableGroup identity_access {
+  users
+  roles
+  user_roles
+  verifications
+  alumni_import_batches
+  alumni_records
+  schools
+  departments
+  devices
+  consents
+  data_subject_requests
+}
+
+TableGroup profile_graph {
+  profiles
+  profile_suggestions
+  skills
+  user_skills
+  companies
+  education_entries
+  work_entries
+  user_goals
+}
+
+TableGroup mentoring_booking {
+  alumni_open_to
+  mentor_matches
+  availability_slots
+  bookings
+  calendar_connections
+}
+
+TableGroup forum_ask_router {
+  tags
+  questions
+  question_tags
+  answers
+  question_routes
+  votes
+  comments
+}
+
+TableGroup opportunities_referrals {
+  opportunities
+  opportunity_matches
+  referral_requests
+  referral_status_history
+  scam_checks
+  placements
+}
+
+TableGroup admissions_documents {
+  admission_results
+  admission_proofs
+  document_reviews
+}
+
+TableGroup business_showcase {
+  business_categories
+  business_listings
+}
+
+TableGroup ai_assistant {
+  knowledge_sources
+  knowledge_chunks
+  assistant_conversations
+  assistant_messages
+  message_citations
+  message_feedback
+  ai_usage_logs
+}
+
+TableGroup events_impact {
+  events
+  event_registrations
+  announcements
+  metrics_snapshots
+}
+
+TableGroup platform_core {
+  files
+  notifications
+  notification_preferences
+  outbound_messages
+  content_reports
+  jobs
+  audit_logs
+}

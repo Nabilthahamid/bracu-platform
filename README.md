@@ -2,7 +2,7 @@
 
 Flutter app + Supabase (Postgres, Auth, Storage) + FastAPI AI service (AWS Bedrock, LangChain, LangGraph, RAG on pgvector). Read `CLAUDE.md` for the rules and `docs/` for the OCSAR documents.
 
-**Status:** app shell and AI service are built and tested. The Supabase schema (migration 0001, RLS policies, pgTAP tests) is **not built yet**: it needs `bracu_platform_v2.dbml` in the repo root.
+**Status:** app shell, AI service and Supabase migration 0001 (14 tables, RLS, pgTAP tests) are built and tested. Later phases add the other tables from `bracu_platform_v2.dbml`.
 
 ## What you need
 | Tool | Version | Check |
@@ -39,13 +39,13 @@ flutter run -d chrome \
 ```
 Without both `--dart-define` values the app stops at start-up with a clear error. Use the publishable key only, never the `service_role`/secret key. Android: add `-d <emulator>`. iOS needs a Mac.
 
-## 3. Supabase (local only, after the DBML is added)
+## 3. Supabase (local only)
 ```bash
 supabase start       # needs Docker running
 supabase db reset
 supabase test db
 supabase db lint
-psql "postgresql://postgres:postgres@127.0.0.1:54322/postgres" -f scripts/check_rls.sql   # must print 0 rows
+docker exec -i supabase_db_bracu-platform psql -U postgres -d postgres < scripts/check_rls.sql   # must print 0 rows
 ```
 Never connect to a hosted project from this repo. Every database change is a migration file.
 
