@@ -156,3 +156,26 @@ insert into public.comments (target_kind, target_id, author_id, body, created_at
   ('answer', 'f3000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000001', 'Thank you, this helped.', now() - interval '7 days');
 
 select public.forum_recompute_score('question', 'f2000000-0000-0000-0000-000000000001');
+
+-- ---------------------------------------------------------------- profile builder: fake sections
+update public.profiles set
+  headline = 'Fake student, loves databases', bio = 'I like building small data tools.',
+  date_of_birth = '2003-04-12', gender = 'female', nationality = 'Bangladeshi',
+  blood_group = 'O+', objective = 'Looking for a data internship.', open_to = '{internships}',
+  contact_email = 'student.one.public@example.test', phone = '+8801700000001',
+  portfolio_url = 'https://example.test/student-one', current_city = 'Dhaka', current_country = 'Bangladesh'
+ where user_id = 'a0000000-0000-0000-0000-000000000001';
+insert into public.profile_field_visibility (user_id, field, level) values
+  ('a0000000-0000-0000-0000-000000000001', 'phone', 'hidden'),
+  ('a0000000-0000-0000-0000-000000000001', 'blood_group', 'hidden');
+insert into public.education_entries (id, user_id, institution, degree, program, field, start_year, end_year, gpa, result_kind, cgpa_scale, is_ongoing, verified_at) values
+  ('d3000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000001', 'BRAC University', 'BSc', 'Computer Science and Engineering', 'Computer Science', 2021, 2025, 3.40, 'cgpa', 4.0, true, null);
+insert into public.profile_trainings (user_id, title, provider, year) values
+  ('a0000000-0000-0000-0000-000000000001', 'Fake SQL course', 'Fake Academy', 2024);
+insert into public.profile_languages (user_id, name, read_level, write_level, speak_level) values
+  ('a0000000-0000-0000-0000-000000000001', 'Bangla', 3, 3, 3),
+  ('a0000000-0000-0000-0000-000000000001', 'English', 3, 2, 2);
+insert into public.profile_projects (user_id, title, link, description, year) values
+  ('a0000000-0000-0000-0000-000000000001', 'Fake library system', 'https://example.test/library', 'A small database project.', 2024);
+insert into public.profile_references (user_id, name, position, organization, relation, contact) values
+  ('a0000000-0000-0000-0000-000000000001', 'Fake Referee One', 'Lecturer', 'Fake University', 'Course teacher', 'referee.one@example.test');
