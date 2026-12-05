@@ -9,7 +9,7 @@
 -- ------------------------------------------------------------------ helpers (not callable by clients)
 create function public.forum_fail(p_key text)
 returns void
-language plpgsql set search_path = ''
+language plpgsql stable set search_path = ''
 as $$
 begin
   case
