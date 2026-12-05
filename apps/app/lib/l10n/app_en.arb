@@ -1,0 +1,10 @@
+{
+  "@@locale": "en",
+  "appTitle": "BRACU Alumni & Student Platform",
+  "homeWelcome": "Welcome",
+  "homeTagline": "Connect students, alumni and OCSAR in one place.",
+  "homeSignedOut": "You are signed out. Sign-in is coming in the next phase.",
+  "languageLabel": "Language",
+  "languageEnglish": "English",
+  "languageBangla": "বাংলা"
+}

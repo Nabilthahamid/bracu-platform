@@ -1,0 +1,10 @@
+{
+  "@@locale": "bn",
+  "appTitle": "ব্র্যাক ইউনিভার্সিটি অ্যালামনাই ও স্টুডেন্ট প্ল্যাটফর্ম",
+  "homeWelcome": "স্বাগতম",
+  "homeTagline": "শিক্ষার্থী, প্রাক্তন শিক্ষার্থী ও OCSAR এক জায়গায়।",
+  "homeSignedOut": "আপনি এখন সাইন-ইন করা নেই। সাইন-ইন সুবিধা পরের ধাপে আসছে।",
+  "languageLabel": "ভাষা",
+  "languageEnglish": "English",
+  "languageBangla": "বাংলা"
+}

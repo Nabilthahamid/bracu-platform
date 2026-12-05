@@ -1,0 +1,18 @@
+name: flutter-app
+on: pull_request
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: bash scripts/check_layers.sh
+      - run: flutter pub get
+        working-directory: apps/app
+      - run: flutter analyze
+        working-directory: apps/app
+      - run: flutter test
+        working-directory: apps/app
