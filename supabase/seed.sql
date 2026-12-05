@@ -64,3 +64,19 @@ insert into public.knowledge_sources (id, kind, title, approval, approved_at) va
   ('c0000000-0000-0000-0000-000000000002', 'ocsar_guide', 'Fake draft notes', 'draft', null);
 
 set session_replication_role = origin;
+
+-- Fake profile graph data.
+insert into public.skills (id, name, category) values
+  ('d1000000-0000-0000-0000-000000000001', 'Python', 'programming'),
+  ('d1000000-0000-0000-0000-000000000002', 'SQL', 'data'),
+  ('d1000000-0000-0000-0000-000000000003', 'Public speaking', 'soft skills');
+insert into public.companies (id, name, industry, country, is_verified) values
+  ('d2000000-0000-0000-0000-000000000001', 'Fake Tech Ltd', 'software', 'Bangladesh', true);
+insert into public.user_skills (user_id, skill_id, level, source) values
+  ('a0000000-0000-0000-0000-000000000001', 'd1000000-0000-0000-0000-000000000001', 3, 'self'),
+  ('a0000000-0000-0000-0000-000000000002', 'd1000000-0000-0000-0000-000000000002', 4, 'self'),
+  ('a0000000-0000-0000-0000-000000000003', 'd1000000-0000-0000-0000-000000000001', 5, 'self');
+insert into public.work_entries (user_id, company_id, title, start_date, is_current) values
+  ('a0000000-0000-0000-0000-000000000003', 'd2000000-0000-0000-0000-000000000001', 'Software Engineer', '2020-01-01', true);
+insert into public.education_entries (user_id, institution, degree, field, start_year, end_year) values
+  ('a0000000-0000-0000-0000-000000000003', 'Fake University', 'BSc', 'Computer Science', 2015, 2019);
