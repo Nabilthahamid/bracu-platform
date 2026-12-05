@@ -262,3 +262,20 @@ def test_wrong_model_answers_are_filtered():
     answers["skills"] = {"skills": ["Telepathy"]}
     r = _run(llm=ScriptedLLM(responses=["x"], answers=answers))
     assert r["education"] == [] and r["skills"] == [] and r["unmatched_skills"] == []
+
+
+def test_ocr_that_drops_spaces_still_matches():
+    ocr_text = (
+        "BRACUniversity\nBScinComputerScience,2019-2023\nBackendIntern,FakeTechLtd\nPython,SQL"
+    )
+    edu = validate_education(
+        [{"institution": "BRAC University", "field": "Computer Science", "end_year": 2023}],
+        ocr_text,
+        TODAY,
+    )
+    assert edu[0]["institution"] == "BRAC University"
+    assert edu[0]["field"] == "Computer Science"
+    assert edu[0]["evidence"] == "BRACUniversity"
+    assert validate_work([{"title": "Backend Intern", "company": "Fake Tech Ltd"}], ocr_text)
+    matched, _ = match_skills(["Python", "SQL"], CATALOGUE, ocr_text)
+    assert len(matched) == 2

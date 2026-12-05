@@ -19,8 +19,15 @@ def _norm(s: str) -> str:
     return re.sub(r"[^a-z0-9+#.]+", " ", s.lower()).strip()
 
 
-def _in_text(value: str | None, haystack_norm: str) -> bool:
-    return bool(value) and _norm(value) in haystack_norm  # type: ignore[arg-type]
+def _loose(s: str) -> str:
+    """Letters and digits only. OCR often drops spaces ("BRACUniversity"), so containment
+    checks ignore spacing and punctuation."""
+    return re.sub(r"[^a-z0-9+#]", "", s.lower())
+
+
+def _in_text(value: str | None, haystack: str) -> bool:
+    """Is the value present in the resume text? `haystack` is already loose-normalised."""
+    return bool(value) and _loose(value) in haystack  # type: ignore[arg-type]
 
 
 def _text(v: Any, limit: int) -> str | None:
@@ -44,15 +51,15 @@ def _evidence(value: str | None, text: str) -> str | None:
     """The resume line that contains the value, shortened. Shown as "found here"."""
     if not value:
         return None
-    needle = _norm(value)
+    needle = _loose(value)
     for line in text.split("\n"):
-        if needle and needle in _norm(line):
+        if needle and needle in _loose(line):
             return " ".join(line.split())[:160]
     return None
 
 
 def validate_education(items: Any, text: str, today: date) -> list[dict[str, Any]]:
-    hay, out = _norm(text), []
+    hay, out = _loose(text), []
     for it in items if isinstance(items, list) else []:
         if not isinstance(it, dict):
             continue
@@ -78,7 +85,7 @@ def validate_education(items: Any, text: str, today: date) -> list[dict[str, Any
 
 
 def validate_work(items: Any, text: str) -> list[dict[str, Any]]:
-    hay, out = _norm(text), []
+    hay, out = _loose(text), []
     for it in items if isinstance(items, list) else []:
         if not isinstance(it, dict):
             continue
@@ -103,7 +110,7 @@ def match_skills(
 ) -> tuple[list[dict[str, Any]], list[str]]:
     """Match against the catalogue only. Unknown skills are listed apart, never added."""
     by_name = {_norm(s.name): s for s in catalogue}
-    hay = _norm(text)
+    hay = _loose(text)
     matched: dict[str, dict[str, Any]] = {}
     unmatched: list[str] = []
     for n in names if isinstance(names, list) else []:
