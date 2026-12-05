@@ -893,5 +893,68 @@
         "type": "int"
       }
     }
-  }
+  },
+  "mtTitle": "Meetings",
+  "mtAsk": "Ask for a meeting",
+  "mtEmpty": "No meetings yet. Ask an alumnus for a chat or a mock interview.",
+  "mtEmailReminder": "Email me 1 hour before a meeting",
+  "mtEmailReminderSub": "You always get a notification in the app.",
+  "mtStatusRequested": "Waiting for a time",
+  "mtStatusScheduled": "Scheduled",
+  "mtStatusCompleted": "Done",
+  "mtStatusCancelled": "Cancelled",
+  "mtStatusDeclined": "Declined",
+  "mtKindOfficeHour": "Office hour",
+  "mtKindMock": "Mock interview",
+  "mtKindOther": "Other",
+  "mtWith": "With {name}",
+  "@mtWith": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mtOffers": "Offered times",
+  "mtNoOffers": "No time offered yet. Offer one.",
+  "mtOfferedByYou": "You offered",
+  "mtOfferedByThem": "They offered",
+  "mtAccept": "Accept",
+  "mtDeclineOffer": "Decline",
+  "mtWithdraw": "Withdraw",
+  "mtOfferTime": "Offer a time",
+  "mtDeclineRequest": "Decline request",
+  "mtCancel": "Cancel meeting",
+  "mtDone": "Mark as done",
+  "mtMinutes": "{n} min",
+  "@mtMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mtFormTitle": "Ask for a meeting",
+  "mtWho": "Who do you want to ask?",
+  "mtNoCandidates": "No alumni are offering meetings right now. Please check again later.",
+  "mtTopic": "What is it about?",
+  "mtMessage": "Message (optional)",
+  "mtTimes": "Times that suit you (optional, up to 3)",
+  "mtAddTime": "Add a time",
+  "mtSend": "Send request",
+  "mtSent": "Request sent. The alumnus will reply with a time.",
+  "mtPickDate": "Pick date and time",
+  "mtDuration": "Length",
+  "mtTimeNote": "Note: a link or a place (optional)",
+  "mtOfferSend": "Send offer",
+  "mtDialogCancel": "Close",
+  "mtIssueCandidate": "Choose who to ask.",
+  "mtIssueTopic": "The topic must be 4 to 200 characters.",
+  "mtIssueMessage": "The message is too long (500 characters at most).",
+  "mtIssueTime": "Each time must be from 15 minutes to 60 days from now.",
+  "mtIssueTooMany": "You can add up to 3 times.",
+  "mtErrTime": "That time is not valid. Choose a time from 15 minutes to 60 days ahead.",
+  "mtErrOverlap": "One of you already has a meeting at that time.",
+  "hubMeetings": "Meetings",
+  "hubMeetingsSub": "Ask for or offer a time"
 }

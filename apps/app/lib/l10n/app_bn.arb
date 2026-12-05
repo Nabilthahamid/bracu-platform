@@ -778,5 +778,68 @@
         "type": "int"
       }
     }
-  }
+  },
+  "mtTitle": "মিটিং",
+  "mtAsk": "মিটিং চান",
+  "mtEmpty": "এখনও কোনো মিটিং নেই। কোনো অ্যালামনাইকে আলাপ বা মক ইন্টারভিউয়ের জন্য বলুন।",
+  "mtEmailReminder": "মিটিংয়ের ১ ঘণ্টা আগে ইমেইল পাঠান",
+  "mtEmailReminderSub": "অ্যাপে নোটিফিকেশন সবসময়ই পাবেন।",
+  "mtStatusRequested": "সময়ের অপেক্ষায়",
+  "mtStatusScheduled": "নির্ধারিত",
+  "mtStatusCompleted": "সম্পন্ন",
+  "mtStatusCancelled": "বাতিল",
+  "mtStatusDeclined": "প্রত্যাখ্যাত",
+  "mtKindOfficeHour": "অফিস আওয়ার",
+  "mtKindMock": "মক ইন্টারভিউ",
+  "mtKindOther": "অন্যান্য",
+  "mtWith": "{name} এর সাথে",
+  "@mtWith": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mtOffers": "প্রস্তাবিত সময়",
+  "mtNoOffers": "এখনও কোনো সময় প্রস্তাব করা হয়নি। একটি প্রস্তাব দিন।",
+  "mtOfferedByYou": "আপনি প্রস্তাব করেছেন",
+  "mtOfferedByThem": "তারা প্রস্তাব করেছেন",
+  "mtAccept": "গ্রহণ",
+  "mtDeclineOffer": "প্রত্যাখ্যান",
+  "mtWithdraw": "প্রত্যাহার",
+  "mtOfferTime": "সময় প্রস্তাব করুন",
+  "mtDeclineRequest": "অনুরোধ প্রত্যাখ্যান",
+  "mtCancel": "মিটিং বাতিল",
+  "mtDone": "সম্পন্ন করুন",
+  "mtMinutes": "{n} মিনিট",
+  "@mtMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mtFormTitle": "মিটিং চান",
+  "mtWho": "কার কাছে চাইবেন?",
+  "mtNoCandidates": "এখন কোনো অ্যালামনাই মিটিংয়ের জন্য প্রস্তুত নেই। পরে আবার দেখুন।",
+  "mtTopic": "বিষয় কী?",
+  "mtMessage": "বার্তা (ঐচ্ছিক)",
+  "mtTimes": "আপনার সুবিধার সময় (ঐচ্ছিক, সর্বোচ্চ ৩টি)",
+  "mtAddTime": "সময় যোগ করুন",
+  "mtSend": "অনুরোধ পাঠান",
+  "mtSent": "অনুরোধ পাঠানো হয়েছে। অ্যালামনাই একটি সময় জানাবেন।",
+  "mtPickDate": "তারিখ ও সময় বাছুন",
+  "mtDuration": "সময়কাল",
+  "mtTimeNote": "নোট: লিংক বা স্থান (ঐচ্ছিক)",
+  "mtOfferSend": "প্রস্তাব পাঠান",
+  "mtDialogCancel": "বন্ধ করুন",
+  "mtIssueCandidate": "কার কাছে চাইবেন তা বাছুন।",
+  "mtIssueTopic": "বিষয় ৪ থেকে ২০০ অক্ষরের হতে হবে।",
+  "mtIssueMessage": "বার্তা খুব বড় (সর্বোচ্চ ৫০০ অক্ষর)।",
+  "mtIssueTime": "প্রতিটি সময় এখন থেকে ১৫ মিনিট থেকে ৬০ দিনের মধ্যে হতে হবে।",
+  "mtIssueTooMany": "সর্বোচ্চ ৩টি সময় যোগ করা যায়।",
+  "mtErrTime": "সময়টি সঠিক নয়। ১৫ মিনিট থেকে ৬০ দিনের মধ্যে একটি সময় বাছুন।",
+  "mtErrOverlap": "আপনাদের একজনের ওই সময়ে আগে থেকেই মিটিং আছে।",
+  "hubMeetings": "মিটিং",
+  "hubMeetingsSub": "সময় চান বা প্রস্তাব করুন"
 }

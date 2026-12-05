@@ -4432,6 +4432,300 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Last {n} days'**
   String imDaysLabel(int n);
+
+  /// No description provided for @mtTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Meetings'**
+  String get mtTitle;
+
+  /// No description provided for @mtAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for a meeting'**
+  String get mtAsk;
+
+  /// No description provided for @mtEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No meetings yet. Ask an alumnus for a chat or a mock interview.'**
+  String get mtEmpty;
+
+  /// No description provided for @mtEmailReminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Email me 1 hour before a meeting'**
+  String get mtEmailReminder;
+
+  /// No description provided for @mtEmailReminderSub.
+  ///
+  /// In en, this message translates to:
+  /// **'You always get a notification in the app.'**
+  String get mtEmailReminderSub;
+
+  /// No description provided for @mtStatusRequested.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for a time'**
+  String get mtStatusRequested;
+
+  /// No description provided for @mtStatusScheduled.
+  ///
+  /// In en, this message translates to:
+  /// **'Scheduled'**
+  String get mtStatusScheduled;
+
+  /// No description provided for @mtStatusCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get mtStatusCompleted;
+
+  /// No description provided for @mtStatusCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled'**
+  String get mtStatusCancelled;
+
+  /// No description provided for @mtStatusDeclined.
+  ///
+  /// In en, this message translates to:
+  /// **'Declined'**
+  String get mtStatusDeclined;
+
+  /// No description provided for @mtKindOfficeHour.
+  ///
+  /// In en, this message translates to:
+  /// **'Office hour'**
+  String get mtKindOfficeHour;
+
+  /// No description provided for @mtKindMock.
+  ///
+  /// In en, this message translates to:
+  /// **'Mock interview'**
+  String get mtKindMock;
+
+  /// No description provided for @mtKindOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get mtKindOther;
+
+  /// No description provided for @mtWith.
+  ///
+  /// In en, this message translates to:
+  /// **'With {name}'**
+  String mtWith(String name);
+
+  /// No description provided for @mtOffers.
+  ///
+  /// In en, this message translates to:
+  /// **'Offered times'**
+  String get mtOffers;
+
+  /// No description provided for @mtNoOffers.
+  ///
+  /// In en, this message translates to:
+  /// **'No time offered yet. Offer one.'**
+  String get mtNoOffers;
+
+  /// No description provided for @mtOfferedByYou.
+  ///
+  /// In en, this message translates to:
+  /// **'You offered'**
+  String get mtOfferedByYou;
+
+  /// No description provided for @mtOfferedByThem.
+  ///
+  /// In en, this message translates to:
+  /// **'They offered'**
+  String get mtOfferedByThem;
+
+  /// No description provided for @mtAccept.
+  ///
+  /// In en, this message translates to:
+  /// **'Accept'**
+  String get mtAccept;
+
+  /// No description provided for @mtDeclineOffer.
+  ///
+  /// In en, this message translates to:
+  /// **'Decline'**
+  String get mtDeclineOffer;
+
+  /// No description provided for @mtWithdraw.
+  ///
+  /// In en, this message translates to:
+  /// **'Withdraw'**
+  String get mtWithdraw;
+
+  /// No description provided for @mtOfferTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Offer a time'**
+  String get mtOfferTime;
+
+  /// No description provided for @mtDeclineRequest.
+  ///
+  /// In en, this message translates to:
+  /// **'Decline request'**
+  String get mtDeclineRequest;
+
+  /// No description provided for @mtCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel meeting'**
+  String get mtCancel;
+
+  /// No description provided for @mtDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark as done'**
+  String get mtDone;
+
+  /// No description provided for @mtMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} min'**
+  String mtMinutes(int n);
+
+  /// No description provided for @mtFormTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for a meeting'**
+  String get mtFormTitle;
+
+  /// No description provided for @mtWho.
+  ///
+  /// In en, this message translates to:
+  /// **'Who do you want to ask?'**
+  String get mtWho;
+
+  /// No description provided for @mtNoCandidates.
+  ///
+  /// In en, this message translates to:
+  /// **'No alumni are offering meetings right now. Please check again later.'**
+  String get mtNoCandidates;
+
+  /// No description provided for @mtTopic.
+  ///
+  /// In en, this message translates to:
+  /// **'What is it about?'**
+  String get mtTopic;
+
+  /// No description provided for @mtMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Message (optional)'**
+  String get mtMessage;
+
+  /// No description provided for @mtTimes.
+  ///
+  /// In en, this message translates to:
+  /// **'Times that suit you (optional, up to 3)'**
+  String get mtTimes;
+
+  /// No description provided for @mtAddTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a time'**
+  String get mtAddTime;
+
+  /// No description provided for @mtSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send request'**
+  String get mtSend;
+
+  /// No description provided for @mtSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Request sent. The alumnus will reply with a time.'**
+  String get mtSent;
+
+  /// No description provided for @mtPickDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick date and time'**
+  String get mtPickDate;
+
+  /// No description provided for @mtDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'Length'**
+  String get mtDuration;
+
+  /// No description provided for @mtTimeNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Note: a link or a place (optional)'**
+  String get mtTimeNote;
+
+  /// No description provided for @mtOfferSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send offer'**
+  String get mtOfferSend;
+
+  /// No description provided for @mtDialogCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get mtDialogCancel;
+
+  /// No description provided for @mtIssueCandidate.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose who to ask.'**
+  String get mtIssueCandidate;
+
+  /// No description provided for @mtIssueTopic.
+  ///
+  /// In en, this message translates to:
+  /// **'The topic must be 4 to 200 characters.'**
+  String get mtIssueTopic;
+
+  /// No description provided for @mtIssueMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'The message is too long (500 characters at most).'**
+  String get mtIssueMessage;
+
+  /// No description provided for @mtIssueTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Each time must be from 15 minutes to 60 days from now.'**
+  String get mtIssueTime;
+
+  /// No description provided for @mtIssueTooMany.
+  ///
+  /// In en, this message translates to:
+  /// **'You can add up to 3 times.'**
+  String get mtIssueTooMany;
+
+  /// No description provided for @mtErrTime.
+  ///
+  /// In en, this message translates to:
+  /// **'That time is not valid. Choose a time from 15 minutes to 60 days ahead.'**
+  String get mtErrTime;
+
+  /// No description provided for @mtErrOverlap.
+  ///
+  /// In en, this message translates to:
+  /// **'One of you already has a meeting at that time.'**
+  String get mtErrOverlap;
+
+  /// No description provided for @hubMeetings.
+  ///
+  /// In en, this message translates to:
+  /// **'Meetings'**
+  String get hubMeetings;
+
+  /// No description provided for @hubMeetingsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for or offer a time'**
+  String get hubMeetingsSub;
 }
 
 class _AppLocalizationsDelegate

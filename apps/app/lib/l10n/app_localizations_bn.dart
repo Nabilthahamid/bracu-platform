@@ -2320,4 +2320,160 @@ class AppLocalizationsBn extends AppLocalizations {
   String imDaysLabel(int n) {
     return 'শেষ $n দিন';
   }
+
+  @override
+  String get mtTitle => 'মিটিং';
+
+  @override
+  String get mtAsk => 'মিটিং চান';
+
+  @override
+  String get mtEmpty =>
+      'এখনও কোনো মিটিং নেই। কোনো অ্যালামনাইকে আলাপ বা মক ইন্টারভিউয়ের জন্য বলুন।';
+
+  @override
+  String get mtEmailReminder => 'মিটিংয়ের ১ ঘণ্টা আগে ইমেইল পাঠান';
+
+  @override
+  String get mtEmailReminderSub => 'অ্যাপে নোটিফিকেশন সবসময়ই পাবেন।';
+
+  @override
+  String get mtStatusRequested => 'সময়ের অপেক্ষায়';
+
+  @override
+  String get mtStatusScheduled => 'নির্ধারিত';
+
+  @override
+  String get mtStatusCompleted => 'সম্পন্ন';
+
+  @override
+  String get mtStatusCancelled => 'বাতিল';
+
+  @override
+  String get mtStatusDeclined => 'প্রত্যাখ্যাত';
+
+  @override
+  String get mtKindOfficeHour => 'অফিস আওয়ার';
+
+  @override
+  String get mtKindMock => 'মক ইন্টারভিউ';
+
+  @override
+  String get mtKindOther => 'অন্যান্য';
+
+  @override
+  String mtWith(String name) {
+    return '$name এর সাথে';
+  }
+
+  @override
+  String get mtOffers => 'প্রস্তাবিত সময়';
+
+  @override
+  String get mtNoOffers =>
+      'এখনও কোনো সময় প্রস্তাব করা হয়নি। একটি প্রস্তাব দিন।';
+
+  @override
+  String get mtOfferedByYou => 'আপনি প্রস্তাব করেছেন';
+
+  @override
+  String get mtOfferedByThem => 'তারা প্রস্তাব করেছেন';
+
+  @override
+  String get mtAccept => 'গ্রহণ';
+
+  @override
+  String get mtDeclineOffer => 'প্রত্যাখ্যান';
+
+  @override
+  String get mtWithdraw => 'প্রত্যাহার';
+
+  @override
+  String get mtOfferTime => 'সময় প্রস্তাব করুন';
+
+  @override
+  String get mtDeclineRequest => 'অনুরোধ প্রত্যাখ্যান';
+
+  @override
+  String get mtCancel => 'মিটিং বাতিল';
+
+  @override
+  String get mtDone => 'সম্পন্ন করুন';
+
+  @override
+  String mtMinutes(int n) {
+    return '$n মিনিট';
+  }
+
+  @override
+  String get mtFormTitle => 'মিটিং চান';
+
+  @override
+  String get mtWho => 'কার কাছে চাইবেন?';
+
+  @override
+  String get mtNoCandidates =>
+      'এখন কোনো অ্যালামনাই মিটিংয়ের জন্য প্রস্তুত নেই। পরে আবার দেখুন।';
+
+  @override
+  String get mtTopic => 'বিষয় কী?';
+
+  @override
+  String get mtMessage => 'বার্তা (ঐচ্ছিক)';
+
+  @override
+  String get mtTimes => 'আপনার সুবিধার সময় (ঐচ্ছিক, সর্বোচ্চ ৩টি)';
+
+  @override
+  String get mtAddTime => 'সময় যোগ করুন';
+
+  @override
+  String get mtSend => 'অনুরোধ পাঠান';
+
+  @override
+  String get mtSent => 'অনুরোধ পাঠানো হয়েছে। অ্যালামনাই একটি সময় জানাবেন।';
+
+  @override
+  String get mtPickDate => 'তারিখ ও সময় বাছুন';
+
+  @override
+  String get mtDuration => 'সময়কাল';
+
+  @override
+  String get mtTimeNote => 'নোট: লিংক বা স্থান (ঐচ্ছিক)';
+
+  @override
+  String get mtOfferSend => 'প্রস্তাব পাঠান';
+
+  @override
+  String get mtDialogCancel => 'বন্ধ করুন';
+
+  @override
+  String get mtIssueCandidate => 'কার কাছে চাইবেন তা বাছুন।';
+
+  @override
+  String get mtIssueTopic => 'বিষয় ৪ থেকে ২০০ অক্ষরের হতে হবে।';
+
+  @override
+  String get mtIssueMessage => 'বার্তা খুব বড় (সর্বোচ্চ ৫০০ অক্ষর)।';
+
+  @override
+  String get mtIssueTime =>
+      'প্রতিটি সময় এখন থেকে ১৫ মিনিট থেকে ৬০ দিনের মধ্যে হতে হবে।';
+
+  @override
+  String get mtIssueTooMany => 'সর্বোচ্চ ৩টি সময় যোগ করা যায়।';
+
+  @override
+  String get mtErrTime =>
+      'সময়টি সঠিক নয়। ১৫ মিনিট থেকে ৬০ দিনের মধ্যে একটি সময় বাছুন।';
+
+  @override
+  String get mtErrOverlap => 'আপনাদের একজনের ওই সময়ে আগে থেকেই মিটিং আছে।';
+
+  @override
+  String get hubMeetings => 'মিটিং';
+
+  @override
+  String get hubMeetingsSub => 'সময় চান বা প্রস্তাব করুন';
 }

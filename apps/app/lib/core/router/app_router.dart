@@ -46,6 +46,8 @@ import '../../features/events/views/announcements_screen.dart';
 import '../../features/events/views/event_form_screen.dart';
 import '../../features/events/views/events_screen.dart';
 import '../../features/events/views/impact_screen.dart';
+import '../../features/meetings/views/meeting_request_screen.dart';
+import '../../features/meetings/views/meetings_screen.dart';
 import 'app_shell.dart';
 
 /// Builds the router. Signed-out people are sent to /sign-in when they ask for /account,
@@ -89,6 +91,7 @@ GoRouter buildRouter(Ref ref) {
           path.startsWith('/members/') ||
           path.startsWith('/notifications') ||
           path.startsWith('/events') ||
+          path.startsWith('/meetings') ||
           path.startsWith('/announcements') ||
           path.startsWith('/opportunities') ||
           path.startsWith('/referrals') ||
@@ -227,6 +230,14 @@ GoRouter buildRouter(Ref ref) {
           GoRoute(
             path: '/staff/scam-keywords',
             builder: (context, state) => const ScamKeywordsScreen(),
+          ),
+          GoRoute(
+            path: '/meetings',
+            builder: (context, state) => const MeetingsScreen(),
+          ),
+          GoRoute(
+            path: '/meetings/new',
+            builder: (context, state) => const MeetingRequestScreen(),
           ),
           GoRoute(
             path: '/events',

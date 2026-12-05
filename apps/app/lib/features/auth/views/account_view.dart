@@ -103,6 +103,13 @@ class _AccountViewState extends ConsumerState<AccountView> {
         '/referrals/inbox',
       ),
       _Action(
+        'hubMeetings',
+        Icons.event_available_outlined,
+        l.hubMeetings,
+        l.hubMeetingsSub,
+        '/meetings',
+      ),
+      _Action(
         'hubEvents',
         Icons.event_outlined,
         l.hubEvents,

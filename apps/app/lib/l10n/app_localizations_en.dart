@@ -2314,4 +2314,160 @@ class AppLocalizationsEn extends AppLocalizations {
   String imDaysLabel(int n) {
     return 'Last $n days';
   }
+
+  @override
+  String get mtTitle => 'Meetings';
+
+  @override
+  String get mtAsk => 'Ask for a meeting';
+
+  @override
+  String get mtEmpty =>
+      'No meetings yet. Ask an alumnus for a chat or a mock interview.';
+
+  @override
+  String get mtEmailReminder => 'Email me 1 hour before a meeting';
+
+  @override
+  String get mtEmailReminderSub => 'You always get a notification in the app.';
+
+  @override
+  String get mtStatusRequested => 'Waiting for a time';
+
+  @override
+  String get mtStatusScheduled => 'Scheduled';
+
+  @override
+  String get mtStatusCompleted => 'Done';
+
+  @override
+  String get mtStatusCancelled => 'Cancelled';
+
+  @override
+  String get mtStatusDeclined => 'Declined';
+
+  @override
+  String get mtKindOfficeHour => 'Office hour';
+
+  @override
+  String get mtKindMock => 'Mock interview';
+
+  @override
+  String get mtKindOther => 'Other';
+
+  @override
+  String mtWith(String name) {
+    return 'With $name';
+  }
+
+  @override
+  String get mtOffers => 'Offered times';
+
+  @override
+  String get mtNoOffers => 'No time offered yet. Offer one.';
+
+  @override
+  String get mtOfferedByYou => 'You offered';
+
+  @override
+  String get mtOfferedByThem => 'They offered';
+
+  @override
+  String get mtAccept => 'Accept';
+
+  @override
+  String get mtDeclineOffer => 'Decline';
+
+  @override
+  String get mtWithdraw => 'Withdraw';
+
+  @override
+  String get mtOfferTime => 'Offer a time';
+
+  @override
+  String get mtDeclineRequest => 'Decline request';
+
+  @override
+  String get mtCancel => 'Cancel meeting';
+
+  @override
+  String get mtDone => 'Mark as done';
+
+  @override
+  String mtMinutes(int n) {
+    return '$n min';
+  }
+
+  @override
+  String get mtFormTitle => 'Ask for a meeting';
+
+  @override
+  String get mtWho => 'Who do you want to ask?';
+
+  @override
+  String get mtNoCandidates =>
+      'No alumni are offering meetings right now. Please check again later.';
+
+  @override
+  String get mtTopic => 'What is it about?';
+
+  @override
+  String get mtMessage => 'Message (optional)';
+
+  @override
+  String get mtTimes => 'Times that suit you (optional, up to 3)';
+
+  @override
+  String get mtAddTime => 'Add a time';
+
+  @override
+  String get mtSend => 'Send request';
+
+  @override
+  String get mtSent => 'Request sent. The alumnus will reply with a time.';
+
+  @override
+  String get mtPickDate => 'Pick date and time';
+
+  @override
+  String get mtDuration => 'Length';
+
+  @override
+  String get mtTimeNote => 'Note: a link or a place (optional)';
+
+  @override
+  String get mtOfferSend => 'Send offer';
+
+  @override
+  String get mtDialogCancel => 'Close';
+
+  @override
+  String get mtIssueCandidate => 'Choose who to ask.';
+
+  @override
+  String get mtIssueTopic => 'The topic must be 4 to 200 characters.';
+
+  @override
+  String get mtIssueMessage =>
+      'The message is too long (500 characters at most).';
+
+  @override
+  String get mtIssueTime =>
+      'Each time must be from 15 minutes to 60 days from now.';
+
+  @override
+  String get mtIssueTooMany => 'You can add up to 3 times.';
+
+  @override
+  String get mtErrTime =>
+      'That time is not valid. Choose a time from 15 minutes to 60 days ahead.';
+
+  @override
+  String get mtErrOverlap => 'One of you already has a meeting at that time.';
+
+  @override
+  String get hubMeetings => 'Meetings';
+
+  @override
+  String get hubMeetingsSub => 'Ask for or offer a time';
 }
