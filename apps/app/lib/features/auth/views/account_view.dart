@@ -6,6 +6,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/brand_widgets.dart';
 import '../../../core/widgets/language_switch.dart';
 import '../../../l10n/app_localizations.dart';
+import '../../notifications/views/notification_bell.dart';
 import '../../opportunities/controllers/opportunity_list_controller.dart';
 import '../../opportunities/views/opportunity_tile.dart';
 import '../../profile/controllers/completeness_controller.dart';
@@ -102,6 +103,13 @@ class _AccountViewState extends ConsumerState<AccountView> {
         '/referrals/inbox',
       ),
       _Action(
+        'hubOffers',
+        Icons.volunteer_activism_outlined,
+        l.hubOffers,
+        l.hubOffersSub,
+        '/profile/offers',
+      ),
+      _Action(
         'hubVerify',
         Icons.verified_user_outlined,
         l.hubVerify,
@@ -132,6 +140,13 @@ class _AccountViewState extends ConsumerState<AccountView> {
         '/staff/placements',
       ),
       _Action(
+        'hubScam',
+        Icons.report_gmailerrorred_outlined,
+        l.hubScam,
+        null,
+        '/staff/scam-keywords',
+      ),
+      _Action(
         'hubOppSettings',
         Icons.settings_outlined,
         l.hubOppSettings,
@@ -155,7 +170,10 @@ class _AccountViewState extends ConsumerState<AccountView> {
     ];
 
     return Scaffold(
-      appBar: AppBar(title: Text(l.accountTitle)),
+      appBar: AppBar(
+        title: Text(l.accountTitle),
+        actions: const [NotificationBell(), SizedBox(width: 8)],
+      ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.only(bottom: 32),
         child: PageBody(

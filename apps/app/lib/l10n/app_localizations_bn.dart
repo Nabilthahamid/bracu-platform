@@ -2046,4 +2046,107 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get backToSignIn => 'সাইন ইনে ফিরুন';
+
+  @override
+  String get offersTitle => 'আমি যা দিতে পারি';
+
+  @override
+  String get offersHelp =>
+      'শিক্ষার্থীরা আপনার কাছে কী চাইতে পারবে তা বেছে নিন। যেকোনো সময় বদলাতে পারবেন।';
+
+  @override
+  String get offerReferrals => 'রেফারেল';
+
+  @override
+  String get offerReferralsSub =>
+      'শিক্ষার্থীরা কোনো পদের জন্য আপনার রেফারেল চাইতে পারে।';
+
+  @override
+  String get offerMeetings => 'মিটিং ও অফিস আওয়ার';
+
+  @override
+  String get offerMeetingsSub =>
+      'শিক্ষার্থীরা ছোট মিটিং বা মক ইন্টারভিউ চাইতে পারে।';
+
+  @override
+  String get offerMentoring => 'মেন্টরিং';
+
+  @override
+  String get offerMentoringSub =>
+      'অল্প কয়েকজন শিক্ষার্থীকে ধারাবাহিক দিকনির্দেশনা।';
+
+  @override
+  String get offerResumeReview => 'রেজিউমে রিভিউ';
+
+  @override
+  String get offerResumeReviewSub =>
+      'শিক্ষার্থীর সিভি বা স্টেটমেন্ট অফ পারপাস দেখে দেওয়া।';
+
+  @override
+  String get offerTalks => 'বক্তব্য দেওয়া';
+
+  @override
+  String get offerTalksSub => 'ওসিএসএআরের অনুষ্ঠানে কথা বলা।';
+
+  @override
+  String get offersSave => 'সংরক্ষণ';
+
+  @override
+  String get offersSaved => 'সংরক্ষিত হয়েছে।';
+
+  @override
+  String get hubOffers => 'আমি যা দিতে পারি';
+
+  @override
+  String get hubOffersSub => 'রেফারেল, মিটিং, মেন্টরিং';
+
+  @override
+  String get scamTitle => 'স্ক্যাম কীওয়ার্ড';
+
+  @override
+  String get scamHelp =>
+      'যে শব্দ পোস্টের স্ক্যাম স্কোর বাড়ায়। প্রতিটি ছোট-বড় হাতের পার্থক্যহীন প্যাটার্ন। ওজন নির্দিষ্ট।';
+
+  @override
+  String get scamSignal => 'সংকেত';
+
+  @override
+  String get scamPattern => 'কীওয়ার্ড বা প্যাটার্ন';
+
+  @override
+  String get scamAdd => 'যোগ করুন';
+
+  @override
+  String get scamDelete => 'মুছুন';
+
+  @override
+  String get scamUpfrontFee => 'আগাম ফি';
+
+  @override
+  String get scamChatApp => 'শুধু চ্যাট অ্যাপ';
+
+  @override
+  String get scamSensitive => 'সংবেদনশীল তথ্য';
+
+  @override
+  String get scamPressure => 'তাড়াহুড়োর চাপ';
+
+  @override
+  String get scamTooGood => 'অবিশ্বাস্য রকম ভালো';
+
+  @override
+  String get scamErrPattern =>
+      'প্যাটার্নটি সঠিক নয়। ২ থেকে ৩০০ অক্ষর এবং সঠিক রেগুলার এক্সপ্রেশন দিন।';
+
+  @override
+  String get hubScam => 'স্ক্যাম কীওয়ার্ড';
+
+  @override
+  String get notifTitle => 'নোটিফিকেশন';
+
+  @override
+  String get notifEmpty => 'এখনও কোনো নোটিফিকেশন নেই।';
+
+  @override
+  String get notifMarkAll => 'সব পঠিত করুন';
 }

@@ -2043,4 +2043,106 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get backToSignIn => 'Back to sign in';
+
+  @override
+  String get offersTitle => 'What I offer';
+
+  @override
+  String get offersHelp =>
+      'Choose what students may ask you for. You can change this at any time.';
+
+  @override
+  String get offerReferrals => 'Referrals';
+
+  @override
+  String get offerReferralsSub =>
+      'Students may ask you to refer them for a role.';
+
+  @override
+  String get offerMeetings => 'Meetings and office hours';
+
+  @override
+  String get offerMeetingsSub =>
+      'Students may ask you for a short meeting or a mock interview.';
+
+  @override
+  String get offerMentoring => 'Mentoring';
+
+  @override
+  String get offerMentoringSub => 'Ongoing guidance for a few students.';
+
+  @override
+  String get offerResumeReview => 'Resume review';
+
+  @override
+  String get offerResumeReviewSub =>
+      'Look over a student\'s CV or statement of purpose.';
+
+  @override
+  String get offerTalks => 'Give talks';
+
+  @override
+  String get offerTalksSub => 'Speak at events organised by OCSAR.';
+
+  @override
+  String get offersSave => 'Save';
+
+  @override
+  String get offersSaved => 'Saved.';
+
+  @override
+  String get hubOffers => 'What I offer';
+
+  @override
+  String get hubOffersSub => 'Referrals, meetings, mentoring';
+
+  @override
+  String get scamTitle => 'Scam keywords';
+
+  @override
+  String get scamHelp =>
+      'Words that raise a post\'s scam score. Each is a case-insensitive pattern. The weights are fixed.';
+
+  @override
+  String get scamSignal => 'Signal';
+
+  @override
+  String get scamPattern => 'Keyword or pattern';
+
+  @override
+  String get scamAdd => 'Add';
+
+  @override
+  String get scamDelete => 'Delete';
+
+  @override
+  String get scamUpfrontFee => 'Upfront fee';
+
+  @override
+  String get scamChatApp => 'Chat app only';
+
+  @override
+  String get scamSensitive => 'Sensitive data';
+
+  @override
+  String get scamPressure => 'Pressure';
+
+  @override
+  String get scamTooGood => 'Too good to be true';
+
+  @override
+  String get scamErrPattern =>
+      'That pattern is not valid. Use 2 to 300 characters and a valid regular expression.';
+
+  @override
+  String get hubScam => 'Scam keywords';
+
+  @override
+  String get notifTitle => 'Notifications';
+
+  @override
+  String get notifEmpty => 'No notifications yet.';
+
+  @override
+  String get notifMarkAll => 'Mark all as read';
 }

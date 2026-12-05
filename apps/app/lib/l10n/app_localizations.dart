@@ -3916,6 +3916,198 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Back to sign in'**
   String get backToSignIn;
+
+  /// No description provided for @offersTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'What I offer'**
+  String get offersTitle;
+
+  /// No description provided for @offersHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose what students may ask you for. You can change this at any time.'**
+  String get offersHelp;
+
+  /// No description provided for @offerReferrals.
+  ///
+  /// In en, this message translates to:
+  /// **'Referrals'**
+  String get offerReferrals;
+
+  /// No description provided for @offerReferralsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Students may ask you to refer them for a role.'**
+  String get offerReferralsSub;
+
+  /// No description provided for @offerMeetings.
+  ///
+  /// In en, this message translates to:
+  /// **'Meetings and office hours'**
+  String get offerMeetings;
+
+  /// No description provided for @offerMeetingsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Students may ask you for a short meeting or a mock interview.'**
+  String get offerMeetingsSub;
+
+  /// No description provided for @offerMentoring.
+  ///
+  /// In en, this message translates to:
+  /// **'Mentoring'**
+  String get offerMentoring;
+
+  /// No description provided for @offerMentoringSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Ongoing guidance for a few students.'**
+  String get offerMentoringSub;
+
+  /// No description provided for @offerResumeReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume review'**
+  String get offerResumeReview;
+
+  /// No description provided for @offerResumeReviewSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Look over a student\'s CV or statement of purpose.'**
+  String get offerResumeReviewSub;
+
+  /// No description provided for @offerTalks.
+  ///
+  /// In en, this message translates to:
+  /// **'Give talks'**
+  String get offerTalks;
+
+  /// No description provided for @offerTalksSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Speak at events organised by OCSAR.'**
+  String get offerTalksSub;
+
+  /// No description provided for @offersSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get offersSave;
+
+  /// No description provided for @offersSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved.'**
+  String get offersSaved;
+
+  /// No description provided for @hubOffers.
+  ///
+  /// In en, this message translates to:
+  /// **'What I offer'**
+  String get hubOffers;
+
+  /// No description provided for @hubOffersSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Referrals, meetings, mentoring'**
+  String get hubOffersSub;
+
+  /// No description provided for @scamTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Scam keywords'**
+  String get scamTitle;
+
+  /// No description provided for @scamHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Words that raise a post\'s scam score. Each is a case-insensitive pattern. The weights are fixed.'**
+  String get scamHelp;
+
+  /// No description provided for @scamSignal.
+  ///
+  /// In en, this message translates to:
+  /// **'Signal'**
+  String get scamSignal;
+
+  /// No description provided for @scamPattern.
+  ///
+  /// In en, this message translates to:
+  /// **'Keyword or pattern'**
+  String get scamPattern;
+
+  /// No description provided for @scamAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get scamAdd;
+
+  /// No description provided for @scamDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get scamDelete;
+
+  /// No description provided for @scamUpfrontFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Upfront fee'**
+  String get scamUpfrontFee;
+
+  /// No description provided for @scamChatApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Chat app only'**
+  String get scamChatApp;
+
+  /// No description provided for @scamSensitive.
+  ///
+  /// In en, this message translates to:
+  /// **'Sensitive data'**
+  String get scamSensitive;
+
+  /// No description provided for @scamPressure.
+  ///
+  /// In en, this message translates to:
+  /// **'Pressure'**
+  String get scamPressure;
+
+  /// No description provided for @scamTooGood.
+  ///
+  /// In en, this message translates to:
+  /// **'Too good to be true'**
+  String get scamTooGood;
+
+  /// No description provided for @scamErrPattern.
+  ///
+  /// In en, this message translates to:
+  /// **'That pattern is not valid. Use 2 to 300 characters and a valid regular expression.'**
+  String get scamErrPattern;
+
+  /// No description provided for @hubScam.
+  ///
+  /// In en, this message translates to:
+  /// **'Scam keywords'**
+  String get hubScam;
+
+  /// No description provided for @notifTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get notifTitle;
+
+  /// No description provided for @notifEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No notifications yet.'**
+  String get notifEmpty;
+
+  /// No description provided for @notifMarkAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark all as read'**
+  String get notifMarkAll;
 }
 
 class _AppLocalizationsDelegate

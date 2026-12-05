@@ -39,6 +39,9 @@ import '../../features/profile/views/training_edit_screen.dart';
 import '../../features/resume/views/resume_view.dart';
 import '../../features/staff/views/staff_queue_view.dart';
 import '../../features/verification/views/verify_view.dart';
+import '../../features/notifications/views/notifications_screen.dart';
+import '../../features/offers/views/offers_screen.dart';
+import '../../features/opportunities/views/scam_keywords_screen.dart';
 import 'app_shell.dart';
 
 /// Builds the router. Signed-out people are sent to /sign-in when they ask for /account,
@@ -80,6 +83,7 @@ GoRouter buildRouter(Ref ref) {
           path.startsWith('/forum/') ||
           path.startsWith('/profile') ||
           path.startsWith('/members/') ||
+          path.startsWith('/notifications') ||
           path.startsWith('/opportunities') ||
           path.startsWith('/referrals') ||
           path.startsWith('/staff/');
@@ -117,6 +121,10 @@ GoRouter buildRouter(Ref ref) {
           GoRoute(
             path: '/account',
             builder: (context, state) => const AccountView(),
+          ),
+          GoRoute(
+            path: '/profile/offers',
+            builder: (context, state) => const OffersScreen(),
           ),
           GoRoute(
             path: '/profile',
@@ -209,6 +217,14 @@ GoRouter buildRouter(Ref ref) {
           GoRoute(
             path: '/staff/placements',
             builder: (context, state) => const PlacementReviewScreen(),
+          ),
+          GoRoute(
+            path: '/staff/scam-keywords',
+            builder: (context, state) => const ScamKeywordsScreen(),
+          ),
+          GoRoute(
+            path: '/notifications',
+            builder: (context, state) => const NotificationsScreen(),
           ),
           GoRoute(
             path: '/staff/settings',
