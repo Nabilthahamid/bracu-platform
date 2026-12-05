@@ -16,13 +16,19 @@ def main() -> None:
         raise SystemExit("DATABASE_URL, SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are required")
     admin = SupabaseAdmin(s.supabase_url, s.supabase_service_role_key)
     handlers = make_handlers(admin)
+    llm = build_resume_llm(s)
     handlers["resume_parse"] = make_resume_handler(
         storage=admin,
         store=PgResumeStore(s.database_url),
         consents=PgConsentStore(s.database_url),
         ocr=build_ocr(),
-        llm=build_resume_llm(s),
+        llm=llm,
     )
+    if s.resume_llm == "ollama":
+        try:  # load the model now, so the first resume does not pay the start-up time
+            llm.invoke("{}")
+        except Exception as exc:  # noqa: BLE001 - a warm-up failure must not stop the worker
+            print(f"warm-up failed: {type(exc).__name__}", flush=True)
     queue = PgJobQueue(s.database_url)
     print("worker started", flush=True)
     while True:

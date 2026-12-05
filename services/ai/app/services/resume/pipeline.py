@@ -7,7 +7,7 @@ from typing import Any
 from langchain_core.language_models import BaseChatModel
 
 from app.services.resume.extract import extract_text
-from app.services.resume.fields import extract_section, find_links
+from app.services.resume.fields import extract_all, find_links
 from app.services.resume.ocr import OcrProvider
 from app.services.resume.sections import split_sections
 from app.services.resume.validate import (
@@ -31,22 +31,18 @@ def parse_resume(
     today = today or date.today()
     text = extract_text(data, mime, ocr)
     sections = split_sections(text)
-    header = sections.get("header", "")
 
-    headline = validate_headline(extract_section(llm, "header", header).get("headline"))
+    raw = extract_all(llm, sections, text)
+    headline = validate_headline(raw.get("headline"))
     links = find_links(text)
 
-    edu_raw = extract_section(llm, "education", sections.get("education", ""))
-    work_raw = extract_section(llm, "experience", sections.get("experience", ""))
-    skills_raw = extract_section(llm, "skills", sections.get("skills", ""))
-
-    matched, unmatched = match_skills(skills_raw.get("skills"), catalogue, text)
+    matched, unmatched = match_skills(raw.get("skills"), catalogue, text)
     return {
         "version": 1,
         "headline": headline,
         "links": links,
-        "education": validate_education(edu_raw.get("items"), text, today),
-        "work": validate_work(work_raw.get("items"), text),
+        "education": validate_education(raw.get("education"), text, today),
+        "work": validate_work(raw.get("experience"), text),
         "skills": matched,
         "unmatched_skills": unmatched,
     }

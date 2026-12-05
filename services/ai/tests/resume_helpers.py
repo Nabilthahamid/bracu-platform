@@ -25,53 +25,38 @@ Python, SQL, Rust
 """
 
 GOOD = {
-    "headline": {"headline": "Software Engineer"},
-    "education": {
-        "items": [
-            {
-                "institution": "BRAC University",
-                "degree": "BSc",
-                "field": "Computer Science and Engineering",
-                "start_year": 2019,
-                "end_year": 2023,
-            }
-        ]
-    },
-    "experience": {
-        "items": [
-            {
-                "title": "Backend Intern",
-                "company": "Fake Tech Ltd",
-                "is_current": False,
-                "description": "Built small APIs.",
-            }
-        ]
-    },
-    "skills": {"skills": ["Python", "SQL", "Rust"]},
+    "headline": "Software Engineer",
+    "education": [
+        {
+            "institution": "BRAC University",
+            "degree": "BSc",
+            "field": "Computer Science and Engineering",
+            "start_year": 2019,
+            "end_year": 2023,
+        }
+    ],
+    "experience": [
+        {
+            "title": "Backend Intern",
+            "company": "Fake Tech Ltd",
+            "is_current": False,
+            "description": "Built small APIs.",
+        }
+    ],
+    "skills": ["Python", "SQL", "Rust"],
 }
 
 
 class ScriptedLLM(FakeListChatModel):
-    """Answers by section: looks at the prompt to see which section it was asked about."""
+    """Answers every call with one JSON object (the model is asked once per resume)."""
 
-    answers: dict[str, Any] = Field(default_factory=lambda: dict(GOOD))
+    answer: dict[str, Any] = Field(default_factory=lambda: dict(GOOD))
     prompts: list[str] = Field(default_factory=list)
     raw: str | None = None
 
     def _call(self, messages, stop=None, run_manager=None, **kwargs):
-        text = str(messages[-1].content)
-        self.prompts.append(text)
-        if self.raw is not None:
-            return self.raw
-        for key, marker in (
-            ("headline", '"headline"'),
-            ("education", '"institution"'),
-            ("experience", '"title"'),
-            ("skills", '"skills"'),
-        ):
-            if marker in text.split("<resume>")[0]:
-                return json.dumps(self.answers.get(key, {}))
-        return "{}"
+        self.prompts.append(str(messages[-1].content))
+        return self.raw if self.raw is not None else json.dumps(self.answer)
 
 
 class FakeOcr:

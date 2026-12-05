@@ -44,6 +44,9 @@ def build_resume_llm(settings: Settings) -> BaseChatModel:
             base_url=settings.ollama_base_url,
             temperature=0,
             format="json",
+            keep_alive="30m",  # keep the model in memory between resumes
+            num_predict=700,  # a resume's JSON is short; this also caps the time taken
+            num_ctx=4096,
         )
     if settings.resume_llm == "bedrock":
         return build_chat_model(settings.model_copy(update={"ai_provider": "bedrock"}))

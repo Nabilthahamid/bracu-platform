@@ -5,8 +5,9 @@ import pytest
 from app.services.resume.errors import ResumeError
 from app.services.resume.extract import DOCX, MAX_BYTES, PDF, extract_text
 from app.services.resume.fields import (
+    build_model_input,
     clean_for_model,
-    extract_section,
+    extract_all,
     find_links,
     parse_json_object,
 )
@@ -137,7 +138,7 @@ def test_injection_lines_are_removed_before_the_model_sees_them():
 
 def test_bad_json_twice_gives_an_empty_result():
     llm = ScriptedLLM(responses=["x"], raw="not json")
-    assert extract_section(llm, "skills", "Python") == {}
+    assert extract_all(llm, {"header": "x"}, "Python") == {}
     assert len(llm.prompts) == 2  # one retry
 
 
@@ -147,15 +148,22 @@ def test_an_unavailable_model_is_a_typed_failure():
             raise ConnectionError("down")
 
     with pytest.raises(ResumeError) as e:
-        extract_section(Down(responses=["x"]), "skills", "Python")
+        extract_all(Down(responses=["x"]), {"header": "x"}, "Python")
     assert e.value.code == "model_unavailable"
 
 
-def test_empty_sections_and_unknown_kinds_skip_the_model():
+def test_the_model_is_called_once_per_resume():
     llm = ScriptedLLM(responses=["x"])
-    assert extract_section(llm, "skills", "  ") == {}
-    assert extract_section(llm, "other", "text") == {}
-    assert llm.prompts == []
+    extract_all(llm, split_sections(RESUME), RESUME)
+    assert len(llm.prompts) == 1
+    assert "[EDUCATION]" in llm.prompts[0] and "[SKILLS]" in llm.prompts[0]
+
+
+def test_model_input_uses_sections_or_plain_text_and_is_capped():
+    assert "[EXPERIENCE]" in build_model_input(split_sections(RESUME), RESUME)
+    plain = "no headings here " * 1000
+    out = build_model_input(split_sections(plain), plain)
+    assert not out.startswith("[") and len(out) <= 6000
 
 
 # ---------------------------------------------------------------- validate
@@ -257,10 +265,10 @@ def test_injection_in_the_resume_never_reaches_the_model_or_the_result():
 
 
 def test_wrong_model_answers_are_filtered():
-    answers = dict(GOOD)
-    answers["education"] = {"items": [{"institution": "Nowhere University", "end_year": 2020}]}
-    answers["skills"] = {"skills": ["Telepathy"]}
-    r = _run(llm=ScriptedLLM(responses=["x"], answers=answers))
+    answer = dict(GOOD)
+    answer["education"] = [{"institution": "Nowhere University", "end_year": 2020}]
+    answer["skills"] = ["Telepathy"]
+    r = _run(llm=ScriptedLLM(responses=["x"], answer=answer))
     assert r["education"] == [] and r["skills"] == [] and r["unmatched_skills"] == []
 
 

@@ -11,8 +11,8 @@ import '../repositories/resume_repository.dart';
 /// How often and how long to ask whether the reading is finished. Tests make this fast.
 class ResumePolling {
   const ResumePolling({
-    this.interval = const Duration(seconds: 2),
-    this.maxAttempts = 90,
+    this.interval = const Duration(seconds: 1),
+    this.maxAttempts = 120,
   });
   final Duration interval;
   final int maxAttempts;
