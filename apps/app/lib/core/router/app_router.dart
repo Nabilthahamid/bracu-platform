@@ -6,6 +6,17 @@ import '../../features/auth/controllers/auth_controller.dart';
 import '../../features/auth/views/account_view.dart';
 import '../../features/auth/views/sign_in_view.dart';
 import '../../features/forum/views/ask_question_screen.dart';
+import '../../features/opportunities/models/opportunity.dart';
+import '../../features/opportunities/views/my_posts_screen.dart';
+import '../../features/opportunities/views/opportunity_detail_screen.dart';
+import '../../features/opportunities/views/opportunity_list_screen.dart';
+import '../../features/opportunities/views/opportunity_moderation_screen.dart';
+import '../../features/opportunities/views/post_opportunity_screen.dart';
+import '../../features/opportunities/views/posting_setting_screen.dart';
+import '../../features/referrals/views/my_referrals_screen.dart';
+import '../../features/referrals/views/placement_review_screen.dart';
+import '../../features/referrals/views/referral_inbox_screen.dart';
+import '../../features/referrals/views/referral_request_screen.dart';
 import '../../features/forum/views/forum_home_screen.dart';
 import '../../features/forum/views/moderation_queue_screen.dart';
 import '../../features/forum/views/question_detail_screen.dart';
@@ -57,9 +68,22 @@ GoRouter buildRouter(Ref ref) {
           path == '/forum' ||
           path.startsWith('/forum/') ||
           path.startsWith('/profile') ||
-          path.startsWith('/members/');
-      if (!signedIn && needsSignIn) return '/sign-in';
-      if (signedIn && path == '/sign-in') return '/account';
+          path.startsWith('/members/') ||
+          path.startsWith('/opportunities') ||
+          path.startsWith('/referrals') ||
+          path.startsWith('/staff/');
+      // A shared link such as /opportunities/<id> shows only the sign-in screen to a signed-out
+      // person; after signing in they land on it (only on a path inside this app).
+      if (!signedIn && needsSignIn) {
+        return path.startsWith('/opportunities')
+            ? '/sign-in?next=${Uri.encodeComponent(state.uri.toString())}'
+            : '/sign-in';
+      }
+      if (signedIn && path == '/sign-in') {
+        final next = state.uri.queryParameters['next'];
+        final safe = next != null && next.startsWith('/') && !next.startsWith('//');
+        return safe ? next : '/account';
+      }
       return null;
     },
     routes: [
@@ -117,6 +141,36 @@ GoRouter buildRouter(Ref ref) {
         path: '/staff/moderation',
         builder: (context, state) => const ModerationQueueScreen(),
       ),
+      // F4. Fixed paths come before '/opportunities/:id'.
+      GoRoute(
+        path: '/opportunities',
+        builder: (context, state) => const OpportunityListScreen(),
+      ),
+      GoRoute(
+        path: '/opportunities/post',
+        builder: (context, state) => const PostOpportunityScreen(),
+      ),
+      GoRoute(
+        path: '/opportunities/mine',
+        builder: (context, state) => const MyPostsScreen(),
+      ),
+      GoRoute(
+        path: '/opportunities/edit',
+        builder: (context, state) => PostOpportunityScreen(editing: state.extra as Opportunity?),
+      ),
+      GoRoute(
+        path: '/opportunities/:id',
+        builder: (context, state) => OpportunityDetailScreen(id: state.pathParameters['id']!),
+      ),
+      GoRoute(
+        path: '/opportunities/:id/referral',
+        builder: (context, state) => ReferralRequestScreen(opportunityId: state.pathParameters['id']!),
+      ),
+      GoRoute(path: '/referrals/mine', builder: (context, state) => const MyReferralsScreen()),
+      GoRoute(path: '/referrals/inbox', builder: (context, state) => const ReferralInboxScreen()),
+      GoRoute(path: '/staff/opportunities', builder: (context, state) => const OpportunityModerationScreen()),
+      GoRoute(path: '/staff/placements', builder: (context, state) => const PlacementReviewScreen()),
+      GoRoute(path: '/staff/settings', builder: (context, state) => const PostingSettingScreen()),
       GoRoute(
         path: '/forum',
         builder: (context, state) => const ForumHomeScreen(),

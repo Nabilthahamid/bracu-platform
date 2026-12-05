@@ -1338,4 +1338,541 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get pfYear => 'বছর';
+
+  @override
+  String get opTitle => 'সুযোগ';
+
+  @override
+  String get opSearchHint => 'চাকরি, ইন্টার্নশিপ, বৃত্তি খুঁজুন';
+
+  @override
+  String get opFilters => 'ফিল্টার';
+
+  @override
+  String get opClear => 'মুছুন';
+
+  @override
+  String get opApplyFilters => 'প্রয়োগ';
+
+  @override
+  String get opLocation => 'অবস্থান';
+
+  @override
+  String get opRemote => 'রিমোট';
+
+  @override
+  String get opHasReferral => 'রেফারেল সম্ভব';
+
+  @override
+  String get opDeadlineSoon => '৭ দিনের মধ্যে শেষ তারিখ';
+
+  @override
+  String get opSortNewest => 'নতুন';
+
+  @override
+  String get opSortDeadline => 'শেষ তারিখ';
+
+  @override
+  String get opEmpty => 'কোনো সুযোগ মেলেনি।';
+
+  @override
+  String get opRetry => 'আবার চেষ্টা করুন';
+
+  @override
+  String get opPostButton => 'পোস্ট';
+
+  @override
+  String get opMyPosts => 'আমার পোস্ট';
+
+  @override
+  String get opTypeJob => 'চাকরি';
+
+  @override
+  String get opTypeInternship => 'ইন্টার্নশিপ';
+
+  @override
+  String get opTypeScholarship => 'বৃত্তি';
+
+  @override
+  String get opTypeFellowship => 'ফেলোশিপ';
+
+  @override
+  String get opTypeHackathon => 'হ্যাকাথন';
+
+  @override
+  String opDeadlineOn(String date) {
+    return 'শেষ তারিখ $date';
+  }
+
+  @override
+  String get opDetailTitle => 'সুযোগ';
+
+  @override
+  String get opSkillsRequired => 'চাওয়া দক্ষতা';
+
+  @override
+  String opMinCgpaIs(String value) {
+    return 'ন্যূনতম সিজিপিএ: $value';
+  }
+
+  @override
+  String opDegreeIs(String degree) {
+    return 'ডিগ্রি: $degree';
+  }
+
+  @override
+  String opFitScore(int score) {
+    return 'মিল $score%';
+  }
+
+  @override
+  String opMissingSkills(String skills) {
+    return 'নেই: $skills';
+  }
+
+  @override
+  String get opNotEligible => 'সিজিপিএ বা ডিগ্রির শর্ত পূরণ নাও হতে পারে।';
+
+  @override
+  String get opEligibilityUnknown =>
+      'যোগ্যতা দেখতে প্রোফাইলে সিজিপিএ ও ডিগ্রি যোগ করুন।';
+
+  @override
+  String get opApply => 'আবেদন করুন';
+
+  @override
+  String get opAskReferral => 'রেফারেল চান';
+
+  @override
+  String get opShare => 'শেয়ার';
+
+  @override
+  String get opReport => 'রিপোর্ট';
+
+  @override
+  String get opReported => 'ধন্যবাদ। স্টাফ পোস্টটি দেখবেন।';
+
+  @override
+  String get opLeavingTitle => 'আপনি অ্যাপ ছেড়ে যাচ্ছেন';
+
+  @override
+  String get opLeavingBody =>
+      'এই লিংক পোস্টদাতার, ওসিএসএআরের নয়। আবেদনের জন্য কখনো টাকা দেবেন না, আর এনআইডি, পাসপোর্ট, ব্যাংকের তথ্য বা ওটিপি দেবেন না।';
+
+  @override
+  String get opContinue => 'চালিয়ে যান';
+
+  @override
+  String get opCancel => 'বাতিল';
+
+  @override
+  String get opReportTitle => 'কেন রিপোর্ট করছেন?';
+
+  @override
+  String get opReasonScam => 'প্রতারণা মনে হচ্ছে';
+
+  @override
+  String get opReasonSpam => 'স্প্যাম';
+
+  @override
+  String get opReasonWrong => 'ভুল তথ্য';
+
+  @override
+  String get opReasonHarass => 'হয়রানি';
+
+  @override
+  String get opReasonOther => 'অন্যান্য';
+
+  @override
+  String get opDisclaimer =>
+      'একজন সদস্য পোস্ট করেছেন এবং ওসিএসএআর স্টাফ অনুমোদন করেছেন। ওসিএসএআর কোনো নিয়োগকর্তার গ্যারান্টি দেয় না।';
+
+  @override
+  String get opPostTitle => 'সুযোগ পোস্ট করুন';
+
+  @override
+  String get opEditTitle => 'পোস্ট সম্পাদনা';
+
+  @override
+  String get opReviewNotice =>
+      'অন্যরা দেখার আগে ওসিএসএআর স্টাফ প্রতিটি পোস্ট যাচাই করেন।';
+
+  @override
+  String get opFieldTitle => 'শিরোনাম';
+
+  @override
+  String get opFieldOrganization => 'প্রতিষ্ঠান';
+
+  @override
+  String get opFieldDescription => 'বিবরণ';
+
+  @override
+  String get opFieldSkills => 'প্রয়োজনীয় দক্ষতা';
+
+  @override
+  String get opFieldSkillsHelp => 'কমা দিয়ে আলাদা করুন';
+
+  @override
+  String get opFieldMinCgpa => 'ন্যূনতম সিজিপিএ (ঐচ্ছিক)';
+
+  @override
+  String get opFieldDegree => 'ডিগ্রি (ঐচ্ছিক)';
+
+  @override
+  String get opFieldDeadline => 'শেষ তারিখ (ঐচ্ছিক)';
+
+  @override
+  String get opFieldLink => 'আবেদনের লিংক';
+
+  @override
+  String get opFieldLinkHelp => 'শুধু https। bit.ly-এর মতো ছোট লিংক চলবে না।';
+
+  @override
+  String get opFieldEmail => 'আবেদনের ইমেইল';
+
+  @override
+  String get opFieldHasReferral => 'এই পোস্টের জন্য আমি রেফারেল দিতে পারি';
+
+  @override
+  String get opIssueTitleShort => 'শিরোনামে কমপক্ষে ৫ অক্ষর লাগবে।';
+
+  @override
+  String get opIssueTitleLong => 'শিরোনাম বেশি বড়।';
+
+  @override
+  String get opIssueOrganization => 'প্রতিষ্ঠানের নাম দিন।';
+
+  @override
+  String get opIssueDescShort => 'বিবরণে কমপক্ষে ২০ অক্ষর লাগবে।';
+
+  @override
+  String get opIssueDescLong => 'বিবরণ বেশি বড়।';
+
+  @override
+  String get opIssueSkills => 'সর্বোচ্চ ১৫টি দক্ষতা।';
+
+  @override
+  String get opIssueCgpa => 'সিজিপিএ ০ থেকে ৪ এর মধ্যে হতে হবে।';
+
+  @override
+  String get opIssueDeadline => 'শেষ তারিখ ভবিষ্যতের হতে হবে।';
+
+  @override
+  String get opIssueContact => 'আবেদনের লিংক বা ইমেইল দিন।';
+
+  @override
+  String get opPreview => 'প্রিভিউ';
+
+  @override
+  String get opPreviewHint => 'অনুমোদনের পর পোস্টটি এমন দেখাবে।';
+
+  @override
+  String get opBackToForm => 'ফিরে যান';
+
+  @override
+  String get opSubmit => 'যাচাইয়ের জন্য পাঠান';
+
+  @override
+  String get opSubmitted =>
+      'পাঠানো হয়েছে। স্টাফ যাচাই করবেন, আপনি নোটিফিকেশন পাবেন।';
+
+  @override
+  String get opMyPostsEmpty => 'আপনার এখনও কোনো পোস্ট নেই।';
+
+  @override
+  String get opStatusPending => 'অপেক্ষমাণ';
+
+  @override
+  String get opStatusApproved => 'অনুমোদিত';
+
+  @override
+  String get opStatusRejected => 'প্রত্যাখ্যাত';
+
+  @override
+  String get opStatusFlagged => 'যাচাইয়ের অধীনে';
+
+  @override
+  String get opStatusRemoved => 'সরানো হয়েছে';
+
+  @override
+  String get opStatusClosed => 'বন্ধ';
+
+  @override
+  String opRejectedBecause(String reason) {
+    return 'কারণ: $reason';
+  }
+
+  @override
+  String get opWaitingReview => 'স্টাফের যাচাইয়ের অপেক্ষায়।';
+
+  @override
+  String get opEdit => 'সম্পাদনা';
+
+  @override
+  String get opClosePost => 'বন্ধ করুন';
+
+  @override
+  String get opModerationTitle => 'সুযোগ যাচাই';
+
+  @override
+  String get opQueueEmpty => 'যাচাই করার কিছু নেই।';
+
+  @override
+  String get opApprove => 'অনুমোদন';
+
+  @override
+  String get opReject => 'প্রত্যাখ্যান';
+
+  @override
+  String get opHold => 'স্থগিত';
+
+  @override
+  String get opRejectTitle => 'পোস্ট প্রত্যাখ্যান';
+
+  @override
+  String get opRejectReason => 'কারণ (আবশ্যক)';
+
+  @override
+  String get opBack => 'ফিরে যান';
+
+  @override
+  String opScamScore(String score) {
+    return 'প্রতারণার ইঙ্গিত $score';
+  }
+
+  @override
+  String opReports(int count) {
+    return '$countটি রিপোর্ট';
+  }
+
+  @override
+  String get opSignalFee => 'ফি চায়';
+
+  @override
+  String get opSignalChat => 'শুধু চ্যাট অ্যাপ';
+
+  @override
+  String get opSignalCompany => 'অচেনা প্রতিষ্ঠান';
+
+  @override
+  String get opSignalSensitive => 'আইডি বা ব্যাংকের তথ্য চায়';
+
+  @override
+  String get opSignalPressure => 'তাড়া দেওয়ার ভাষা';
+
+  @override
+  String get opSignalTooGood => 'অবিশ্বাস্য প্রতিশ্রুতি';
+
+  @override
+  String get opSettingsTitle => 'কে পোস্ট করতে পারবে';
+
+  @override
+  String get opSettingsHelp => 'কে সুযোগ পোস্ট করতে পারবে তা বেছে নিন।';
+
+  @override
+  String get opModeVerified => 'যেকোনো যাচাইকৃত সদস্য';
+
+  @override
+  String get opModeAlumni => 'অ্যালামনাই ও স্টাফ';
+
+  @override
+  String get opModeStaff => 'শুধু স্টাফ';
+
+  @override
+  String get opSettingsSaved => 'সংরক্ষিত।';
+
+  @override
+  String get opErrNotAllowed => 'আপনি এটি করতে পারবেন না।';
+
+  @override
+  String get opErrLimit =>
+      'সীমা ছুঁয়েছেন। একটি খোলা অনুরোধ শেষ বা প্রত্যাহার করুন, অথবা কাল আবার চেষ্টা করুন।';
+
+  @override
+  String get opErrNotFound => 'এই পোস্ট বা অনুরোধ পাওয়া যাচ্ছে না।';
+
+  @override
+  String get opErrNetwork => 'সংযোগ নেই। আবার চেষ্টা করুন।';
+
+  @override
+  String get opErrUnknown => 'কিছু একটা ভুল হয়েছে।';
+
+  @override
+  String get opErrInvalid => 'ফর্মটি দেখে নিন।';
+
+  @override
+  String get opErrLink =>
+      'লিংক https:// দিয়ে শুরু হতে হবে; ছোট লিংক বা আইপি ঠিকানা চলবে না।';
+
+  @override
+  String get opErrEmail => 'সঠিক ইমেইল ঠিকানা দিন।';
+
+  @override
+  String get opErrCandidate => 'এই ব্যক্তির কাছে রেফারেল চাওয়া যাবে না।';
+
+  @override
+  String get opErrResume => 'আপনার নিজের আপলোড করা ফাইল বেছে নিন।';
+
+  @override
+  String get opErrDuplicate =>
+      'এই পোস্টের জন্য আপনি আগেই এই ব্যক্তিকে অনুরোধ করেছেন।';
+
+  @override
+  String get opErrTransition => 'এই পরিবর্তন অনুমোদিত নয়।';
+
+  @override
+  String get opErrReason => 'কারণ দিতে হবে।';
+
+  @override
+  String get opErrHasReferral => 'শুধু অ্যালামনাই রেফারেল দিতে পারেন।';
+
+  @override
+  String get opErrAlreadyReported => 'আপনি আগেই এটি রিপোর্ট করেছেন।';
+
+  @override
+  String get rfRequestTitle => 'রেফারেল চান';
+
+  @override
+  String get rfChoosePerson => 'কাকে অনুরোধ করবেন?';
+
+  @override
+  String get rfReasonPoster => 'পোস্ট করেছেন';
+
+  @override
+  String get rfReasonColleague => 'সেখানে কাজ করেন';
+
+  @override
+  String get rfChooseResume => 'ফাইল সংযুক্ত করুন';
+
+  @override
+  String get rfNoResume => 'আপনার এখনও কোনো সিভি আপলোড করা নেই।';
+
+  @override
+  String get rfUploadCv => 'সিভি আপলোড';
+
+  @override
+  String get rfMessage => 'বার্তা (ঐচ্ছিক)';
+
+  @override
+  String get rfMessageHelp => 'সর্বোচ্চ ৫০০ অক্ষর';
+
+  @override
+  String get rfIssueCandidate => 'একজনকে বেছে নিন।';
+
+  @override
+  String get rfIssueResume => 'একটি ফাইল সংযুক্ত করুন।';
+
+  @override
+  String get rfIssueMessage => 'বার্তা বেশি বড়।';
+
+  @override
+  String get rfSend => 'অনুরোধ পাঠান';
+
+  @override
+  String get rfRequestSent => 'অনুরোধ পাঠানো হয়েছে।';
+
+  @override
+  String get rfNoCandidates => 'এই পোস্টের জন্য কাউকে অনুরোধ করা যায় না।';
+
+  @override
+  String get rfMyReferrals => 'আমার রেফারেল';
+
+  @override
+  String get rfMineEmpty => 'আপনি কোনো রেফারেল চাননি।';
+
+  @override
+  String rfAskedPerson(String name) {
+    return 'অনুরোধ: $name';
+  }
+
+  @override
+  String get rfWithdraw => 'প্রত্যাহার';
+
+  @override
+  String get rfStatusRequested => 'অনুরোধ করা হয়েছে';
+
+  @override
+  String get rfStatusReferred => 'রেফার করা হয়েছে';
+
+  @override
+  String get rfStatusInterview => 'ইন্টারভিউ';
+
+  @override
+  String get rfStatusOffer => 'অফার';
+
+  @override
+  String get rfStatusRejected => 'নির্বাচিত হননি';
+
+  @override
+  String get rfStatusWithdrawn => 'প্রত্যাহার করা';
+
+  @override
+  String get rfStatusDeclined => 'প্রত্যাখ্যাত';
+
+  @override
+  String get rfInboxTitle => 'রেফারেল অনুরোধ';
+
+  @override
+  String get rfInboxEmpty => 'এখনও কোনো অনুরোধ নেই।';
+
+  @override
+  String rfForPost(String title) {
+    return 'পোস্ট: $title';
+  }
+
+  @override
+  String get rfOpenResume => 'রিজিউমে খুলুন';
+
+  @override
+  String get rfMoveReferred => 'আমি রেফার করেছি';
+
+  @override
+  String get rfMoveDeclined => 'প্রত্যাখ্যান';
+
+  @override
+  String get rfMoveInterview => 'ইন্টারভিউ শুরু';
+
+  @override
+  String get rfMoveOffer => 'অফার পেয়েছেন';
+
+  @override
+  String get rfMoveRejected => 'নির্বাচিত হননি';
+
+  @override
+  String get rfPlacementsTitle => 'প্লেসমেন্ট';
+
+  @override
+  String get rfPlacementsHelp => 'শুধু যাচাইকৃত প্লেসমেন্ট গোনা হয়।';
+
+  @override
+  String get rfPlacementsEmpty => 'অপেক্ষায় কিছু নেই।';
+
+  @override
+  String rfVia(String name) {
+    return '$name-এর মাধ্যমে';
+  }
+
+  @override
+  String get rfCreatePlacement => 'তৈরি করুন';
+
+  @override
+  String get rfVerifyPlacement => 'যাচাই করুন';
+
+  @override
+  String get hubOpportunities => 'সুযোগ';
+
+  @override
+  String get hubMyReferrals => 'আমার রেফারেল';
+
+  @override
+  String get hubReferralInbox => 'রেফারেল অনুরোধ';
+
+  @override
+  String get hubOppModeration => 'সুযোগ যাচাই';
+
+  @override
+  String get hubPlacements => 'প্লেসমেন্ট';
+
+  @override
+  String get hubOppSettings => 'কে পোস্ট করতে পারবে';
 }

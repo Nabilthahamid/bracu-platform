@@ -477,5 +477,251 @@
   "pfTrProvider": "Provider",
   "pfTrTitle": "Training title",
   "pfVerifiedByStaff": "Verified by staff",
-  "pfYear": "Year"
+  "pfYear": "Year",
+  "opTitle": "Opportunities",
+  "opSearchHint": "Search jobs, internships, scholarships",
+  "opFilters": "Filters",
+  "opClear": "Clear",
+  "opApplyFilters": "Apply",
+  "opLocation": "Location",
+  "opRemote": "Remote",
+  "opHasReferral": "Referral possible",
+  "opDeadlineSoon": "Deadline within 7 days",
+  "opSortNewest": "Newest",
+  "opSortDeadline": "Deadline",
+  "opEmpty": "No opportunities match.",
+  "opRetry": "Try again",
+  "opPostButton": "Post",
+  "opMyPosts": "My posts",
+  "opTypeJob": "Job",
+  "opTypeInternship": "Internship",
+  "opTypeScholarship": "Scholarship",
+  "opTypeFellowship": "Fellowship",
+  "opTypeHackathon": "Hackathon",
+  "opDeadlineOn": "Deadline {date}",
+  "@opDeadlineOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "opDetailTitle": "Opportunity",
+  "opSkillsRequired": "Skills asked for",
+  "opMinCgpaIs": "Minimum CGPA: {value}",
+  "@opMinCgpaIs": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "opDegreeIs": "Degree: {degree}",
+  "@opDegreeIs": {
+    "placeholders": {
+      "degree": {
+        "type": "String"
+      }
+    }
+  },
+  "opFitScore": "Fit {score}%",
+  "@opFitScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "opMissingSkills": "Missing: {skills}",
+  "@opMissingSkills": {
+    "placeholders": {
+      "skills": {
+        "type": "String"
+      }
+    }
+  },
+  "opNotEligible": "You may not meet the CGPA or degree requirement.",
+  "opEligibilityUnknown": "Add your CGPA and degree to your profile to check eligibility.",
+  "opApply": "Apply",
+  "opAskReferral": "Ask for a referral",
+  "opShare": "Share",
+  "opReport": "Report",
+  "opReported": "Thank you. Staff will look at this post.",
+  "opLeavingTitle": "You are leaving the app",
+  "opLeavingBody": "This link belongs to the poster, not to OCSAR. Never pay money or share your NID, passport, bank details or an OTP to apply.",
+  "opContinue": "Continue",
+  "opCancel": "Cancel",
+  "opReportTitle": "Why are you reporting this?",
+  "opReasonScam": "Looks like a scam",
+  "opReasonSpam": "Spam",
+  "opReasonWrong": "Wrong information",
+  "opReasonHarass": "Harassment",
+  "opReasonOther": "Other",
+  "opDisclaimer": "Posted by a member and approved by OCSAR staff. OCSAR does not guarantee any employer.",
+  "opPostTitle": "Post an opportunity",
+  "opEditTitle": "Edit post",
+  "opReviewNotice": "OCSAR staff review every post before others can see it.",
+  "opFieldTitle": "Title",
+  "opFieldOrganization": "Organization",
+  "opFieldDescription": "Description",
+  "opFieldSkills": "Required skills",
+  "opFieldSkillsHelp": "Separate with commas",
+  "opFieldMinCgpa": "Minimum CGPA (optional)",
+  "opFieldDegree": "Degree (optional)",
+  "opFieldDeadline": "Deadline (optional)",
+  "opFieldLink": "Apply link",
+  "opFieldLinkHelp": "https only. Short links such as bit.ly are not allowed.",
+  "opFieldEmail": "Apply email",
+  "opFieldHasReferral": "I can give referrals for this post",
+  "opIssueTitleShort": "The title needs at least 5 characters.",
+  "opIssueTitleLong": "The title is too long.",
+  "opIssueOrganization": "Enter the organization.",
+  "opIssueDescShort": "The description needs at least 20 characters.",
+  "opIssueDescLong": "The description is too long.",
+  "opIssueSkills": "Up to 15 skills.",
+  "opIssueCgpa": "CGPA must be between 0 and 4.",
+  "opIssueDeadline": "The deadline must be in the future.",
+  "opIssueContact": "Give an apply link or an email.",
+  "opPreview": "Preview",
+  "opPreviewHint": "This is how the post will look after approval.",
+  "opBackToForm": "Back",
+  "opSubmit": "Send for review",
+  "opSubmitted": "Sent. Staff will review it, and you will get a notification.",
+  "opMyPostsEmpty": "You have no posts yet.",
+  "opStatusPending": "Pending",
+  "opStatusApproved": "Approved",
+  "opStatusRejected": "Rejected",
+  "opStatusFlagged": "Under review",
+  "opStatusRemoved": "Removed",
+  "opStatusClosed": "Closed",
+  "opRejectedBecause": "Reason: {reason}",
+  "@opRejectedBecause": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "opWaitingReview": "Waiting for staff review.",
+  "opEdit": "Edit",
+  "opClosePost": "Close",
+  "opModerationTitle": "Review opportunities",
+  "opQueueEmpty": "Nothing to review.",
+  "opApprove": "Approve",
+  "opReject": "Reject",
+  "opHold": "Hold",
+  "opRejectTitle": "Reject this post",
+  "opRejectReason": "Reason (required)",
+  "opBack": "Back",
+  "opScamScore": "Scam hint {score}",
+  "@opScamScore": {
+    "placeholders": {
+      "score": {
+        "type": "String"
+      }
+    }
+  },
+  "opReports": "{count} reports",
+  "@opReports": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "opSignalFee": "Asks for a fee",
+  "opSignalChat": "Chat app only",
+  "opSignalCompany": "Unknown company",
+  "opSignalSensitive": "Asks for ID or bank data",
+  "opSignalPressure": "Pressure wording",
+  "opSignalTooGood": "Too good to be true",
+  "opSettingsTitle": "Who can post",
+  "opSettingsHelp": "Choose who may post opportunities.",
+  "opModeVerified": "Any verified member",
+  "opModeAlumni": "Alumni and staff",
+  "opModeStaff": "Staff only",
+  "opSettingsSaved": "Saved.",
+  "opErrNotAllowed": "You are not allowed to do this.",
+  "opErrLimit": "You reached a limit. Finish or withdraw an open request, or try again tomorrow.",
+  "opErrNotFound": "This post or request is not available.",
+  "opErrNetwork": "No connection. Try again.",
+  "opErrUnknown": "Something went wrong.",
+  "opErrInvalid": "Please check the form.",
+  "opErrLink": "The link must start with https:// and must not be a short link or an IP address.",
+  "opErrEmail": "Enter a valid email address.",
+  "opErrCandidate": "This person cannot be asked for a referral.",
+  "opErrResume": "Choose one of your own uploaded files.",
+  "opErrDuplicate": "You already asked this person about this post.",
+  "opErrTransition": "This change is not allowed.",
+  "opErrReason": "A reason is required.",
+  "opErrHasReferral": "Only alumni can offer referrals.",
+  "opErrAlreadyReported": "You already reported this post.",
+  "rfRequestTitle": "Ask for a referral",
+  "rfChoosePerson": "Who do you want to ask?",
+  "rfReasonPoster": "Posted this",
+  "rfReasonColleague": "Works there",
+  "rfChooseResume": "Attach a file",
+  "rfNoResume": "You have no uploaded CV or resume yet.",
+  "rfUploadCv": "Upload a CV",
+  "rfMessage": "Message (optional)",
+  "rfMessageHelp": "Up to 500 characters",
+  "rfIssueCandidate": "Choose a person.",
+  "rfIssueResume": "Attach a file.",
+  "rfIssueMessage": "The message is too long.",
+  "rfSend": "Send request",
+  "rfRequestSent": "Request sent.",
+  "rfNoCandidates": "Nobody can be asked for this post.",
+  "rfMyReferrals": "My referrals",
+  "rfMineEmpty": "You have not asked for any referral.",
+  "rfAskedPerson": "Asked: {name}",
+  "@rfAskedPerson": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rfWithdraw": "Withdraw",
+  "rfStatusRequested": "Requested",
+  "rfStatusReferred": "Referred",
+  "rfStatusInterview": "Interview",
+  "rfStatusOffer": "Offer",
+  "rfStatusRejected": "Not selected",
+  "rfStatusWithdrawn": "Withdrawn",
+  "rfStatusDeclined": "Declined",
+  "rfInboxTitle": "Referral requests",
+  "rfInboxEmpty": "No requests yet.",
+  "rfForPost": "For: {title}",
+  "@rfForPost": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "rfOpenResume": "Open resume",
+  "rfMoveReferred": "I referred them",
+  "rfMoveDeclined": "Decline",
+  "rfMoveInterview": "Interview started",
+  "rfMoveOffer": "Got an offer",
+  "rfMoveRejected": "Not selected",
+  "rfPlacementsTitle": "Placements",
+  "rfPlacementsHelp": "Only verified placements are counted.",
+  "rfPlacementsEmpty": "Nothing waiting.",
+  "rfVia": "via {name}",
+  "@rfVia": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rfCreatePlacement": "Create",
+  "rfVerifyPlacement": "Verify",
+  "hubOpportunities": "Opportunities",
+  "hubMyReferrals": "My referrals",
+  "hubReferralInbox": "Referral requests",
+  "hubOppModeration": "Review opportunities",
+  "hubPlacements": "Placements",
+  "hubOppSettings": "Who can post"
 }

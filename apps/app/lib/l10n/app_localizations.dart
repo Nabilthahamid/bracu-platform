@@ -2566,6 +2566,1020 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Year'**
   String get pfYear;
+
+  /// No description provided for @opTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Opportunities'**
+  String get opTitle;
+
+  /// No description provided for @opSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search jobs, internships, scholarships'**
+  String get opSearchHint;
+
+  /// No description provided for @opFilters.
+  ///
+  /// In en, this message translates to:
+  /// **'Filters'**
+  String get opFilters;
+
+  /// No description provided for @opClear.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear'**
+  String get opClear;
+
+  /// No description provided for @opApplyFilters.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply'**
+  String get opApplyFilters;
+
+  /// No description provided for @opLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Location'**
+  String get opLocation;
+
+  /// No description provided for @opRemote.
+  ///
+  /// In en, this message translates to:
+  /// **'Remote'**
+  String get opRemote;
+
+  /// No description provided for @opHasReferral.
+  ///
+  /// In en, this message translates to:
+  /// **'Referral possible'**
+  String get opHasReferral;
+
+  /// No description provided for @opDeadlineSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Deadline within 7 days'**
+  String get opDeadlineSoon;
+
+  /// No description provided for @opSortNewest.
+  ///
+  /// In en, this message translates to:
+  /// **'Newest'**
+  String get opSortNewest;
+
+  /// No description provided for @opSortDeadline.
+  ///
+  /// In en, this message translates to:
+  /// **'Deadline'**
+  String get opSortDeadline;
+
+  /// No description provided for @opEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No opportunities match.'**
+  String get opEmpty;
+
+  /// No description provided for @opRetry.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get opRetry;
+
+  /// No description provided for @opPostButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Post'**
+  String get opPostButton;
+
+  /// No description provided for @opMyPosts.
+  ///
+  /// In en, this message translates to:
+  /// **'My posts'**
+  String get opMyPosts;
+
+  /// No description provided for @opTypeJob.
+  ///
+  /// In en, this message translates to:
+  /// **'Job'**
+  String get opTypeJob;
+
+  /// No description provided for @opTypeInternship.
+  ///
+  /// In en, this message translates to:
+  /// **'Internship'**
+  String get opTypeInternship;
+
+  /// No description provided for @opTypeScholarship.
+  ///
+  /// In en, this message translates to:
+  /// **'Scholarship'**
+  String get opTypeScholarship;
+
+  /// No description provided for @opTypeFellowship.
+  ///
+  /// In en, this message translates to:
+  /// **'Fellowship'**
+  String get opTypeFellowship;
+
+  /// No description provided for @opTypeHackathon.
+  ///
+  /// In en, this message translates to:
+  /// **'Hackathon'**
+  String get opTypeHackathon;
+
+  /// No description provided for @opDeadlineOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Deadline {date}'**
+  String opDeadlineOn(String date);
+
+  /// No description provided for @opDetailTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Opportunity'**
+  String get opDetailTitle;
+
+  /// No description provided for @opSkillsRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Skills asked for'**
+  String get opSkillsRequired;
+
+  /// No description provided for @opMinCgpaIs.
+  ///
+  /// In en, this message translates to:
+  /// **'Minimum CGPA: {value}'**
+  String opMinCgpaIs(String value);
+
+  /// No description provided for @opDegreeIs.
+  ///
+  /// In en, this message translates to:
+  /// **'Degree: {degree}'**
+  String opDegreeIs(String degree);
+
+  /// No description provided for @opFitScore.
+  ///
+  /// In en, this message translates to:
+  /// **'Fit {score}%'**
+  String opFitScore(int score);
+
+  /// No description provided for @opMissingSkills.
+  ///
+  /// In en, this message translates to:
+  /// **'Missing: {skills}'**
+  String opMissingSkills(String skills);
+
+  /// No description provided for @opNotEligible.
+  ///
+  /// In en, this message translates to:
+  /// **'You may not meet the CGPA or degree requirement.'**
+  String get opNotEligible;
+
+  /// No description provided for @opEligibilityUnknown.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your CGPA and degree to your profile to check eligibility.'**
+  String get opEligibilityUnknown;
+
+  /// No description provided for @opApply.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply'**
+  String get opApply;
+
+  /// No description provided for @opAskReferral.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for a referral'**
+  String get opAskReferral;
+
+  /// No description provided for @opShare.
+  ///
+  /// In en, this message translates to:
+  /// **'Share'**
+  String get opShare;
+
+  /// No description provided for @opReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Report'**
+  String get opReport;
+
+  /// No description provided for @opReported.
+  ///
+  /// In en, this message translates to:
+  /// **'Thank you. Staff will look at this post.'**
+  String get opReported;
+
+  /// No description provided for @opLeavingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'You are leaving the app'**
+  String get opLeavingTitle;
+
+  /// No description provided for @opLeavingBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This link belongs to the poster, not to OCSAR. Never pay money or share your NID, passport, bank details or an OTP to apply.'**
+  String get opLeavingBody;
+
+  /// No description provided for @opContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get opContinue;
+
+  /// No description provided for @opCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get opCancel;
+
+  /// No description provided for @opReportTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Why are you reporting this?'**
+  String get opReportTitle;
+
+  /// No description provided for @opReasonScam.
+  ///
+  /// In en, this message translates to:
+  /// **'Looks like a scam'**
+  String get opReasonScam;
+
+  /// No description provided for @opReasonSpam.
+  ///
+  /// In en, this message translates to:
+  /// **'Spam'**
+  String get opReasonSpam;
+
+  /// No description provided for @opReasonWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong information'**
+  String get opReasonWrong;
+
+  /// No description provided for @opReasonHarass.
+  ///
+  /// In en, this message translates to:
+  /// **'Harassment'**
+  String get opReasonHarass;
+
+  /// No description provided for @opReasonOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get opReasonOther;
+
+  /// No description provided for @opDisclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Posted by a member and approved by OCSAR staff. OCSAR does not guarantee any employer.'**
+  String get opDisclaimer;
+
+  /// No description provided for @opPostTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Post an opportunity'**
+  String get opPostTitle;
+
+  /// No description provided for @opEditTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit post'**
+  String get opEditTitle;
+
+  /// No description provided for @opReviewNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'OCSAR staff review every post before others can see it.'**
+  String get opReviewNotice;
+
+  /// No description provided for @opFieldTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Title'**
+  String get opFieldTitle;
+
+  /// No description provided for @opFieldOrganization.
+  ///
+  /// In en, this message translates to:
+  /// **'Organization'**
+  String get opFieldOrganization;
+
+  /// No description provided for @opFieldDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Description'**
+  String get opFieldDescription;
+
+  /// No description provided for @opFieldSkills.
+  ///
+  /// In en, this message translates to:
+  /// **'Required skills'**
+  String get opFieldSkills;
+
+  /// No description provided for @opFieldSkillsHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Separate with commas'**
+  String get opFieldSkillsHelp;
+
+  /// No description provided for @opFieldMinCgpa.
+  ///
+  /// In en, this message translates to:
+  /// **'Minimum CGPA (optional)'**
+  String get opFieldMinCgpa;
+
+  /// No description provided for @opFieldDegree.
+  ///
+  /// In en, this message translates to:
+  /// **'Degree (optional)'**
+  String get opFieldDegree;
+
+  /// No description provided for @opFieldDeadline.
+  ///
+  /// In en, this message translates to:
+  /// **'Deadline (optional)'**
+  String get opFieldDeadline;
+
+  /// No description provided for @opFieldLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply link'**
+  String get opFieldLink;
+
+  /// No description provided for @opFieldLinkHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'https only. Short links such as bit.ly are not allowed.'**
+  String get opFieldLinkHelp;
+
+  /// No description provided for @opFieldEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply email'**
+  String get opFieldEmail;
+
+  /// No description provided for @opFieldHasReferral.
+  ///
+  /// In en, this message translates to:
+  /// **'I can give referrals for this post'**
+  String get opFieldHasReferral;
+
+  /// No description provided for @opIssueTitleShort.
+  ///
+  /// In en, this message translates to:
+  /// **'The title needs at least 5 characters.'**
+  String get opIssueTitleShort;
+
+  /// No description provided for @opIssueTitleLong.
+  ///
+  /// In en, this message translates to:
+  /// **'The title is too long.'**
+  String get opIssueTitleLong;
+
+  /// No description provided for @opIssueOrganization.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the organization.'**
+  String get opIssueOrganization;
+
+  /// No description provided for @opIssueDescShort.
+  ///
+  /// In en, this message translates to:
+  /// **'The description needs at least 20 characters.'**
+  String get opIssueDescShort;
+
+  /// No description provided for @opIssueDescLong.
+  ///
+  /// In en, this message translates to:
+  /// **'The description is too long.'**
+  String get opIssueDescLong;
+
+  /// No description provided for @opIssueSkills.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to 15 skills.'**
+  String get opIssueSkills;
+
+  /// No description provided for @opIssueCgpa.
+  ///
+  /// In en, this message translates to:
+  /// **'CGPA must be between 0 and 4.'**
+  String get opIssueCgpa;
+
+  /// No description provided for @opIssueDeadline.
+  ///
+  /// In en, this message translates to:
+  /// **'The deadline must be in the future.'**
+  String get opIssueDeadline;
+
+  /// No description provided for @opIssueContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Give an apply link or an email.'**
+  String get opIssueContact;
+
+  /// No description provided for @opPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'Preview'**
+  String get opPreview;
+
+  /// No description provided for @opPreviewHint.
+  ///
+  /// In en, this message translates to:
+  /// **'This is how the post will look after approval.'**
+  String get opPreviewHint;
+
+  /// No description provided for @opBackToForm.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get opBackToForm;
+
+  /// No description provided for @opSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Send for review'**
+  String get opSubmit;
+
+  /// No description provided for @opSubmitted.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent. Staff will review it, and you will get a notification.'**
+  String get opSubmitted;
+
+  /// No description provided for @opMyPostsEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no posts yet.'**
+  String get opMyPostsEmpty;
+
+  /// No description provided for @opStatusPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending'**
+  String get opStatusPending;
+
+  /// No description provided for @opStatusApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved'**
+  String get opStatusApproved;
+
+  /// No description provided for @opStatusRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Rejected'**
+  String get opStatusRejected;
+
+  /// No description provided for @opStatusFlagged.
+  ///
+  /// In en, this message translates to:
+  /// **'Under review'**
+  String get opStatusFlagged;
+
+  /// No description provided for @opStatusRemoved.
+  ///
+  /// In en, this message translates to:
+  /// **'Removed'**
+  String get opStatusRemoved;
+
+  /// No description provided for @opStatusClosed.
+  ///
+  /// In en, this message translates to:
+  /// **'Closed'**
+  String get opStatusClosed;
+
+  /// No description provided for @opRejectedBecause.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason: {reason}'**
+  String opRejectedBecause(String reason);
+
+  /// No description provided for @opWaitingReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for staff review.'**
+  String get opWaitingReview;
+
+  /// No description provided for @opEdit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get opEdit;
+
+  /// No description provided for @opClosePost.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get opClosePost;
+
+  /// No description provided for @opModerationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Review opportunities'**
+  String get opModerationTitle;
+
+  /// No description provided for @opQueueEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to review.'**
+  String get opQueueEmpty;
+
+  /// No description provided for @opApprove.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve'**
+  String get opApprove;
+
+  /// No description provided for @opReject.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject'**
+  String get opReject;
+
+  /// No description provided for @opHold.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold'**
+  String get opHold;
+
+  /// No description provided for @opRejectTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject this post'**
+  String get opRejectTitle;
+
+  /// No description provided for @opRejectReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason (required)'**
+  String get opRejectReason;
+
+  /// No description provided for @opBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get opBack;
+
+  /// No description provided for @opScamScore.
+  ///
+  /// In en, this message translates to:
+  /// **'Scam hint {score}'**
+  String opScamScore(String score);
+
+  /// No description provided for @opReports.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} reports'**
+  String opReports(int count);
+
+  /// No description provided for @opSignalFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Asks for a fee'**
+  String get opSignalFee;
+
+  /// No description provided for @opSignalChat.
+  ///
+  /// In en, this message translates to:
+  /// **'Chat app only'**
+  String get opSignalChat;
+
+  /// No description provided for @opSignalCompany.
+  ///
+  /// In en, this message translates to:
+  /// **'Unknown company'**
+  String get opSignalCompany;
+
+  /// No description provided for @opSignalSensitive.
+  ///
+  /// In en, this message translates to:
+  /// **'Asks for ID or bank data'**
+  String get opSignalSensitive;
+
+  /// No description provided for @opSignalPressure.
+  ///
+  /// In en, this message translates to:
+  /// **'Pressure wording'**
+  String get opSignalPressure;
+
+  /// No description provided for @opSignalTooGood.
+  ///
+  /// In en, this message translates to:
+  /// **'Too good to be true'**
+  String get opSignalTooGood;
+
+  /// No description provided for @opSettingsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Who can post'**
+  String get opSettingsTitle;
+
+  /// No description provided for @opSettingsHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose who may post opportunities.'**
+  String get opSettingsHelp;
+
+  /// No description provided for @opModeVerified.
+  ///
+  /// In en, this message translates to:
+  /// **'Any verified member'**
+  String get opModeVerified;
+
+  /// No description provided for @opModeAlumni.
+  ///
+  /// In en, this message translates to:
+  /// **'Alumni and staff'**
+  String get opModeAlumni;
+
+  /// No description provided for @opModeStaff.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff only'**
+  String get opModeStaff;
+
+  /// No description provided for @opSettingsSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved.'**
+  String get opSettingsSaved;
+
+  /// No description provided for @opErrNotAllowed.
+  ///
+  /// In en, this message translates to:
+  /// **'You are not allowed to do this.'**
+  String get opErrNotAllowed;
+
+  /// No description provided for @opErrLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'You reached a limit. Finish or withdraw an open request, or try again tomorrow.'**
+  String get opErrLimit;
+
+  /// No description provided for @opErrNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This post or request is not available.'**
+  String get opErrNotFound;
+
+  /// No description provided for @opErrNetwork.
+  ///
+  /// In en, this message translates to:
+  /// **'No connection. Try again.'**
+  String get opErrNetwork;
+
+  /// No description provided for @opErrUnknown.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong.'**
+  String get opErrUnknown;
+
+  /// No description provided for @opErrInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Please check the form.'**
+  String get opErrInvalid;
+
+  /// No description provided for @opErrLink.
+  ///
+  /// In en, this message translates to:
+  /// **'The link must start with https:// and must not be a short link or an IP address.'**
+  String get opErrLink;
+
+  /// No description provided for @opErrEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid email address.'**
+  String get opErrEmail;
+
+  /// No description provided for @opErrCandidate.
+  ///
+  /// In en, this message translates to:
+  /// **'This person cannot be asked for a referral.'**
+  String get opErrCandidate;
+
+  /// No description provided for @opErrResume.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose one of your own uploaded files.'**
+  String get opErrResume;
+
+  /// No description provided for @opErrDuplicate.
+  ///
+  /// In en, this message translates to:
+  /// **'You already asked this person about this post.'**
+  String get opErrDuplicate;
+
+  /// No description provided for @opErrTransition.
+  ///
+  /// In en, this message translates to:
+  /// **'This change is not allowed.'**
+  String get opErrTransition;
+
+  /// No description provided for @opErrReason.
+  ///
+  /// In en, this message translates to:
+  /// **'A reason is required.'**
+  String get opErrReason;
+
+  /// No description provided for @opErrHasReferral.
+  ///
+  /// In en, this message translates to:
+  /// **'Only alumni can offer referrals.'**
+  String get opErrHasReferral;
+
+  /// No description provided for @opErrAlreadyReported.
+  ///
+  /// In en, this message translates to:
+  /// **'You already reported this post.'**
+  String get opErrAlreadyReported;
+
+  /// No description provided for @rfRequestTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for a referral'**
+  String get rfRequestTitle;
+
+  /// No description provided for @rfChoosePerson.
+  ///
+  /// In en, this message translates to:
+  /// **'Who do you want to ask?'**
+  String get rfChoosePerson;
+
+  /// No description provided for @rfReasonPoster.
+  ///
+  /// In en, this message translates to:
+  /// **'Posted this'**
+  String get rfReasonPoster;
+
+  /// No description provided for @rfReasonColleague.
+  ///
+  /// In en, this message translates to:
+  /// **'Works there'**
+  String get rfReasonColleague;
+
+  /// No description provided for @rfChooseResume.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach a file'**
+  String get rfChooseResume;
+
+  /// No description provided for @rfNoResume.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no uploaded CV or resume yet.'**
+  String get rfNoResume;
+
+  /// No description provided for @rfUploadCv.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload a CV'**
+  String get rfUploadCv;
+
+  /// No description provided for @rfMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Message (optional)'**
+  String get rfMessage;
+
+  /// No description provided for @rfMessageHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to 500 characters'**
+  String get rfMessageHelp;
+
+  /// No description provided for @rfIssueCandidate.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a person.'**
+  String get rfIssueCandidate;
+
+  /// No description provided for @rfIssueResume.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach a file.'**
+  String get rfIssueResume;
+
+  /// No description provided for @rfIssueMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'The message is too long.'**
+  String get rfIssueMessage;
+
+  /// No description provided for @rfSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send request'**
+  String get rfSend;
+
+  /// No description provided for @rfRequestSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Request sent.'**
+  String get rfRequestSent;
+
+  /// No description provided for @rfNoCandidates.
+  ///
+  /// In en, this message translates to:
+  /// **'Nobody can be asked for this post.'**
+  String get rfNoCandidates;
+
+  /// No description provided for @rfMyReferrals.
+  ///
+  /// In en, this message translates to:
+  /// **'My referrals'**
+  String get rfMyReferrals;
+
+  /// No description provided for @rfMineEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'You have not asked for any referral.'**
+  String get rfMineEmpty;
+
+  /// No description provided for @rfAskedPerson.
+  ///
+  /// In en, this message translates to:
+  /// **'Asked: {name}'**
+  String rfAskedPerson(String name);
+
+  /// No description provided for @rfWithdraw.
+  ///
+  /// In en, this message translates to:
+  /// **'Withdraw'**
+  String get rfWithdraw;
+
+  /// No description provided for @rfStatusRequested.
+  ///
+  /// In en, this message translates to:
+  /// **'Requested'**
+  String get rfStatusRequested;
+
+  /// No description provided for @rfStatusReferred.
+  ///
+  /// In en, this message translates to:
+  /// **'Referred'**
+  String get rfStatusReferred;
+
+  /// No description provided for @rfStatusInterview.
+  ///
+  /// In en, this message translates to:
+  /// **'Interview'**
+  String get rfStatusInterview;
+
+  /// No description provided for @rfStatusOffer.
+  ///
+  /// In en, this message translates to:
+  /// **'Offer'**
+  String get rfStatusOffer;
+
+  /// No description provided for @rfStatusRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Not selected'**
+  String get rfStatusRejected;
+
+  /// No description provided for @rfStatusWithdrawn.
+  ///
+  /// In en, this message translates to:
+  /// **'Withdrawn'**
+  String get rfStatusWithdrawn;
+
+  /// No description provided for @rfStatusDeclined.
+  ///
+  /// In en, this message translates to:
+  /// **'Declined'**
+  String get rfStatusDeclined;
+
+  /// No description provided for @rfInboxTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Referral requests'**
+  String get rfInboxTitle;
+
+  /// No description provided for @rfInboxEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No requests yet.'**
+  String get rfInboxEmpty;
+
+  /// No description provided for @rfForPost.
+  ///
+  /// In en, this message translates to:
+  /// **'For: {title}'**
+  String rfForPost(String title);
+
+  /// No description provided for @rfOpenResume.
+  ///
+  /// In en, this message translates to:
+  /// **'Open resume'**
+  String get rfOpenResume;
+
+  /// No description provided for @rfMoveReferred.
+  ///
+  /// In en, this message translates to:
+  /// **'I referred them'**
+  String get rfMoveReferred;
+
+  /// No description provided for @rfMoveDeclined.
+  ///
+  /// In en, this message translates to:
+  /// **'Decline'**
+  String get rfMoveDeclined;
+
+  /// No description provided for @rfMoveInterview.
+  ///
+  /// In en, this message translates to:
+  /// **'Interview started'**
+  String get rfMoveInterview;
+
+  /// No description provided for @rfMoveOffer.
+  ///
+  /// In en, this message translates to:
+  /// **'Got an offer'**
+  String get rfMoveOffer;
+
+  /// No description provided for @rfMoveRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Not selected'**
+  String get rfMoveRejected;
+
+  /// No description provided for @rfPlacementsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Placements'**
+  String get rfPlacementsTitle;
+
+  /// No description provided for @rfPlacementsHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Only verified placements are counted.'**
+  String get rfPlacementsHelp;
+
+  /// No description provided for @rfPlacementsEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing waiting.'**
+  String get rfPlacementsEmpty;
+
+  /// No description provided for @rfVia.
+  ///
+  /// In en, this message translates to:
+  /// **'via {name}'**
+  String rfVia(String name);
+
+  /// No description provided for @rfCreatePlacement.
+  ///
+  /// In en, this message translates to:
+  /// **'Create'**
+  String get rfCreatePlacement;
+
+  /// No description provided for @rfVerifyPlacement.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify'**
+  String get rfVerifyPlacement;
+
+  /// No description provided for @hubOpportunities.
+  ///
+  /// In en, this message translates to:
+  /// **'Opportunities'**
+  String get hubOpportunities;
+
+  /// No description provided for @hubMyReferrals.
+  ///
+  /// In en, this message translates to:
+  /// **'My referrals'**
+  String get hubMyReferrals;
+
+  /// No description provided for @hubReferralInbox.
+  ///
+  /// In en, this message translates to:
+  /// **'Referral requests'**
+  String get hubReferralInbox;
+
+  /// No description provided for @hubOppModeration.
+  ///
+  /// In en, this message translates to:
+  /// **'Review opportunities'**
+  String get hubOppModeration;
+
+  /// No description provided for @hubPlacements.
+  ///
+  /// In en, this message translates to:
+  /// **'Placements'**
+  String get hubPlacements;
+
+  /// No description provided for @hubOppSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Who can post'**
+  String get hubOppSettings;
 }
 
 class _AppLocalizationsDelegate

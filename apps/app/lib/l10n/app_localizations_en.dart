@@ -1333,4 +1333,543 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pfYear => 'Year';
+
+  @override
+  String get opTitle => 'Opportunities';
+
+  @override
+  String get opSearchHint => 'Search jobs, internships, scholarships';
+
+  @override
+  String get opFilters => 'Filters';
+
+  @override
+  String get opClear => 'Clear';
+
+  @override
+  String get opApplyFilters => 'Apply';
+
+  @override
+  String get opLocation => 'Location';
+
+  @override
+  String get opRemote => 'Remote';
+
+  @override
+  String get opHasReferral => 'Referral possible';
+
+  @override
+  String get opDeadlineSoon => 'Deadline within 7 days';
+
+  @override
+  String get opSortNewest => 'Newest';
+
+  @override
+  String get opSortDeadline => 'Deadline';
+
+  @override
+  String get opEmpty => 'No opportunities match.';
+
+  @override
+  String get opRetry => 'Try again';
+
+  @override
+  String get opPostButton => 'Post';
+
+  @override
+  String get opMyPosts => 'My posts';
+
+  @override
+  String get opTypeJob => 'Job';
+
+  @override
+  String get opTypeInternship => 'Internship';
+
+  @override
+  String get opTypeScholarship => 'Scholarship';
+
+  @override
+  String get opTypeFellowship => 'Fellowship';
+
+  @override
+  String get opTypeHackathon => 'Hackathon';
+
+  @override
+  String opDeadlineOn(String date) {
+    return 'Deadline $date';
+  }
+
+  @override
+  String get opDetailTitle => 'Opportunity';
+
+  @override
+  String get opSkillsRequired => 'Skills asked for';
+
+  @override
+  String opMinCgpaIs(String value) {
+    return 'Minimum CGPA: $value';
+  }
+
+  @override
+  String opDegreeIs(String degree) {
+    return 'Degree: $degree';
+  }
+
+  @override
+  String opFitScore(int score) {
+    return 'Fit $score%';
+  }
+
+  @override
+  String opMissingSkills(String skills) {
+    return 'Missing: $skills';
+  }
+
+  @override
+  String get opNotEligible =>
+      'You may not meet the CGPA or degree requirement.';
+
+  @override
+  String get opEligibilityUnknown =>
+      'Add your CGPA and degree to your profile to check eligibility.';
+
+  @override
+  String get opApply => 'Apply';
+
+  @override
+  String get opAskReferral => 'Ask for a referral';
+
+  @override
+  String get opShare => 'Share';
+
+  @override
+  String get opReport => 'Report';
+
+  @override
+  String get opReported => 'Thank you. Staff will look at this post.';
+
+  @override
+  String get opLeavingTitle => 'You are leaving the app';
+
+  @override
+  String get opLeavingBody =>
+      'This link belongs to the poster, not to OCSAR. Never pay money or share your NID, passport, bank details or an OTP to apply.';
+
+  @override
+  String get opContinue => 'Continue';
+
+  @override
+  String get opCancel => 'Cancel';
+
+  @override
+  String get opReportTitle => 'Why are you reporting this?';
+
+  @override
+  String get opReasonScam => 'Looks like a scam';
+
+  @override
+  String get opReasonSpam => 'Spam';
+
+  @override
+  String get opReasonWrong => 'Wrong information';
+
+  @override
+  String get opReasonHarass => 'Harassment';
+
+  @override
+  String get opReasonOther => 'Other';
+
+  @override
+  String get opDisclaimer =>
+      'Posted by a member and approved by OCSAR staff. OCSAR does not guarantee any employer.';
+
+  @override
+  String get opPostTitle => 'Post an opportunity';
+
+  @override
+  String get opEditTitle => 'Edit post';
+
+  @override
+  String get opReviewNotice =>
+      'OCSAR staff review every post before others can see it.';
+
+  @override
+  String get opFieldTitle => 'Title';
+
+  @override
+  String get opFieldOrganization => 'Organization';
+
+  @override
+  String get opFieldDescription => 'Description';
+
+  @override
+  String get opFieldSkills => 'Required skills';
+
+  @override
+  String get opFieldSkillsHelp => 'Separate with commas';
+
+  @override
+  String get opFieldMinCgpa => 'Minimum CGPA (optional)';
+
+  @override
+  String get opFieldDegree => 'Degree (optional)';
+
+  @override
+  String get opFieldDeadline => 'Deadline (optional)';
+
+  @override
+  String get opFieldLink => 'Apply link';
+
+  @override
+  String get opFieldLinkHelp =>
+      'https only. Short links such as bit.ly are not allowed.';
+
+  @override
+  String get opFieldEmail => 'Apply email';
+
+  @override
+  String get opFieldHasReferral => 'I can give referrals for this post';
+
+  @override
+  String get opIssueTitleShort => 'The title needs at least 5 characters.';
+
+  @override
+  String get opIssueTitleLong => 'The title is too long.';
+
+  @override
+  String get opIssueOrganization => 'Enter the organization.';
+
+  @override
+  String get opIssueDescShort =>
+      'The description needs at least 20 characters.';
+
+  @override
+  String get opIssueDescLong => 'The description is too long.';
+
+  @override
+  String get opIssueSkills => 'Up to 15 skills.';
+
+  @override
+  String get opIssueCgpa => 'CGPA must be between 0 and 4.';
+
+  @override
+  String get opIssueDeadline => 'The deadline must be in the future.';
+
+  @override
+  String get opIssueContact => 'Give an apply link or an email.';
+
+  @override
+  String get opPreview => 'Preview';
+
+  @override
+  String get opPreviewHint => 'This is how the post will look after approval.';
+
+  @override
+  String get opBackToForm => 'Back';
+
+  @override
+  String get opSubmit => 'Send for review';
+
+  @override
+  String get opSubmitted =>
+      'Sent. Staff will review it, and you will get a notification.';
+
+  @override
+  String get opMyPostsEmpty => 'You have no posts yet.';
+
+  @override
+  String get opStatusPending => 'Pending';
+
+  @override
+  String get opStatusApproved => 'Approved';
+
+  @override
+  String get opStatusRejected => 'Rejected';
+
+  @override
+  String get opStatusFlagged => 'Under review';
+
+  @override
+  String get opStatusRemoved => 'Removed';
+
+  @override
+  String get opStatusClosed => 'Closed';
+
+  @override
+  String opRejectedBecause(String reason) {
+    return 'Reason: $reason';
+  }
+
+  @override
+  String get opWaitingReview => 'Waiting for staff review.';
+
+  @override
+  String get opEdit => 'Edit';
+
+  @override
+  String get opClosePost => 'Close';
+
+  @override
+  String get opModerationTitle => 'Review opportunities';
+
+  @override
+  String get opQueueEmpty => 'Nothing to review.';
+
+  @override
+  String get opApprove => 'Approve';
+
+  @override
+  String get opReject => 'Reject';
+
+  @override
+  String get opHold => 'Hold';
+
+  @override
+  String get opRejectTitle => 'Reject this post';
+
+  @override
+  String get opRejectReason => 'Reason (required)';
+
+  @override
+  String get opBack => 'Back';
+
+  @override
+  String opScamScore(String score) {
+    return 'Scam hint $score';
+  }
+
+  @override
+  String opReports(int count) {
+    return '$count reports';
+  }
+
+  @override
+  String get opSignalFee => 'Asks for a fee';
+
+  @override
+  String get opSignalChat => 'Chat app only';
+
+  @override
+  String get opSignalCompany => 'Unknown company';
+
+  @override
+  String get opSignalSensitive => 'Asks for ID or bank data';
+
+  @override
+  String get opSignalPressure => 'Pressure wording';
+
+  @override
+  String get opSignalTooGood => 'Too good to be true';
+
+  @override
+  String get opSettingsTitle => 'Who can post';
+
+  @override
+  String get opSettingsHelp => 'Choose who may post opportunities.';
+
+  @override
+  String get opModeVerified => 'Any verified member';
+
+  @override
+  String get opModeAlumni => 'Alumni and staff';
+
+  @override
+  String get opModeStaff => 'Staff only';
+
+  @override
+  String get opSettingsSaved => 'Saved.';
+
+  @override
+  String get opErrNotAllowed => 'You are not allowed to do this.';
+
+  @override
+  String get opErrLimit =>
+      'You reached a limit. Finish or withdraw an open request, or try again tomorrow.';
+
+  @override
+  String get opErrNotFound => 'This post or request is not available.';
+
+  @override
+  String get opErrNetwork => 'No connection. Try again.';
+
+  @override
+  String get opErrUnknown => 'Something went wrong.';
+
+  @override
+  String get opErrInvalid => 'Please check the form.';
+
+  @override
+  String get opErrLink =>
+      'The link must start with https:// and must not be a short link or an IP address.';
+
+  @override
+  String get opErrEmail => 'Enter a valid email address.';
+
+  @override
+  String get opErrCandidate => 'This person cannot be asked for a referral.';
+
+  @override
+  String get opErrResume => 'Choose one of your own uploaded files.';
+
+  @override
+  String get opErrDuplicate => 'You already asked this person about this post.';
+
+  @override
+  String get opErrTransition => 'This change is not allowed.';
+
+  @override
+  String get opErrReason => 'A reason is required.';
+
+  @override
+  String get opErrHasReferral => 'Only alumni can offer referrals.';
+
+  @override
+  String get opErrAlreadyReported => 'You already reported this post.';
+
+  @override
+  String get rfRequestTitle => 'Ask for a referral';
+
+  @override
+  String get rfChoosePerson => 'Who do you want to ask?';
+
+  @override
+  String get rfReasonPoster => 'Posted this';
+
+  @override
+  String get rfReasonColleague => 'Works there';
+
+  @override
+  String get rfChooseResume => 'Attach a file';
+
+  @override
+  String get rfNoResume => 'You have no uploaded CV or resume yet.';
+
+  @override
+  String get rfUploadCv => 'Upload a CV';
+
+  @override
+  String get rfMessage => 'Message (optional)';
+
+  @override
+  String get rfMessageHelp => 'Up to 500 characters';
+
+  @override
+  String get rfIssueCandidate => 'Choose a person.';
+
+  @override
+  String get rfIssueResume => 'Attach a file.';
+
+  @override
+  String get rfIssueMessage => 'The message is too long.';
+
+  @override
+  String get rfSend => 'Send request';
+
+  @override
+  String get rfRequestSent => 'Request sent.';
+
+  @override
+  String get rfNoCandidates => 'Nobody can be asked for this post.';
+
+  @override
+  String get rfMyReferrals => 'My referrals';
+
+  @override
+  String get rfMineEmpty => 'You have not asked for any referral.';
+
+  @override
+  String rfAskedPerson(String name) {
+    return 'Asked: $name';
+  }
+
+  @override
+  String get rfWithdraw => 'Withdraw';
+
+  @override
+  String get rfStatusRequested => 'Requested';
+
+  @override
+  String get rfStatusReferred => 'Referred';
+
+  @override
+  String get rfStatusInterview => 'Interview';
+
+  @override
+  String get rfStatusOffer => 'Offer';
+
+  @override
+  String get rfStatusRejected => 'Not selected';
+
+  @override
+  String get rfStatusWithdrawn => 'Withdrawn';
+
+  @override
+  String get rfStatusDeclined => 'Declined';
+
+  @override
+  String get rfInboxTitle => 'Referral requests';
+
+  @override
+  String get rfInboxEmpty => 'No requests yet.';
+
+  @override
+  String rfForPost(String title) {
+    return 'For: $title';
+  }
+
+  @override
+  String get rfOpenResume => 'Open resume';
+
+  @override
+  String get rfMoveReferred => 'I referred them';
+
+  @override
+  String get rfMoveDeclined => 'Decline';
+
+  @override
+  String get rfMoveInterview => 'Interview started';
+
+  @override
+  String get rfMoveOffer => 'Got an offer';
+
+  @override
+  String get rfMoveRejected => 'Not selected';
+
+  @override
+  String get rfPlacementsTitle => 'Placements';
+
+  @override
+  String get rfPlacementsHelp => 'Only verified placements are counted.';
+
+  @override
+  String get rfPlacementsEmpty => 'Nothing waiting.';
+
+  @override
+  String rfVia(String name) {
+    return 'via $name';
+  }
+
+  @override
+  String get rfCreatePlacement => 'Create';
+
+  @override
+  String get rfVerifyPlacement => 'Verify';
+
+  @override
+  String get hubOpportunities => 'Opportunities';
+
+  @override
+  String get hubMyReferrals => 'My referrals';
+
+  @override
+  String get hubReferralInbox => 'Referral requests';
+
+  @override
+  String get hubOppModeration => 'Review opportunities';
+
+  @override
+  String get hubPlacements => 'Placements';
+
+  @override
+  String get hubOppSettings => 'Who can post';
 }

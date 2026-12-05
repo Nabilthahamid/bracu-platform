@@ -37,6 +37,7 @@ void main() {
     expect(find.textContaining('a@g.bracu.ac.bd'), findsOneWidget);
     expect(repo.calls, ['signIn:a@g.bracu.ac.bd']);
 
+    await t.scrollUntilVisible(find.byKey(const Key('signOutButton')), 300);
     await t.tap(find.byKey(const Key('signOutButton')));
     await t.pumpAndSettle();
     expect(find.byKey(const Key('signedInAs')), findsNothing);

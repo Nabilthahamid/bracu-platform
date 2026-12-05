@@ -65,6 +65,44 @@ class AccountView extends ConsumerWidget {
                 subtitle: Text(l.hubForumSub),
                 onTap: () => context.go('/forum'),
               ),
+              ListTile(
+                key: const Key('hubOpportunities'),
+                leading: const Icon(Icons.work_outline),
+                title: Text(l.hubOpportunities),
+                onTap: () => context.go('/opportunities'),
+              ),
+              ListTile(
+                key: const Key('hubMyReferrals'),
+                leading: const Icon(Icons.handshake_outlined),
+                title: Text(l.hubMyReferrals),
+                onTap: () => context.go('/referrals/mine'),
+              ),
+              ListTile(
+                key: const Key('hubReferralInbox'),
+                leading: const Icon(Icons.inbox_outlined),
+                title: Text(l.hubReferralInbox),
+                onTap: () => context.go('/referrals/inbox'),
+              ),
+              if (isStaff) ...[
+                ListTile(
+                  key: const Key('hubOppModeration'),
+                  leading: const Icon(Icons.rule),
+                  title: Text(l.hubOppModeration),
+                  onTap: () => context.go('/staff/opportunities'),
+                ),
+                ListTile(
+                  key: const Key('hubPlacements'),
+                  leading: const Icon(Icons.badge_outlined),
+                  title: Text(l.hubPlacements),
+                  onTap: () => context.go('/staff/placements'),
+                ),
+                ListTile(
+                  key: const Key('hubOppSettings'),
+                  leading: const Icon(Icons.settings_outlined),
+                  title: Text(l.hubOppSettings),
+                  onTap: () => context.go('/staff/settings'),
+                ),
+              ],
               if (isStaff)
                 ListTile(
                   key: const Key('hubModeration'),
