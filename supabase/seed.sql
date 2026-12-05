@@ -54,3 +54,8 @@ insert into public.alumni_records (import_batch_id, user_id, student_id, full_na
 insert into public.consents (user_id, purpose, policy_version, granted) values
   ('a0000000-0000-0000-0000-000000000001', 'ai_processing', 'draft-0', true),
   ('a0000000-0000-0000-0000-000000000001', 'profile_visibility', 'draft-0', true);
+
+-- Fake knowledge base: one approved source, one draft source.
+insert into public.knowledge_sources (id, kind, title, approval, approved_at) values
+  ('c0000000-0000-0000-0000-000000000001', 'ocsar_guide', 'Fake resume guide', 'approved', now()),
+  ('c0000000-0000-0000-0000-000000000002', 'ocsar_guide', 'Fake draft notes', 'draft', null);

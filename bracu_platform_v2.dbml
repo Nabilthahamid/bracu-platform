@@ -300,7 +300,7 @@ Table profiles {
   github_url varchar(255)
   visibility visibility_level [default: 'bracu_only']
   is_alumni boolean [default: false]
-  embedding vector(768) [note: 'profile embedding for matching; built only if ai_processing consent is on']
+  embedding vector(1024) [note: 'Titan v2 size. profile embedding for matching; built only if ai_processing consent is on']
   embedding_updated_at timestamptz
   updated_at timestamptz
   Note: 'RLS: owner edits; others read only what visibility allows, and only verified (active) users can read at all.'
@@ -321,7 +321,7 @@ Table skills {
   id uuid [pk, default: `gen_random_uuid()`]
   name varchar(100) [unique, not null]
   category varchar(60)
-  embedding vector(768)
+  embedding vector(1024)
 }
 
 Table user_skills {
@@ -372,7 +372,7 @@ Table user_goals {
   target_text varchar(255)
   target_date date
   is_active boolean [default: true]
-  embedding vector(768)
+  embedding vector(1024)
 }
 
 // ============================================================
@@ -472,7 +472,7 @@ Table questions {
   view_count int [default: 0]
   score int [default: 0]
   moderation moderation_status [default: 'approved']
-  embedding vector(768) [note: 'used to find similar questions and to route']
+  embedding vector(1024) [note: 'used to find similar questions and to route']
   created_at timestamptz [default: `now()`]
   Note: 'RLS: public + approved questions are visible to verified users. Private questions are visible only to the author and alumni who hold an active route.'
 }
@@ -554,7 +554,7 @@ Table opportunities {
   apply_url varchar(500)
   moderation moderation_status [default: 'pending', note: 'nothing is shown to students until approved']
   scam_score numeric(4,3)
-  embedding vector(768)
+  embedding vector(1024)
   created_at timestamptz [default: `now()`]
   indexes {
     (type, deadline_at)
@@ -668,7 +668,7 @@ Table knowledge_chunks {
   chunk_index int
   content text
   language varchar(5) [note: 'en | bn']
-  embedding vector(768)
+  embedding vector(1024)
   token_count int
 }
 
