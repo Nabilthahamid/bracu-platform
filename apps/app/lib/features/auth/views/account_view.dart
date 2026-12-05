@@ -38,6 +38,13 @@ class AccountView extends ConsumerWidget {
                 subtitle: Text(l.hubProfileSub),
                 onTap: () => context.go('/profile'),
               ),
+              ListTile(
+                key: const Key('hubPrivacy'),
+                leading: const Icon(Icons.privacy_tip_outlined),
+                title: Text(l.hubPrivacy),
+                subtitle: Text(l.hubPrivacySub),
+                onTap: () => context.go('/privacy'),
+              ),
               const SizedBox(height: 16),
               OutlinedButton(
                 key: const Key('signOutButton'),

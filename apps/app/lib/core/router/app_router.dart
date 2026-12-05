@@ -6,6 +6,7 @@ import '../../features/auth/controllers/auth_controller.dart';
 import '../../features/auth/views/account_view.dart';
 import '../../features/auth/views/sign_in_view.dart';
 import '../../features/home/views/home_view.dart';
+import '../../features/privacy/views/privacy_view.dart';
 import '../../features/profile/views/profile_view.dart';
 
 /// Builds the router. Signed-out people are sent to /sign-in when they ask for /account,
@@ -23,7 +24,7 @@ GoRouter buildRouter(Ref ref) {
     redirect: (context, state) {
       final signedIn = ref.read(authControllerProvider).user != null;
       final path = state.matchedLocation;
-      const protectedPaths = ['/account', '/profile'];
+      const protectedPaths = ['/account', '/profile', '/privacy'];
       if (!signedIn && protectedPaths.contains(path)) return '/sign-in';
       if (signedIn && path == '/sign-in') return '/account';
       return null;
@@ -41,6 +42,10 @@ GoRouter buildRouter(Ref ref) {
       GoRoute(
         path: '/profile',
         builder: (context, state) => const ProfileView(),
+      ),
+      GoRoute(
+        path: '/privacy',
+        builder: (context, state) => const PrivacyView(),
       ),
     ],
   );
