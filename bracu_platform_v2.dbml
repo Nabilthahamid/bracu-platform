@@ -303,7 +303,18 @@ Table profiles {
   embedding vector(1024) [note: 'Titan v2 size. profile embedding for matching; built only if ai_processing consent is on']
   embedding_updated_at timestamptz
   updated_at timestamptz
-  Note: 'RLS: owner edits; others read only what visibility allows, and only verified (active) users can read at all.'
+  date_of_birth date
+  gender varchar(30)
+  nationality varchar(60)
+  religion varchar(60)
+  blood_group varchar(3) [note: 'A+ A- B+ B- AB+ AB- O+ O-']
+  objective varchar(300)
+  open_to text[] [note: 'mentoring | referrals | hiring | internships']
+  contact_email varchar(255)
+  phone varchar(30)
+  portfolio_url varchar(255) [note: 'https only']
+  cv_file_id uuid [ref: > files.id, note: 'PDF up to 5 MB; set only by register_profile_file(); opened only by signed link']
+  Note: 'RLS (0009): only the owner and staff read the table. Other members read profiles_public, where every field the owner marked hidden is null (see profile_field_visibility). No government ID numbers are stored.'
 }
 
 Table profile_suggestions {
@@ -324,10 +335,67 @@ Table skills {
   embedding vector(1024)
 }
 
+Table profile_trainings {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [not null, ref: > users.id]
+  title varchar(200) [not null]
+  provider varchar(200)
+  year smallint
+  file_id uuid [ref: > files.id, note: 'optional certificate, must be the owner's own file']
+  created_at timestamptz [default: `now()`]
+}
+
+Table profile_languages {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [not null, ref: > users.id]
+  name varchar(60) [not null]
+  read_level smallint [default: 2, note: '1 basic, 2 good, 3 fluent']
+  write_level smallint [default: 2]
+  speak_level smallint [default: 2]
+  indexes {
+    (user_id, name) [unique, note: 'case-insensitive in the database']
+  }
+}
+
+Table profile_projects {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [not null, ref: > users.id]
+  title varchar(200) [not null]
+  link varchar(500) [note: 'https only']
+  description varchar(1000)
+  year smallint
+}
+
+Table profile_references {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [not null, ref: > users.id]
+  name varchar(150) [not null]
+  position varchar(150)
+  organization varchar(200)
+  relation varchar(100)
+  contact varchar(200)
+  Note: 'RLS: readable only by the owner and staff. Never returned to other members.'
+}
+
+Table profile_field_visibility {
+  user_id uuid [not null, ref: > users.id]
+  field varchar(40) [not null, note: 'date_of_birth gender nationality religion blood_group contact_email phone city country linkedin_url github_url portfolio_url']
+  level field_visibility [default: 'members']
+  indexes {
+    (user_id, field) [pk]
+  }
+}
+
+Enum field_visibility {
+  public
+  members
+  hidden
+}
+
 Table user_skills {
   user_id uuid [ref: > users.id]
   skill_id uuid [ref: > skills.id]
-  level smallint [note: '1-5']
+  level smallint [note: '1-5; the app uses 1 beginner, 3 intermediate, 5 expert. At most 30 per person.']
   source varchar(30) [note: 'self | ai_extracted']
   indexes {
     (user_id, skill_id) [pk]
@@ -350,8 +418,15 @@ Table education_entries {
   degree varchar(100)
   field varchar(100)
   start_year smallint
-  end_year smallint
-  gpa numeric(3,2)
+  end_year smallint [note: 'passing year']
+  gpa numeric(3,2) [note: 'the CGPA when result_kind = cgpa']
+  program varchar(150)
+  result_kind varchar(10) [note: 'cgpa | class']
+  cgpa_scale numeric(3,1) [note: '4.0 or 5.0']
+  result_class varchar(40)
+  is_ongoing boolean [default: false]
+  verified_at timestamptz [note: 'set only by verify_education() (staff); cleared when the entry is edited']
+  verified_by uuid [ref: > users.id]
 }
 
 Table work_entries {
@@ -362,7 +437,9 @@ Table work_entries {
   start_date date
   end_date date
   is_current boolean
-  description text
+  description text [note: 'responsibilities, up to 500 characters']
+  department varchar(100)
+  company_name varchar(150) [note: 'free text; company_id is set when it matches the companies table']
 }
 
 Table user_goals {
