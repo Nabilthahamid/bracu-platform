@@ -748,4 +748,255 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get errResumeTimeout =>
       'This is taking too long. Try again in a few minutes.';
+
+  @override
+  String get hubForum => 'Q&A forum';
+
+  @override
+  String get hubForumSub => 'Ask questions and answer others';
+
+  @override
+  String get hubModeration => 'Moderation queue';
+
+  @override
+  String get hubModerationSub => 'Staff only: reported posts';
+
+  @override
+  String get forumTitle => 'Q&A forum';
+
+  @override
+  String get forumSearchHint => 'Search questions';
+
+  @override
+  String get forumTabNewest => 'Newest';
+
+  @override
+  String get forumTabTop => 'Top';
+
+  @override
+  String get forumTabUnanswered => 'Unanswered';
+
+  @override
+  String get forumAskButton => 'Ask a question';
+
+  @override
+  String get forumEmpty => 'No questions yet. Be the first to ask.';
+
+  @override
+  String get forumEmptySearch => 'No questions match your search.';
+
+  @override
+  String get forumRetry => 'Try again';
+
+  @override
+  String forumAnswerCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count answers',
+      one: '1 answer',
+      zero: 'No answers yet',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get forumAlumniBadge => 'Alumni';
+
+  @override
+  String get forumAnonymous => 'Anonymous';
+
+  @override
+  String get forumEdited => 'edited';
+
+  @override
+  String get forumAccepted => 'Accepted answer';
+
+  @override
+  String get forumAcceptButton => 'Accept this answer';
+
+  @override
+  String get forumUpvote => 'Vote up';
+
+  @override
+  String get forumDownvote => 'Vote down';
+
+  @override
+  String get forumYourAnswer => 'Your answer';
+
+  @override
+  String get forumPostAnswer => 'Post answer';
+
+  @override
+  String get forumAddComment => 'Add a comment';
+
+  @override
+  String get forumPostComment => 'Comment';
+
+  @override
+  String get forumEdit => 'Edit';
+
+  @override
+  String get forumDelete => 'Delete';
+
+  @override
+  String get forumReport => 'Report';
+
+  @override
+  String get forumSave => 'Save';
+
+  @override
+  String get forumCancel => 'Cancel';
+
+  @override
+  String get forumDeleteConfirm => 'Delete this? You cannot undo it.';
+
+  @override
+  String get forumReportTitle => 'Why are you reporting this?';
+
+  @override
+  String get forumReasonScam => 'Scam';
+
+  @override
+  String get forumReasonSpam => 'Spam';
+
+  @override
+  String get forumReasonHarassment => 'Harassment';
+
+  @override
+  String get forumReasonWrongInfo => 'Wrong information';
+
+  @override
+  String get forumReasonOther => 'Other';
+
+  @override
+  String get forumNoticePosted => 'Posted.';
+
+  @override
+  String get forumNoticeReported => 'Thanks. Staff will look at it.';
+
+  @override
+  String get forumNoticeDeleted => 'Deleted.';
+
+  @override
+  String get forumNoticeEdited => 'Saved.';
+
+  @override
+  String get forumNoticeResolved => 'Done.';
+
+  @override
+  String get forumErrRateLimited =>
+      'You have reached today\'s limit. Please try again tomorrow.';
+
+  @override
+  String get forumErrNotAllowed => 'You are not allowed to do that.';
+
+  @override
+  String get forumErrNotFound => 'This post is no longer available.';
+
+  @override
+  String get forumErrInvalid => 'Please check what you wrote and try again.';
+
+  @override
+  String get forumErrAlreadyReported => 'You already reported this.';
+
+  @override
+  String get forumErrNetwork =>
+      'Cannot reach the server. Check your connection and try again.';
+
+  @override
+  String get forumErrUnknown => 'Something went wrong. Please try again.';
+
+  @override
+  String get askTitle => 'Ask a question';
+
+  @override
+  String get askTitleLabel => 'Title';
+
+  @override
+  String get askBodyLabel => 'Details (optional)';
+
+  @override
+  String get askTagsLabel => 'Tags (up to 5)';
+
+  @override
+  String get askAnonymousLabel => 'Post anonymously';
+
+  @override
+  String get askAnonymousExplain =>
+      'Other members will not see your name. Staff can see it if the question is reported.';
+
+  @override
+  String get askSubmit => 'Post question';
+
+  @override
+  String get askTitleTooShort => 'The title needs at least 10 characters.';
+
+  @override
+  String get askTitleTooLong => 'The title can be at most 250 characters.';
+
+  @override
+  String get askBodyTooLong => 'The details can be at most 10000 characters.';
+
+  @override
+  String get askTooManyTags => 'You can pick at most 5 tags.';
+
+  @override
+  String get modTitle => 'Moderation queue';
+
+  @override
+  String get modEmpty => 'No reports are waiting.';
+
+  @override
+  String get modDismiss => 'Dismiss';
+
+  @override
+  String get modRemove => 'Remove';
+
+  @override
+  String get modRestore => 'Restore';
+
+  @override
+  String get modReveal => 'Reveal author';
+
+  @override
+  String get modRevealConfirm =>
+      'Revealing the author is recorded in the audit log. Continue?';
+
+  @override
+  String modRevealed(String name) {
+    return 'Author: $name';
+  }
+
+  @override
+  String modReportCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count reports',
+      one: '1 report',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get modAnonymousQuestion => 'Anonymous question';
+
+  @override
+  String get modNoteLabel => 'Note (optional)';
+
+  @override
+  String get modTagsTitle => 'Tags';
+
+  @override
+  String get modTagHint => 'New tag name';
+
+  @override
+  String get modTagAdd => 'Add tag';
+
+  @override
+  String get modTagRetire => 'Retire';
+
+  @override
+  String get modTagActivate => 'Activate';
 }

@@ -1456,6 +1456,462 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This is taking too long. Try again in a few minutes.'**
   String get errResumeTimeout;
+
+  /// No description provided for @hubForum.
+  ///
+  /// In en, this message translates to:
+  /// **'Q&A forum'**
+  String get hubForum;
+
+  /// No description provided for @hubForumSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask questions and answer others'**
+  String get hubForumSub;
+
+  /// No description provided for @hubModeration.
+  ///
+  /// In en, this message translates to:
+  /// **'Moderation queue'**
+  String get hubModeration;
+
+  /// No description provided for @hubModerationSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff only: reported posts'**
+  String get hubModerationSub;
+
+  /// No description provided for @forumTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Q&A forum'**
+  String get forumTitle;
+
+  /// No description provided for @forumSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search questions'**
+  String get forumSearchHint;
+
+  /// No description provided for @forumTabNewest.
+  ///
+  /// In en, this message translates to:
+  /// **'Newest'**
+  String get forumTabNewest;
+
+  /// No description provided for @forumTabTop.
+  ///
+  /// In en, this message translates to:
+  /// **'Top'**
+  String get forumTabTop;
+
+  /// No description provided for @forumTabUnanswered.
+  ///
+  /// In en, this message translates to:
+  /// **'Unanswered'**
+  String get forumTabUnanswered;
+
+  /// No description provided for @forumAskButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask a question'**
+  String get forumAskButton;
+
+  /// No description provided for @forumEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No questions yet. Be the first to ask.'**
+  String get forumEmpty;
+
+  /// No description provided for @forumEmptySearch.
+  ///
+  /// In en, this message translates to:
+  /// **'No questions match your search.'**
+  String get forumEmptySearch;
+
+  /// No description provided for @forumRetry.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get forumRetry;
+
+  /// No description provided for @forumAnswerCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{No answers yet} =1{1 answer} other{{count} answers}}'**
+  String forumAnswerCount(int count);
+
+  /// No description provided for @forumAlumniBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Alumni'**
+  String get forumAlumniBadge;
+
+  /// No description provided for @forumAnonymous.
+  ///
+  /// In en, this message translates to:
+  /// **'Anonymous'**
+  String get forumAnonymous;
+
+  /// No description provided for @forumEdited.
+  ///
+  /// In en, this message translates to:
+  /// **'edited'**
+  String get forumEdited;
+
+  /// No description provided for @forumAccepted.
+  ///
+  /// In en, this message translates to:
+  /// **'Accepted answer'**
+  String get forumAccepted;
+
+  /// No description provided for @forumAcceptButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Accept this answer'**
+  String get forumAcceptButton;
+
+  /// No description provided for @forumUpvote.
+  ///
+  /// In en, this message translates to:
+  /// **'Vote up'**
+  String get forumUpvote;
+
+  /// No description provided for @forumDownvote.
+  ///
+  /// In en, this message translates to:
+  /// **'Vote down'**
+  String get forumDownvote;
+
+  /// No description provided for @forumYourAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Your answer'**
+  String get forumYourAnswer;
+
+  /// No description provided for @forumPostAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Post answer'**
+  String get forumPostAnswer;
+
+  /// No description provided for @forumAddComment.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a comment'**
+  String get forumAddComment;
+
+  /// No description provided for @forumPostComment.
+  ///
+  /// In en, this message translates to:
+  /// **'Comment'**
+  String get forumPostComment;
+
+  /// No description provided for @forumEdit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get forumEdit;
+
+  /// No description provided for @forumDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get forumDelete;
+
+  /// No description provided for @forumReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Report'**
+  String get forumReport;
+
+  /// No description provided for @forumSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get forumSave;
+
+  /// No description provided for @forumCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get forumCancel;
+
+  /// No description provided for @forumDeleteConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete this? You cannot undo it.'**
+  String get forumDeleteConfirm;
+
+  /// No description provided for @forumReportTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Why are you reporting this?'**
+  String get forumReportTitle;
+
+  /// No description provided for @forumReasonScam.
+  ///
+  /// In en, this message translates to:
+  /// **'Scam'**
+  String get forumReasonScam;
+
+  /// No description provided for @forumReasonSpam.
+  ///
+  /// In en, this message translates to:
+  /// **'Spam'**
+  String get forumReasonSpam;
+
+  /// No description provided for @forumReasonHarassment.
+  ///
+  /// In en, this message translates to:
+  /// **'Harassment'**
+  String get forumReasonHarassment;
+
+  /// No description provided for @forumReasonWrongInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong information'**
+  String get forumReasonWrongInfo;
+
+  /// No description provided for @forumReasonOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get forumReasonOther;
+
+  /// No description provided for @forumNoticePosted.
+  ///
+  /// In en, this message translates to:
+  /// **'Posted.'**
+  String get forumNoticePosted;
+
+  /// No description provided for @forumNoticeReported.
+  ///
+  /// In en, this message translates to:
+  /// **'Thanks. Staff will look at it.'**
+  String get forumNoticeReported;
+
+  /// No description provided for @forumNoticeDeleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Deleted.'**
+  String get forumNoticeDeleted;
+
+  /// No description provided for @forumNoticeEdited.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved.'**
+  String get forumNoticeEdited;
+
+  /// No description provided for @forumNoticeResolved.
+  ///
+  /// In en, this message translates to:
+  /// **'Done.'**
+  String get forumNoticeResolved;
+
+  /// No description provided for @forumErrRateLimited.
+  ///
+  /// In en, this message translates to:
+  /// **'You have reached today\'s limit. Please try again tomorrow.'**
+  String get forumErrRateLimited;
+
+  /// No description provided for @forumErrNotAllowed.
+  ///
+  /// In en, this message translates to:
+  /// **'You are not allowed to do that.'**
+  String get forumErrNotAllowed;
+
+  /// No description provided for @forumErrNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This post is no longer available.'**
+  String get forumErrNotFound;
+
+  /// No description provided for @forumErrInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Please check what you wrote and try again.'**
+  String get forumErrInvalid;
+
+  /// No description provided for @forumErrAlreadyReported.
+  ///
+  /// In en, this message translates to:
+  /// **'You already reported this.'**
+  String get forumErrAlreadyReported;
+
+  /// No description provided for @forumErrNetwork.
+  ///
+  /// In en, this message translates to:
+  /// **'Cannot reach the server. Check your connection and try again.'**
+  String get forumErrNetwork;
+
+  /// No description provided for @forumErrUnknown.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong. Please try again.'**
+  String get forumErrUnknown;
+
+  /// No description provided for @askTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask a question'**
+  String get askTitle;
+
+  /// No description provided for @askTitleLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Title'**
+  String get askTitleLabel;
+
+  /// No description provided for @askBodyLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Details (optional)'**
+  String get askBodyLabel;
+
+  /// No description provided for @askTagsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Tags (up to 5)'**
+  String get askTagsLabel;
+
+  /// No description provided for @askAnonymousLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Post anonymously'**
+  String get askAnonymousLabel;
+
+  /// No description provided for @askAnonymousExplain.
+  ///
+  /// In en, this message translates to:
+  /// **'Other members will not see your name. Staff can see it if the question is reported.'**
+  String get askAnonymousExplain;
+
+  /// No description provided for @askSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Post question'**
+  String get askSubmit;
+
+  /// No description provided for @askTitleTooShort.
+  ///
+  /// In en, this message translates to:
+  /// **'The title needs at least 10 characters.'**
+  String get askTitleTooShort;
+
+  /// No description provided for @askTitleTooLong.
+  ///
+  /// In en, this message translates to:
+  /// **'The title can be at most 250 characters.'**
+  String get askTitleTooLong;
+
+  /// No description provided for @askBodyTooLong.
+  ///
+  /// In en, this message translates to:
+  /// **'The details can be at most 10000 characters.'**
+  String get askBodyTooLong;
+
+  /// No description provided for @askTooManyTags.
+  ///
+  /// In en, this message translates to:
+  /// **'You can pick at most 5 tags.'**
+  String get askTooManyTags;
+
+  /// No description provided for @modTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Moderation queue'**
+  String get modTitle;
+
+  /// No description provided for @modEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No reports are waiting.'**
+  String get modEmpty;
+
+  /// No description provided for @modDismiss.
+  ///
+  /// In en, this message translates to:
+  /// **'Dismiss'**
+  String get modDismiss;
+
+  /// No description provided for @modRemove.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove'**
+  String get modRemove;
+
+  /// No description provided for @modRestore.
+  ///
+  /// In en, this message translates to:
+  /// **'Restore'**
+  String get modRestore;
+
+  /// No description provided for @modReveal.
+  ///
+  /// In en, this message translates to:
+  /// **'Reveal author'**
+  String get modReveal;
+
+  /// No description provided for @modRevealConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Revealing the author is recorded in the audit log. Continue?'**
+  String get modRevealConfirm;
+
+  /// No description provided for @modRevealed.
+  ///
+  /// In en, this message translates to:
+  /// **'Author: {name}'**
+  String modRevealed(String name);
+
+  /// No description provided for @modReportCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 report} other{{count} reports}}'**
+  String modReportCount(int count);
+
+  /// No description provided for @modAnonymousQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Anonymous question'**
+  String get modAnonymousQuestion;
+
+  /// No description provided for @modNoteLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Note (optional)'**
+  String get modNoteLabel;
+
+  /// No description provided for @modTagsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tags'**
+  String get modTagsTitle;
+
+  /// No description provided for @modTagHint.
+  ///
+  /// In en, this message translates to:
+  /// **'New tag name'**
+  String get modTagHint;
+
+  /// No description provided for @modTagAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Add tag'**
+  String get modTagAdd;
+
+  /// No description provided for @modTagRetire.
+  ///
+  /// In en, this message translates to:
+  /// **'Retire'**
+  String get modTagRetire;
+
+  /// No description provided for @modTagActivate.
+  ///
+  /// In en, this message translates to:
+  /// **'Activate'**
+  String get modTagActivate;
 }
 
 class _AppLocalizationsDelegate

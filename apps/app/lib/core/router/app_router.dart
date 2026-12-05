@@ -5,6 +5,10 @@ import 'package:go_router/go_router.dart';
 import '../../features/auth/controllers/auth_controller.dart';
 import '../../features/auth/views/account_view.dart';
 import '../../features/auth/views/sign_in_view.dart';
+import '../../features/forum/views/ask_question_screen.dart';
+import '../../features/forum/views/forum_home_screen.dart';
+import '../../features/forum/views/moderation_queue_screen.dart';
+import '../../features/forum/views/question_detail_screen.dart';
 import '../../features/home/views/home_view.dart';
 import '../../features/privacy/views/privacy_view.dart';
 import '../../features/profile/views/profile_view.dart';
@@ -34,8 +38,13 @@ GoRouter buildRouter(Ref ref) {
         '/verify',
         '/profile/resume',
         '/staff/verifications',
+        '/staff/moderation',
       ];
-      if (!signedIn && protectedPaths.contains(path)) return '/sign-in';
+      final needsSignIn =
+          protectedPaths.contains(path) ||
+          path == '/forum' ||
+          path.startsWith('/forum/');
+      if (!signedIn && needsSignIn) return '/sign-in';
       if (signedIn && path == '/sign-in') return '/account';
       return null;
     },
@@ -67,6 +76,24 @@ GoRouter buildRouter(Ref ref) {
       GoRoute(
         path: '/staff/verifications',
         builder: (context, state) => const StaffQueueView(),
+      ),
+      GoRoute(
+        path: '/staff/moderation',
+        builder: (context, state) => const ModerationQueueScreen(),
+      ),
+      GoRoute(
+        path: '/forum',
+        builder: (context, state) => const ForumHomeScreen(),
+      ),
+      // '/forum/ask' must come before '/forum/:id', or "ask" would be read as an id.
+      GoRoute(
+        path: '/forum/ask',
+        builder: (context, state) => const AskQuestionScreen(),
+      ),
+      GoRoute(
+        path: '/forum/:id',
+        builder: (context, state) =>
+            QuestionDetailScreen(questionId: state.pathParameters['id']!),
       ),
     ],
   );

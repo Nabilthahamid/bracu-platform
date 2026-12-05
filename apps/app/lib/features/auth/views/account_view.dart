@@ -58,6 +58,21 @@ class AccountView extends ConsumerWidget {
                 subtitle: Text(l.hubVerifySub),
                 onTap: () => context.go('/verify'),
               ),
+              ListTile(
+                key: const Key('hubForum'),
+                leading: const Icon(Icons.forum_outlined),
+                title: Text(l.hubForum),
+                subtitle: Text(l.hubForumSub),
+                onTap: () => context.go('/forum'),
+              ),
+              if (isStaff)
+                ListTile(
+                  key: const Key('hubModeration'),
+                  leading: const Icon(Icons.shield_outlined),
+                  title: Text(l.hubModeration),
+                  subtitle: Text(l.hubModerationSub),
+                  onTap: () => context.go('/staff/moderation'),
+                ),
               if (isStaff)
                 ListTile(
                   key: const Key('hubStaffQueue'),

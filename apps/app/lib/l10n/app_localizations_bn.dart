@@ -753,4 +753,255 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get errResumeTimeout =>
       'This is taking too long. Try again in a few minutes.';
+
+  @override
+  String get hubForum => 'প্রশ্নোত্তর ফোরাম';
+
+  @override
+  String get hubForumSub => 'প্রশ্ন করুন এবং অন্যদের উত্তর দিন';
+
+  @override
+  String get hubModeration => 'মডারেশন তালিকা';
+
+  @override
+  String get hubModerationSub => 'শুধু কর্মীদের জন্য: রিপোর্ট করা পোস্ট';
+
+  @override
+  String get forumTitle => 'প্রশ্নোত্তর ফোরাম';
+
+  @override
+  String get forumSearchHint => 'প্রশ্ন খুঁজুন';
+
+  @override
+  String get forumTabNewest => 'নতুন';
+
+  @override
+  String get forumTabTop => 'সেরা';
+
+  @override
+  String get forumTabUnanswered => 'উত্তরহীন';
+
+  @override
+  String get forumAskButton => 'প্রশ্ন করুন';
+
+  @override
+  String get forumEmpty => 'এখনও কোনো প্রশ্ন নেই। প্রথম প্রশ্নটি আপনিই করুন।';
+
+  @override
+  String get forumEmptySearch => 'আপনার খোঁজের সাথে মেলে এমন কোনো প্রশ্ন নেই।';
+
+  @override
+  String get forumRetry => 'আবার চেষ্টা করুন';
+
+  @override
+  String forumAnswerCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countটি উত্তর',
+      one: '১টি উত্তর',
+      zero: 'এখনও কোনো উত্তর নেই',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get forumAlumniBadge => 'অ্যালামনাই';
+
+  @override
+  String get forumAnonymous => 'বেনামী';
+
+  @override
+  String get forumEdited => 'সম্পাদিত';
+
+  @override
+  String get forumAccepted => 'গৃহীত উত্তর';
+
+  @override
+  String get forumAcceptButton => 'এই উত্তরটি গ্রহণ করুন';
+
+  @override
+  String get forumUpvote => 'পক্ষে ভোট';
+
+  @override
+  String get forumDownvote => 'বিপক্ষে ভোট';
+
+  @override
+  String get forumYourAnswer => 'আপনার উত্তর';
+
+  @override
+  String get forumPostAnswer => 'উত্তর দিন';
+
+  @override
+  String get forumAddComment => 'মন্তব্য লিখুন';
+
+  @override
+  String get forumPostComment => 'মন্তব্য করুন';
+
+  @override
+  String get forumEdit => 'সম্পাদনা';
+
+  @override
+  String get forumDelete => 'মুছুন';
+
+  @override
+  String get forumReport => 'রিপোর্ট';
+
+  @override
+  String get forumSave => 'সংরক্ষণ';
+
+  @override
+  String get forumCancel => 'বাতিল';
+
+  @override
+  String get forumDeleteConfirm => 'এটি মুছবেন? এটি আর ফেরানো যাবে না।';
+
+  @override
+  String get forumReportTitle => 'কেন রিপোর্ট করছেন?';
+
+  @override
+  String get forumReasonScam => 'প্রতারণা';
+
+  @override
+  String get forumReasonSpam => 'স্প্যাম';
+
+  @override
+  String get forumReasonHarassment => 'হয়রানি';
+
+  @override
+  String get forumReasonWrongInfo => 'ভুল তথ্য';
+
+  @override
+  String get forumReasonOther => 'অন্যান্য';
+
+  @override
+  String get forumNoticePosted => 'পোস্ট হয়েছে।';
+
+  @override
+  String get forumNoticeReported => 'ধন্যবাদ। কর্মীরা এটি দেখবেন।';
+
+  @override
+  String get forumNoticeDeleted => 'মুছে ফেলা হয়েছে।';
+
+  @override
+  String get forumNoticeEdited => 'সংরক্ষিত হয়েছে।';
+
+  @override
+  String get forumNoticeResolved => 'সম্পন্ন।';
+
+  @override
+  String get forumErrRateLimited =>
+      'আজকের সীমায় পৌঁছে গেছেন। আগামীকাল আবার চেষ্টা করুন।';
+
+  @override
+  String get forumErrNotAllowed => 'এটি করার অনুমতি আপনার নেই।';
+
+  @override
+  String get forumErrNotFound => 'এই পোস্টটি আর পাওয়া যাচ্ছে না।';
+
+  @override
+  String get forumErrInvalid => 'আপনি যা লিখেছেন তা দেখে আবার চেষ্টা করুন।';
+
+  @override
+  String get forumErrAlreadyReported => 'আপনি আগেই এটি রিপোর্ট করেছেন।';
+
+  @override
+  String get forumErrNetwork =>
+      'সার্ভারে পৌঁছানো যাচ্ছে না। সংযোগ দেখে আবার চেষ্টা করুন।';
+
+  @override
+  String get forumErrUnknown => 'কিছু ভুল হয়েছে। আবার চেষ্টা করুন।';
+
+  @override
+  String get askTitle => 'প্রশ্ন করুন';
+
+  @override
+  String get askTitleLabel => 'শিরোনাম';
+
+  @override
+  String get askBodyLabel => 'বিস্তারিত (ঐচ্ছিক)';
+
+  @override
+  String get askTagsLabel => 'ট্যাগ (সর্বোচ্চ ৫টি)';
+
+  @override
+  String get askAnonymousLabel => 'বেনামে পোস্ট করুন';
+
+  @override
+  String get askAnonymousExplain =>
+      'অন্য সদস্যরা আপনার নাম দেখতে পাবে না। প্রশ্নটি রিপোর্ট হলে কর্মীরা দেখতে পারবেন।';
+
+  @override
+  String get askSubmit => 'প্রশ্ন পোস্ট করুন';
+
+  @override
+  String get askTitleTooShort => 'শিরোনামে কমপক্ষে ১০টি অক্ষর লাগবে।';
+
+  @override
+  String get askTitleTooLong => 'শিরোনামে সর্বোচ্চ ২৫০টি অক্ষর থাকতে পারে।';
+
+  @override
+  String get askBodyTooLong => 'বিস্তারিতে সর্বোচ্চ ১০০০০টি অক্ষর থাকতে পারে।';
+
+  @override
+  String get askTooManyTags => 'সর্বোচ্চ ৫টি ট্যাগ বেছে নিতে পারবেন।';
+
+  @override
+  String get modTitle => 'মডারেশন তালিকা';
+
+  @override
+  String get modEmpty => 'কোনো রিপোর্ট অপেক্ষায় নেই।';
+
+  @override
+  String get modDismiss => 'বাতিল করুন';
+
+  @override
+  String get modRemove => 'সরিয়ে দিন';
+
+  @override
+  String get modRestore => 'ফিরিয়ে আনুন';
+
+  @override
+  String get modReveal => 'লেখকের পরিচয় দেখুন';
+
+  @override
+  String get modRevealConfirm =>
+      'লেখকের পরিচয় দেখলে তা অডিট লগে লেখা থাকবে। চালিয়ে যাবেন?';
+
+  @override
+  String modRevealed(String name) {
+    return 'লেখক: $name';
+  }
+
+  @override
+  String modReportCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countটি রিপোর্ট',
+      one: '১টি রিপোর্ট',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get modAnonymousQuestion => 'বেনামী প্রশ্ন';
+
+  @override
+  String get modNoteLabel => 'নোট (ঐচ্ছিক)';
+
+  @override
+  String get modTagsTitle => 'ট্যাগ';
+
+  @override
+  String get modTagHint => 'নতুন ট্যাগের নাম';
+
+  @override
+  String get modTagAdd => 'ট্যাগ যোগ করুন';
+
+  @override
+  String get modTagRetire => 'বন্ধ করুন';
+
+  @override
+  String get modTagActivate => 'চালু করুন';
 }

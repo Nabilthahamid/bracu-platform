@@ -233,5 +233,102 @@
   "errResumeUnreadable": "That file could not be opened. Is it damaged or password protected?",
   "errResumeOcr": "Reading photos and scans is not set up on this server yet. Try a text PDF or a Word file.",
   "errResumeModel": "The reading service is not available right now. Try again later.",
-  "errResumeTimeout": "This is taking too long. Try again in a few minutes."
+  "errResumeTimeout": "This is taking too long. Try again in a few minutes.",
+  "hubForum": "প্রশ্নোত্তর ফোরাম",
+  "hubForumSub": "প্রশ্ন করুন এবং অন্যদের উত্তর দিন",
+  "hubModeration": "মডারেশন তালিকা",
+  "hubModerationSub": "শুধু কর্মীদের জন্য: রিপোর্ট করা পোস্ট",
+  "forumTitle": "প্রশ্নোত্তর ফোরাম",
+  "forumSearchHint": "প্রশ্ন খুঁজুন",
+  "forumTabNewest": "নতুন",
+  "forumTabTop": "সেরা",
+  "forumTabUnanswered": "উত্তরহীন",
+  "forumAskButton": "প্রশ্ন করুন",
+  "forumEmpty": "এখনও কোনো প্রশ্ন নেই। প্রথম প্রশ্নটি আপনিই করুন।",
+  "forumEmptySearch": "আপনার খোঁজের সাথে মেলে এমন কোনো প্রশ্ন নেই।",
+  "forumRetry": "আবার চেষ্টা করুন",
+  "forumAnswerCount": "{count, plural, =0{এখনও কোনো উত্তর নেই} =1{১টি উত্তর} other{{count}টি উত্তর}}",
+  "@forumAnswerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "forumAlumniBadge": "অ্যালামনাই",
+  "forumAnonymous": "বেনামী",
+  "forumEdited": "সম্পাদিত",
+  "forumAccepted": "গৃহীত উত্তর",
+  "forumAcceptButton": "এই উত্তরটি গ্রহণ করুন",
+  "forumUpvote": "পক্ষে ভোট",
+  "forumDownvote": "বিপক্ষে ভোট",
+  "forumYourAnswer": "আপনার উত্তর",
+  "forumPostAnswer": "উত্তর দিন",
+  "forumAddComment": "মন্তব্য লিখুন",
+  "forumPostComment": "মন্তব্য করুন",
+  "forumEdit": "সম্পাদনা",
+  "forumDelete": "মুছুন",
+  "forumReport": "রিপোর্ট",
+  "forumSave": "সংরক্ষণ",
+  "forumCancel": "বাতিল",
+  "forumDeleteConfirm": "এটি মুছবেন? এটি আর ফেরানো যাবে না।",
+  "forumReportTitle": "কেন রিপোর্ট করছেন?",
+  "forumReasonScam": "প্রতারণা",
+  "forumReasonSpam": "স্প্যাম",
+  "forumReasonHarassment": "হয়রানি",
+  "forumReasonWrongInfo": "ভুল তথ্য",
+  "forumReasonOther": "অন্যান্য",
+  "forumNoticePosted": "পোস্ট হয়েছে।",
+  "forumNoticeReported": "ধন্যবাদ। কর্মীরা এটি দেখবেন।",
+  "forumNoticeDeleted": "মুছে ফেলা হয়েছে।",
+  "forumNoticeEdited": "সংরক্ষিত হয়েছে।",
+  "forumNoticeResolved": "সম্পন্ন।",
+  "forumErrRateLimited": "আজকের সীমায় পৌঁছে গেছেন। আগামীকাল আবার চেষ্টা করুন।",
+  "forumErrNotAllowed": "এটি করার অনুমতি আপনার নেই।",
+  "forumErrNotFound": "এই পোস্টটি আর পাওয়া যাচ্ছে না।",
+  "forumErrInvalid": "আপনি যা লিখেছেন তা দেখে আবার চেষ্টা করুন।",
+  "forumErrAlreadyReported": "আপনি আগেই এটি রিপোর্ট করেছেন।",
+  "forumErrNetwork": "সার্ভারে পৌঁছানো যাচ্ছে না। সংযোগ দেখে আবার চেষ্টা করুন।",
+  "forumErrUnknown": "কিছু ভুল হয়েছে। আবার চেষ্টা করুন।",
+  "askTitle": "প্রশ্ন করুন",
+  "askTitleLabel": "শিরোনাম",
+  "askBodyLabel": "বিস্তারিত (ঐচ্ছিক)",
+  "askTagsLabel": "ট্যাগ (সর্বোচ্চ ৫টি)",
+  "askAnonymousLabel": "বেনামে পোস্ট করুন",
+  "askAnonymousExplain": "অন্য সদস্যরা আপনার নাম দেখতে পাবে না। প্রশ্নটি রিপোর্ট হলে কর্মীরা দেখতে পারবেন।",
+  "askSubmit": "প্রশ্ন পোস্ট করুন",
+  "askTitleTooShort": "শিরোনামে কমপক্ষে ১০টি অক্ষর লাগবে।",
+  "askTitleTooLong": "শিরোনামে সর্বোচ্চ ২৫০টি অক্ষর থাকতে পারে।",
+  "askBodyTooLong": "বিস্তারিতে সর্বোচ্চ ১০০০০টি অক্ষর থাকতে পারে।",
+  "askTooManyTags": "সর্বোচ্চ ৫টি ট্যাগ বেছে নিতে পারবেন।",
+  "modTitle": "মডারেশন তালিকা",
+  "modEmpty": "কোনো রিপোর্ট অপেক্ষায় নেই।",
+  "modDismiss": "বাতিল করুন",
+  "modRemove": "সরিয়ে দিন",
+  "modRestore": "ফিরিয়ে আনুন",
+  "modReveal": "লেখকের পরিচয় দেখুন",
+  "modRevealConfirm": "লেখকের পরিচয় দেখলে তা অডিট লগে লেখা থাকবে। চালিয়ে যাবেন?",
+  "modRevealed": "লেখক: {name}",
+  "@modRevealed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "modReportCount": "{count, plural, =1{১টি রিপোর্ট} other{{count}টি রিপোর্ট}}",
+  "@modReportCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "modAnonymousQuestion": "বেনামী প্রশ্ন",
+  "modNoteLabel": "নোট (ঐচ্ছিক)",
+  "modTagsTitle": "ট্যাগ",
+  "modTagHint": "নতুন ট্যাগের নাম",
+  "modTagAdd": "ট্যাগ যোগ করুন",
+  "modTagRetire": "বন্ধ করুন",
+  "modTagActivate": "চালু করুন"
 }

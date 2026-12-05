@@ -254,5 +254,102 @@
   "errResumeUnreadable": "That file could not be opened. Is it damaged or password protected?",
   "errResumeOcr": "Reading photos and scans is not set up on this server yet. Try a text PDF or a Word file.",
   "errResumeModel": "The reading service is not available right now. Try again later.",
-  "errResumeTimeout": "This is taking too long. Try again in a few minutes."
+  "errResumeTimeout": "This is taking too long. Try again in a few minutes.",
+  "hubForum": "Q&A forum",
+  "hubForumSub": "Ask questions and answer others",
+  "hubModeration": "Moderation queue",
+  "hubModerationSub": "Staff only: reported posts",
+  "forumTitle": "Q&A forum",
+  "forumSearchHint": "Search questions",
+  "forumTabNewest": "Newest",
+  "forumTabTop": "Top",
+  "forumTabUnanswered": "Unanswered",
+  "forumAskButton": "Ask a question",
+  "forumEmpty": "No questions yet. Be the first to ask.",
+  "forumEmptySearch": "No questions match your search.",
+  "forumRetry": "Try again",
+  "forumAnswerCount": "{count, plural, =0{No answers yet} =1{1 answer} other{{count} answers}}",
+  "@forumAnswerCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "forumAlumniBadge": "Alumni",
+  "forumAnonymous": "Anonymous",
+  "forumEdited": "edited",
+  "forumAccepted": "Accepted answer",
+  "forumAcceptButton": "Accept this answer",
+  "forumUpvote": "Vote up",
+  "forumDownvote": "Vote down",
+  "forumYourAnswer": "Your answer",
+  "forumPostAnswer": "Post answer",
+  "forumAddComment": "Add a comment",
+  "forumPostComment": "Comment",
+  "forumEdit": "Edit",
+  "forumDelete": "Delete",
+  "forumReport": "Report",
+  "forumSave": "Save",
+  "forumCancel": "Cancel",
+  "forumDeleteConfirm": "Delete this? You cannot undo it.",
+  "forumReportTitle": "Why are you reporting this?",
+  "forumReasonScam": "Scam",
+  "forumReasonSpam": "Spam",
+  "forumReasonHarassment": "Harassment",
+  "forumReasonWrongInfo": "Wrong information",
+  "forumReasonOther": "Other",
+  "forumNoticePosted": "Posted.",
+  "forumNoticeReported": "Thanks. Staff will look at it.",
+  "forumNoticeDeleted": "Deleted.",
+  "forumNoticeEdited": "Saved.",
+  "forumNoticeResolved": "Done.",
+  "forumErrRateLimited": "You have reached today's limit. Please try again tomorrow.",
+  "forumErrNotAllowed": "You are not allowed to do that.",
+  "forumErrNotFound": "This post is no longer available.",
+  "forumErrInvalid": "Please check what you wrote and try again.",
+  "forumErrAlreadyReported": "You already reported this.",
+  "forumErrNetwork": "Cannot reach the server. Check your connection and try again.",
+  "forumErrUnknown": "Something went wrong. Please try again.",
+  "askTitle": "Ask a question",
+  "askTitleLabel": "Title",
+  "askBodyLabel": "Details (optional)",
+  "askTagsLabel": "Tags (up to 5)",
+  "askAnonymousLabel": "Post anonymously",
+  "askAnonymousExplain": "Other members will not see your name. Staff can see it if the question is reported.",
+  "askSubmit": "Post question",
+  "askTitleTooShort": "The title needs at least 10 characters.",
+  "askTitleTooLong": "The title can be at most 250 characters.",
+  "askBodyTooLong": "The details can be at most 10000 characters.",
+  "askTooManyTags": "You can pick at most 5 tags.",
+  "modTitle": "Moderation queue",
+  "modEmpty": "No reports are waiting.",
+  "modDismiss": "Dismiss",
+  "modRemove": "Remove",
+  "modRestore": "Restore",
+  "modReveal": "Reveal author",
+  "modRevealConfirm": "Revealing the author is recorded in the audit log. Continue?",
+  "modRevealed": "Author: {name}",
+  "@modRevealed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "modReportCount": "{count, plural, =1{1 report} other{{count} reports}}",
+  "@modReportCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "modAnonymousQuestion": "Anonymous question",
+  "modNoteLabel": "Note (optional)",
+  "modTagsTitle": "Tags",
+  "modTagHint": "New tag name",
+  "modTagAdd": "Add tag",
+  "modTagRetire": "Retire",
+  "modTagActivate": "Activate"
 }
