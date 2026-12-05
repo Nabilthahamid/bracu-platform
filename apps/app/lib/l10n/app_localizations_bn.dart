@@ -641,4 +641,116 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get landingCtaBottom => 'যোগ দিতে প্রস্তুত?';
+
+  @override
+  String get importResumeButton => 'Import from resume';
+
+  @override
+  String get resumeTitle => 'Import from resume';
+
+  @override
+  String get resumeIntro =>
+      'Upload your resume as a PDF, a Word file (.docx) or a photo. It is read on our own server and we suggest profile fields. You review everything before anything is saved.';
+
+  @override
+  String get resumeConsentNote =>
+      'This needs the \"AI processing\" consent in your privacy settings.';
+
+  @override
+  String get resumeOpenPrivacy => 'Open privacy settings';
+
+  @override
+  String get resumeChoose => 'Choose a file';
+
+  @override
+  String get resumeUploading => 'Uploading...';
+
+  @override
+  String get resumeReading => 'Reading your resume. This can take a minute.';
+
+  @override
+  String get resumeReviewTitle => 'Review the suggestions';
+
+  @override
+  String get resumeReviewHelp =>
+      'Untick anything that is wrong. Nothing is saved until you press Apply.';
+
+  @override
+  String get resumeHeadlineLabel => 'Headline';
+
+  @override
+  String get resumeLinkedinLabel => 'LinkedIn';
+
+  @override
+  String get resumeGithubLabel => 'GitHub';
+
+  @override
+  String get resumeEducationLabel => 'Education';
+
+  @override
+  String get resumeWorkLabel => 'Work';
+
+  @override
+  String get resumeSkillsLabel => 'Skills';
+
+  @override
+  String resumeFound(String line) {
+    return 'Found: $line';
+  }
+
+  @override
+  String resumeUnmatched(String names) {
+    return 'Not in our skill list, so not added: $names';
+  }
+
+  @override
+  String get resumeNothingFound => 'We could not find anything to suggest.';
+
+  @override
+  String get resumeApply => 'Apply selected';
+
+  @override
+  String get resumeStartOver => 'Start over';
+
+  @override
+  String resumeDone(int count) {
+    return 'Added $count items to your profile.';
+  }
+
+  @override
+  String get resumeBackToProfile => 'Back to my profile';
+
+  @override
+  String get errResumeConsent =>
+      'Turn on \"AI processing\" in your privacy settings first.';
+
+  @override
+  String get errResumeLimit =>
+      'You reached today\'s limit of 5 resumes. Try again tomorrow.';
+
+  @override
+  String get errResumeType =>
+      'Only PDF, .docx, PNG and JPG files are accepted.';
+
+  @override
+  String get errResumeTooLarge => 'That file is larger than 10 MB.';
+
+  @override
+  String get errResumeNoText => 'We could not find readable text in that file.';
+
+  @override
+  String get errResumeUnreadable =>
+      'That file could not be opened. Is it damaged or password protected?';
+
+  @override
+  String get errResumeOcr =>
+      'Reading photos and scans is not set up on this server yet. Try a text PDF or a Word file.';
+
+  @override
+  String get errResumeModel =>
+      'The reading service is not available right now. Try again later.';
+
+  @override
+  String get errResumeTimeout =>
+      'This is taking too long. Try again in a few minutes.';
 }

@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../../core/widgets/failure_text.dart';
 import '../../../l10n/app_localizations.dart';
@@ -96,6 +97,16 @@ class _ProfileViewState extends ConsumerState<ProfileView> {
                 child: ListView(
                   padding: const EdgeInsets.all(16),
                   children: [
+                    Align(
+                      alignment: Alignment.centerLeft,
+                      child: OutlinedButton.icon(
+                        key: const Key('importResumeButton'),
+                        onPressed: () => context.go('/profile/resume'),
+                        icon: const Icon(Icons.upload_file),
+                        label: Text(l.importResumeButton),
+                      ),
+                    ),
+                    const SizedBox(height: 16),
                     if (state.profile?.isAlumni ?? false)
                       Align(
                         alignment: Alignment.centerLeft,

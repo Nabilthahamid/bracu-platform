@@ -201,5 +201,58 @@
   "faq4Q": "What happens to my data?",
   "faq4A": "It is stored securely and used only for the purposes you agree to. Read the privacy notice or ask OCSAR to delete it.",
   "landingFooter": "Pilot version for OCSAR, BRAC University. Features open step by step.",
-  "landingCtaBottom": "Ready to join?"
+  "landingCtaBottom": "Ready to join?",
+  "importResumeButton": "Import from resume",
+  "resumeTitle": "Import from resume",
+  "resumeIntro": "Upload your resume as a PDF, a Word file (.docx) or a photo. It is read on our own server and we suggest profile fields. You review everything before anything is saved.",
+  "resumeConsentNote": "This needs the \"AI processing\" consent in your privacy settings.",
+  "resumeOpenPrivacy": "Open privacy settings",
+  "resumeChoose": "Choose a file",
+  "resumeUploading": "Uploading...",
+  "resumeReading": "Reading your resume. This can take a minute.",
+  "resumeReviewTitle": "Review the suggestions",
+  "resumeReviewHelp": "Untick anything that is wrong. Nothing is saved until you press Apply.",
+  "resumeHeadlineLabel": "Headline",
+  "resumeLinkedinLabel": "LinkedIn",
+  "resumeGithubLabel": "GitHub",
+  "resumeEducationLabel": "Education",
+  "resumeWorkLabel": "Work",
+  "resumeSkillsLabel": "Skills",
+  "resumeFound": "Found: {line}",
+  "@resumeFound": {
+    "placeholders": {
+      "line": {
+        "type": "String"
+      }
+    }
+  },
+  "resumeUnmatched": "Not in our skill list, so not added: {names}",
+  "@resumeUnmatched": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "resumeNothingFound": "We could not find anything to suggest.",
+  "resumeApply": "Apply selected",
+  "resumeStartOver": "Start over",
+  "resumeDone": "Added {count} items to your profile.",
+  "@resumeDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "resumeBackToProfile": "Back to my profile",
+  "errResumeConsent": "Turn on \"AI processing\" in your privacy settings first.",
+  "errResumeLimit": "You reached today's limit of 5 resumes. Try again tomorrow.",
+  "errResumeType": "Only PDF, .docx, PNG and JPG files are accepted.",
+  "errResumeTooLarge": "That file is larger than 10 MB.",
+  "errResumeNoText": "We could not find readable text in that file.",
+  "errResumeUnreadable": "That file could not be opened. Is it damaged or password protected?",
+  "errResumeOcr": "Reading photos and scans is not set up on this server yet. Try a text PDF or a Word file.",
+  "errResumeModel": "The reading service is not available right now. Try again later.",
+  "errResumeTimeout": "This is taking too long. Try again in a few minutes."
 }

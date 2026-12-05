@@ -1264,6 +1264,198 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Ready to join?'**
   String get landingCtaBottom;
+
+  /// No description provided for @importResumeButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Import from resume'**
+  String get importResumeButton;
+
+  /// No description provided for @resumeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Import from resume'**
+  String get resumeTitle;
+
+  /// No description provided for @resumeIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload your resume as a PDF, a Word file (.docx) or a photo. It is read on our own server and we suggest profile fields. You review everything before anything is saved.'**
+  String get resumeIntro;
+
+  /// No description provided for @resumeConsentNote.
+  ///
+  /// In en, this message translates to:
+  /// **'This needs the \"AI processing\" consent in your privacy settings.'**
+  String get resumeConsentNote;
+
+  /// No description provided for @resumeOpenPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Open privacy settings'**
+  String get resumeOpenPrivacy;
+
+  /// No description provided for @resumeChoose.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a file'**
+  String get resumeChoose;
+
+  /// No description provided for @resumeUploading.
+  ///
+  /// In en, this message translates to:
+  /// **'Uploading...'**
+  String get resumeUploading;
+
+  /// No description provided for @resumeReading.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading your resume. This can take a minute.'**
+  String get resumeReading;
+
+  /// No description provided for @resumeReviewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Review the suggestions'**
+  String get resumeReviewTitle;
+
+  /// No description provided for @resumeReviewHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Untick anything that is wrong. Nothing is saved until you press Apply.'**
+  String get resumeReviewHelp;
+
+  /// No description provided for @resumeHeadlineLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Headline'**
+  String get resumeHeadlineLabel;
+
+  /// No description provided for @resumeLinkedinLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'LinkedIn'**
+  String get resumeLinkedinLabel;
+
+  /// No description provided for @resumeGithubLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'GitHub'**
+  String get resumeGithubLabel;
+
+  /// No description provided for @resumeEducationLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Education'**
+  String get resumeEducationLabel;
+
+  /// No description provided for @resumeWorkLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Work'**
+  String get resumeWorkLabel;
+
+  /// No description provided for @resumeSkillsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Skills'**
+  String get resumeSkillsLabel;
+
+  /// No description provided for @resumeFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Found: {line}'**
+  String resumeFound(String line);
+
+  /// No description provided for @resumeUnmatched.
+  ///
+  /// In en, this message translates to:
+  /// **'Not in our skill list, so not added: {names}'**
+  String resumeUnmatched(String names);
+
+  /// No description provided for @resumeNothingFound.
+  ///
+  /// In en, this message translates to:
+  /// **'We could not find anything to suggest.'**
+  String get resumeNothingFound;
+
+  /// No description provided for @resumeApply.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply selected'**
+  String get resumeApply;
+
+  /// No description provided for @resumeStartOver.
+  ///
+  /// In en, this message translates to:
+  /// **'Start over'**
+  String get resumeStartOver;
+
+  /// No description provided for @resumeDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Added {count} items to your profile.'**
+  String resumeDone(int count);
+
+  /// No description provided for @resumeBackToProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to my profile'**
+  String get resumeBackToProfile;
+
+  /// No description provided for @errResumeConsent.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on \"AI processing\" in your privacy settings first.'**
+  String get errResumeConsent;
+
+  /// No description provided for @errResumeLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'You reached today\'s limit of 5 resumes. Try again tomorrow.'**
+  String get errResumeLimit;
+
+  /// No description provided for @errResumeType.
+  ///
+  /// In en, this message translates to:
+  /// **'Only PDF, .docx, PNG and JPG files are accepted.'**
+  String get errResumeType;
+
+  /// No description provided for @errResumeTooLarge.
+  ///
+  /// In en, this message translates to:
+  /// **'That file is larger than 10 MB.'**
+  String get errResumeTooLarge;
+
+  /// No description provided for @errResumeNoText.
+  ///
+  /// In en, this message translates to:
+  /// **'We could not find readable text in that file.'**
+  String get errResumeNoText;
+
+  /// No description provided for @errResumeUnreadable.
+  ///
+  /// In en, this message translates to:
+  /// **'That file could not be opened. Is it damaged or password protected?'**
+  String get errResumeUnreadable;
+
+  /// No description provided for @errResumeOcr.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading photos and scans is not set up on this server yet. Try a text PDF or a Word file.'**
+  String get errResumeOcr;
+
+  /// No description provided for @errResumeModel.
+  ///
+  /// In en, this message translates to:
+  /// **'The reading service is not available right now. Try again later.'**
+  String get errResumeModel;
+
+  /// No description provided for @errResumeTimeout.
+  ///
+  /// In en, this message translates to:
+  /// **'This is taking too long. Try again in a few minutes.'**
+  String get errResumeTimeout;
 }
 
 class _AppLocalizationsDelegate
