@@ -45,9 +45,9 @@ select throws_ok($$ insert into public.user_roles (user_id, role_id) values ('a0
   '42501', null, 'a user cannot grant themselves a role');
 
 -- profile visibility
-select is((select count(*)::int from public.profiles where user_id = 'a0000000-0000-0000-0000-000000000002'), 0,
+select is((select count(*)::int from public.profiles_public where user_id = 'a0000000-0000-0000-0000-000000000002'), 0,
   'a private profile is hidden from other users');
-select is((select count(*)::int from public.profiles where user_id = 'a0000000-0000-0000-0000-000000000003'), 1,
+select is((select count(*)::int from public.profiles_public where user_id = 'a0000000-0000-0000-0000-000000000003'), 1,
   'a public profile is visible to an active user');
 select is((select count(*)::int from public.profiles where user_id = 'a0000000-0000-0000-0000-000000000001'), 1,
   'a user sees their own profile');
