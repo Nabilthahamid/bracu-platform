@@ -1172,7 +1172,7 @@ abstract class AppLocalizations {
   /// No description provided for @step2Desc.
   ///
   /// In en, this message translates to:
-  /// **'Confirm your email. Staff check the rest by hand when needed.'**
+  /// **'Add your details and you are in at once. Staff check the rest by hand when needed.'**
   String get step2Desc;
 
   /// No description provided for @step3Title.

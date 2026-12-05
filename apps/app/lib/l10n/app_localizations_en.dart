@@ -584,7 +584,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get step2Desc =>
-      'Confirm your email. Staff check the rest by hand when needed.';
+      'Add your details and you are in at once. Staff check the rest by hand when needed.';
 
   @override
   String get step3Title => '3. Connect and grow';

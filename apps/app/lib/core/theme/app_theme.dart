@@ -31,8 +31,15 @@ ThemeData _build(Brightness b) {
   final shape = RoundedRectangleBorder(
     borderRadius: BorderRadius.circular(_radius),
   );
+  final t = ThemeData(brightness: b).textTheme;
   return ThemeData(
     colorScheme: scheme,
+    textTheme: t.copyWith(
+      headlineSmall: t.headlineSmall?.copyWith(fontWeight: FontWeight.w800),
+      headlineMedium: t.headlineMedium?.copyWith(fontWeight: FontWeight.w800),
+      titleLarge: t.titleLarge?.copyWith(fontWeight: FontWeight.w700),
+      titleMedium: t.titleMedium?.copyWith(fontWeight: FontWeight.w700),
+    ),
     useMaterial3: true,
     scaffoldBackgroundColor: scheme.surface,
     // Used for any character the main font lacks, so Bangla always shows.

@@ -589,7 +589,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get step2Desc =>
-      'ইমেইল নিশ্চিত করুন। প্রয়োজনে বাকিটা কর্মীরা হাতে যাচাই করেন।';
+      'আপনার তথ্য দিলেই সঙ্গে সঙ্গে অ্যাকাউন্ট চালু হয়। প্রয়োজনে বাকিটা স্টাফ হাতে যাচাই করেন।';
 
   @override
   String get step3Title => '৩. যুক্ত হোন, এগিয়ে যান';
