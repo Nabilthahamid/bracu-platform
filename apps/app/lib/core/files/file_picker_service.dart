@@ -33,16 +33,16 @@ String? mimeForExtension(String fileName) {
 
 /// Lets the person pick a file. A seam so tests can answer without a real dialog.
 abstract class FilePickerService {
-  /// null if the person cancelled.
-  Future<PickedFile?> pickDocument();
+  /// null if the person cancelled. [extensions] narrows the dialog, such as ['pdf'].
+  Future<PickedFile?> pickDocument({List<String>? extensions});
 }
 
 class DeviceFilePickerService implements FilePickerService {
   @override
-  Future<PickedFile?> pickDocument() async {
+  Future<PickedFile?> pickDocument({List<String>? extensions}) async {
     final f = await FilePicker.pickFile(
       type: FileType.custom,
-      allowedExtensions: resumeExtensions,
+      allowedExtensions: extensions ?? resumeExtensions,
     );
     if (f == null) return null;
     final bytes = await f.readAsBytes();

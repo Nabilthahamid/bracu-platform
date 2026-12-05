@@ -1,67 +1,61 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/errors.dart';
-import '../models/profile_models.dart';
+import '../../../core/files/file_picker_service.dart';
+import '../models/field_visibility.dart';
+import '../models/profile.dart';
+import '../models/profile_field_error.dart';
+import '../models/profile_states.dart';
 import '../repositories/profile_repository.dart';
+import 'completeness_controller.dart';
 import 'profile_validators.dart';
 
-/// Overridable in tests so "this year" is fixed.
-final clockYearProvider = Provider<int>((ref) => DateTime.now().year);
+/// Overridable in tests so "now" is fixed.
+final clockProvider = Provider<DateTime>((ref) => DateTime.now());
 
+/// The signed-in person's profile: one load for the whole screen, and the saves for the
+/// single-form sections (personal, contact, objective) and the field visibility settings.
+/// List sections have their own controllers.
 class ProfileController extends Notifier<ProfileState> {
   @override
   ProfileState build() => const ProfileState();
 
   ProfileRepository get _repo => ref.read(profileRepositoryProvider);
-  int get _year => ref.read(clockYearProvider);
+  DateTime get _now => ref.read(clockProvider);
 
-  Future<void> load() async {
-    state = state.copyWith(loading: true, failure: null, fieldError: null);
+  /// Loads everything in one call. [silent] keeps the screen as it is while refreshing.
+  Future<void> load({bool silent = false}) async {
+    if (!silent) state = state.copyWith(loading: true, failure: null);
     try {
-      final results = await Future.wait([
-        _repo.getMyProfile(),
-        _repo.education(),
-        _repo.work(),
-        _repo.mySkills(),
-        _repo.skillCatalog(),
-      ]);
-      state = state.copyWith(
-        loading: false,
-        profile: results[0] as Profile?,
-        education: results[1] as List<EducationEntry>,
-        work: results[2] as List<WorkEntry>,
-        skills: results[3] as List<UserSkill>,
-        catalog: results[4] as List<Skill>,
-      );
+      final bundle = await _repo.loadBundle();
+      if (!ref.mounted) return;
+      state = state.copyWith(loading: false, bundle: bundle, failure: null);
+      ref
+          .read(completenessControllerProvider.notifier)
+          .set(bundle.score, bundle.missing);
+      await _loadPhoto(bundle.profile?.avatarFileId);
     } on DataException catch (e) {
+      if (!ref.mounted) return;
       state = state.copyWith(loading: false, failure: e.failure);
     }
   }
 
-  Future<void> save({
-    String? headline,
-    String? bio,
-    int? batchYear,
-    String? city,
-    String? country,
-    String? linkedin,
-    String? github,
-    required ProfileVisibility visibility,
-  }) async {
-    final bad = validateProfileForm(
-      headline: headline,
-      bio: bio,
-      batchYear: batchYear,
-      linkedin: linkedin,
-      github: github,
-      thisYear: _year,
-    );
-    if (bad != null) {
-      state = state.copyWith(fieldError: bad, saved: false);
+  Future<void> refresh() => load(silent: true);
+
+  Future<void> _loadPhoto(String? fileId) async {
+    if (fileId == null) {
+      if (state.photoUrl != null) state = state.copyWith(photoUrl: null);
       return;
     }
-    String? clean(String? v) =>
-        (v == null || v.trim().isEmpty) ? null : v.trim();
+    try {
+      final url = await _repo.signedFileUrl(fileId);
+      if (ref.mounted) state = state.copyWith(photoUrl: url);
+    } on DataException {
+      // No photo is shown; the initial letter is used instead.
+    }
+  }
+
+  Future<bool> _save(Future<void> Function() action) async {
     state = state.copyWith(
       saving: true,
       saved: false,
@@ -69,102 +63,114 @@ class ProfileController extends Notifier<ProfileState> {
       fieldError: null,
     );
     try {
-      await _repo.saveProfile(
-        Profile(
-          userId: state.profile?.userId ?? '',
-          headline: clean(headline),
-          bio: clean(bio),
-          batchYear: batchYear,
-          currentCity: clean(city),
-          currentCountry: clean(country),
-          linkedinUrl: clean(linkedin),
-          githubUrl: clean(github),
-          visibility: visibility,
-        ),
-      );
-      final fresh = await _repo.getMyProfile();
-      state = state.copyWith(saving: false, saved: true, profile: fresh);
-    } on DataException catch (e) {
-      state = state.copyWith(saving: false, failure: e.failure);
-    }
-  }
-
-  Future<void> _mutate(Future<void> Function() action) async {
-    state = state.copyWith(failure: null, fieldError: null, saved: false);
-    try {
       await action();
-      await load();
+      await refresh();
+      if (!ref.mounted) return true;
+      state = state.copyWith(saving: false, saved: true);
+      return true;
     } on DataException catch (e) {
-      state = state.copyWith(loading: false, failure: e.failure);
+      if (!ref.mounted) return false;
+      state = state.copyWith(saving: false, failure: e.failure);
+      return false;
     }
   }
 
-  Future<void> addEducation({
-    String? institution,
-    String? degree,
-    String? field,
-    int? startYear,
-    int? endYear,
+  bool _refuse(ProfileFieldError? bad) {
+    if (bad == null) return false;
+    state = state.copyWith(fieldError: bad, saved: false);
+    return true;
+  }
+
+  Future<bool> savePersonal({
+    required String fullName,
+    String? headline,
+    DateTime? dateOfBirth,
+    String? gender,
+    String? nationality,
+    String? religion,
+    String? bloodGroup,
+    String? bio,
   }) async {
-    if ((institution ?? '').trim().isEmpty) {
-      state = state.copyWith(fieldError: ProfileFieldError.required);
-      return;
+    if (_refuse(
+      validatePersonal(
+        fullName: fullName,
+        bio: bio,
+        dateOfBirth: dateOfBirth,
+        now: _now,
+      ),
+    )) {
+      return false;
     }
-    final bad = validateEducation(
-      start: startYear,
-      end: endYear,
-      thisYear: _year,
-    );
-    if (bad != null) {
-      state = state.copyWith(fieldError: bad);
-      return;
-    }
-    await _mutate(
-      () => _repo.addEducation(
-        institution: institution!.trim(),
-        degree: degree?.trim(),
-        field: field?.trim(),
-        startYear: startYear,
-        endYear: endYear,
+    return _save(
+      () => _repo.savePersonal(
+        fullName: fullName,
+        headline: headline,
+        dateOfBirth: dateOfBirth,
+        gender: gender,
+        nationality: nationality,
+        religion: religion,
+        bloodGroup: bloodGroup,
+        bio: bio,
       ),
     );
   }
 
-  Future<void> deleteEducation(String id) =>
-      _mutate(() => _repo.deleteEducation(id));
-
-  Future<void> addWork({
-    required String title,
-    String? companyName,
-    bool isCurrent = false,
-    String? description,
+  Future<bool> saveContact({
+    String? contactEmail,
+    String? phone,
+    String? city,
+    String? country,
+    String? linkedin,
+    String? github,
+    String? portfolio,
   }) async {
-    if (title.trim().isEmpty) {
-      state = state.copyWith(fieldError: ProfileFieldError.required);
-      return;
+    if (_refuse(
+      validateContact(
+        email: contactEmail,
+        phone: phone,
+        linkedin: linkedin,
+        github: github,
+        portfolio: portfolio,
+      ),
+    )) {
+      return false;
     }
-    await _mutate(
-      () => _repo.addWork(
-        title: title.trim(),
-        companyName: companyName,
-        isCurrent: isCurrent,
-        description: description?.trim(),
+    return _save(
+      () => _repo.saveContact(
+        contactEmail: contactEmail,
+        phone: phone,
+        city: city,
+        country: country,
+        linkedin: linkedin,
+        github: github,
+        portfolio: portfolio,
       ),
     );
   }
 
-  Future<void> deleteWork(String id) => _mutate(() => _repo.deleteWork(id));
-
-  Future<void> addSkill(String skillId, int level) async {
-    if (level < 1 || level > 5) {
-      state = state.copyWith(fieldError: ProfileFieldError.yearInvalid);
-      return;
-    }
-    await _mutate(() => _repo.addSkill(skillId, level));
+  Future<bool> saveObjective({
+    String? objective,
+    required List<String> openTo,
+  }) async {
+    if (_refuse(validateObjective(objective))) return false;
+    return _save(
+      () => _repo.saveObjective(objective: objective, openTo: openTo),
+    );
   }
 
-  Future<void> removeSkill(String skillId) =>
-      _mutate(() => _repo.removeSkill(skillId));
+  Future<bool> saveVisibility(
+    Map<String, FieldLevel> levels, {
+    ProfileVisibility? profile,
+  }) => _save(() async {
+    await _repo.saveFieldVisibility(levels);
+    if (profile != null) await _repo.setProfileVisibility(profile);
+  });
+
+  /// Photo: png or jpg up to 2 MB. The file is registered by the database.
+  Future<bool> uploadPhoto(PickedFile file) async {
+    if (_refuse(validatePhotoFile(file.mime, file.bytes.length))) return false;
+    return _save(() => _repo.uploadProfileFile('avatar', file));
+  }
 
   void clearMessages() =>
       state = state.copyWith(failure: null, fieldError: null, saved: false);

@@ -1912,6 +1912,660 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Activate'**
   String get modTagActivate;
+
+  /// No description provided for @pfAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get pfAdd;
+
+  /// No description provided for @pfBio.
+  ///
+  /// In en, this message translates to:
+  /// **'About me'**
+  String get pfBio;
+
+  /// No description provided for @pfBloodGroup.
+  ///
+  /// In en, this message translates to:
+  /// **'Blood group'**
+  String get pfBloodGroup;
+
+  /// No description provided for @pfChangePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Change photo'**
+  String get pfChangePhoto;
+
+  /// No description provided for @pfCompleteness.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile {score}% complete'**
+  String pfCompleteness(int score);
+
+  /// No description provided for @pfContactEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact email'**
+  String get pfContactEmail;
+
+  /// No description provided for @pfCurrentlyWorking.
+  ///
+  /// In en, this message translates to:
+  /// **'I currently work here'**
+  String get pfCurrentlyWorking;
+
+  /// No description provided for @pfCvAutofillNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Importing a CV fills the form for you to check. Nothing is saved until you press Save.'**
+  String get pfCvAutofillNote;
+
+  /// No description provided for @pfCvHave.
+  ///
+  /// In en, this message translates to:
+  /// **'A CV is uploaded'**
+  String get pfCvHave;
+
+  /// No description provided for @pfCvNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No CV uploaded yet'**
+  String get pfCvNone;
+
+  /// No description provided for @pfCvOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open CV'**
+  String get pfCvOpen;
+
+  /// No description provided for @pfCvReplace.
+  ///
+  /// In en, this message translates to:
+  /// **'Replace CV'**
+  String get pfCvReplace;
+
+  /// No description provided for @pfCvRules.
+  ///
+  /// In en, this message translates to:
+  /// **'PDF only, up to 5 MB. Only you and staff can open it.'**
+  String get pfCvRules;
+
+  /// No description provided for @pfCvUpload.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload CV'**
+  String get pfCvUpload;
+
+  /// No description provided for @pfDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get pfDelete;
+
+  /// No description provided for @pfDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Description'**
+  String get pfDescription;
+
+  /// No description provided for @pfDob.
+  ///
+  /// In en, this message translates to:
+  /// **'Date of birth'**
+  String get pfDob;
+
+  /// No description provided for @pfEdit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get pfEdit;
+
+  /// No description provided for @pfEduCgpa.
+  ///
+  /// In en, this message translates to:
+  /// **'CGPA'**
+  String get pfEduCgpa;
+
+  /// No description provided for @pfEduClass.
+  ///
+  /// In en, this message translates to:
+  /// **'Class or grade'**
+  String get pfEduClass;
+
+  /// No description provided for @pfEduDegree.
+  ///
+  /// In en, this message translates to:
+  /// **'Degree'**
+  String get pfEduDegree;
+
+  /// No description provided for @pfEduInstitution.
+  ///
+  /// In en, this message translates to:
+  /// **'Institution'**
+  String get pfEduInstitution;
+
+  /// No description provided for @pfEduPassingYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Passing year'**
+  String get pfEduPassingYear;
+
+  /// No description provided for @pfEduProgram.
+  ///
+  /// In en, this message translates to:
+  /// **'Program or major'**
+  String get pfEduProgram;
+
+  /// No description provided for @pfEduVerifyNote.
+  ///
+  /// In en, this message translates to:
+  /// **'BRAC University entries can be verified by staff.'**
+  String get pfEduVerifyNote;
+
+  /// No description provided for @pfErrBioLong.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep it under 1000 characters'**
+  String get pfErrBioLong;
+
+  /// No description provided for @pfErrCgpa.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a number from 0 to 4.00'**
+  String get pfErrCgpa;
+
+  /// No description provided for @pfErrDateOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'End date must be after the start date'**
+  String get pfErrDateOrder;
+
+  /// No description provided for @pfErrDescriptionLong.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep it under 2000 characters'**
+  String get pfErrDescriptionLong;
+
+  /// No description provided for @pfErrDob.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid date of birth'**
+  String get pfErrDob;
+
+  /// No description provided for @pfErrEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid email address'**
+  String get pfErrEmail;
+
+  /// No description provided for @pfErrFileSize.
+  ///
+  /// In en, this message translates to:
+  /// **'The file is larger than 5 MB'**
+  String get pfErrFileSize;
+
+  /// No description provided for @pfErrFileType.
+  ///
+  /// In en, this message translates to:
+  /// **'Only PDF files are allowed'**
+  String get pfErrFileType;
+
+  /// No description provided for @pfErrHeadlineLong.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep it under 160 characters'**
+  String get pfErrHeadlineLong;
+
+  /// No description provided for @pfErrObjectiveLong.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep it under 1000 characters'**
+  String get pfErrObjectiveLong;
+
+  /// No description provided for @pfErrPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid phone number'**
+  String get pfErrPhone;
+
+  /// No description provided for @pfErrRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'This field is required'**
+  String get pfErrRequired;
+
+  /// No description provided for @pfErrTooManySkills.
+  ///
+  /// In en, this message translates to:
+  /// **'You can add up to 30 skills'**
+  String get pfErrTooManySkills;
+
+  /// No description provided for @pfErrUrl.
+  ///
+  /// In en, this message translates to:
+  /// **'Links must start with https://'**
+  String get pfErrUrl;
+
+  /// No description provided for @pfErrYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid year'**
+  String get pfErrYear;
+
+  /// No description provided for @pfErrYearOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'End year must not be before start year'**
+  String get pfErrYearOrder;
+
+  /// No description provided for @pfFullName.
+  ///
+  /// In en, this message translates to:
+  /// **'Full name'**
+  String get pfFullName;
+
+  /// No description provided for @pfGender.
+  ///
+  /// In en, this message translates to:
+  /// **'Gender'**
+  String get pfGender;
+
+  /// No description provided for @pfGenderFemale.
+  ///
+  /// In en, this message translates to:
+  /// **'Female'**
+  String get pfGenderFemale;
+
+  /// No description provided for @pfGenderMale.
+  ///
+  /// In en, this message translates to:
+  /// **'Male'**
+  String get pfGenderMale;
+
+  /// No description provided for @pfGenderOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get pfGenderOther;
+
+  /// No description provided for @pfGithub.
+  ///
+  /// In en, this message translates to:
+  /// **'GitHub'**
+  String get pfGithub;
+
+  /// No description provided for @pfJobCompany.
+  ///
+  /// In en, this message translates to:
+  /// **'Company'**
+  String get pfJobCompany;
+
+  /// No description provided for @pfJobDepartment.
+  ///
+  /// In en, this message translates to:
+  /// **'Department'**
+  String get pfJobDepartment;
+
+  /// No description provided for @pfJobDuties.
+  ///
+  /// In en, this message translates to:
+  /// **'Duties'**
+  String get pfJobDuties;
+
+  /// No description provided for @pfJobEnd.
+  ///
+  /// In en, this message translates to:
+  /// **'End date'**
+  String get pfJobEnd;
+
+  /// No description provided for @pfJobPosition.
+  ///
+  /// In en, this message translates to:
+  /// **'Position'**
+  String get pfJobPosition;
+
+  /// No description provided for @pfJobStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start date'**
+  String get pfJobStart;
+
+  /// No description provided for @pfLangBasic.
+  ///
+  /// In en, this message translates to:
+  /// **'Basic'**
+  String get pfLangBasic;
+
+  /// No description provided for @pfLangFluent.
+  ///
+  /// In en, this message translates to:
+  /// **'Fluent'**
+  String get pfLangFluent;
+
+  /// No description provided for @pfLangGood.
+  ///
+  /// In en, this message translates to:
+  /// **'Good'**
+  String get pfLangGood;
+
+  /// No description provided for @pfLangName.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get pfLangName;
+
+  /// No description provided for @pfLangRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Read'**
+  String get pfLangRead;
+
+  /// No description provided for @pfLangSpeak.
+  ///
+  /// In en, this message translates to:
+  /// **'Speak'**
+  String get pfLangSpeak;
+
+  /// No description provided for @pfLangWrite.
+  ///
+  /// In en, this message translates to:
+  /// **'Write'**
+  String get pfLangWrite;
+
+  /// No description provided for @pfLevelHidden.
+  ///
+  /// In en, this message translates to:
+  /// **'Only me'**
+  String get pfLevelHidden;
+
+  /// No description provided for @pfLevelMembers.
+  ///
+  /// In en, this message translates to:
+  /// **'Members'**
+  String get pfLevelMembers;
+
+  /// No description provided for @pfLevelPublic.
+  ///
+  /// In en, this message translates to:
+  /// **'Everyone'**
+  String get pfLevelPublic;
+
+  /// No description provided for @pfLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Link'**
+  String get pfLink;
+
+  /// No description provided for @pfLinkedin.
+  ///
+  /// In en, this message translates to:
+  /// **'LinkedIn'**
+  String get pfLinkedin;
+
+  /// No description provided for @pfLinksHttps.
+  ///
+  /// In en, this message translates to:
+  /// **'Links must start with https://'**
+  String get pfLinksHttps;
+
+  /// No description provided for @pfListEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing added yet'**
+  String get pfListEmpty;
+
+  /// No description provided for @pfMemberTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Member profile'**
+  String get pfMemberTitle;
+
+  /// No description provided for @pfMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'Still missing'**
+  String get pfMissing;
+
+  /// No description provided for @pfNationality.
+  ///
+  /// In en, this message translates to:
+  /// **'Nationality'**
+  String get pfNationality;
+
+  /// No description provided for @pfNothingYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to show yet'**
+  String get pfNothingYet;
+
+  /// No description provided for @pfObjective.
+  ///
+  /// In en, this message translates to:
+  /// **'Career objective'**
+  String get pfObjective;
+
+  /// No description provided for @pfOngoing.
+  ///
+  /// In en, this message translates to:
+  /// **'Ongoing'**
+  String get pfOngoing;
+
+  /// No description provided for @pfOpenHiring.
+  ///
+  /// In en, this message translates to:
+  /// **'Hiring'**
+  String get pfOpenHiring;
+
+  /// No description provided for @pfOpenInternships.
+  ///
+  /// In en, this message translates to:
+  /// **'Internships'**
+  String get pfOpenInternships;
+
+  /// No description provided for @pfOpenMentoring.
+  ///
+  /// In en, this message translates to:
+  /// **'Mentoring'**
+  String get pfOpenMentoring;
+
+  /// No description provided for @pfOpenReferrals.
+  ///
+  /// In en, this message translates to:
+  /// **'Referrals'**
+  String get pfOpenReferrals;
+
+  /// No description provided for @pfOpenTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Open to'**
+  String get pfOpenTo;
+
+  /// No description provided for @pfPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone'**
+  String get pfPhone;
+
+  /// No description provided for @pfPortfolio.
+  ///
+  /// In en, this message translates to:
+  /// **'Portfolio'**
+  String get pfPortfolio;
+
+  /// No description provided for @pfPrTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Project title'**
+  String get pfPrTitle;
+
+  /// No description provided for @pfRefContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact'**
+  String get pfRefContact;
+
+  /// No description provided for @pfRefName.
+  ///
+  /// In en, this message translates to:
+  /// **'Name'**
+  String get pfRefName;
+
+  /// No description provided for @pfRefOrganization.
+  ///
+  /// In en, this message translates to:
+  /// **'Organization'**
+  String get pfRefOrganization;
+
+  /// No description provided for @pfRefPrivateNote.
+  ///
+  /// In en, this message translates to:
+  /// **'References are seen only by you and staff.'**
+  String get pfRefPrivateNote;
+
+  /// No description provided for @pfRefRelation.
+  ///
+  /// In en, this message translates to:
+  /// **'Relationship'**
+  String get pfRefRelation;
+
+  /// No description provided for @pfReligion.
+  ///
+  /// In en, this message translates to:
+  /// **'Religion'**
+  String get pfReligion;
+
+  /// No description provided for @pfSecContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact'**
+  String get pfSecContact;
+
+  /// No description provided for @pfSecCv.
+  ///
+  /// In en, this message translates to:
+  /// **'CV'**
+  String get pfSecCv;
+
+  /// No description provided for @pfSecEducation.
+  ///
+  /// In en, this message translates to:
+  /// **'Academic qualifications'**
+  String get pfSecEducation;
+
+  /// No description provided for @pfSecEmployment.
+  ///
+  /// In en, this message translates to:
+  /// **'Employment'**
+  String get pfSecEmployment;
+
+  /// No description provided for @pfSecLanguages.
+  ///
+  /// In en, this message translates to:
+  /// **'Languages'**
+  String get pfSecLanguages;
+
+  /// No description provided for @pfSecObjective.
+  ///
+  /// In en, this message translates to:
+  /// **'Career objective'**
+  String get pfSecObjective;
+
+  /// No description provided for @pfSecPersonal.
+  ///
+  /// In en, this message translates to:
+  /// **'Personal details'**
+  String get pfSecPersonal;
+
+  /// No description provided for @pfSecProjects.
+  ///
+  /// In en, this message translates to:
+  /// **'Projects'**
+  String get pfSecProjects;
+
+  /// No description provided for @pfSecReferences.
+  ///
+  /// In en, this message translates to:
+  /// **'References'**
+  String get pfSecReferences;
+
+  /// No description provided for @pfSecSkills.
+  ///
+  /// In en, this message translates to:
+  /// **'Skills'**
+  String get pfSecSkills;
+
+  /// No description provided for @pfSecTraining.
+  ///
+  /// In en, this message translates to:
+  /// **'Training and certificates'**
+  String get pfSecTraining;
+
+  /// No description provided for @pfSkillBeginner.
+  ///
+  /// In en, this message translates to:
+  /// **'Beginner'**
+  String get pfSkillBeginner;
+
+  /// No description provided for @pfSkillCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} of {max} skills'**
+  String pfSkillCount(int count, int max);
+
+  /// No description provided for @pfSkillExpert.
+  ///
+  /// In en, this message translates to:
+  /// **'Expert'**
+  String get pfSkillExpert;
+
+  /// No description provided for @pfSkillIntermediate.
+  ///
+  /// In en, this message translates to:
+  /// **'Intermediate'**
+  String get pfSkillIntermediate;
+
+  /// No description provided for @pfSkillSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search or add a skill'**
+  String get pfSkillSearch;
+
+  /// No description provided for @pfTrAttach.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach certificate (optional)'**
+  String get pfTrAttach;
+
+  /// No description provided for @pfTrAttached.
+  ///
+  /// In en, this message translates to:
+  /// **'Certificate attached'**
+  String get pfTrAttached;
+
+  /// No description provided for @pfTrProvider.
+  ///
+  /// In en, this message translates to:
+  /// **'Provider'**
+  String get pfTrProvider;
+
+  /// No description provided for @pfTrTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Training title'**
+  String get pfTrTitle;
+
+  /// No description provided for @pfVerifiedByStaff.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified by staff'**
+  String get pfVerifiedByStaff;
+
+  /// No description provided for @pfYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Year'**
+  String get pfYear;
 }
 
 class _AppLocalizationsDelegate

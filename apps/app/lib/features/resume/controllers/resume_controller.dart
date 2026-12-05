@@ -3,7 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/errors.dart';
 import '../../../core/files/file_picker_service.dart';
 import '../../profile/controllers/profile_validators.dart';
-import '../../profile/models/profile_models.dart';
+import '../../profile/models/profile.dart';
 import '../../profile/repositories/profile_repository.dart';
 import '../models/resume_models.dart';
 import '../repositories/resume_repository.dart';

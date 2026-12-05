@@ -999,4 +999,338 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get modTagActivate => 'Activate';
+
+  @override
+  String get pfAdd => 'Add';
+
+  @override
+  String get pfBio => 'About me';
+
+  @override
+  String get pfBloodGroup => 'Blood group';
+
+  @override
+  String get pfChangePhoto => 'Change photo';
+
+  @override
+  String pfCompleteness(int score) {
+    return 'Profile $score% complete';
+  }
+
+  @override
+  String get pfContactEmail => 'Contact email';
+
+  @override
+  String get pfCurrentlyWorking => 'I currently work here';
+
+  @override
+  String get pfCvAutofillNote =>
+      'Importing a CV fills the form for you to check. Nothing is saved until you press Save.';
+
+  @override
+  String get pfCvHave => 'A CV is uploaded';
+
+  @override
+  String get pfCvNone => 'No CV uploaded yet';
+
+  @override
+  String get pfCvOpen => 'Open CV';
+
+  @override
+  String get pfCvReplace => 'Replace CV';
+
+  @override
+  String get pfCvRules =>
+      'PDF only, up to 5 MB. Only you and staff can open it.';
+
+  @override
+  String get pfCvUpload => 'Upload CV';
+
+  @override
+  String get pfDelete => 'Delete';
+
+  @override
+  String get pfDescription => 'Description';
+
+  @override
+  String get pfDob => 'Date of birth';
+
+  @override
+  String get pfEdit => 'Edit';
+
+  @override
+  String get pfEduCgpa => 'CGPA';
+
+  @override
+  String get pfEduClass => 'Class or grade';
+
+  @override
+  String get pfEduDegree => 'Degree';
+
+  @override
+  String get pfEduInstitution => 'Institution';
+
+  @override
+  String get pfEduPassingYear => 'Passing year';
+
+  @override
+  String get pfEduProgram => 'Program or major';
+
+  @override
+  String get pfEduVerifyNote =>
+      'BRAC University entries can be verified by staff.';
+
+  @override
+  String get pfErrBioLong => 'Keep it under 1000 characters';
+
+  @override
+  String get pfErrCgpa => 'Enter a number from 0 to 4.00';
+
+  @override
+  String get pfErrDateOrder => 'End date must be after the start date';
+
+  @override
+  String get pfErrDescriptionLong => 'Keep it under 2000 characters';
+
+  @override
+  String get pfErrDob => 'Enter a valid date of birth';
+
+  @override
+  String get pfErrEmail => 'Enter a valid email address';
+
+  @override
+  String get pfErrFileSize => 'The file is larger than 5 MB';
+
+  @override
+  String get pfErrFileType => 'Only PDF files are allowed';
+
+  @override
+  String get pfErrHeadlineLong => 'Keep it under 160 characters';
+
+  @override
+  String get pfErrObjectiveLong => 'Keep it under 1000 characters';
+
+  @override
+  String get pfErrPhone => 'Enter a valid phone number';
+
+  @override
+  String get pfErrRequired => 'This field is required';
+
+  @override
+  String get pfErrTooManySkills => 'You can add up to 30 skills';
+
+  @override
+  String get pfErrUrl => 'Links must start with https://';
+
+  @override
+  String get pfErrYear => 'Enter a valid year';
+
+  @override
+  String get pfErrYearOrder => 'End year must not be before start year';
+
+  @override
+  String get pfFullName => 'Full name';
+
+  @override
+  String get pfGender => 'Gender';
+
+  @override
+  String get pfGenderFemale => 'Female';
+
+  @override
+  String get pfGenderMale => 'Male';
+
+  @override
+  String get pfGenderOther => 'Other';
+
+  @override
+  String get pfGithub => 'GitHub';
+
+  @override
+  String get pfJobCompany => 'Company';
+
+  @override
+  String get pfJobDepartment => 'Department';
+
+  @override
+  String get pfJobDuties => 'Duties';
+
+  @override
+  String get pfJobEnd => 'End date';
+
+  @override
+  String get pfJobPosition => 'Position';
+
+  @override
+  String get pfJobStart => 'Start date';
+
+  @override
+  String get pfLangBasic => 'Basic';
+
+  @override
+  String get pfLangFluent => 'Fluent';
+
+  @override
+  String get pfLangGood => 'Good';
+
+  @override
+  String get pfLangName => 'Language';
+
+  @override
+  String get pfLangRead => 'Read';
+
+  @override
+  String get pfLangSpeak => 'Speak';
+
+  @override
+  String get pfLangWrite => 'Write';
+
+  @override
+  String get pfLevelHidden => 'Only me';
+
+  @override
+  String get pfLevelMembers => 'Members';
+
+  @override
+  String get pfLevelPublic => 'Everyone';
+
+  @override
+  String get pfLink => 'Link';
+
+  @override
+  String get pfLinkedin => 'LinkedIn';
+
+  @override
+  String get pfLinksHttps => 'Links must start with https://';
+
+  @override
+  String get pfListEmpty => 'Nothing added yet';
+
+  @override
+  String get pfMemberTitle => 'Member profile';
+
+  @override
+  String get pfMissing => 'Still missing';
+
+  @override
+  String get pfNationality => 'Nationality';
+
+  @override
+  String get pfNothingYet => 'Nothing to show yet';
+
+  @override
+  String get pfObjective => 'Career objective';
+
+  @override
+  String get pfOngoing => 'Ongoing';
+
+  @override
+  String get pfOpenHiring => 'Hiring';
+
+  @override
+  String get pfOpenInternships => 'Internships';
+
+  @override
+  String get pfOpenMentoring => 'Mentoring';
+
+  @override
+  String get pfOpenReferrals => 'Referrals';
+
+  @override
+  String get pfOpenTo => 'Open to';
+
+  @override
+  String get pfPhone => 'Phone';
+
+  @override
+  String get pfPortfolio => 'Portfolio';
+
+  @override
+  String get pfPrTitle => 'Project title';
+
+  @override
+  String get pfRefContact => 'Contact';
+
+  @override
+  String get pfRefName => 'Name';
+
+  @override
+  String get pfRefOrganization => 'Organization';
+
+  @override
+  String get pfRefPrivateNote => 'References are seen only by you and staff.';
+
+  @override
+  String get pfRefRelation => 'Relationship';
+
+  @override
+  String get pfReligion => 'Religion';
+
+  @override
+  String get pfSecContact => 'Contact';
+
+  @override
+  String get pfSecCv => 'CV';
+
+  @override
+  String get pfSecEducation => 'Academic qualifications';
+
+  @override
+  String get pfSecEmployment => 'Employment';
+
+  @override
+  String get pfSecLanguages => 'Languages';
+
+  @override
+  String get pfSecObjective => 'Career objective';
+
+  @override
+  String get pfSecPersonal => 'Personal details';
+
+  @override
+  String get pfSecProjects => 'Projects';
+
+  @override
+  String get pfSecReferences => 'References';
+
+  @override
+  String get pfSecSkills => 'Skills';
+
+  @override
+  String get pfSecTraining => 'Training and certificates';
+
+  @override
+  String get pfSkillBeginner => 'Beginner';
+
+  @override
+  String pfSkillCount(int count, int max) {
+    return '$count of $max skills';
+  }
+
+  @override
+  String get pfSkillExpert => 'Expert';
+
+  @override
+  String get pfSkillIntermediate => 'Intermediate';
+
+  @override
+  String get pfSkillSearch => 'Search or add a skill';
+
+  @override
+  String get pfTrAttach => 'Attach certificate (optional)';
+
+  @override
+  String get pfTrAttached => 'Certificate attached';
+
+  @override
+  String get pfTrProvider => 'Provider';
+
+  @override
+  String get pfTrTitle => 'Training title';
+
+  @override
+  String get pfVerifiedByStaff => 'Verified by staff';
+
+  @override
+  String get pfYear => 'Year';
 }

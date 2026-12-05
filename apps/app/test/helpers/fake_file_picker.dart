@@ -6,9 +6,11 @@ class FakeFilePicker implements FilePickerService {
   FakeFilePicker(this.file);
   PickedFile? file;
   bool throwOnPick = false;
+  List<String>? lastExtensions;
 
   @override
-  Future<PickedFile?> pickDocument() async {
+  Future<PickedFile?> pickDocument({List<String>? extensions}) async {
+    lastExtensions = extensions;
     if (throwOnPick) throw StateError('dialog failed');
     return file;
   }

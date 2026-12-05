@@ -11,7 +11,19 @@ import '../../features/forum/views/moderation_queue_screen.dart';
 import '../../features/forum/views/question_detail_screen.dart';
 import '../../features/home/views/home_view.dart';
 import '../../features/privacy/views/privacy_view.dart';
-import '../../features/profile/views/profile_view.dart';
+import '../../features/profile/views/contact_edit_screen.dart';
+import '../../features/profile/views/cv_upload_screen.dart';
+import '../../features/profile/views/education_edit_screen.dart';
+import '../../features/profile/views/employment_edit_screen.dart';
+import '../../features/profile/views/languages_edit_screen.dart';
+import '../../features/profile/views/member_profile_screen.dart';
+import '../../features/profile/views/objective_edit_screen.dart';
+import '../../features/profile/views/personal_edit_screen.dart';
+import '../../features/profile/views/profile_screen.dart';
+import '../../features/profile/views/projects_edit_screen.dart';
+import '../../features/profile/views/references_edit_screen.dart';
+import '../../features/profile/views/skills_edit_screen.dart';
+import '../../features/profile/views/training_edit_screen.dart';
 import '../../features/resume/views/resume_view.dart';
 import '../../features/staff/views/staff_queue_view.dart';
 import '../../features/verification/views/verify_view.dart';
@@ -43,7 +55,9 @@ GoRouter buildRouter(Ref ref) {
       final needsSignIn =
           protectedPaths.contains(path) ||
           path == '/forum' ||
-          path.startsWith('/forum/');
+          path.startsWith('/forum/') ||
+          path.startsWith('/profile') ||
+          path.startsWith('/members/');
       if (!signedIn && needsSignIn) return '/sign-in';
       if (signedIn && path == '/sign-in') return '/account';
       return null;
@@ -62,7 +76,29 @@ GoRouter buildRouter(Ref ref) {
       ),
       GoRoute(
         path: '/profile',
-        builder: (context, state) => const ProfileView(),
+        builder: (context, state) => const ProfileScreen(),
+      ),
+      GoRoute(
+        path: '/profile/edit/:section',
+        builder: (context, state) => switch (state.pathParameters['section']) {
+          'personal' => const PersonalEditScreen(),
+          'contact' => const ContactEditScreen(),
+          'objective' => const ObjectiveEditScreen(),
+          'education' => const EducationEditScreen(),
+          'employment' => const EmploymentEditScreen(),
+          'training' => const TrainingEditScreen(),
+          'skills' => const SkillsEditScreen(),
+          'languages' => const LanguagesEditScreen(),
+          'projects' => const ProjectsEditScreen(),
+          'references' => const ReferencesEditScreen(),
+          'cv' => const CvUploadScreen(),
+          _ => const ProfileScreen(),
+        },
+      ),
+      GoRoute(
+        path: '/members/:id',
+        builder: (context, state) =>
+            MemberProfileScreen(userId: state.pathParameters['id']!),
       ),
       GoRoute(
         path: '/privacy',

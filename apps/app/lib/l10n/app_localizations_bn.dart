@@ -1004,4 +1004,338 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get modTagActivate => 'চালু করুন';
+
+  @override
+  String get pfAdd => 'যোগ করুন';
+
+  @override
+  String get pfBio => 'আমার সম্পর্কে';
+
+  @override
+  String get pfBloodGroup => 'রক্তের গ্রুপ';
+
+  @override
+  String get pfChangePhoto => 'ছবি বদলান';
+
+  @override
+  String pfCompleteness(int score) {
+    return 'প্রোফাইল $score% সম্পূর্ণ';
+  }
+
+  @override
+  String get pfContactEmail => 'যোগাযোগের ইমেইল';
+
+  @override
+  String get pfCurrentlyWorking => 'আমি এখানে কাজ করছি';
+
+  @override
+  String get pfCvAutofillNote =>
+      'সিভি আমদানি করলে ফর্ম পূরণ হবে, আপনি যাচাই করবেন। সংরক্ষণ চাপার আগে কিছু সংরক্ষিত হয় না।';
+
+  @override
+  String get pfCvHave => 'সিভি আপলোড করা আছে';
+
+  @override
+  String get pfCvNone => 'এখনও সিভি আপলোড হয়নি';
+
+  @override
+  String get pfCvOpen => 'সিভি খুলুন';
+
+  @override
+  String get pfCvReplace => 'সিভি বদলান';
+
+  @override
+  String get pfCvRules =>
+      'শুধু পিডিএফ, সর্বোচ্চ ৫ এমবি। শুধু আপনি ও স্টাফ খুলতে পারবেন।';
+
+  @override
+  String get pfCvUpload => 'সিভি আপলোড';
+
+  @override
+  String get pfDelete => 'মুছুন';
+
+  @override
+  String get pfDescription => 'বিবরণ';
+
+  @override
+  String get pfDob => 'জন্ম তারিখ';
+
+  @override
+  String get pfEdit => 'সম্পাদনা';
+
+  @override
+  String get pfEduCgpa => 'সিজিপিএ';
+
+  @override
+  String get pfEduClass => 'শ্রেণি বা গ্রেড';
+
+  @override
+  String get pfEduDegree => 'ডিগ্রি';
+
+  @override
+  String get pfEduInstitution => 'প্রতিষ্ঠান';
+
+  @override
+  String get pfEduPassingYear => 'পাসের বছর';
+
+  @override
+  String get pfEduProgram => 'প্রোগ্রাম বা বিষয়';
+
+  @override
+  String get pfEduVerifyNote =>
+      'ব্র্যাক বিশ্ববিদ্যালয়ের তথ্য স্টাফ যাচাই করতে পারেন।';
+
+  @override
+  String get pfErrBioLong => '১০০০ অক্ষরের মধ্যে রাখুন';
+
+  @override
+  String get pfErrCgpa => '০ থেকে ৪.০০ এর মধ্যে সংখ্যা দিন';
+
+  @override
+  String get pfErrDateOrder => 'শেষের তারিখ শুরুর পরে হতে হবে';
+
+  @override
+  String get pfErrDescriptionLong => '২০০০ অক্ষরের মধ্যে রাখুন';
+
+  @override
+  String get pfErrDob => 'সঠিক জন্ম তারিখ দিন';
+
+  @override
+  String get pfErrEmail => 'সঠিক ইমেইল ঠিকানা দিন';
+
+  @override
+  String get pfErrFileSize => 'ফাইল ৫ এমবির বেশি';
+
+  @override
+  String get pfErrFileType => 'শুধু পিডিএফ ফাইল চলবে';
+
+  @override
+  String get pfErrHeadlineLong => '১৬০ অক্ষরের মধ্যে রাখুন';
+
+  @override
+  String get pfErrObjectiveLong => '১০০০ অক্ষরের মধ্যে রাখুন';
+
+  @override
+  String get pfErrPhone => 'সঠিক ফোন নম্বর দিন';
+
+  @override
+  String get pfErrRequired => 'এই ঘরটি পূরণ করতে হবে';
+
+  @override
+  String get pfErrTooManySkills => 'সর্বোচ্চ ৩০টি দক্ষতা যোগ করা যায়';
+
+  @override
+  String get pfErrUrl => 'লিংক https:// দিয়ে শুরু হতে হবে';
+
+  @override
+  String get pfErrYear => 'সঠিক বছর দিন';
+
+  @override
+  String get pfErrYearOrder => 'শেষ বছর শুরুর বছরের আগে হতে পারে না';
+
+  @override
+  String get pfFullName => 'পূর্ণ নাম';
+
+  @override
+  String get pfGender => 'লিঙ্গ';
+
+  @override
+  String get pfGenderFemale => 'নারী';
+
+  @override
+  String get pfGenderMale => 'পুরুষ';
+
+  @override
+  String get pfGenderOther => 'অন্যান্য';
+
+  @override
+  String get pfGithub => 'গিটহাব';
+
+  @override
+  String get pfJobCompany => 'প্রতিষ্ঠান';
+
+  @override
+  String get pfJobDepartment => 'বিভাগ';
+
+  @override
+  String get pfJobDuties => 'দায়িত্ব';
+
+  @override
+  String get pfJobEnd => 'শেষের তারিখ';
+
+  @override
+  String get pfJobPosition => 'পদ';
+
+  @override
+  String get pfJobStart => 'শুরুর তারিখ';
+
+  @override
+  String get pfLangBasic => 'প্রাথমিক';
+
+  @override
+  String get pfLangFluent => 'সাবলীল';
+
+  @override
+  String get pfLangGood => 'ভালো';
+
+  @override
+  String get pfLangName => 'ভাষা';
+
+  @override
+  String get pfLangRead => 'পড়া';
+
+  @override
+  String get pfLangSpeak => 'বলা';
+
+  @override
+  String get pfLangWrite => 'লেখা';
+
+  @override
+  String get pfLevelHidden => 'শুধু আমি';
+
+  @override
+  String get pfLevelMembers => 'সদস্যরা';
+
+  @override
+  String get pfLevelPublic => 'সবাই';
+
+  @override
+  String get pfLink => 'লিংক';
+
+  @override
+  String get pfLinkedin => 'লিংকডইন';
+
+  @override
+  String get pfLinksHttps => 'লিংক https:// দিয়ে শুরু হতে হবে';
+
+  @override
+  String get pfListEmpty => 'এখনও কিছু যোগ করা হয়নি';
+
+  @override
+  String get pfMemberTitle => 'সদস্যের প্রোফাইল';
+
+  @override
+  String get pfMissing => 'এখনও বাকি';
+
+  @override
+  String get pfNationality => 'জাতীয়তা';
+
+  @override
+  String get pfNothingYet => 'এখনও দেখানোর কিছু নেই';
+
+  @override
+  String get pfObjective => 'ক্যারিয়ার লক্ষ্য';
+
+  @override
+  String get pfOngoing => 'চলমান';
+
+  @override
+  String get pfOpenHiring => 'নিয়োগ';
+
+  @override
+  String get pfOpenInternships => 'ইন্টার্নশিপ';
+
+  @override
+  String get pfOpenMentoring => 'মেন্টরিং';
+
+  @override
+  String get pfOpenReferrals => 'রেফারেল';
+
+  @override
+  String get pfOpenTo => 'আগ্রহী';
+
+  @override
+  String get pfPhone => 'ফোন';
+
+  @override
+  String get pfPortfolio => 'পোর্টফোলিও';
+
+  @override
+  String get pfPrTitle => 'প্রকল্পের নাম';
+
+  @override
+  String get pfRefContact => 'যোগাযোগ';
+
+  @override
+  String get pfRefName => 'নাম';
+
+  @override
+  String get pfRefOrganization => 'প্রতিষ্ঠান';
+
+  @override
+  String get pfRefPrivateNote => 'রেফারেন্স শুধু আপনি ও স্টাফ দেখতে পান।';
+
+  @override
+  String get pfRefRelation => 'সম্পর্ক';
+
+  @override
+  String get pfReligion => 'ধর্ম';
+
+  @override
+  String get pfSecContact => 'যোগাযোগ';
+
+  @override
+  String get pfSecCv => 'সিভি';
+
+  @override
+  String get pfSecEducation => 'শিক্ষাগত যোগ্যতা';
+
+  @override
+  String get pfSecEmployment => 'কর্মজীবন';
+
+  @override
+  String get pfSecLanguages => 'ভাষা';
+
+  @override
+  String get pfSecObjective => 'ক্যারিয়ার লক্ষ্য';
+
+  @override
+  String get pfSecPersonal => 'ব্যক্তিগত তথ্য';
+
+  @override
+  String get pfSecProjects => 'প্রকল্প';
+
+  @override
+  String get pfSecReferences => 'রেফারেন্স';
+
+  @override
+  String get pfSecSkills => 'দক্ষতা';
+
+  @override
+  String get pfSecTraining => 'প্রশিক্ষণ ও সনদ';
+
+  @override
+  String get pfSkillBeginner => 'শিক্ষানবিশ';
+
+  @override
+  String pfSkillCount(int count, int max) {
+    return '$maxটির মধ্যে $countটি দক্ষতা';
+  }
+
+  @override
+  String get pfSkillExpert => 'বিশেষজ্ঞ';
+
+  @override
+  String get pfSkillIntermediate => 'মধ্যম';
+
+  @override
+  String get pfSkillSearch => 'দক্ষতা খুঁজুন বা যোগ করুন';
+
+  @override
+  String get pfTrAttach => 'সনদ সংযুক্ত করুন (ঐচ্ছিক)';
+
+  @override
+  String get pfTrAttached => 'সনদ সংযুক্ত';
+
+  @override
+  String get pfTrProvider => 'প্রদানকারী';
+
+  @override
+  String get pfTrTitle => 'প্রশিক্ষণের নাম';
+
+  @override
+  String get pfVerifiedByStaff => 'স্টাফ যাচাই করেছেন';
+
+  @override
+  String get pfYear => 'বছর';
 }
