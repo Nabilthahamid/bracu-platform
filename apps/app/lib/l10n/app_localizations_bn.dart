@@ -2040,4 +2040,10 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get pfContactLinks => 'লিংক';
+
+  @override
+  String get sendResetLink => 'রিসেট লিংক পাঠান';
+
+  @override
+  String get backToSignIn => 'সাইন ইনে ফিরুন';
 }

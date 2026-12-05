@@ -2037,4 +2037,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pfContactLinks => 'Links';
+
+  @override
+  String get sendResetLink => 'Send reset link';
+
+  @override
+  String get backToSignIn => 'Back to sign in';
 }

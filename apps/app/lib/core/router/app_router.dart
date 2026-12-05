@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../features/auth/controllers/auth_controller.dart';
 import '../../features/auth/views/account_view.dart';
+import '../../features/auth/views/reset_password_view.dart';
 import '../../features/auth/views/sign_in_view.dart';
 import '../../features/forum/views/ask_question_screen.dart';
 import '../../features/opportunities/models/opportunity.dart';
@@ -48,6 +49,10 @@ GoRouter buildRouter(Ref ref) {
     authControllerProvider.select((s) => s.user?.id),
     (_, _) => refresh.value++,
   );
+  ref.listen(
+    authControllerProvider.select((s) => s.recovery),
+    (_, _) => refresh.value++,
+  );
   ref.onDispose(refresh.dispose);
 
   return GoRouter(
@@ -55,6 +60,11 @@ GoRouter buildRouter(Ref ref) {
     redirect: (context, state) {
       final signedIn = ref.read(authControllerProvider).user != null;
       final path = state.matchedLocation;
+      // A password-reset link signs the person in for one purpose: choosing a new password.
+      if (ref.read(authControllerProvider).recovery &&
+          path != '/reset-password') {
+        return '/reset-password';
+      }
       const protectedPaths = [
         '/account',
         '/profile',
@@ -90,6 +100,10 @@ GoRouter buildRouter(Ref ref) {
     },
     routes: [
       GoRoute(path: '/', builder: (context, state) => const HomeView()),
+      GoRoute(
+        path: '/reset-password',
+        builder: (context, state) => const ResetPasswordView(),
+      ),
       GoRoute(
         path: '/sign-in',
         builder: (context, state) => SignInView(

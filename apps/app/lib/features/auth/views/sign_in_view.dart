@@ -22,6 +22,7 @@ class _SignInViewState extends ConsumerState<SignInView> {
   final _email = TextEditingController();
   final _password = TextEditingController();
   late bool _creating = widget.startCreating;
+  bool _forgot = false;
 
   @override
   void dispose() {
@@ -33,7 +34,9 @@ class _SignInViewState extends ConsumerState<SignInView> {
 
   void _submit() {
     final c = ref.read(authControllerProvider.notifier);
-    if (_creating) {
+    if (_forgot) {
+      c.requestPasswordReset(_email.text);
+    } else if (_creating) {
       c.signUp(_name.text, _email.text, _password.text);
     } else {
       c.signIn(_email.text, _password.text);
@@ -47,7 +50,11 @@ class _SignInViewState extends ConsumerState<SignInView> {
     final l = AppLocalizations.of(context);
     final state = ref.watch(authControllerProvider);
     return Scaffold(
-      appBar: AppBar(title: Text(_creating ? l.createAccount : l.signIn)),
+      appBar: AppBar(
+        title: Text(
+          _forgot ? l.forgotPassword : (_creating ? l.createAccount : l.signIn),
+        ),
+      ),
       body: Center(
         child: SingleChildScrollView(
           padding: const EdgeInsets.all(24),
@@ -64,13 +71,15 @@ class _SignInViewState extends ConsumerState<SignInView> {
                       const Center(child: IconBadge(Icons.school, size: 56)),
                       const SizedBox(height: 12),
                       Text(
-                        _creating ? l.createAccount : l.signIn,
+                        _forgot
+                            ? l.forgotPassword
+                            : (_creating ? l.createAccount : l.signIn),
                         textAlign: TextAlign.center,
                         style: Theme.of(context).textTheme.headlineSmall
                             ?.copyWith(fontWeight: FontWeight.w800),
                       ),
                       const SizedBox(height: 20),
-                      if (_creating) ...[
+                      if (_creating && !_forgot) ...[
                         TextField(
                           key: const Key('nameField'),
                           controller: _name,
@@ -90,34 +99,37 @@ class _SignInViewState extends ConsumerState<SignInView> {
                         autofillHints: const [AutofillHints.email],
                         decoration: InputDecoration(labelText: l.emailLabel),
                       ),
-                      const SizedBox(height: 12),
-                      TextField(
-                        key: const Key('passwordField'),
-                        controller: _password,
-                        obscureText: !_showPassword,
-                        textInputAction: TextInputAction.done,
-                        autofillHints: [
-                          _creating
-                              ? AutofillHints.newPassword
-                              : AutofillHints.password,
-                        ],
-                        onSubmitted: (_) => state.busy ? null : _submit(),
-                        decoration: InputDecoration(
-                          labelText: l.passwordLabel,
-                          helperText: _creating ? l.passwordHelp : null,
-                          helperMaxLines: 3,
-                          suffixIcon: IconButton(
-                            key: const Key('togglePassword'),
-                            icon: Icon(
-                              _showPassword
-                                  ? Icons.visibility_off
-                                  : Icons.visibility,
+                      if (!_forgot) ...[
+                        const SizedBox(height: 12),
+                        TextField(
+                          key: const Key('passwordField'),
+                          controller: _password,
+                          obscureText: !_showPassword,
+                          textInputAction: TextInputAction.done,
+                          autofillHints: [
+                            _creating
+                                ? AutofillHints.newPassword
+                                : AutofillHints.password,
+                          ],
+                          onSubmitted: (_) => state.busy ? null : _submit(),
+                          decoration: InputDecoration(
+                            labelText: l.passwordLabel,
+                            helperText: _creating ? l.passwordHelp : null,
+                            helperMaxLines: 3,
+                            suffixIcon: IconButton(
+                              key: const Key('togglePassword'),
+                              icon: Icon(
+                                _showPassword
+                                    ? Icons.visibility_off
+                                    : Icons.visibility,
+                              ),
+                              onPressed: () => setState(
+                                () => _showPassword = !_showPassword,
+                              ),
                             ),
-                            onPressed: () =>
-                                setState(() => _showPassword = !_showPassword),
                           ),
                         ),
-                      ),
+                      ],
                       const SizedBox(height: 16),
                       if (state.failure != null)
                         Padding(
@@ -149,20 +161,47 @@ class _SignInViewState extends ConsumerState<SignInView> {
                                   strokeWidth: 2,
                                 ),
                               )
-                            : Text(_creating ? l.createAccount : l.signIn),
+                            : Text(
+                                _forgot
+                                    ? l.sendResetLink
+                                    : (_creating ? l.createAccount : l.signIn),
+                              ),
                       ),
-                      TextButton(
-                        key: const Key('toggleModeButton'),
-                        onPressed: () {
-                          ref
-                              .read(authControllerProvider.notifier)
-                              .clearMessages();
-                          setState(() => _creating = !_creating);
-                        },
-                        child: Text(
-                          _creating ? l.switchToSignIn : l.switchToCreate,
+                      if (!_creating && !_forgot)
+                        TextButton(
+                          key: const Key('forgotButton'),
+                          onPressed: () {
+                            ref
+                                .read(authControllerProvider.notifier)
+                                .clearMessages();
+                            setState(() => _forgot = true);
+                          },
+                          child: Text(l.forgotPassword),
                         ),
-                      ),
+                      if (_forgot)
+                        TextButton(
+                          key: const Key('backToSignIn'),
+                          onPressed: () {
+                            ref
+                                .read(authControllerProvider.notifier)
+                                .clearMessages();
+                            setState(() => _forgot = false);
+                          },
+                          child: Text(l.backToSignIn),
+                        ),
+                      if (!_forgot)
+                        TextButton(
+                          key: const Key('toggleModeButton'),
+                          onPressed: () {
+                            ref
+                                .read(authControllerProvider.notifier)
+                                .clearMessages();
+                            setState(() => _creating = !_creating);
+                          },
+                          child: Text(
+                            _creating ? l.switchToSignIn : l.switchToCreate,
+                          ),
+                        ),
                       const SizedBox(height: 16),
                       const Center(child: LanguageSwitch()),
                     ],

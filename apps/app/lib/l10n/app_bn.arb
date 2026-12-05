@@ -669,5 +669,7 @@
   "pfVerifiedMember": "যাচাই করা সদস্য",
   "pfAddInfo": "যোগ করুন",
   "pfLocation": "অবস্থান",
-  "pfContactLinks": "লিংক"
+  "pfContactLinks": "লিংক",
+  "sendResetLink": "রিসেট লিংক পাঠান",
+  "backToSignIn": "সাইন ইনে ফিরুন"
 }

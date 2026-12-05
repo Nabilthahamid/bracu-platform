@@ -784,5 +784,7 @@
   "pfVerifiedMember": "Verified member",
   "pfAddInfo": "Add",
   "pfLocation": "Location",
-  "pfContactLinks": "Links"
+  "pfContactLinks": "Links",
+  "sendResetLink": "Send reset link",
+  "backToSignIn": "Back to sign in"
 }
