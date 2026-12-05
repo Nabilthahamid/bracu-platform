@@ -9,6 +9,7 @@ import '../../features/home/views/home_view.dart';
 import '../../features/privacy/views/privacy_view.dart';
 import '../../features/profile/views/profile_view.dart';
 import '../../features/resume/views/resume_view.dart';
+import '../../features/staff/views/staff_queue_view.dart';
 import '../../features/verification/views/verify_view.dart';
 
 /// Builds the router. Signed-out people are sent to /sign-in when they ask for /account,
@@ -32,6 +33,7 @@ GoRouter buildRouter(Ref ref) {
         '/privacy',
         '/verify',
         '/profile/resume',
+        '/staff/verifications',
       ];
       if (!signedIn && protectedPaths.contains(path)) return '/sign-in';
       if (signedIn && path == '/sign-in') return '/account';
@@ -61,6 +63,10 @@ GoRouter buildRouter(Ref ref) {
       GoRoute(
         path: '/profile/resume',
         builder: (context, state) => const ResumeView(),
+      ),
+      GoRoute(
+        path: '/staff/verifications',
+        builder: (context, state) => const StaffQueueView(),
       ),
     ],
   );

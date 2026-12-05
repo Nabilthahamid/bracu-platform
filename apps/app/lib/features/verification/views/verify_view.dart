@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../core/errors.dart';
 import '../../../core/widgets/failure_text.dart';
+import '../../../core/widgets/verification_text.dart';
 import '../../../l10n/app_localizations.dart';
 import '../controllers/verification_controller.dart';
 import '../models/verification_models.dart';
@@ -32,12 +33,6 @@ class _VerifyViewState extends ConsumerState<VerifyView> {
     _token.dispose();
     super.dispose();
   }
-
-  String _method(AppLocalizations l, String m) => switch (m) {
-    'alumni_record' => l.methodAlumniRecord,
-    'manual_review' => l.methodManualReview,
-    _ => l.methodBracuEmail,
-  };
 
   String _status(AppLocalizations l, String s) => switch (s) {
     'approved' => l.verifyApproved,
@@ -87,7 +82,7 @@ class _VerifyViewState extends ConsumerState<VerifyView> {
                       for (final r in state.records)
                         ListTile(
                           key: Key('verification-${r.id}'),
-                          title: Text(_method(l, r.method)),
+                          title: Text(verificationMethodText(l, r.method)),
                           trailing: Text(_status(l, r.status)),
                         ),
                     const Divider(height: 32),

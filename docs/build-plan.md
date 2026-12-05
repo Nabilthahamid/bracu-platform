@@ -106,6 +106,8 @@ cd apps/app && flutter analyze && flutter test && cd ../.. && bash scripts/check
 
 **Tests:** pgTAP for every new table and function (A cannot read B; staff-only; status only via functions); widget and controller tests for each screen.
 
+**Status (2026-12-05):** database and server rules are done and tested (127 pgTAP tests). App screens built: profile, skills/education/work, consent settings, data requests, verification status and claim-your-record, and resume import with autofill (`docs/features/`). Not built: staff verification queue screen (dropped by the user for now; the SQL function exists), password reset screens, avatar upload, Firebase push, interactive landing page.
+
 **Done when:** a fake alumnus can claim a record, a fake student can be verified by hand, profiles obey the visibility setting, and the standard checks pass.
 
 ---
