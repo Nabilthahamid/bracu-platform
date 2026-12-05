@@ -20,6 +20,8 @@ class Settings(BaseSettings):
     supabase_jwt_secret: str = ""
     supabase_jwks_url: str = ""
     database_url: str = ""
+    supabase_url: str = ""
+    supabase_service_role_key: str = ""  # server only; never in the app or git
 
 
 @lru_cache
