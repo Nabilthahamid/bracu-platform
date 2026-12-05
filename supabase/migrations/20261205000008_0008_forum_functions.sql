@@ -499,7 +499,14 @@ begin
   p_limit := least(greatest(coalesce(p_limit, 20), 1), 20);
   p_offset := greatest(coalesce(p_offset, 0), 0);
   if nullif(btrim(coalesce(p_query, '')), '') is not null then
-    tsq := websearch_to_tsquery('simple', p_query);
+    -- Every word is a prefix match ("scholar" finds "scholarship"). The 'simple' config has no
+    -- stemmer, and Bangla words carry suffixes (ইন্টার্নশিপ / ইন্টার্নশিপের), so an exact match
+    -- would miss them. Operator characters are stripped so user input cannot break the query.
+    select to_tsquery('simple', string_agg(quote_literal(w) || ':*', ' & '))
+      into tsq
+      from regexp_split_to_table(
+             regexp_replace(left(p_query, 200), '[''\\&|!():*<>"]', ' ', 'g'), '\s+') w
+     where w <> '';
   end if;
 
   return query
