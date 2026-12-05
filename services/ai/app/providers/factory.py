@@ -32,3 +32,19 @@ def build_embeddings(settings: Settings) -> Embeddings:
             model_kwargs={"dimensions": settings.embedding_dimensions},
         )
     return DeterministicFakeEmbedding(size=settings.embedding_dimensions)
+
+
+def build_resume_llm(settings: Settings) -> BaseChatModel:
+    """Model for resume reading. "ollama" is local, so no resume text goes to another server."""
+    if settings.resume_llm == "ollama":
+        from langchain_ollama import ChatOllama
+
+        return ChatOllama(
+            model=settings.ollama_model,
+            base_url=settings.ollama_base_url,
+            temperature=0,
+            format="json",
+        )
+    if settings.resume_llm == "bedrock":
+        return build_chat_model(settings.model_copy(update={"ai_provider": "bedrock"}))
+    return FakeListChatModel(responses=["{}"])

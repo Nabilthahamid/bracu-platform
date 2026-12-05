@@ -1,0 +1,34 @@
+"""Worker process: `python -m app.workers.run`. Polls the job queue and runs the handlers."""
+
+import time
+
+from app.config import get_settings
+from app.providers.factory import build_resume_llm
+from app.services.access import PgConsentStore
+from app.services.resume.ocr import build_ocr
+from app.workers.jobs import PgJobQueue, SupabaseAdmin, make_handlers, run_once
+from app.workers.resume_job import PgResumeStore, make_resume_handler
+
+
+def main() -> None:
+    s = get_settings()
+    if not (s.database_url and s.supabase_url and s.supabase_service_role_key):
+        raise SystemExit("DATABASE_URL, SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are required")
+    admin = SupabaseAdmin(s.supabase_url, s.supabase_service_role_key)
+    handlers = make_handlers(admin)
+    handlers["resume_parse"] = make_resume_handler(
+        storage=admin,
+        store=PgResumeStore(s.database_url),
+        consents=PgConsentStore(s.database_url),
+        ocr=build_ocr(),
+        llm=build_resume_llm(s),
+    )
+    queue = PgJobQueue(s.database_url)
+    print("worker started", flush=True)
+    while True:
+        if not run_once(queue, handlers):
+            time.sleep(2)
+
+
+if __name__ == "__main__":
+    main()

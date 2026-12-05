@@ -58,6 +58,11 @@ class SupabaseAdmin:
         )
         r.raise_for_status()
 
+    def download_object(self, bucket: str, key: str) -> bytes:
+        r = self._client.get(f"{self._url}/storage/v1/object/{bucket}/{key}", headers=self._headers)
+        r.raise_for_status()
+        return r.content
+
 
 Handler = Callable[[dict[str, Any]], None]
 

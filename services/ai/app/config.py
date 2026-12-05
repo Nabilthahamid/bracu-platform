@@ -15,6 +15,10 @@ class Settings(BaseSettings):
     bedrock_model_id: str = ""
     bedrock_embedding_model_id: str = "amazon.titan-embed-text-v2:0"
     embedding_dimensions: int = Field(default=1024, gt=0)
+    # Resume reading runs on a local model by default, so resumes never leave the machine.
+    resume_llm: Literal["fake", "ollama", "bedrock"] = "fake"
+    ollama_base_url: str = "http://127.0.0.1:11434"
+    ollama_model: str = "qwen2.5:7b"
     ai_daily_limit: int = Field(default=20, gt=0)
     retrieval_top_k: int = Field(default=4, gt=0)
     supabase_jwt_secret: str = ""
