@@ -1,0 +1,20 @@
+name: supabase
+on: pull_request
+
+jobs:
+  db:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+      - run: supabase start
+      - run: supabase db reset
+      - run: supabase db lint --fail-on error
+      - run: supabase test db
+      - name: RLS check (must return zero rows)
+        run: |
+          out=$(docker exec supabase_db_$(basename "$PWD") psql -U postgres -d postgres -At -f - < scripts/check_rls.sql)
+          echo "$out"
+          test -z "$out"
