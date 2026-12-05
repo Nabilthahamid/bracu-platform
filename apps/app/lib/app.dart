@@ -18,14 +18,12 @@ class App extends ConsumerStatefulWidget {
 }
 
 class _AppState extends ConsumerState<App> {
-  late final GoRouter _router = widget.router ?? buildRouter();
-
   @override
   Widget build(BuildContext context) {
     return MaterialApp.router(
       onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
       theme: buildTheme(),
-      routerConfig: _router,
+      routerConfig: widget.router ?? ref.watch(routerProvider),
       locale: ref.watch(localeProvider),
       supportedLocales: supportedLocales,
       localizationsDelegates: AppLocalizations.localizationsDelegates,

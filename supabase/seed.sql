@@ -8,6 +8,9 @@ insert into public.departments (id, school_id, code, name) values
   ('20000000-0000-0000-0000-000000000001', '10000000-0000-0000-0000-000000000001', 'FCS', 'Fake Computer Science'),
   ('20000000-0000-0000-0000-000000000002', '10000000-0000-0000-0000-000000000001', 'FEE', 'Fake Electrical Engineering');
 
+-- The sign-up triggers (migration 0003) would reject .test emails, so skip triggers for this seed.
+set session_replication_role = replica;
+
 -- Auth users (local only) so you can sign in while developing.
 insert into auth.users (
   id, instance_id, aud, role, email, encrypted_password, email_confirmed_at,
@@ -59,3 +62,5 @@ insert into public.consents (user_id, purpose, policy_version, granted) values
 insert into public.knowledge_sources (id, kind, title, approval, approved_at) values
   ('c0000000-0000-0000-0000-000000000001', 'ocsar_guide', 'Fake resume guide', 'approved', now()),
   ('c0000000-0000-0000-0000-000000000002', 'ocsar_guide', 'Fake draft notes', 'draft', null);
+
+set session_replication_role = origin;

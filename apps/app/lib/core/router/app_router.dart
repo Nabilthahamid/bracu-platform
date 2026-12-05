@@ -1,7 +1,43 @@
+import 'package:flutter/foundation.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../features/auth/controllers/auth_controller.dart';
+import '../../features/auth/views/account_view.dart';
+import '../../features/auth/views/sign_in_view.dart';
 import '../../features/home/views/home_view.dart';
 
-GoRouter buildRouter() => GoRouter(
-  routes: [GoRoute(path: '/', builder: (context, state) => const HomeView())],
-);
+/// Builds the router. Signed-out people are sent to /sign-in when they ask for /account,
+/// and signed-in people are sent to /account when they open /sign-in.
+GoRouter buildRouter(Ref ref) {
+  final refresh = ValueNotifier<int>(0);
+  ref.listen(
+    authControllerProvider.select((s) => s.user?.id),
+    (_, _) => refresh.value++,
+  );
+  ref.onDispose(refresh.dispose);
+
+  return GoRouter(
+    refreshListenable: refresh,
+    redirect: (context, state) {
+      final signedIn = ref.read(authControllerProvider).user != null;
+      final path = state.matchedLocation;
+      if (!signedIn && path == '/account') return '/sign-in';
+      if (signedIn && path == '/sign-in') return '/account';
+      return null;
+    },
+    routes: [
+      GoRoute(path: '/', builder: (context, state) => const HomeView()),
+      GoRoute(
+        path: '/sign-in',
+        builder: (context, state) => const SignInView(),
+      ),
+      GoRoute(
+        path: '/account',
+        builder: (context, state) => const AccountView(),
+      ),
+    ],
+  );
+}
+
+final routerProvider = Provider<GoRouter>(buildRouter);

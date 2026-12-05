@@ -6,5 +6,36 @@
   "homeSignedOut": "আপনি এখন সাইন-ইন করা নেই। সাইন-ইন সুবিধা পরের ধাপে আসছে।",
   "languageLabel": "ভাষা",
   "languageEnglish": "English",
-  "languageBangla": "বাংলা"
+  "languageBangla": "বাংলা",
+  "signIn": "সাইন ইন",
+  "createAccount": "অ্যাকাউন্ট খুলুন",
+  "emailLabel": "BRACU ইমেইল",
+  "passwordLabel": "পাসওয়ার্ড",
+  "fullNameLabel": "পূর্ণ নাম",
+  "passwordHelp": "কমপক্ষে ১০ অক্ষর, তাতে একটি বড় হাতের অক্ষর, একটি ছোট হাতের অক্ষর ও একটি সংখ্যা থাকতে হবে।",
+  "switchToCreate": "নতুন? অ্যাকাউন্ট খুলুন",
+  "switchToSignIn": "আগে থেকেই অ্যাকাউন্ট আছে? সাইন ইন করুন",
+  "signOut": "সাইন আউট",
+  "accountTitle": "আমার অ্যাকাউন্ট",
+  "signedInAs": "{email} হিসেবে সাইন ইন করা আছে",
+  "emailNotConfirmedYet": "আপনার ইমেইল এখনো নিশ্চিত করা হয়নি। আমরা যে লিংক পাঠিয়েছি সেটি খুলুন।",
+  "checkEmailNotice": "অ্যাকাউন্ট খোলা হয়েছে। আপনার ইমেইলে একটি নিশ্চিতকরণ লিংক পাঠিয়েছি। লিংকটি খুলে তারপর সাইন ইন করুন।",
+  "errEmailInvalid": "সঠিক ইমেইল ঠিকানা দিন।",
+  "errNotBracu": "আপনার BRACU ইমেইল ব্যবহার করুন (যেটি @g.bracu.ac.bd দিয়ে শেষ হয়)।",
+  "errPasswordWeak": "পাসওয়ার্ড দুর্বল। কমপক্ষে ১০ অক্ষর দিন, সঙ্গে বড় হাতের অক্ষর, ছোট হাতের অক্ষর ও সংখ্যা রাখুন।",
+  "errNameRequired": "আপনার পূর্ণ নাম লিখুন।",
+  "errInvalidCredentials": "ইমেইল বা পাসওয়ার্ড ভুল।",
+  "errEmailNotConfirmed": "আগে ইমেইল নিশ্চিত করুন। আমরা যে লিংক পাঠিয়েছি সেটি খুলুন।",
+  "errEmailTaken": "এই ইমেইল দিয়ে আগেই অ্যাকাউন্ট খোলা হয়েছে।",
+  "errNetwork": "সার্ভারের সঙ্গে যোগাযোগ করা যাচ্ছে না। ইন্টারনেট দেখে আবার চেষ্টা করুন।",
+  "errUnknown": "কিছু একটা ভুল হয়েছে। আবার চেষ্টা করুন।",
+  "homeSignIn": "সাইন ইন",
+  "homeMyAccount": "আমার অ্যাকাউন্ট",
+  "@signedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  }
 }

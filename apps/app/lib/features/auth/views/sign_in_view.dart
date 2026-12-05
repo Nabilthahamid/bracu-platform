@@ -1,0 +1,142 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../../../core/widgets/language_switch.dart';
+import '../../../l10n/app_localizations.dart';
+import '../controllers/auth_controller.dart';
+import 'auth_messages.dart';
+
+class SignInView extends ConsumerStatefulWidget {
+  const SignInView({super.key});
+
+  @override
+  ConsumerState<SignInView> createState() => _SignInViewState();
+}
+
+class _SignInViewState extends ConsumerState<SignInView> {
+  final _name = TextEditingController();
+  final _email = TextEditingController();
+  final _password = TextEditingController();
+  bool _creating = false;
+
+  @override
+  void dispose() {
+    _name.dispose();
+    _email.dispose();
+    _password.dispose();
+    super.dispose();
+  }
+
+  void _submit() {
+    final c = ref.read(authControllerProvider.notifier);
+    if (_creating) {
+      c.signUp(_name.text, _email.text, _password.text);
+    } else {
+      c.signIn(_email.text, _password.text);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final state = ref.watch(authControllerProvider);
+    return Scaffold(
+      appBar: AppBar(title: Text(_creating ? l.createAccount : l.signIn)),
+      body: Center(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(24),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 420),
+            child: AutofillGroup(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  if (_creating) ...[
+                    TextField(
+                      key: const Key('nameField'),
+                      controller: _name,
+                      textInputAction: TextInputAction.next,
+                      autofillHints: const [AutofillHints.name],
+                      decoration: InputDecoration(labelText: l.fullNameLabel),
+                    ),
+                    const SizedBox(height: 12),
+                  ],
+                  TextField(
+                    key: const Key('emailField'),
+                    controller: _email,
+                    keyboardType: TextInputType.emailAddress,
+                    textInputAction: TextInputAction.next,
+                    autofillHints: const [AutofillHints.email],
+                    decoration: InputDecoration(labelText: l.emailLabel),
+                  ),
+                  const SizedBox(height: 12),
+                  TextField(
+                    key: const Key('passwordField'),
+                    controller: _password,
+                    obscureText: true,
+                    textInputAction: TextInputAction.done,
+                    autofillHints: [
+                      _creating
+                          ? AutofillHints.newPassword
+                          : AutofillHints.password,
+                    ],
+                    onSubmitted: (_) => state.busy ? null : _submit(),
+                    decoration: InputDecoration(
+                      labelText: l.passwordLabel,
+                      helperText: _creating ? l.passwordHelp : null,
+                      helperMaxLines: 3,
+                    ),
+                  ),
+                  const SizedBox(height: 16),
+                  if (state.failure != null)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 12),
+                      child: Text(
+                        failureText(l, state.failure!),
+                        key: const Key('authError'),
+                        style: TextStyle(
+                          color: Theme.of(context).colorScheme.error,
+                        ),
+                      ),
+                    ),
+                  if (state.notice != null)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 12),
+                      child: Text(
+                        noticeText(l, state.notice!),
+                        key: const Key('authNotice'),
+                      ),
+                    ),
+                  FilledButton(
+                    key: const Key('submitButton'),
+                    onPressed: state.busy ? null : _submit,
+                    child: state.busy
+                        ? const SizedBox(
+                            height: 18,
+                            width: 18,
+                            child: CircularProgressIndicator(strokeWidth: 2),
+                          )
+                        : Text(_creating ? l.createAccount : l.signIn),
+                  ),
+                  TextButton(
+                    key: const Key('toggleModeButton'),
+                    onPressed: () {
+                      ref.read(authControllerProvider.notifier).clearMessages();
+                      setState(() => _creating = !_creating);
+                    },
+                    child: Text(
+                      _creating ? l.switchToSignIn : l.switchToCreate,
+                    ),
+                  ),
+                  const SizedBox(height: 16),
+                  const Center(child: LanguageSwitch()),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

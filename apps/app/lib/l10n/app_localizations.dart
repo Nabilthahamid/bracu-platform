@@ -136,6 +136,150 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'বাংলা'**
   String get languageBangla;
+
+  /// No description provided for @signIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in'**
+  String get signIn;
+
+  /// No description provided for @createAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Create account'**
+  String get createAccount;
+
+  /// No description provided for @emailLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'BRACU email'**
+  String get emailLabel;
+
+  /// No description provided for @passwordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Password'**
+  String get passwordLabel;
+
+  /// No description provided for @fullNameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Full name'**
+  String get fullNameLabel;
+
+  /// No description provided for @passwordHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'At least 10 characters with a capital letter, a small letter and a number.'**
+  String get passwordHelp;
+
+  /// No description provided for @switchToCreate.
+  ///
+  /// In en, this message translates to:
+  /// **'New here? Create an account'**
+  String get switchToCreate;
+
+  /// No description provided for @switchToSignIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Already have an account? Sign in'**
+  String get switchToSignIn;
+
+  /// No description provided for @signOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out'**
+  String get signOut;
+
+  /// No description provided for @accountTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My account'**
+  String get accountTitle;
+
+  /// No description provided for @signedInAs.
+  ///
+  /// In en, this message translates to:
+  /// **'Signed in as {email}'**
+  String signedInAs(String email);
+
+  /// No description provided for @emailNotConfirmedYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Your email is not confirmed yet. Open the link we sent you.'**
+  String get emailNotConfirmedYet;
+
+  /// No description provided for @checkEmailNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Account created. We sent a confirmation link to your email. Open it, then sign in.'**
+  String get checkEmailNotice;
+
+  /// No description provided for @errEmailInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid email address.'**
+  String get errEmailInvalid;
+
+  /// No description provided for @errNotBracu.
+  ///
+  /// In en, this message translates to:
+  /// **'Use your BRACU email (ending in @g.bracu.ac.bd).'**
+  String get errNotBracu;
+
+  /// No description provided for @errPasswordWeak.
+  ///
+  /// In en, this message translates to:
+  /// **'Password is too weak. Use at least 10 characters with a capital letter, a small letter and a number.'**
+  String get errPasswordWeak;
+
+  /// No description provided for @errNameRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your full name.'**
+  String get errNameRequired;
+
+  /// No description provided for @errInvalidCredentials.
+  ///
+  /// In en, this message translates to:
+  /// **'Email or password is wrong.'**
+  String get errInvalidCredentials;
+
+  /// No description provided for @errEmailNotConfirmed.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm your email first. Open the link we sent you.'**
+  String get errEmailNotConfirmed;
+
+  /// No description provided for @errEmailTaken.
+  ///
+  /// In en, this message translates to:
+  /// **'An account with this email already exists.'**
+  String get errEmailTaken;
+
+  /// No description provided for @errNetwork.
+  ///
+  /// In en, this message translates to:
+  /// **'Cannot reach the server. Check your connection and try again.'**
+  String get errNetwork;
+
+  /// No description provided for @errUnknown.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong. Please try again.'**
+  String get errUnknown;
+
+  /// No description provided for @homeSignIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in'**
+  String get homeSignIn;
+
+  /// No description provided for @homeMyAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'My account'**
+  String get homeMyAccount;
 }
 
 class _AppLocalizationsDelegate

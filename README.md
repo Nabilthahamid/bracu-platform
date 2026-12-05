@@ -39,6 +39,8 @@ flutter run -d chrome \
   --dart-define=SUPABASE_URL=http://127.0.0.1:54321 \
   --dart-define=SUPABASE_PUBLISHABLE_KEY=<publishable key from `supabase status`>
 ```
+Sign-up needs a BRACU address (`@g.bracu.ac.bd` or `@bracu.ac.bd`; ASSUMPTION, to confirm with OCSAR) and a password of 10+ characters with upper-case, lower-case and a digit. Confirmation emails land in the local inbox at http://127.0.0.1:54324 (Mailpit). Fake seed users (password `dev-only-password`): `student.one@example.test`, `alumna.one@example.test`, `staff.one@example.test`.
+
 Without both `--dart-define` values the app stops at start-up with a clear error. Use the publishable key only, never the `service_role`/secret key. Android: add `-d <emulator>`. iOS needs a Mac.
 
 ## 3. Supabase (local only)

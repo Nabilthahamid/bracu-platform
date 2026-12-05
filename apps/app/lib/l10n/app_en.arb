@@ -6,5 +6,36 @@
   "homeSignedOut": "You are signed out. Sign-in is coming in the next phase.",
   "languageLabel": "Language",
   "languageEnglish": "English",
-  "languageBangla": "বাংলা"
+  "languageBangla": "বাংলা",
+  "signIn": "Sign in",
+  "createAccount": "Create account",
+  "emailLabel": "BRACU email",
+  "passwordLabel": "Password",
+  "fullNameLabel": "Full name",
+  "passwordHelp": "At least 10 characters with a capital letter, a small letter and a number.",
+  "switchToCreate": "New here? Create an account",
+  "switchToSignIn": "Already have an account? Sign in",
+  "signOut": "Sign out",
+  "accountTitle": "My account",
+  "signedInAs": "Signed in as {email}",
+  "emailNotConfirmedYet": "Your email is not confirmed yet. Open the link we sent you.",
+  "checkEmailNotice": "Account created. We sent a confirmation link to your email. Open it, then sign in.",
+  "errEmailInvalid": "Enter a valid email address.",
+  "errNotBracu": "Use your BRACU email (ending in @g.bracu.ac.bd).",
+  "errPasswordWeak": "Password is too weak. Use at least 10 characters with a capital letter, a small letter and a number.",
+  "errNameRequired": "Enter your full name.",
+  "errInvalidCredentials": "Email or password is wrong.",
+  "errEmailNotConfirmed": "Confirm your email first. Open the link we sent you.",
+  "errEmailTaken": "An account with this email already exists.",
+  "errNetwork": "Cannot reach the server. Check your connection and try again.",
+  "errUnknown": "Something went wrong. Please try again.",
+  "homeSignIn": "Sign in",
+  "homeMyAccount": "My account",
+  "@signedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  }
 }

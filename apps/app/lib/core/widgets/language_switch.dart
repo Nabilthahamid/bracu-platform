@@ -11,11 +11,13 @@ class LanguageSwitch extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     final current = ref.watch(localeProvider).languageCode;
-    return Row(
-      mainAxisSize: MainAxisSize.min,
+    return Wrap(
+      alignment: WrapAlignment.center,
+      crossAxisAlignment: WrapCrossAlignment.center,
+      spacing: 8,
+      runSpacing: 8,
       children: [
         Text(l10n.languageLabel),
-        const SizedBox(width: 8),
         SegmentedButton<String>(
           segments: [
             ButtonSegment(value: 'en', label: Text(l10n.languageEnglish)),

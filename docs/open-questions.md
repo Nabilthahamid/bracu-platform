@@ -24,3 +24,6 @@ For a lawyer or the university. Nothing here is a legal conclusion. Where the dr
 15. Does the university need to approve the pilot (ethics or IT review) and the use of BRAC's name and logo?
 16. Who handles a deletion or access request from a user, and in how many days?
 17. After the pilot: who runs, funds and moderates the app?
+
+18. Which email domains count as BRACU? The app currently accepts `@g.bracu.ac.bd` (students) and `@bracu.ac.bd` (staff): ASSUMPTION. How do alumni who no longer use a BRACU address sign up (claim link sent to the personal email in OCSAR's list)?
+19. When a person asks us to delete their account, what exactly must be removed (auth login, profile, posts, files)? The app keeps a `users` row separate from the login, so deletion needs its own procedure.
