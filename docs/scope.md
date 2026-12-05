@@ -13,7 +13,7 @@ OCSAR contact: [NAME AND ROLE — not yet provided, see open-questions.md Q1]
 | F4 | Opportunities and referral tracking | Alumni post jobs and referrals; students track what they applied for. |
 | F5 | Career assistant with citations | An AI assistant that answers career questions and shows its sources. |
 | F6 | Q&A forum | Public questions and answers, with moderation. |
-| F7 | Office hours and mock interview booking | Alumni offer time slots; students book them. |
+| F7 | Meeting requests (office hours, mock interviews) | A student asks an alumnus for a meeting; both sides offer times until one accepts; both get an in-app notification 1 hour before, and an email unless they turn it off. Changed from slot booking (to confirm with OCSAR). |
 | F8 | Resume, SOP and CV review | Upload a document; an alumnus gives feedback. |
 | F9 | Admission results database | Students share where they were admitted, with proof, for others to learn from. |
 | F10 | Impact dashboard, events, announcements | OCSAR sees usage and outcomes; users see events and news. |
