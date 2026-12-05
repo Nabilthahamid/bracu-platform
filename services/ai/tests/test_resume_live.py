@@ -82,6 +82,11 @@ def _run_worker(llm) -> None:
 
 
 def _clean() -> None:
+    if SERVICE:
+        SupabaseAdmin(URL, SERVICE).remove_objects(
+            "user-files",
+            [f"{STUDENT_ONE}/resume/scripted.pdf", f"{STUDENT_ONE}/resume/ollama.pdf"],
+        )
     with psycopg.connect(DB, autocommit=True) as c:
         c.execute("delete from public.jobs where type = 'resume_parse'")
         c.execute("delete from public.profile_suggestions where user_id = %s", (STUDENT_ONE,))
@@ -116,10 +121,16 @@ def test_whole_flow_with_the_real_local_model():
         httpx.get(f"{s.ollama_base_url}/api/version", timeout=2).raise_for_status()
     except httpx.HTTPError:
         pytest.skip("Ollama is not running")
+    import time
+
+    llm = build_resume_llm(s)
+    llm.invoke("{}")  # warm-up, as the worker does at start-up
     token = _login()
+    started = time.time()
     sid = _upload_and_request(token, "ollama")
-    _run_worker(build_resume_llm(s))
+    _run_worker(llm)
     row = _row(token, sid)
+    print(f"REAL MODEL: request to ready in {time.time() - started:.1f}s")
     assert row["parse_status"] == "ready", row
     r = row["suggested"]
     print("REAL MODEL RESULT:", r)
