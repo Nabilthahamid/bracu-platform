@@ -1,6 +1,6 @@
 # BRACU Alumni & Student Platform
 
-Flutter app + Supabase (Postgres, Auth, Storage) + FastAPI AI service (AWS Bedrock, LangChain, LangGraph, RAG on pgvector). Read `CLAUDE.md` for the rules and `docs/` for the OCSAR documents.
+Flutter app + Supabase (Postgres, Auth, Storage) + FastAPI AI service (AWS Bedrock, LangChain, LangGraph, RAG on pgvector). Read `CLAUDE.md` for the rules, `docs/build-plan.md` for the 8-phase plan and current progress, and `docs/` for the OCSAR documents.
 
 **Status:** app shell, AI service and Supabase migration 0001 (14 tables, RLS, pgTAP tests) are built and tested. Later phases add the other tables from `bracu_platform_v2.dbml`.
 
