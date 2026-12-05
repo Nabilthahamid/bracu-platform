@@ -205,3 +205,8 @@ insert into public.opportunities (id, type, title, organization, company_id, pos
    'a0000000-0000-0000-0000-000000000002', 'Pay a registration fee first and send your NID. Contact on WhatsApp only. Apply today!',
    '{"skills": [], "min_cgpa": null, "degree": null}', null, true, false, null,
    'https://wa.me/8801700000000', null, 'flagged', 1, null, null);
+
+-- F7: the fake alumna also offers meetings, so a student can ask her in the demo.
+insert into public.alumni_open_to (user_id, referrals, office_hours, topics)
+values ('a0000000-0000-0000-0000-000000000003', true, true, array['careers', 'backend'])
+on conflict (user_id) do update set office_hours = true, topics = excluded.topics;
