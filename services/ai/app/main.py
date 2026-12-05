@@ -15,6 +15,8 @@ from app.services.access import (
     DailyLimiter,
     InMemoryConsentStore,
     InMemoryStaffStore,
+    PgConsentStore,
+    PgStaffStore,
     StaffStore,
 )
 from app.services.graph import build_graph
@@ -38,10 +40,16 @@ def build_deps(settings: Settings) -> Deps:
     store: VectorStore = (
         PgVectorStore(settings.database_url) if settings.database_url else InMemoryVectorStore()
     )
-    # ASSUMPTION: Postgres-backed consent/staff stores arrive once the DBML defines `consents`.
-    # Until then nobody has consent, so the service fails closed.
-    consents = InMemoryConsentStore()
-    staff = InMemoryStaffStore()
+    # With a database, consent and staff come from Postgres. Without one the in-memory stores
+    # are empty, so the service fails closed: nobody has consent and nobody is staff.
+    consents: ConsentStore
+    staff: StaffStore
+    if settings.database_url:
+        consents = PgConsentStore(settings.database_url)
+        staff = PgStaffStore(settings.database_url)
+    else:
+        consents = InMemoryConsentStore()
+        staff = InMemoryStaffStore()
     limiter = DailyLimiter(settings.ai_daily_limit)
     graph = build_graph(llm, embeddings, store, consents, limiter, settings.retrieval_top_k)
     return Deps(settings, llm, embeddings, store, consents, staff, limiter, graph)

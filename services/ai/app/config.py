@@ -18,6 +18,7 @@ class Settings(BaseSettings):
     ai_daily_limit: int = Field(default=20, gt=0)
     retrieval_top_k: int = Field(default=4, gt=0)
     supabase_jwt_secret: str = ""
+    supabase_jwks_url: str = ""
     database_url: str = ""
 
 

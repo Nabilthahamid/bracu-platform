@@ -24,8 +24,10 @@ uv run uvicorn app.main:create_app --factory --reload   # http://127.0.0.1:8000/
 ```
 By default `AI_PROVIDER=fake`. To use real Bedrock (your own AWS account, model access enabled), set in your shell, never in git:
 `AI_PROVIDER=bedrock`, `AWS_REGION`, `BEDROCK_MODEL_ID`, and your usual AWS credentials/profile.
-Set `SUPABASE_JWT_SECRET` (from `supabase status`) so logins can be verified, and `DATABASE_URL` to use pgvector instead of the in-memory store.
-Note: until the `consents` table exists, nobody has `ai_processing` consent, so `/v1/assistant/ask` returns 403 (fails closed).
+Set `SUPABASE_JWKS_URL` (local: `http://127.0.0.1:54321/auth/v1/.well-known/jwks.json`) so real Supabase logins (ES256) can be verified; `SUPABASE_JWT_SECRET` is only for older HS256 projects. Set `DATABASE_URL` (local: `postgresql://postgres:postgres@127.0.0.1:54322/postgres`) to read consent and staff roles from Postgres and to use pgvector; without it the service fails closed (nobody has consent).
+
+Integration tests against local Supabase (needs `supabase start`): `RUN_INTEGRATION=1 SUPABASE_PUBLISHABLE_KEY=<key> uv run pytest -m integration --no-cov`.
+The daily AI limit is still counted in memory per process; a database-backed limit needs `ai_usage_logs` (a later phase).
 
 ## 2. Flutter app
 ```bash

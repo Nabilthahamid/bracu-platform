@@ -18,7 +18,8 @@ def current_user(
     if creds is None:
         raise HTTPException(status_code=401, detail="login required")
     try:
-        return verify_token(creds.credentials, request.app.state.deps.settings.supabase_jwt_secret)
+        cfg = request.app.state.deps.settings
+        return verify_token(creds.credentials, cfg.supabase_jwt_secret, cfg.supabase_jwks_url)
     except AuthError as exc:
         raise HTTPException(status_code=401, detail=str(exc)) from exc
 

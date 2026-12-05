@@ -4,6 +4,7 @@ from datetime import date
 from typing import Protocol
 
 import jwt
+import psycopg
 
 from app.schemas.models import User
 
@@ -12,11 +13,30 @@ class AuthError(Exception):
     """Missing, invalid or expired token."""
 
 
-def verify_token(token: str, secret: str) -> User:
-    if not secret:
+_jwks_clients: dict[str, jwt.PyJWKClient] = {}
+
+
+def _jwks_client(url: str) -> jwt.PyJWKClient:
+    if url not in _jwks_clients:
+        _jwks_clients[url] = jwt.PyJWKClient(url, cache_keys=True, lifespan=600)
+    return _jwks_clients[url]
+
+
+def verify_token(token: str, secret: str = "", jwks_url: str = "") -> User:
+    """Verify a Supabase access token.
+
+    Current Supabase projects sign with asymmetric keys (ES256/RS256): give `jwks_url`.
+    Older projects use a shared HS256 secret: give `secret`. If neither is set, fail closed.
+    """
+    if not secret and not jwks_url:
         raise AuthError("server has no JWT secret configured")
     try:
-        claims = jwt.decode(token, secret, algorithms=["HS256"], audience="authenticated")
+        if jwks_url:
+            key = _jwks_client(jwks_url).get_signing_key_from_jwt(token).key
+            algorithms = ["ES256", "RS256"]
+        else:
+            key, algorithms = secret, ["HS256"]
+        claims = jwt.decode(token, key, algorithms=algorithms, audience="authenticated")
     except jwt.PyJWTError as exc:
         raise AuthError("invalid token") from exc
     sub = claims.get("sub")
@@ -64,3 +84,38 @@ class DailyLimiter:
             return False
         self._counts[key] = used + 1
         return True
+
+
+class PgConsentStore:
+    """Reads the append-only consents ledger. The newest row for a purpose wins, so a
+    withdrawal (a newer row with granted = false) takes effect at once."""
+
+    def __init__(self, database_url: str) -> None:
+        self._url = database_url
+
+    def has_consent(self, user_id: str, purpose: str) -> bool:
+        with psycopg.connect(self._url) as conn, conn.cursor() as cur:
+            cur.execute(
+                "select granted, revoked_at from public.consents "
+                "where user_id = %s and purpose = %s order by granted_at desc, id desc limit 1",
+                (user_id, purpose),
+            )
+            row = cur.fetchone()
+        return bool(row and row[0] and row[1] is None)
+
+
+class PgStaffStore:
+    def __init__(self, database_url: str) -> None:
+        self._url = database_url
+
+    def is_staff(self, user_id: str) -> bool:
+        with psycopg.connect(self._url) as conn, conn.cursor() as cur:
+            cur.execute(
+                "select exists (select 1 from public.user_roles ur "
+                "join public.roles r on r.id = ur.role_id "
+                "join public.users u on u.id = ur.user_id "
+                "where ur.user_id = %s and r.code in ('ocsar_staff', 'admin') "
+                "and u.status = 'active' and u.deleted_at is null)",
+                (user_id,),
+            )
+            return bool(cur.fetchone()[0])

@@ -1,7 +1,9 @@
-"""Vector stores: in-memory (tests) and pgvector (Supabase Postgres)."""
+"""Vector stores: in-memory (tests) and pgvector (Supabase Postgres, migration 0002)."""
 
 import math
 from typing import Protocol
+
+import psycopg
 
 from app.schemas.models import Chunk
 
@@ -39,29 +41,42 @@ def _to_pg(vec: list[float]) -> str:
 
 
 class PgVectorStore:
-    """pgvector store. Expects migration 0002 (knowledge_chunks, match_chunks).
+    """pgvector store over knowledge_sources / knowledge_chunks.
 
-    Needs a running Postgres, so it is covered by integration tests only.
+    `Chunk.source_id` must be a UUID. Documents reaching `add` were already approved by
+    staff (see ingest), so their source row is stored as approved. `search` calls
+    match_chunks(), which returns approved sources only.
     """
 
     def __init__(self, database_url: str) -> None:
         self._url = database_url
 
     def add(self, chunks: list[Chunk]) -> int:
-        import psycopg
-
         with psycopg.connect(self._url) as conn, conn.cursor() as cur:
+            seen: set[str] = set()
+            index: dict[str, int] = {}
             for c in chunks:
+                if c.source_id not in seen:
+                    seen.add(c.source_id)
+                    cur.execute(
+                        "insert into public.knowledge_sources (id, kind, title, approval, approved_at, "
+                        "last_indexed_at) values (%s, 'ocsar_guide', %s, 'approved', now(), now()) "
+                        "on conflict (id) do update set last_indexed_at = now()",
+                        (c.source_id, c.title),
+                    )
+                i = index.get(c.source_id, 0)
+                index[c.source_id] = i + 1
                 cur.execute(
-                    "insert into public.knowledge_chunks (source_id, title, body, embedding) "
-                    "values (%s, %s, %s, %s::vector)",
-                    (c.source_id, c.title, c.text, _to_pg(c.embedding)),
+                    "insert into public.knowledge_chunks (source_id, chunk_index, content, embedding) "
+                    "values (%s, %s, %s, %s::extensions.vector)",
+                    (c.source_id, i, c.text, _to_pg(c.embedding)),
                 )
         return len(chunks)
 
     def search(self, embedding: list[float], k: int) -> list[Chunk]:
-        import psycopg
-
         with psycopg.connect(self._url) as conn, conn.cursor() as cur:
-            cur.execute("select * from public.match_chunks(%s::vector, %s)", (_to_pg(embedding), k))
-            return [Chunk(source_id=r[0], title=r[1], text=r[2]) for r in cur.fetchall()]
+            cur.execute(
+                "select source_id, title, content from public.match_chunks(%s::extensions.vector, %s)",
+                (_to_pg(embedding), k),
+            )
+            return [Chunk(source_id=str(r[0]), title=r[1], text=r[2]) for r in cur.fetchall()]
