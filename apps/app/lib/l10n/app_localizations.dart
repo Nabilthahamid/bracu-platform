@@ -280,6 +280,990 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'My account'**
   String get homeMyAccount;
+
+  /// No description provided for @hubProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'My profile'**
+  String get hubProfile;
+
+  /// No description provided for @hubProfileSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Headline, education, work and skills'**
+  String get hubProfileSub;
+
+  /// No description provided for @hubPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy and consents'**
+  String get hubPrivacy;
+
+  /// No description provided for @hubPrivacySub.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose what we may do with your data'**
+  String get hubPrivacySub;
+
+  /// No description provided for @hubVerify.
+  ///
+  /// In en, this message translates to:
+  /// **'Verification'**
+  String get hubVerify;
+
+  /// No description provided for @hubVerifySub.
+  ///
+  /// In en, this message translates to:
+  /// **'Your status and alumni record claim'**
+  String get hubVerifySub;
+
+  /// No description provided for @hubStaffQueue.
+  ///
+  /// In en, this message translates to:
+  /// **'Verification queue'**
+  String get hubStaffQueue;
+
+  /// No description provided for @hubStaffQueueSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff only: approve or reject'**
+  String get hubStaffQueueSub;
+
+  /// No description provided for @profileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My profile'**
+  String get profileTitle;
+
+  /// No description provided for @headlineLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Headline'**
+  String get headlineLabel;
+
+  /// No description provided for @bioLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'About me'**
+  String get bioLabel;
+
+  /// No description provided for @batchYearLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Batch / graduation year'**
+  String get batchYearLabel;
+
+  /// No description provided for @cityLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'City'**
+  String get cityLabel;
+
+  /// No description provided for @countryLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Country'**
+  String get countryLabel;
+
+  /// No description provided for @linkedinLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'LinkedIn link (https://...)'**
+  String get linkedinLabel;
+
+  /// No description provided for @githubLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'GitHub link (https://...)'**
+  String get githubLabel;
+
+  /// No description provided for @visibilityLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Who can see my profile'**
+  String get visibilityLabel;
+
+  /// No description provided for @visibilityPublic.
+  ///
+  /// In en, this message translates to:
+  /// **'Everyone signed in'**
+  String get visibilityPublic;
+
+  /// No description provided for @visibilityBracuOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified BRACU members'**
+  String get visibilityBracuOnly;
+
+  /// No description provided for @visibilityPrivate.
+  ///
+  /// In en, this message translates to:
+  /// **'Only me'**
+  String get visibilityPrivate;
+
+  /// No description provided for @visibilityHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Private profiles do not appear in search or mentor lists.'**
+  String get visibilityHelp;
+
+  /// No description provided for @saveButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get saveButton;
+
+  /// No description provided for @savedMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved.'**
+  String get savedMessage;
+
+  /// No description provided for @alumniBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified alumni'**
+  String get alumniBadge;
+
+  /// No description provided for @educationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Education'**
+  String get educationTitle;
+
+  /// No description provided for @workTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Work'**
+  String get workTitle;
+
+  /// No description provided for @skillsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Skills'**
+  String get skillsTitle;
+
+  /// No description provided for @addButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get addButton;
+
+  /// No description provided for @deleteButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get deleteButton;
+
+  /// No description provided for @cancelButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancelButton;
+
+  /// No description provided for @noneYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing added yet.'**
+  String get noneYet;
+
+  /// No description provided for @institutionLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'School / university'**
+  String get institutionLabel;
+
+  /// No description provided for @degreeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Degree'**
+  String get degreeLabel;
+
+  /// No description provided for @fieldLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Field of study'**
+  String get fieldLabel;
+
+  /// No description provided for @startYearLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Start year'**
+  String get startYearLabel;
+
+  /// No description provided for @endYearLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'End year'**
+  String get endYearLabel;
+
+  /// No description provided for @jobTitleLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Job title'**
+  String get jobTitleLabel;
+
+  /// No description provided for @companyLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Company'**
+  String get companyLabel;
+
+  /// No description provided for @currentJobLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'I work here now'**
+  String get currentJobLabel;
+
+  /// No description provided for @descriptionLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Description (optional)'**
+  String get descriptionLabel;
+
+  /// No description provided for @skillLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Skill'**
+  String get skillLabel;
+
+  /// No description provided for @levelLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Level (1 to 5)'**
+  String get levelLabel;
+
+  /// No description provided for @errHeadlineLong.
+  ///
+  /// In en, this message translates to:
+  /// **'Headline must be 200 characters or fewer.'**
+  String get errHeadlineLong;
+
+  /// No description provided for @errBioLong.
+  ///
+  /// In en, this message translates to:
+  /// **'About me must be 2000 characters or fewer.'**
+  String get errBioLong;
+
+  /// No description provided for @errUrlInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Links must start with https://'**
+  String get errUrlInvalid;
+
+  /// No description provided for @errYearInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid year or number.'**
+  String get errYearInvalid;
+
+  /// No description provided for @errYearOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'End year cannot be before start year.'**
+  String get errYearOrder;
+
+  /// No description provided for @errRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Please fill in the required field.'**
+  String get errRequired;
+
+  /// No description provided for @errPermission.
+  ///
+  /// In en, this message translates to:
+  /// **'You are not allowed to do that.'**
+  String get errPermission;
+
+  /// No description provided for @errNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Not found.'**
+  String get errNotFound;
+
+  /// No description provided for @errInvalidInput.
+  ///
+  /// In en, this message translates to:
+  /// **'Those values were not accepted.'**
+  String get errInvalidInput;
+
+  /// No description provided for @loadingFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load. Pull back and try again.'**
+  String get loadingFailed;
+
+  /// No description provided for @privacyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy and consents'**
+  String get privacyTitle;
+
+  /// No description provided for @privacyIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Each choice is separate. You can change your mind at any time.'**
+  String get privacyIntro;
+
+  /// No description provided for @consentAiTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'AI processing'**
+  String get consentAiTitle;
+
+  /// No description provided for @consentAiDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Let AI helpers read your questions and documents. If off, AI features are disabled for you.'**
+  String get consentAiDesc;
+
+  /// No description provided for @consentAdmissionsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Share admission results'**
+  String get consentAdmissionsTitle;
+
+  /// No description provided for @consentAdmissionsDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Show your admission result to other verified users. If off, it stays private.'**
+  String get consentAdmissionsDesc;
+
+  /// No description provided for @consentProfileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile visibility'**
+  String get consentProfileTitle;
+
+  /// No description provided for @consentProfileDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Let other users find and see your profile. If off, mentor matching and booking are limited.'**
+  String get consentProfileDesc;
+
+  /// No description provided for @consentAnalyticsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Analytics'**
+  String get consentAnalyticsTitle;
+
+  /// No description provided for @consentAnalyticsDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Count your activity in OCSAR\'s impact dashboard. If off, you are left out of per-person counts.'**
+  String get consentAnalyticsDesc;
+
+  /// No description provided for @requestsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your data rights'**
+  String get requestsTitle;
+
+  /// No description provided for @requestAccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for a copy of my data'**
+  String get requestAccess;
+
+  /// No description provided for @requestCorrect.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask to correct my data'**
+  String get requestCorrect;
+
+  /// No description provided for @requestErase.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask to delete my data'**
+  String get requestErase;
+
+  /// No description provided for @requestWithdraw.
+  ///
+  /// In en, this message translates to:
+  /// **'Withdraw consent'**
+  String get requestWithdraw;
+
+  /// No description provided for @requestDetailLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Details (optional)'**
+  String get requestDetailLabel;
+
+  /// No description provided for @requestSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send request'**
+  String get requestSend;
+
+  /// No description provided for @requestSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Request sent. OCSAR will reply.'**
+  String get requestSent;
+
+  /// No description provided for @requestHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'Your requests'**
+  String get requestHistory;
+
+  /// No description provided for @requestStatusOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get requestStatusOpen;
+
+  /// No description provided for @requestStatusInProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'In progress'**
+  String get requestStatusInProgress;
+
+  /// No description provided for @requestStatusDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get requestStatusDone;
+
+  /// No description provided for @requestStatusRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Declined'**
+  String get requestStatusRejected;
+
+  /// No description provided for @eraseWarning.
+  ///
+  /// In en, this message translates to:
+  /// **'Deleting removes your profile, skills, files and login. This cannot be undone.'**
+  String get eraseWarning;
+
+  /// No description provided for @verifyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Verification'**
+  String get verifyTitle;
+
+  /// No description provided for @verifyStatusTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your verification'**
+  String get verifyStatusTitle;
+
+  /// No description provided for @verifyNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No verification yet.'**
+  String get verifyNone;
+
+  /// No description provided for @verifyApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved'**
+  String get verifyApproved;
+
+  /// No description provided for @verifyPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending'**
+  String get verifyPending;
+
+  /// No description provided for @verifyRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Not approved'**
+  String get verifyRejected;
+
+  /// No description provided for @methodBracuEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'BRACU email'**
+  String get methodBracuEmail;
+
+  /// No description provided for @methodAlumniRecord.
+  ///
+  /// In en, this message translates to:
+  /// **'Alumni record'**
+  String get methodAlumniRecord;
+
+  /// No description provided for @methodManualReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Manual review'**
+  String get methodManualReview;
+
+  /// No description provided for @claimTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Claim your alumni record'**
+  String get claimTitle;
+
+  /// No description provided for @claimHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'OCSAR gave you a claim code. Paste it here to link your record. Each code works once.'**
+  String get claimHelp;
+
+  /// No description provided for @claimTokenLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Claim code'**
+  String get claimTokenLabel;
+
+  /// No description provided for @claimButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Claim record'**
+  String get claimButton;
+
+  /// No description provided for @claimDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done. You are now verified as alumni.'**
+  String get claimDone;
+
+  /// No description provided for @errClaimInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'That code is wrong or has expired. Ask OCSAR for a new one.'**
+  String get errClaimInvalid;
+
+  /// No description provided for @errClaimDifferentEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'This code was issued to a different email address.'**
+  String get errClaimDifferentEmail;
+
+  /// No description provided for @errClaimNotActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm your email first, then try again.'**
+  String get errClaimNotActive;
+
+  /// No description provided for @errClaimEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Paste your claim code.'**
+  String get errClaimEmpty;
+
+  /// No description provided for @staffQueueTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Verification queue'**
+  String get staffQueueTitle;
+
+  /// No description provided for @approveButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve'**
+  String get approveButton;
+
+  /// No description provided for @rejectButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject'**
+  String get rejectButton;
+
+  /// No description provided for @queueEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing waiting.'**
+  String get queueEmpty;
+
+  /// No description provided for @reviewDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Decision saved.'**
+  String get reviewDone;
+
+  /// No description provided for @staffOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'This page is for OCSAR staff.'**
+  String get staffOnly;
+
+  /// No description provided for @forgotPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Forgot password?'**
+  String get forgotPassword;
+
+  /// No description provided for @resetEmailSent.
+  ///
+  /// In en, this message translates to:
+  /// **'If that address has an account, we sent a reset link.'**
+  String get resetEmailSent;
+
+  /// No description provided for @resetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a new password'**
+  String get resetTitle;
+
+  /// No description provided for @newPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'New password'**
+  String get newPasswordLabel;
+
+  /// No description provided for @updatePasswordButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Update password'**
+  String get updatePasswordButton;
+
+  /// No description provided for @passwordUpdated.
+  ///
+  /// In en, this message translates to:
+  /// **'Password updated.'**
+  String get passwordUpdated;
+
+  /// No description provided for @landingHeroTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your BRAC University network, in one place'**
+  String get landingHeroTitle;
+
+  /// No description provided for @landingHeroSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Students, alumni and OCSAR staff: verified profiles, mentoring, a Q&A forum and real opportunities. Pilot version.'**
+  String get landingHeroSub;
+
+  /// No description provided for @landingCtaCreate.
+  ///
+  /// In en, this message translates to:
+  /// **'Create account'**
+  String get landingCtaCreate;
+
+  /// No description provided for @landingCtaExplore.
+  ///
+  /// In en, this message translates to:
+  /// **'Explore features'**
+  String get landingCtaExplore;
+
+  /// No description provided for @landingBrand.
+  ///
+  /// In en, this message translates to:
+  /// **'BRACU Alumni & Student Platform'**
+  String get landingBrand;
+
+  /// No description provided for @audienceTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick your role to see what is in it for you'**
+  String get audienceTitle;
+
+  /// No description provided for @audAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Everyone'**
+  String get audAll;
+
+  /// No description provided for @audStudent.
+  ///
+  /// In en, this message translates to:
+  /// **'Student'**
+  String get audStudent;
+
+  /// No description provided for @audAlumni.
+  ///
+  /// In en, this message translates to:
+  /// **'Alumni'**
+  String get audAlumni;
+
+  /// No description provided for @audStaff.
+  ///
+  /// In en, this message translates to:
+  /// **'OCSAR staff'**
+  String get audStaff;
+
+  /// No description provided for @audAllDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'One verified community: students find guidance, alumni give back, OCSAR sees what works.'**
+  String get audAllDesc;
+
+  /// No description provided for @audStudentDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Find a mentor, ask alumni, book mock interviews, get your CV reviewed and learn from real admission results.'**
+  String get audStudentDesc;
+
+  /// No description provided for @audAlumniDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Share your experience on your terms: offer office hours, answer questions, post opportunities and give referrals. Pause any time.'**
+  String get audAlumniDesc;
+
+  /// No description provided for @audStaffDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify alumni, moderate the community, post events and announcements, and see the impact in one dashboard.'**
+  String get audStaffDesc;
+
+  /// No description provided for @featuresTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'What you can do'**
+  String get featuresTitle;
+
+  /// No description provided for @statusLive.
+  ///
+  /// In en, this message translates to:
+  /// **'Available now'**
+  String get statusLive;
+
+  /// No description provided for @statusSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Coming soon'**
+  String get statusSoon;
+
+  /// No description provided for @featureAudiences.
+  ///
+  /// In en, this message translates to:
+  /// **'Best for'**
+  String get featureAudiences;
+
+  /// No description provided for @feature1Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified identity and profiles'**
+  String get feature1Title;
+
+  /// No description provided for @feature1Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign up with your BRACU email or claim your alumni record. Keep your profile, education, work and skills in one place and choose who sees it.'**
+  String get feature1Desc;
+
+  /// No description provided for @feature2Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Mentor matching'**
+  String get feature2Title;
+
+  /// No description provided for @feature2Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Tell us your goal, such as MS abroad or a software job, and meet alumni who have done it. Mentors can set a limit and pause.'**
+  String get feature2Desc;
+
+  /// No description provided for @feature3Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask Router'**
+  String get feature3Title;
+
+  /// No description provided for @feature3Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Send one question and it goes to the right alumni for you. Fair weekly limits keep alumni from being overloaded.'**
+  String get feature3Desc;
+
+  /// No description provided for @feature4Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Opportunities and referrals'**
+  String get feature4Title;
+
+  /// No description provided for @feature4Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Jobs, internships and scholarships posted by verified alumni, with referral tracking. Every post is checked for scams.'**
+  String get feature4Desc;
+
+  /// No description provided for @feature5Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Career assistant'**
+  String get feature5Title;
+
+  /// No description provided for @feature5Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'An AI helper that answers career questions using only OCSAR-approved sources, and shows you where each answer came from.'**
+  String get feature5Desc;
+
+  /// No description provided for @feature6Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Q&A forum'**
+  String get feature6Title;
+
+  /// No description provided for @feature6Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask in public or privately, even anonymously. Moderators keep it respectful.'**
+  String get feature6Desc;
+
+  /// No description provided for @feature7Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Office hours and mock interviews'**
+  String get feature7Title;
+
+  /// No description provided for @feature7Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Book a slot with an alumnus and add it to your calendar.'**
+  String get feature7Desc;
+
+  /// No description provided for @feature8Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume, SOP and CV review'**
+  String get feature8Title;
+
+  /// No description provided for @feature8Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload a document and get human feedback from an alumnus. Your files stay private.'**
+  String get feature8Desc;
+
+  /// No description provided for @feature9Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Admission results'**
+  String get feature9Title;
+
+  /// No description provided for @feature9Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'See where people were admitted and what worked, with proof checked by staff. Shared only with consent.'**
+  String get feature9Desc;
+
+  /// No description provided for @feature10Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Events, announcements and impact'**
+  String get feature10Title;
+
+  /// No description provided for @feature10Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Stay informed, join events and let OCSAR see what is helping people.'**
+  String get feature10Desc;
+
+  /// No description provided for @stepsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'How it works'**
+  String get stepsTitle;
+
+  /// No description provided for @step1Title.
+  ///
+  /// In en, this message translates to:
+  /// **'1. Sign up'**
+  String get step1Title;
+
+  /// No description provided for @step1Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Use your BRACU email, or the claim code OCSAR sent to alumni.'**
+  String get step1Desc;
+
+  /// No description provided for @step2Title.
+  ///
+  /// In en, this message translates to:
+  /// **'2. Get verified'**
+  String get step2Title;
+
+  /// No description provided for @step2Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm your email. Staff check the rest by hand when needed.'**
+  String get step2Desc;
+
+  /// No description provided for @step3Title.
+  ///
+  /// In en, this message translates to:
+  /// **'3. Connect and grow'**
+  String get step3Title;
+
+  /// No description provided for @step3Desc.
+  ///
+  /// In en, this message translates to:
+  /// **'Fill in your profile and start using the features as they open.'**
+  String get step3Desc;
+
+  /// No description provided for @trustTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your data, your choice'**
+  String get trustTitle;
+
+  /// No description provided for @trustBody.
+  ///
+  /// In en, this message translates to:
+  /// **'We ask for four separate permissions. You can change any of them at any time, and you can ask for a copy of your data or for it to be deleted.'**
+  String get trustBody;
+
+  /// No description provided for @faqTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Questions'**
+  String get faqTitle;
+
+  /// No description provided for @faq1Q.
+  ///
+  /// In en, this message translates to:
+  /// **'Who can join?'**
+  String get faq1Q;
+
+  /// No description provided for @faq1A.
+  ///
+  /// In en, this message translates to:
+  /// **'Current students and alumni of BRAC University. Students sign up with a BRACU email. Alumni use the claim code from OCSAR.'**
+  String get faq1A;
+
+  /// No description provided for @faq2Q.
+  ///
+  /// In en, this message translates to:
+  /// **'Is it free?'**
+  String get faq2Q;
+
+  /// No description provided for @faq2A.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes. There are no payments in this version.'**
+  String get faq2A;
+
+  /// No description provided for @faq3Q.
+  ///
+  /// In en, this message translates to:
+  /// **'Who can see my profile?'**
+  String get faq3Q;
+
+  /// No description provided for @faq3A.
+  ///
+  /// In en, this message translates to:
+  /// **'Only you, unless you allow it. You choose between everyone signed in, verified BRACU members, or only you.'**
+  String get faq3A;
+
+  /// No description provided for @faq4Q.
+  ///
+  /// In en, this message translates to:
+  /// **'What happens to my data?'**
+  String get faq4Q;
+
+  /// No description provided for @faq4A.
+  ///
+  /// In en, this message translates to:
+  /// **'It is stored securely and used only for the purposes you agree to. Read the privacy notice or ask OCSAR to delete it.'**
+  String get faq4A;
+
+  /// No description provided for @landingFooter.
+  ///
+  /// In en, this message translates to:
+  /// **'Pilot version for OCSAR, BRAC University. Features open step by step.'**
+  String get landingFooter;
+
+  /// No description provided for @landingCtaBottom.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready to join?'**
+  String get landingCtaBottom;
 }
 
 class _AppLocalizationsDelegate

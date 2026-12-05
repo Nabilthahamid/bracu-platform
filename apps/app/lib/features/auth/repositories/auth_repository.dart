@@ -19,6 +19,13 @@ abstract class AuthRepository {
     required String fullName,
   });
   Future<void> signOut();
+
+  /// Emails a reset link. Always completes the same way, so it cannot reveal who has an account.
+  Future<void> sendPasswordReset(String email);
+
+  /// Fires when the person opens a reset link and may now choose a new password.
+  Stream<void> recoveryEvents();
+  Future<void> updatePassword(String newPassword);
 }
 
 /// Maps a Supabase error to a [AuthFailure]. Pure, so it can be unit tested.
@@ -104,6 +111,31 @@ class SupabaseAuthRepository implements AuthRepository {
 
   @override
   Future<void> signOut() => _client.auth.signOut();
+
+  @override
+  Future<void> sendPasswordReset(String email) async {
+    try {
+      await _client.auth.resetPasswordForEmail(email);
+    } catch (e) {
+      final f = mapAuthError(e);
+      if (f == AuthFailure.network) throw AuthFailureException(f);
+      // Any other answer is hidden on purpose: the screen says "if the address exists...".
+    }
+  }
+
+  @override
+  Stream<void> recoveryEvents() => _client.auth.onAuthStateChange
+      .where((e) => e.event == AuthChangeEvent.passwordRecovery)
+      .map((_) {});
+
+  @override
+  Future<void> updatePassword(String newPassword) async {
+    try {
+      await _client.auth.updateUser(UserAttributes(password: newPassword));
+    } catch (e) {
+      throw AuthFailureException(mapAuthError(e));
+    }
+  }
 }
 
 final authRepositoryProvider = Provider<AuthRepository>(

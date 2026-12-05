@@ -15,4 +15,6 @@ String failureText(AppLocalizations l, AuthFailure f) => switch (f) {
 
 String noticeText(AppLocalizations l, AuthNotice n) => switch (n) {
   AuthNotice.checkEmail => l.checkEmailNotice,
+  AuthNotice.resetEmailSent => l.resetEmailSent,
+  AuthNotice.passwordUpdated => l.passwordUpdated,
 };

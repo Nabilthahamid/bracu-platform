@@ -13,7 +13,11 @@ class AuthController extends Notifier<AuthState> {
     final sub = repo.authChanges().listen((user) {
       state = state.copyWith(user: user, busy: false);
     });
+    final rec = repo.recoveryEvents().listen((_) {
+      state = state.copyWith(recovery: true, failure: null, notice: null);
+    });
     ref.onDispose(sub.cancel);
+    ref.onDispose(rec.cancel);
     return AuthState(user: repo.currentUser);
   }
 
@@ -56,9 +60,42 @@ class AuthController extends Notifier<AuthState> {
     }
   }
 
+  Future<void> requestPasswordReset(String email) async {
+    final bad = validateEmail(email);
+    if (bad != null) return _fail(bad);
+    state = state.copyWith(busy: true, failure: null, notice: null);
+    try {
+      await _repo.sendPasswordReset(email.trim());
+      state = state.copyWith(busy: false, notice: AuthNotice.resetEmailSent);
+    } on AuthFailureException catch (e) {
+      _fail(e.failure);
+    }
+  }
+
+  Future<void> setNewPassword(String password) async {
+    final bad = validatePassword(password);
+    if (bad != null) return _fail(bad);
+    state = state.copyWith(busy: true, failure: null, notice: null);
+    try {
+      await _repo.updatePassword(password);
+      state = state.copyWith(
+        busy: false,
+        recovery: false,
+        notice: AuthNotice.passwordUpdated,
+      );
+    } on AuthFailureException catch (e) {
+      _fail(e.failure);
+    }
+  }
+
   Future<void> signOut() async {
     await _repo.signOut();
-    state = state.copyWith(user: null, failure: null, notice: null);
+    state = state.copyWith(
+      user: null,
+      recovery: false,
+      failure: null,
+      notice: null,
+    );
   }
 
   void _fail(AuthFailure failure) =>

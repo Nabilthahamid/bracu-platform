@@ -113,4 +113,532 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get homeMyAccount => 'আমার অ্যাকাউন্ট';
+
+  @override
+  String get hubProfile => 'আমার প্রোফাইল';
+
+  @override
+  String get hubProfileSub => 'পরিচিতি, পড়াশোনা, কাজ ও দক্ষতা';
+
+  @override
+  String get hubPrivacy => 'গোপনীয়তা ও সম্মতি';
+
+  @override
+  String get hubPrivacySub => 'আপনার তথ্য নিয়ে আমরা কী করতে পারি তা ঠিক করুন';
+
+  @override
+  String get hubVerify => 'যাচাই';
+
+  @override
+  String get hubVerifySub => 'আপনার অবস্থা ও অ্যালামনাই রেকর্ড দাবি';
+
+  @override
+  String get hubStaffQueue => 'যাচাইয়ের তালিকা';
+
+  @override
+  String get hubStaffQueueSub => 'শুধু কর্মীদের জন্য: অনুমোদন বা প্রত্যাখ্যান';
+
+  @override
+  String get profileTitle => 'আমার প্রোফাইল';
+
+  @override
+  String get headlineLabel => 'সংক্ষিপ্ত পরিচিতি';
+
+  @override
+  String get bioLabel => 'আমার সম্পর্কে';
+
+  @override
+  String get batchYearLabel => 'ব্যাচ / পাসের বছর';
+
+  @override
+  String get cityLabel => 'শহর';
+
+  @override
+  String get countryLabel => 'দেশ';
+
+  @override
+  String get linkedinLabel => 'লিংকডইন লিংক (https://...)';
+
+  @override
+  String get githubLabel => 'গিটহাব লিংক (https://...)';
+
+  @override
+  String get visibilityLabel => 'কারা আমার প্রোফাইল দেখতে পারবে';
+
+  @override
+  String get visibilityPublic => 'সাইন-ইন করা সবাই';
+
+  @override
+  String get visibilityBracuOnly => 'যাচাই করা BRACU সদস্যরা';
+
+  @override
+  String get visibilityPrivate => 'শুধু আমি';
+
+  @override
+  String get visibilityHelp =>
+      'ব্যক্তিগত প্রোফাইল খোঁজা বা মেন্টরের তালিকায় আসে না।';
+
+  @override
+  String get saveButton => 'সংরক্ষণ করুন';
+
+  @override
+  String get savedMessage => 'সংরক্ষণ হয়েছে।';
+
+  @override
+  String get alumniBadge => 'যাচাইকৃত অ্যালামনাই';
+
+  @override
+  String get educationTitle => 'পড়াশোনা';
+
+  @override
+  String get workTitle => 'কাজ';
+
+  @override
+  String get skillsTitle => 'দক্ষতা';
+
+  @override
+  String get addButton => 'যোগ করুন';
+
+  @override
+  String get deleteButton => 'মুছুন';
+
+  @override
+  String get cancelButton => 'বাতিল';
+
+  @override
+  String get noneYet => 'এখনো কিছু যোগ করা হয়নি।';
+
+  @override
+  String get institutionLabel => 'স্কুল / বিশ্ববিদ্যালয়';
+
+  @override
+  String get degreeLabel => 'ডিগ্রি';
+
+  @override
+  String get fieldLabel => 'পড়ার বিষয়';
+
+  @override
+  String get startYearLabel => 'শুরুর বছর';
+
+  @override
+  String get endYearLabel => 'শেষের বছর';
+
+  @override
+  String get jobTitleLabel => 'পদের নাম';
+
+  @override
+  String get companyLabel => 'প্রতিষ্ঠান';
+
+  @override
+  String get currentJobLabel => 'এখন এখানেই কাজ করছি';
+
+  @override
+  String get descriptionLabel => 'বিবরণ (ঐচ্ছিক)';
+
+  @override
+  String get skillLabel => 'দক্ষতা';
+
+  @override
+  String get levelLabel => 'মান (১ থেকে ৫)';
+
+  @override
+  String get errHeadlineLong => 'পরিচিতি ২০০ অক্ষরের বেশি হতে পারবে না।';
+
+  @override
+  String get errBioLong => '\"আমার সম্পর্কে\" ২০০০ অক্ষরের বেশি হতে পারবে না।';
+
+  @override
+  String get errUrlInvalid => 'লিংক অবশ্যই https:// দিয়ে শুরু হতে হবে।';
+
+  @override
+  String get errYearInvalid => 'সঠিক বছর বা সংখ্যা দিন।';
+
+  @override
+  String get errYearOrder => 'শেষের বছর শুরুর বছরের আগে হতে পারে না।';
+
+  @override
+  String get errRequired => 'প্রয়োজনীয় ঘরটি পূরণ করুন।';
+
+  @override
+  String get errPermission => 'এই কাজের অনুমতি আপনার নেই।';
+
+  @override
+  String get errNotFound => 'খুঁজে পাওয়া যায়নি।';
+
+  @override
+  String get errInvalidInput => 'এই মানগুলো গ্রহণ করা হয়নি।';
+
+  @override
+  String get loadingFailed => 'লোড করা যায়নি। ফিরে গিয়ে আবার চেষ্টা করুন।';
+
+  @override
+  String get privacyTitle => 'গোপনীয়তা ও সম্মতি';
+
+  @override
+  String get privacyIntro =>
+      'প্রতিটি সিদ্ধান্ত আলাদা। আপনি যেকোনো সময় মত বদলাতে পারেন।';
+
+  @override
+  String get consentAiTitle => 'এআই-এর মাধ্যমে প্রক্রিয়াকরণ';
+
+  @override
+  String get consentAiDesc =>
+      'এআই সহায়করা আপনার প্রশ্ন ও নথি পড়তে পারবে। বন্ধ থাকলে আপনার জন্য এআই সুবিধা চালু হবে না।';
+
+  @override
+  String get consentAdmissionsTitle => 'ভর্তির ফলাফল শেয়ার';
+
+  @override
+  String get consentAdmissionsDesc =>
+      'আপনার ভর্তির ফলাফল অন্য যাচাইকৃত ব্যবহারকারীদের দেখানো হবে। বন্ধ থাকলে ফলাফল শুধু আপনার কাছে থাকবে।';
+
+  @override
+  String get consentProfileTitle => 'প্রোফাইল দৃশ্যমানতা';
+
+  @override
+  String get consentProfileDesc =>
+      'অন্য ব্যবহারকারীরা আপনাকে খুঁজে পাবে ও প্রোফাইল দেখবে। বন্ধ থাকলে মেন্টর খোঁজা ও বুকিং সীমিত হবে।';
+
+  @override
+  String get consentAnalyticsTitle => 'পরিসংখ্যান';
+
+  @override
+  String get consentAnalyticsDesc =>
+      'OCSAR-এর ড্যাশবোর্ডের হিসাবে আপনার কার্যকলাপ গোনা হবে। বন্ধ থাকলে ব্যক্তিভিত্তিক হিসাবের বাইরে থাকবেন।';
+
+  @override
+  String get requestsTitle => 'আপনার তথ্যের অধিকার';
+
+  @override
+  String get requestAccess => 'আমার তথ্যের একটি কপি চাই';
+
+  @override
+  String get requestCorrect => 'আমার তথ্য সংশোধন করতে চাই';
+
+  @override
+  String get requestErase => 'আমার তথ্য মুছে ফেলতে চাই';
+
+  @override
+  String get requestWithdraw => 'সম্মতি তুলে নিতে চাই';
+
+  @override
+  String get requestDetailLabel => 'বিস্তারিত (ঐচ্ছিক)';
+
+  @override
+  String get requestSend => 'অনুরোধ পাঠান';
+
+  @override
+  String get requestSent => 'অনুরোধ পাঠানো হয়েছে। OCSAR উত্তর দেবে।';
+
+  @override
+  String get requestHistory => 'আপনার অনুরোধগুলো';
+
+  @override
+  String get requestStatusOpen => 'খোলা';
+
+  @override
+  String get requestStatusInProgress => 'চলছে';
+
+  @override
+  String get requestStatusDone => 'সম্পন্ন';
+
+  @override
+  String get requestStatusRejected => 'নাকচ';
+
+  @override
+  String get eraseWarning =>
+      'মুছে ফেললে আপনার প্রোফাইল, দক্ষতা, ফাইল ও লগইন চলে যাবে। এটি আর ফেরানো যাবে না।';
+
+  @override
+  String get verifyTitle => 'যাচাই';
+
+  @override
+  String get verifyStatusTitle => 'আপনার যাচাই';
+
+  @override
+  String get verifyNone => 'এখনো কোনো যাচাই হয়নি।';
+
+  @override
+  String get verifyApproved => 'অনুমোদিত';
+
+  @override
+  String get verifyPending => 'অপেক্ষমাণ';
+
+  @override
+  String get verifyRejected => 'অনুমোদিত হয়নি';
+
+  @override
+  String get methodBracuEmail => 'BRACU ইমেইল';
+
+  @override
+  String get methodAlumniRecord => 'অ্যালামনাই রেকর্ড';
+
+  @override
+  String get methodManualReview => 'হাতে-কলমে পর্যালোচনা';
+
+  @override
+  String get claimTitle => 'আপনার অ্যালামনাই রেকর্ড দাবি করুন';
+
+  @override
+  String get claimHelp =>
+      'OCSAR আপনাকে একটি দাবির কোড দিয়েছে। রেকর্ডটি যুক্ত করতে কোডটি এখানে বসান। প্রতিটি কোড একবারই কাজ করে।';
+
+  @override
+  String get claimTokenLabel => 'দাবির কোড';
+
+  @override
+  String get claimButton => 'রেকর্ড দাবি করুন';
+
+  @override
+  String get claimDone => 'হয়ে গেছে। আপনি এখন যাচাইকৃত অ্যালামনাই।';
+
+  @override
+  String get errClaimInvalid =>
+      'কোডটি ভুল অথবা মেয়াদ শেষ। OCSAR-এর কাছ থেকে নতুন কোড নিন।';
+
+  @override
+  String get errClaimDifferentEmail =>
+      'এই কোড অন্য একটি ইমেইল ঠিকানার জন্য দেওয়া হয়েছিল।';
+
+  @override
+  String get errClaimNotActive =>
+      'আগে ইমেইল নিশ্চিত করুন, তারপর আবার চেষ্টা করুন।';
+
+  @override
+  String get errClaimEmpty => 'আপনার দাবির কোড বসান।';
+
+  @override
+  String get staffQueueTitle => 'যাচাইয়ের তালিকা';
+
+  @override
+  String get approveButton => 'অনুমোদন';
+
+  @override
+  String get rejectButton => 'প্রত্যাখ্যান';
+
+  @override
+  String get queueEmpty => 'কিছু অপেক্ষায় নেই।';
+
+  @override
+  String get reviewDone => 'সিদ্ধান্ত সংরক্ষিত হয়েছে।';
+
+  @override
+  String get staffOnly => 'এই পাতা শুধু OCSAR কর্মীদের জন্য।';
+
+  @override
+  String get forgotPassword => 'পাসওয়ার্ড ভুলে গেছেন?';
+
+  @override
+  String get resetEmailSent =>
+      'এই ঠিকানায় অ্যাকাউন্ট থাকলে আমরা একটি রিসেট লিংক পাঠিয়েছি।';
+
+  @override
+  String get resetTitle => 'নতুন পাসওয়ার্ড দিন';
+
+  @override
+  String get newPasswordLabel => 'নতুন পাসওয়ার্ড';
+
+  @override
+  String get updatePasswordButton => 'পাসওয়ার্ড বদলান';
+
+  @override
+  String get passwordUpdated => 'পাসওয়ার্ড বদলানো হয়েছে।';
+
+  @override
+  String get landingHeroTitle =>
+      'আপনার ব্র্যাক ইউনিভার্সিটির নেটওয়ার্ক, এক জায়গায়';
+
+  @override
+  String get landingHeroSub =>
+      'শিক্ষার্থী, প্রাক্তন শিক্ষার্থী ও OCSAR কর্মীদের জন্য: যাচাইকৃত প্রোফাইল, মেন্টরিং, প্রশ্নোত্তরের ফোরাম আর সত্যিকারের সুযোগ। পাইলট সংস্করণ।';
+
+  @override
+  String get landingCtaCreate => 'অ্যাকাউন্ট খুলুন';
+
+  @override
+  String get landingCtaExplore => 'সুবিধাগুলো দেখুন';
+
+  @override
+  String get landingBrand => 'BRACU অ্যালামনাই ও স্টুডেন্ট প্ল্যাটফর্ম';
+
+  @override
+  String get audienceTitle => 'আপনার ভূমিকা বেছে নিন, দেখুন আপনার কী লাভ';
+
+  @override
+  String get audAll => 'সবাই';
+
+  @override
+  String get audStudent => 'শিক্ষার্থী';
+
+  @override
+  String get audAlumni => 'প্রাক্তন শিক্ষার্থী';
+
+  @override
+  String get audStaff => 'OCSAR কর্মী';
+
+  @override
+  String get audAllDesc =>
+      'একটাই যাচাইকৃত সমাজ: শিক্ষার্থীরা পথ খুঁজে পায়, প্রাক্তনরা ফিরিয়ে দেয়, OCSAR দেখে কী কাজ করছে।';
+
+  @override
+  String get audStudentDesc =>
+      'মেন্টর খুঁজুন, প্রাক্তনদের প্রশ্ন করুন, মক ইন্টারভিউ বুক করুন, সিভি দেখিয়ে নিন এবং ভর্তির সত্যিকারের ফলাফল থেকে শিখুন।';
+
+  @override
+  String get audAlumniDesc =>
+      'নিজের শর্তে অভিজ্ঞতা ভাগ করুন: অফিস আওয়ার দিন, প্রশ্নের উত্তর দিন, সুযোগ ও রেফারেল দিন। যখন খুশি থামিয়ে রাখতে পারবেন।';
+
+  @override
+  String get audStaffDesc =>
+      'প্রাক্তনদের যাচাই করুন, সমাজ দেখভাল করুন, ইভেন্ট ও ঘোষণা দিন এবং এক ড্যাশবোর্ডে প্রভাব দেখুন।';
+
+  @override
+  String get featuresTitle => 'আপনি কী করতে পারবেন';
+
+  @override
+  String get statusLive => 'এখনই পাওয়া যাচ্ছে';
+
+  @override
+  String get statusSoon => 'শিগগিরই আসছে';
+
+  @override
+  String get featureAudiences => 'যাদের জন্য';
+
+  @override
+  String get feature1Title => 'যাচাইকৃত পরিচয় ও প্রোফাইল';
+
+  @override
+  String get feature1Desc =>
+      'BRACU ইমেইল দিয়ে সাইন আপ করুন, অথবা আপনার অ্যালামনাই রেকর্ড দাবি করুন। প্রোফাইল, পড়াশোনা, কাজ ও দক্ষতা এক জায়গায় রাখুন এবং কারা দেখবে তা নিজেই ঠিক করুন।';
+
+  @override
+  String get feature2Title => 'মেন্টর মেলানো';
+
+  @override
+  String get feature2Desc =>
+      'আপনার লক্ষ্য জানান, যেমন বিদেশে এমএস বা সফটওয়্যার চাকরি, আর যাঁরা এটা করে দেখিয়েছেন তাঁদের সঙ্গে পরিচিত হন। মেন্টররা সীমা ঠিক করতে ও বিরতি নিতে পারেন।';
+
+  @override
+  String get feature3Title => 'প্রশ্ন পাঠানোর পথ (Ask Router)';
+
+  @override
+  String get feature3Desc =>
+      'একটি প্রশ্ন পাঠান, সেটি আপনার জন্য সবচেয়ে উপযুক্ত প্রাক্তনদের কাছে পৌঁছে যাবে। সাপ্তাহিক সীমা থাকায় প্রাক্তনরা চাপে পড়েন না।';
+
+  @override
+  String get feature4Title => 'সুযোগ ও রেফারেল';
+
+  @override
+  String get feature4Desc =>
+      'যাচাইকৃত প্রাক্তনদের দেওয়া চাকরি, ইন্টার্নশিপ ও বৃত্তি, সঙ্গে রেফারেল ট্র্যাকিং। প্রতিটি পোস্ট প্রতারণার জন্য যাচাই করা হয়।';
+
+  @override
+  String get feature5Title => 'ক্যারিয়ার সহকারী';
+
+  @override
+  String get feature5Desc =>
+      'একটি এআই সহায়ক, যে শুধু OCSAR-অনুমোদিত উৎস থেকে ক্যারিয়ারের প্রশ্নের উত্তর দেয় এবং প্রতিটি উত্তর কোথা থেকে এসেছে তা দেখায়।';
+
+  @override
+  String get feature6Title => 'প্রশ্নোত্তর ফোরাম';
+
+  @override
+  String get feature6Desc =>
+      'প্রকাশ্যে বা ব্যক্তিগতভাবে, এমনকি নাম গোপন রেখেও প্রশ্ন করুন। মডারেটররা আলোচনা ভদ্র রাখেন।';
+
+  @override
+  String get feature7Title => 'অফিস আওয়ার ও মক ইন্টারভিউ';
+
+  @override
+  String get feature7Desc =>
+      'একজন প্রাক্তনের সঙ্গে সময় বুক করুন এবং ক্যালেন্ডারে যোগ করে নিন।';
+
+  @override
+  String get feature8Title => 'রিজিউমি, এসওপি ও সিভি পর্যালোচনা';
+
+  @override
+  String get feature8Desc =>
+      'নথি আপলোড করুন আর একজন প্রাক্তনের কাছ থেকে সরাসরি মতামত পান। আপনার ফাইল ব্যক্তিগত থাকে।';
+
+  @override
+  String get feature9Title => 'ভর্তির ফলাফল';
+
+  @override
+  String get feature9Desc =>
+      'কারা কোথায় ভর্তি হয়েছেন এবং কী কাজে লেগেছে তা দেখুন, প্রমাণ কর্মীরা যাচাই করে দেন। শুধু সম্মতি থাকলেই শেয়ার হয়।';
+
+  @override
+  String get feature10Title => 'ইভেন্ট, ঘোষণা ও প্রভাব';
+
+  @override
+  String get feature10Desc =>
+      'খবর জানুন, ইভেন্টে যোগ দিন, আর OCSAR দেখুক কীসে মানুষের উপকার হচ্ছে।';
+
+  @override
+  String get stepsTitle => 'কীভাবে কাজ করে';
+
+  @override
+  String get step1Title => '১. সাইন আপ';
+
+  @override
+  String get step1Desc =>
+      'আপনার BRACU ইমেইল ব্যবহার করুন, অথবা প্রাক্তনদের জন্য OCSAR-এর পাঠানো দাবির কোড।';
+
+  @override
+  String get step2Title => '২. যাচাই';
+
+  @override
+  String get step2Desc =>
+      'ইমেইল নিশ্চিত করুন। প্রয়োজনে বাকিটা কর্মীরা হাতে যাচাই করেন।';
+
+  @override
+  String get step3Title => '৩. যুক্ত হোন, এগিয়ে যান';
+
+  @override
+  String get step3Desc =>
+      'প্রোফাইল পূরণ করুন এবং সুবিধাগুলো চালু হওয়ার সঙ্গে সঙ্গে ব্যবহার শুরু করুন।';
+
+  @override
+  String get trustTitle => 'আপনার তথ্য, আপনার সিদ্ধান্ত';
+
+  @override
+  String get trustBody =>
+      'আমরা চারটি আলাদা অনুমতি চাই। যেকোনোটি আপনি যেকোনো সময় বদলাতে পারেন, এবং নিজের তথ্যের কপি বা তা মুছে ফেলার অনুরোধও করতে পারেন।';
+
+  @override
+  String get faqTitle => 'প্রশ্ন ও উত্তর';
+
+  @override
+  String get faq1Q => 'কারা যোগ দিতে পারবেন?';
+
+  @override
+  String get faq1A =>
+      'ব্র্যাক ইউনিভার্সিটির বর্তমান শিক্ষার্থী ও প্রাক্তন শিক্ষার্থীরা। শিক্ষার্থীরা BRACU ইমেইল দিয়ে সাইন আপ করেন। প্রাক্তনরা OCSAR-এর দেওয়া দাবির কোড ব্যবহার করেন।';
+
+  @override
+  String get faq2Q => 'এটা কি বিনামূল্যে?';
+
+  @override
+  String get faq2A => 'হ্যাঁ। এই সংস্করণে কোনো টাকা লেনদেন নেই।';
+
+  @override
+  String get faq3Q => 'আমার প্রোফাইল কে দেখতে পাবে?';
+
+  @override
+  String get faq3A =>
+      'আপনি অনুমতি না দিলে শুধু আপনি। বেছে নিতে পারেন: সাইন-ইন করা সবাই, যাচাইকৃত BRACU সদস্যরা, অথবা শুধু আপনি।';
+
+  @override
+  String get faq4Q => 'আমার তথ্যের কী হয়?';
+
+  @override
+  String get faq4A =>
+      'নিরাপদে রাখা হয় এবং শুধু আপনার সম্মতি দেওয়া উদ্দেশ্যেই ব্যবহার হয়। গোপনীয়তা নীতি পড়ুন, অথবা মুছে ফেলতে OCSAR-কে বলুন।';
+
+  @override
+  String get landingFooter =>
+      'OCSAR, ব্র্যাক ইউনিভার্সিটির জন্য পাইলট সংস্করণ। সুবিধাগুলো ধাপে ধাপে চালু হচ্ছে।';
+
+  @override
+  String get landingCtaBottom => 'যোগ দিতে প্রস্তুত?';
 }

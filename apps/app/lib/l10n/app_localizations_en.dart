@@ -110,4 +110,530 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homeMyAccount => 'My account';
+
+  @override
+  String get hubProfile => 'My profile';
+
+  @override
+  String get hubProfileSub => 'Headline, education, work and skills';
+
+  @override
+  String get hubPrivacy => 'Privacy and consents';
+
+  @override
+  String get hubPrivacySub => 'Choose what we may do with your data';
+
+  @override
+  String get hubVerify => 'Verification';
+
+  @override
+  String get hubVerifySub => 'Your status and alumni record claim';
+
+  @override
+  String get hubStaffQueue => 'Verification queue';
+
+  @override
+  String get hubStaffQueueSub => 'Staff only: approve or reject';
+
+  @override
+  String get profileTitle => 'My profile';
+
+  @override
+  String get headlineLabel => 'Headline';
+
+  @override
+  String get bioLabel => 'About me';
+
+  @override
+  String get batchYearLabel => 'Batch / graduation year';
+
+  @override
+  String get cityLabel => 'City';
+
+  @override
+  String get countryLabel => 'Country';
+
+  @override
+  String get linkedinLabel => 'LinkedIn link (https://...)';
+
+  @override
+  String get githubLabel => 'GitHub link (https://...)';
+
+  @override
+  String get visibilityLabel => 'Who can see my profile';
+
+  @override
+  String get visibilityPublic => 'Everyone signed in';
+
+  @override
+  String get visibilityBracuOnly => 'Verified BRACU members';
+
+  @override
+  String get visibilityPrivate => 'Only me';
+
+  @override
+  String get visibilityHelp =>
+      'Private profiles do not appear in search or mentor lists.';
+
+  @override
+  String get saveButton => 'Save';
+
+  @override
+  String get savedMessage => 'Saved.';
+
+  @override
+  String get alumniBadge => 'Verified alumni';
+
+  @override
+  String get educationTitle => 'Education';
+
+  @override
+  String get workTitle => 'Work';
+
+  @override
+  String get skillsTitle => 'Skills';
+
+  @override
+  String get addButton => 'Add';
+
+  @override
+  String get deleteButton => 'Delete';
+
+  @override
+  String get cancelButton => 'Cancel';
+
+  @override
+  String get noneYet => 'Nothing added yet.';
+
+  @override
+  String get institutionLabel => 'School / university';
+
+  @override
+  String get degreeLabel => 'Degree';
+
+  @override
+  String get fieldLabel => 'Field of study';
+
+  @override
+  String get startYearLabel => 'Start year';
+
+  @override
+  String get endYearLabel => 'End year';
+
+  @override
+  String get jobTitleLabel => 'Job title';
+
+  @override
+  String get companyLabel => 'Company';
+
+  @override
+  String get currentJobLabel => 'I work here now';
+
+  @override
+  String get descriptionLabel => 'Description (optional)';
+
+  @override
+  String get skillLabel => 'Skill';
+
+  @override
+  String get levelLabel => 'Level (1 to 5)';
+
+  @override
+  String get errHeadlineLong => 'Headline must be 200 characters or fewer.';
+
+  @override
+  String get errBioLong => 'About me must be 2000 characters or fewer.';
+
+  @override
+  String get errUrlInvalid => 'Links must start with https://';
+
+  @override
+  String get errYearInvalid => 'Enter a valid year or number.';
+
+  @override
+  String get errYearOrder => 'End year cannot be before start year.';
+
+  @override
+  String get errRequired => 'Please fill in the required field.';
+
+  @override
+  String get errPermission => 'You are not allowed to do that.';
+
+  @override
+  String get errNotFound => 'Not found.';
+
+  @override
+  String get errInvalidInput => 'Those values were not accepted.';
+
+  @override
+  String get loadingFailed => 'Could not load. Pull back and try again.';
+
+  @override
+  String get privacyTitle => 'Privacy and consents';
+
+  @override
+  String get privacyIntro =>
+      'Each choice is separate. You can change your mind at any time.';
+
+  @override
+  String get consentAiTitle => 'AI processing';
+
+  @override
+  String get consentAiDesc =>
+      'Let AI helpers read your questions and documents. If off, AI features are disabled for you.';
+
+  @override
+  String get consentAdmissionsTitle => 'Share admission results';
+
+  @override
+  String get consentAdmissionsDesc =>
+      'Show your admission result to other verified users. If off, it stays private.';
+
+  @override
+  String get consentProfileTitle => 'Profile visibility';
+
+  @override
+  String get consentProfileDesc =>
+      'Let other users find and see your profile. If off, mentor matching and booking are limited.';
+
+  @override
+  String get consentAnalyticsTitle => 'Analytics';
+
+  @override
+  String get consentAnalyticsDesc =>
+      'Count your activity in OCSAR\'s impact dashboard. If off, you are left out of per-person counts.';
+
+  @override
+  String get requestsTitle => 'Your data rights';
+
+  @override
+  String get requestAccess => 'Ask for a copy of my data';
+
+  @override
+  String get requestCorrect => 'Ask to correct my data';
+
+  @override
+  String get requestErase => 'Ask to delete my data';
+
+  @override
+  String get requestWithdraw => 'Withdraw consent';
+
+  @override
+  String get requestDetailLabel => 'Details (optional)';
+
+  @override
+  String get requestSend => 'Send request';
+
+  @override
+  String get requestSent => 'Request sent. OCSAR will reply.';
+
+  @override
+  String get requestHistory => 'Your requests';
+
+  @override
+  String get requestStatusOpen => 'Open';
+
+  @override
+  String get requestStatusInProgress => 'In progress';
+
+  @override
+  String get requestStatusDone => 'Done';
+
+  @override
+  String get requestStatusRejected => 'Declined';
+
+  @override
+  String get eraseWarning =>
+      'Deleting removes your profile, skills, files and login. This cannot be undone.';
+
+  @override
+  String get verifyTitle => 'Verification';
+
+  @override
+  String get verifyStatusTitle => 'Your verification';
+
+  @override
+  String get verifyNone => 'No verification yet.';
+
+  @override
+  String get verifyApproved => 'Approved';
+
+  @override
+  String get verifyPending => 'Pending';
+
+  @override
+  String get verifyRejected => 'Not approved';
+
+  @override
+  String get methodBracuEmail => 'BRACU email';
+
+  @override
+  String get methodAlumniRecord => 'Alumni record';
+
+  @override
+  String get methodManualReview => 'Manual review';
+
+  @override
+  String get claimTitle => 'Claim your alumni record';
+
+  @override
+  String get claimHelp =>
+      'OCSAR gave you a claim code. Paste it here to link your record. Each code works once.';
+
+  @override
+  String get claimTokenLabel => 'Claim code';
+
+  @override
+  String get claimButton => 'Claim record';
+
+  @override
+  String get claimDone => 'Done. You are now verified as alumni.';
+
+  @override
+  String get errClaimInvalid =>
+      'That code is wrong or has expired. Ask OCSAR for a new one.';
+
+  @override
+  String get errClaimDifferentEmail =>
+      'This code was issued to a different email address.';
+
+  @override
+  String get errClaimNotActive => 'Confirm your email first, then try again.';
+
+  @override
+  String get errClaimEmpty => 'Paste your claim code.';
+
+  @override
+  String get staffQueueTitle => 'Verification queue';
+
+  @override
+  String get approveButton => 'Approve';
+
+  @override
+  String get rejectButton => 'Reject';
+
+  @override
+  String get queueEmpty => 'Nothing waiting.';
+
+  @override
+  String get reviewDone => 'Decision saved.';
+
+  @override
+  String get staffOnly => 'This page is for OCSAR staff.';
+
+  @override
+  String get forgotPassword => 'Forgot password?';
+
+  @override
+  String get resetEmailSent =>
+      'If that address has an account, we sent a reset link.';
+
+  @override
+  String get resetTitle => 'Choose a new password';
+
+  @override
+  String get newPasswordLabel => 'New password';
+
+  @override
+  String get updatePasswordButton => 'Update password';
+
+  @override
+  String get passwordUpdated => 'Password updated.';
+
+  @override
+  String get landingHeroTitle => 'Your BRAC University network, in one place';
+
+  @override
+  String get landingHeroSub =>
+      'Students, alumni and OCSAR staff: verified profiles, mentoring, a Q&A forum and real opportunities. Pilot version.';
+
+  @override
+  String get landingCtaCreate => 'Create account';
+
+  @override
+  String get landingCtaExplore => 'Explore features';
+
+  @override
+  String get landingBrand => 'BRACU Alumni & Student Platform';
+
+  @override
+  String get audienceTitle => 'Pick your role to see what is in it for you';
+
+  @override
+  String get audAll => 'Everyone';
+
+  @override
+  String get audStudent => 'Student';
+
+  @override
+  String get audAlumni => 'Alumni';
+
+  @override
+  String get audStaff => 'OCSAR staff';
+
+  @override
+  String get audAllDesc =>
+      'One verified community: students find guidance, alumni give back, OCSAR sees what works.';
+
+  @override
+  String get audStudentDesc =>
+      'Find a mentor, ask alumni, book mock interviews, get your CV reviewed and learn from real admission results.';
+
+  @override
+  String get audAlumniDesc =>
+      'Share your experience on your terms: offer office hours, answer questions, post opportunities and give referrals. Pause any time.';
+
+  @override
+  String get audStaffDesc =>
+      'Verify alumni, moderate the community, post events and announcements, and see the impact in one dashboard.';
+
+  @override
+  String get featuresTitle => 'What you can do';
+
+  @override
+  String get statusLive => 'Available now';
+
+  @override
+  String get statusSoon => 'Coming soon';
+
+  @override
+  String get featureAudiences => 'Best for';
+
+  @override
+  String get feature1Title => 'Verified identity and profiles';
+
+  @override
+  String get feature1Desc =>
+      'Sign up with your BRACU email or claim your alumni record. Keep your profile, education, work and skills in one place and choose who sees it.';
+
+  @override
+  String get feature2Title => 'Mentor matching';
+
+  @override
+  String get feature2Desc =>
+      'Tell us your goal, such as MS abroad or a software job, and meet alumni who have done it. Mentors can set a limit and pause.';
+
+  @override
+  String get feature3Title => 'Ask Router';
+
+  @override
+  String get feature3Desc =>
+      'Send one question and it goes to the right alumni for you. Fair weekly limits keep alumni from being overloaded.';
+
+  @override
+  String get feature4Title => 'Opportunities and referrals';
+
+  @override
+  String get feature4Desc =>
+      'Jobs, internships and scholarships posted by verified alumni, with referral tracking. Every post is checked for scams.';
+
+  @override
+  String get feature5Title => 'Career assistant';
+
+  @override
+  String get feature5Desc =>
+      'An AI helper that answers career questions using only OCSAR-approved sources, and shows you where each answer came from.';
+
+  @override
+  String get feature6Title => 'Q&A forum';
+
+  @override
+  String get feature6Desc =>
+      'Ask in public or privately, even anonymously. Moderators keep it respectful.';
+
+  @override
+  String get feature7Title => 'Office hours and mock interviews';
+
+  @override
+  String get feature7Desc =>
+      'Book a slot with an alumnus and add it to your calendar.';
+
+  @override
+  String get feature8Title => 'Resume, SOP and CV review';
+
+  @override
+  String get feature8Desc =>
+      'Upload a document and get human feedback from an alumnus. Your files stay private.';
+
+  @override
+  String get feature9Title => 'Admission results';
+
+  @override
+  String get feature9Desc =>
+      'See where people were admitted and what worked, with proof checked by staff. Shared only with consent.';
+
+  @override
+  String get feature10Title => 'Events, announcements and impact';
+
+  @override
+  String get feature10Desc =>
+      'Stay informed, join events and let OCSAR see what is helping people.';
+
+  @override
+  String get stepsTitle => 'How it works';
+
+  @override
+  String get step1Title => '1. Sign up';
+
+  @override
+  String get step1Desc =>
+      'Use your BRACU email, or the claim code OCSAR sent to alumni.';
+
+  @override
+  String get step2Title => '2. Get verified';
+
+  @override
+  String get step2Desc =>
+      'Confirm your email. Staff check the rest by hand when needed.';
+
+  @override
+  String get step3Title => '3. Connect and grow';
+
+  @override
+  String get step3Desc =>
+      'Fill in your profile and start using the features as they open.';
+
+  @override
+  String get trustTitle => 'Your data, your choice';
+
+  @override
+  String get trustBody =>
+      'We ask for four separate permissions. You can change any of them at any time, and you can ask for a copy of your data or for it to be deleted.';
+
+  @override
+  String get faqTitle => 'Questions';
+
+  @override
+  String get faq1Q => 'Who can join?';
+
+  @override
+  String get faq1A =>
+      'Current students and alumni of BRAC University. Students sign up with a BRACU email. Alumni use the claim code from OCSAR.';
+
+  @override
+  String get faq2Q => 'Is it free?';
+
+  @override
+  String get faq2A => 'Yes. There are no payments in this version.';
+
+  @override
+  String get faq3Q => 'Who can see my profile?';
+
+  @override
+  String get faq3A =>
+      'Only you, unless you allow it. You choose between everyone signed in, verified BRACU members, or only you.';
+
+  @override
+  String get faq4Q => 'What happens to my data?';
+
+  @override
+  String get faq4A =>
+      'It is stored securely and used only for the purposes you agree to. Read the privacy notice or ask OCSAR to delete it.';
+
+  @override
+  String get landingFooter =>
+      'Pilot version for OCSAR, BRAC University. Features open step by step.';
+
+  @override
+  String get landingCtaBottom => 'Ready to join?';
 }

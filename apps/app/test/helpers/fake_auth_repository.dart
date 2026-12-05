@@ -12,6 +12,9 @@ class FakeAuthRepository implements AuthRepository {
   bool signUpNeedsConfirmation = true;
   final calls = <String>[];
   final _changes = StreamController<SessionUser?>.broadcast();
+  final _recovery = StreamController<void>.broadcast();
+
+  void triggerRecovery() => _recovery.add(null);
 
   @override
   SessionUser? get currentUser => user;
@@ -47,5 +50,20 @@ class FakeAuthRepository implements AuthRepository {
     calls.add('signOut');
     user = null;
     _changes.add(null);
+  }
+
+  @override
+  Future<void> sendPasswordReset(String email) async {
+    calls.add('reset:$email');
+    if (failNextWith != null) throw AuthFailureException(failNextWith!);
+  }
+
+  @override
+  Stream<void> recoveryEvents() => _recovery.stream;
+
+  @override
+  Future<void> updatePassword(String newPassword) async {
+    calls.add('updatePassword');
+    if (failNextWith != null) throw AuthFailureException(failNextWith!);
   }
 }

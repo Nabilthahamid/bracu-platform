@@ -285,7 +285,7 @@ as bool,
 /// @nodoc
 mixin _$AuthState {
 
- SessionUser? get user; bool get busy; AuthFailure? get failure; AuthNotice? get notice;
+ SessionUser? get user; bool get busy; bool get recovery; AuthFailure? get failure; AuthNotice? get notice;
 /// Create a copy of AuthState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -297,20 +297,20 @@ $AuthStateCopyWith<AuthState> get copyWith => _$AuthStateCopyWithImpl<AuthState>
 @override
 bool operator ==(Object other) {
   final _this = this as AuthState;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AuthState&&(identical(other.user, _this.user) || other.user == _this.user)&&(identical(other.busy, _this.busy) || other.busy == _this.busy)&&(identical(other.failure, _this.failure) || other.failure == _this.failure)&&(identical(other.notice, _this.notice) || other.notice == _this.notice));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AuthState&&(identical(other.user, _this.user) || other.user == _this.user)&&(identical(other.busy, _this.busy) || other.busy == _this.busy)&&(identical(other.recovery, _this.recovery) || other.recovery == _this.recovery)&&(identical(other.failure, _this.failure) || other.failure == _this.failure)&&(identical(other.notice, _this.notice) || other.notice == _this.notice));
 }
 
 
 @override
 int get hashCode {
   final _this = this as AuthState;
-  return Object.hash(runtimeType,_this.user,_this.busy,_this.failure,_this.notice);
+  return Object.hash(runtimeType,_this.user,_this.busy,_this.recovery,_this.failure,_this.notice);
 }
 
 @override
 String toString() {
   final _this = this as AuthState;
-  return 'AuthState(user: ${_this.user}, busy: ${_this.busy}, failure: ${_this.failure}, notice: ${_this.notice})';
+  return 'AuthState(user: ${_this.user}, busy: ${_this.busy}, recovery: ${_this.recovery}, failure: ${_this.failure}, notice: ${_this.notice})';
 }
 
 
@@ -321,7 +321,7 @@ abstract mixin class $AuthStateCopyWith<$Res>  {
   factory $AuthStateCopyWith(AuthState value, $Res Function(AuthState) _then) = _$AuthStateCopyWithImpl;
 @useResult
 $Res call({
- SessionUser? user, bool busy, AuthFailure? failure, AuthNotice? notice
+ SessionUser? user, bool busy, bool recovery, AuthFailure? failure, AuthNotice? notice
 });
 
 
@@ -338,10 +338,11 @@ class _$AuthStateCopyWithImpl<$Res>
 
 /// Create a copy of AuthState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? user = freezed,Object? busy = null,Object? failure = freezed,Object? notice = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? user = freezed,Object? busy = null,Object? recovery = null,Object? failure = freezed,Object? notice = freezed,}) {
   return _then(AuthState(
 user: freezed == user ? _self.user : user // ignore: cast_nullable_to_non_nullable
 as SessionUser?,busy: null == busy ? _self.busy : busy // ignore: cast_nullable_to_non_nullable
+as bool,recovery: null == recovery ? _self.recovery : recovery // ignore: cast_nullable_to_non_nullable
 as bool,failure: freezed == failure ? _self.failure : failure // ignore: cast_nullable_to_non_nullable
 as AuthFailure?,notice: freezed == notice ? _self.notice : notice // ignore: cast_nullable_to_non_nullable
 as AuthNotice?,
@@ -441,10 +442,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( SessionUser? user,  bool busy,  AuthFailure? failure,  AuthNotice? notice)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( SessionUser? user,  bool busy,  bool recovery,  AuthFailure? failure,  AuthNotice? notice)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _AuthState() when $default != null:
-return $default(_that.user,_that.busy,_that.failure,_that.notice);case _:
+return $default(_that.user,_that.busy,_that.recovery,_that.failure,_that.notice);case _:
   return orElse();
 
 }
@@ -462,10 +463,10 @@ return $default(_that.user,_that.busy,_that.failure,_that.notice);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( SessionUser? user,  bool busy,  AuthFailure? failure,  AuthNotice? notice)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( SessionUser? user,  bool busy,  bool recovery,  AuthFailure? failure,  AuthNotice? notice)  $default,) {final _that = this;
 switch (_that) {
 case _AuthState():
-return $default(_that.user,_that.busy,_that.failure,_that.notice);case _:
+return $default(_that.user,_that.busy,_that.recovery,_that.failure,_that.notice);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -482,10 +483,10 @@ return $default(_that.user,_that.busy,_that.failure,_that.notice);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( SessionUser? user,  bool busy,  AuthFailure? failure,  AuthNotice? notice)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( SessionUser? user,  bool busy,  bool recovery,  AuthFailure? failure,  AuthNotice? notice)?  $default,) {final _that = this;
 switch (_that) {
 case _AuthState() when $default != null:
-return $default(_that.user,_that.busy,_that.failure,_that.notice);case _:
+return $default(_that.user,_that.busy,_that.recovery,_that.failure,_that.notice);case _:
   return null;
 
 }
@@ -497,11 +498,12 @@ return $default(_that.user,_that.busy,_that.failure,_that.notice);case _:
 
 
 class _AuthState implements AuthState {
-  const _AuthState({this.user, this.busy = false, this.failure, this.notice});
+  const _AuthState({this.user, this.busy = false, this.recovery = false, this.failure, this.notice});
   
 
 @override final  SessionUser? user;
 @override@JsonKey() final  bool busy;
+@override@JsonKey() final  bool recovery;
 @override final  AuthFailure? failure;
 @override final  AuthNotice? notice;
 
@@ -515,18 +517,18 @@ _$AuthStateCopyWith<_AuthState> get copyWith => __$AuthStateCopyWithImpl<_AuthSt
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AuthState&&(identical(other.user, user) || other.user == user)&&(identical(other.busy, busy) || other.busy == busy)&&(identical(other.failure, failure) || other.failure == failure)&&(identical(other.notice, notice) || other.notice == notice));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AuthState&&(identical(other.user, user) || other.user == user)&&(identical(other.busy, busy) || other.busy == busy)&&(identical(other.recovery, recovery) || other.recovery == recovery)&&(identical(other.failure, failure) || other.failure == failure)&&(identical(other.notice, notice) || other.notice == notice));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,user,busy,failure,notice);
+    return Object.hash(runtimeType,user,busy,recovery,failure,notice);
 }
 
 @override
 String toString() {
-    return 'AuthState(user: $user, busy: $busy, failure: $failure, notice: $notice)';
+    return 'AuthState(user: $user, busy: $busy, recovery: $recovery, failure: $failure, notice: $notice)';
 }
 
 
@@ -537,7 +539,7 @@ abstract mixin class _$AuthStateCopyWith<$Res> implements $AuthStateCopyWith<$Re
   factory _$AuthStateCopyWith(_AuthState value, $Res Function(_AuthState) _then) = __$AuthStateCopyWithImpl;
 @override @useResult
 $Res call({
- SessionUser? user, bool busy, AuthFailure? failure, AuthNotice? notice
+ SessionUser? user, bool busy, bool recovery, AuthFailure? failure, AuthNotice? notice
 });
 
 
@@ -554,10 +556,11 @@ class __$AuthStateCopyWithImpl<$Res>
 
 /// Create a copy of AuthState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? user = freezed,Object? busy = null,Object? failure = freezed,Object? notice = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? user = freezed,Object? busy = null,Object? recovery = null,Object? failure = freezed,Object? notice = freezed,}) {
   return _then(_AuthState(
 user: freezed == user ? _self.user : user // ignore: cast_nullable_to_non_nullable
 as SessionUser?,busy: null == busy ? _self.busy : busy // ignore: cast_nullable_to_non_nullable
+as bool,recovery: null == recovery ? _self.recovery : recovery // ignore: cast_nullable_to_non_nullable
 as bool,failure: freezed == failure ? _self.failure : failure // ignore: cast_nullable_to_non_nullable
 as AuthFailure?,notice: freezed == notice ? _self.notice : notice // ignore: cast_nullable_to_non_nullable
 as AuthNotice?,

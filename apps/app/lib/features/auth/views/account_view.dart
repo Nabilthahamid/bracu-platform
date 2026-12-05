@@ -1,3 +1,4 @@
+import 'package:go_router/go_router.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -5,6 +6,7 @@ import '../../../core/widgets/language_switch.dart';
 import '../../../l10n/app_localizations.dart';
 import '../controllers/auth_controller.dart';
 
+/// Signed-in home. A hub that links to each feature.
 class AccountView extends ConsumerWidget {
   const AccountView({super.key});
 
@@ -15,20 +17,28 @@ class AccountView extends ConsumerWidget {
     return Scaffold(
       appBar: AppBar(title: Text(l.accountTitle)),
       body: Center(
-        child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 560),
+          child: ListView(
+            padding: const EdgeInsets.all(16),
             children: [
               Text(
                 l.signedInAs(user?.email ?? ''),
                 key: const Key('signedInAs'),
               ),
               if (user != null && !user.emailConfirmed) ...[
-                const SizedBox(height: 12),
+                const SizedBox(height: 8),
                 Text(l.emailNotConfirmedYet),
               ],
-              const SizedBox(height: 24),
+              const SizedBox(height: 16),
+              ListTile(
+                key: const Key('hubProfile'),
+                leading: const Icon(Icons.person_outline),
+                title: Text(l.hubProfile),
+                subtitle: Text(l.hubProfileSub),
+                onTap: () => context.go('/profile'),
+              ),
+              const SizedBox(height: 16),
               OutlinedButton(
                 key: const Key('signOutButton'),
                 onPressed: () =>
@@ -36,7 +46,7 @@ class AccountView extends ConsumerWidget {
                 child: Text(l.signOut),
               ),
               const SizedBox(height: 24),
-              const LanguageSwitch(),
+              const Center(child: LanguageSwitch()),
             ],
           ),
         ),

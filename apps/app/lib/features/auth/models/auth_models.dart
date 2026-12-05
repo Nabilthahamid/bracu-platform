@@ -26,7 +26,7 @@ enum AuthFailure {
 }
 
 /// Something worth telling the user after a successful action.
-enum AuthNotice { checkEmail }
+enum AuthNotice { checkEmail, resetEmailSent, passwordUpdated }
 
 /// Typed error thrown by a repository.
 class AuthFailureException implements Exception {
@@ -42,6 +42,7 @@ abstract class AuthState with _$AuthState {
   const factory AuthState({
     SessionUser? user,
     @Default(false) bool busy,
+    @Default(false) bool recovery,
     AuthFailure? failure,
     AuthNotice? notice,
   }) = _AuthState;
