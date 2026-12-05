@@ -34,6 +34,7 @@ void main() {
 
   testWidgets('language switch changes the page to Bangla and back', (t) async {
     await openHome(t);
+    await t.ensureVisible(find.text('বাংলা'));
     await t.tap(find.text('বাংলা'));
     await t.pumpAndSettle();
     expect(
@@ -45,6 +46,7 @@ void main() {
       findsNothing,
     );
 
+    await t.ensureVisible(find.text('English'));
     await t.tap(find.text('English'));
     await t.pumpAndSettle();
     expect(

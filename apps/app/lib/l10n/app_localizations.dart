@@ -3580,6 +3580,330 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Who can post'**
   String get hubOppSettings;
+
+  /// No description provided for @lpNavFeatures.
+  ///
+  /// In en, this message translates to:
+  /// **'Features'**
+  String get lpNavFeatures;
+
+  /// No description provided for @lpNavHow.
+  ///
+  /// In en, this message translates to:
+  /// **'How it works'**
+  String get lpNavHow;
+
+  /// No description provided for @lpNavFaq.
+  ///
+  /// In en, this message translates to:
+  /// **'FAQ'**
+  String get lpNavFaq;
+
+  /// No description provided for @lpHeroBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Pilot · BRAC University'**
+  String get lpHeroBadge;
+
+  /// No description provided for @lpTabOpps.
+  ///
+  /// In en, this message translates to:
+  /// **'Opportunities'**
+  String get lpTabOpps;
+
+  /// No description provided for @lpTabReferral.
+  ///
+  /// In en, this message translates to:
+  /// **'Referrals'**
+  String get lpTabReferral;
+
+  /// No description provided for @lpTabForum.
+  ///
+  /// In en, this message translates to:
+  /// **'Q&A forum'**
+  String get lpTabForum;
+
+  /// No description provided for @lpTabProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile'**
+  String get lpTabProfile;
+
+  /// No description provided for @lpSample.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample data, not real people'**
+  String get lpSample;
+
+  /// No description provided for @lpTryIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap a tab to preview the app'**
+  String get lpTryIt;
+
+  /// No description provided for @lpFit.
+  ///
+  /// In en, this message translates to:
+  /// **'Fit score'**
+  String get lpFit;
+
+  /// No description provided for @lpMockJob.
+  ///
+  /// In en, this message translates to:
+  /// **'Junior backend developer'**
+  String get lpMockJob;
+
+  /// No description provided for @lpMockOrg.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample Company Ltd · Dhaka'**
+  String get lpMockOrg;
+
+  /// No description provided for @lpMockMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Matches your skills: Python, SQL'**
+  String get lpMockMatch;
+
+  /// No description provided for @lpMockApply.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply'**
+  String get lpMockApply;
+
+  /// No description provided for @lpMockAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for a referral'**
+  String get lpMockAsk;
+
+  /// No description provided for @lpStep1.
+  ///
+  /// In en, this message translates to:
+  /// **'Requested'**
+  String get lpStep1;
+
+  /// No description provided for @lpStep2.
+  ///
+  /// In en, this message translates to:
+  /// **'Referred'**
+  String get lpStep2;
+
+  /// No description provided for @lpStep3.
+  ///
+  /// In en, this message translates to:
+  /// **'Interview'**
+  String get lpStep3;
+
+  /// No description provided for @lpStep4.
+  ///
+  /// In en, this message translates to:
+  /// **'Offer'**
+  String get lpStep4;
+
+  /// No description provided for @lpMockRefTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your referral request'**
+  String get lpMockRefTitle;
+
+  /// No description provided for @lpMockRefNote.
+  ///
+  /// In en, this message translates to:
+  /// **'An alumna passed your CV to her team.'**
+  String get lpMockRefNote;
+
+  /// No description provided for @lpMockQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'How do I prepare for a software internship interview?'**
+  String get lpMockQuestion;
+
+  /// No description provided for @lpMockAnswers.
+  ///
+  /// In en, this message translates to:
+  /// **'3 answers · 1 from an alumna'**
+  String get lpMockAnswers;
+
+  /// No description provided for @lpMockName.
+  ///
+  /// In en, this message translates to:
+  /// **'Fake Student'**
+  String get lpMockName;
+
+  /// No description provided for @lpMockHeadline.
+  ///
+  /// In en, this message translates to:
+  /// **'CSE student · Python, Flutter'**
+  String get lpMockHeadline;
+
+  /// No description provided for @lpMockStrength.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile strength'**
+  String get lpMockStrength;
+
+  /// No description provided for @lpPill1.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified members only'**
+  String get lpPill1;
+
+  /// No description provided for @lpPill2.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff-approved posts'**
+  String get lpPill2;
+
+  /// No description provided for @lpPill3.
+  ///
+  /// In en, this message translates to:
+  /// **'You choose who sees your data'**
+  String get lpPill3;
+
+  /// No description provided for @navHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get navHome;
+
+  /// No description provided for @navOpportunities.
+  ///
+  /// In en, this message translates to:
+  /// **'Opportunities'**
+  String get navOpportunities;
+
+  /// No description provided for @navForum.
+  ///
+  /// In en, this message translates to:
+  /// **'Forum'**
+  String get navForum;
+
+  /// No description provided for @navReferrals.
+  ///
+  /// In en, this message translates to:
+  /// **'Referrals'**
+  String get navReferrals;
+
+  /// No description provided for @navProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile'**
+  String get navProfile;
+
+  /// No description provided for @navDarkMode.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark mode'**
+  String get navDarkMode;
+
+  /// No description provided for @dashGreeting.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome back, {name}'**
+  String dashGreeting(String name);
+
+  /// No description provided for @dashSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Here is what is happening on your network.'**
+  String get dashSubtitle;
+
+  /// No description provided for @dashStrength.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile strength'**
+  String get dashStrength;
+
+  /// No description provided for @dashComplete.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete your profile'**
+  String get dashComplete;
+
+  /// No description provided for @dashOpenReferrals.
+  ///
+  /// In en, this message translates to:
+  /// **'Open referrals'**
+  String get dashOpenReferrals;
+
+  /// No description provided for @dashOpenOpps.
+  ///
+  /// In en, this message translates to:
+  /// **'Open opportunities'**
+  String get dashOpenOpps;
+
+  /// No description provided for @dashLatest.
+  ///
+  /// In en, this message translates to:
+  /// **'Latest opportunities'**
+  String get dashLatest;
+
+  /// No description provided for @dashSeeAll.
+  ///
+  /// In en, this message translates to:
+  /// **'See all'**
+  String get dashSeeAll;
+
+  /// No description provided for @dashQuick.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick actions'**
+  String get dashQuick;
+
+  /// No description provided for @dashStaff.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff tools'**
+  String get dashStaff;
+
+  /// No description provided for @dashNoOpps.
+  ///
+  /// In en, this message translates to:
+  /// **'No opportunities yet.'**
+  String get dashNoOpps;
+
+  /// No description provided for @dashYou.
+  ///
+  /// In en, this message translates to:
+  /// **'You'**
+  String get dashYou;
+
+  /// No description provided for @pfAbout.
+  ///
+  /// In en, this message translates to:
+  /// **'About'**
+  String get pfAbout;
+
+  /// No description provided for @pfStrength.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile strength'**
+  String get pfStrength;
+
+  /// No description provided for @pfVerifiedMember.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified member'**
+  String get pfVerifiedMember;
+
+  /// No description provided for @pfAddInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get pfAddInfo;
+
+  /// No description provided for @pfLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Location'**
+  String get pfLocation;
+
+  /// No description provided for @pfContactLinks.
+  ///
+  /// In en, this message translates to:
+  /// **'Links'**
+  String get pfContactLinks;
 }
 
 class _AppLocalizationsDelegate

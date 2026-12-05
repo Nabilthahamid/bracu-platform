@@ -24,7 +24,7 @@ class FeatureInfo {
   bool isFor(Audience a) => a == Audience.all || audiences.contains(a);
 }
 
-/// ASSUMPTION: only F1 is usable today; the rest open step by step (see docs/build-plan.md).
+/// ASSUMPTION: F1, F4 and F6 are usable today; the rest open step by step (see docs/build-plan.md).
 const features = <FeatureInfo>[
   FeatureInfo(
     number: 1,
@@ -43,7 +43,7 @@ const features = <FeatureInfo>[
   ),
   FeatureInfo(
     number: 4,
-    live: false,
+    live: true,
     audiences: {Audience.student, Audience.alumni, Audience.staff},
   ),
   FeatureInfo(
@@ -53,7 +53,7 @@ const features = <FeatureInfo>[
   ),
   FeatureInfo(
     number: 6,
-    live: false,
+    live: true,
     audiences: {Audience.student, Audience.alumni, Audience.staff},
   ),
   FeatureInfo(

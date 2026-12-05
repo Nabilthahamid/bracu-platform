@@ -1875,4 +1875,169 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get hubOppSettings => 'কে পোস্ট করতে পারবে';
+
+  @override
+  String get lpNavFeatures => 'ফিচার';
+
+  @override
+  String get lpNavHow => 'কীভাবে কাজ করে';
+
+  @override
+  String get lpNavFaq => 'প্রশ্নোত্তর';
+
+  @override
+  String get lpHeroBadge => 'পাইলট · ব্র্যাক বিশ্ববিদ্যালয়';
+
+  @override
+  String get lpTabOpps => 'সুযোগ';
+
+  @override
+  String get lpTabReferral => 'রেফারেল';
+
+  @override
+  String get lpTabForum => 'প্রশ্নোত্তর ফোরাম';
+
+  @override
+  String get lpTabProfile => 'প্রোফাইল';
+
+  @override
+  String get lpSample => 'নমুনা তথ্য, আসল মানুষ নয়';
+
+  @override
+  String get lpTryIt => 'অ্যাপের প্রিভিউ দেখতে একটি ট্যাবে চাপুন';
+
+  @override
+  String get lpFit => 'ফিট স্কোর';
+
+  @override
+  String get lpMockJob => 'জুনিয়র ব্যাকএন্ড ডেভেলপার';
+
+  @override
+  String get lpMockOrg => 'স্যাম্পল কোম্পানি লিমিটেড · ঢাকা';
+
+  @override
+  String get lpMockMatch => 'আপনার দক্ষতার সাথে মেলে: Python, SQL';
+
+  @override
+  String get lpMockApply => 'আবেদন করুন';
+
+  @override
+  String get lpMockAsk => 'রেফারেল চান';
+
+  @override
+  String get lpStep1 => 'অনুরোধ';
+
+  @override
+  String get lpStep2 => 'রেফার করা হয়েছে';
+
+  @override
+  String get lpStep3 => 'ইন্টারভিউ';
+
+  @override
+  String get lpStep4 => 'অফার';
+
+  @override
+  String get lpMockRefTitle => 'আপনার রেফারেল অনুরোধ';
+
+  @override
+  String get lpMockRefNote => 'একজন অ্যালামনা আপনার সিভি তার টিমে দিয়েছেন।';
+
+  @override
+  String get lpMockQuestion =>
+      'সফটওয়্যার ইন্টার্নশিপ ইন্টারভিউয়ের জন্য কীভাবে প্রস্তুতি নেব?';
+
+  @override
+  String get lpMockAnswers => '৩টি উত্তর · ১টি একজন অ্যালামনার';
+
+  @override
+  String get lpMockName => 'ফেক স্টুডেন্ট';
+
+  @override
+  String get lpMockHeadline => 'সিএসই শিক্ষার্থী · Python, Flutter';
+
+  @override
+  String get lpMockStrength => 'প্রোফাইলের পূর্ণতা';
+
+  @override
+  String get lpPill1 => 'শুধু যাচাই করা সদস্য';
+
+  @override
+  String get lpPill2 => 'স্টাফ-অনুমোদিত পোস্ট';
+
+  @override
+  String get lpPill3 => 'আপনার তথ্য কে দেখবে তা আপনি ঠিক করেন';
+
+  @override
+  String get navHome => 'হোম';
+
+  @override
+  String get navOpportunities => 'সুযোগ';
+
+  @override
+  String get navForum => 'ফোরাম';
+
+  @override
+  String get navReferrals => 'রেফারেল';
+
+  @override
+  String get navProfile => 'প্রোফাইল';
+
+  @override
+  String get navDarkMode => 'ডার্ক মোড';
+
+  @override
+  String dashGreeting(String name) {
+    return 'স্বাগতম, $name';
+  }
+
+  @override
+  String get dashSubtitle => 'আপনার নেটওয়ার্কে এখন যা চলছে।';
+
+  @override
+  String get dashStrength => 'প্রোফাইলের পূর্ণতা';
+
+  @override
+  String get dashComplete => 'প্রোফাইল সম্পূর্ণ করুন';
+
+  @override
+  String get dashOpenReferrals => 'চলমান রেফারেল';
+
+  @override
+  String get dashOpenOpps => 'খোলা সুযোগ';
+
+  @override
+  String get dashLatest => 'সাম্প্রতিক সুযোগ';
+
+  @override
+  String get dashSeeAll => 'সব দেখুন';
+
+  @override
+  String get dashQuick => 'দ্রুত কাজ';
+
+  @override
+  String get dashStaff => 'স্টাফ টুল';
+
+  @override
+  String get dashNoOpps => 'এখনও কোনো সুযোগ নেই।';
+
+  @override
+  String get dashYou => 'আপনি';
+
+  @override
+  String get pfAbout => 'পরিচিতি';
+
+  @override
+  String get pfStrength => 'প্রোফাইলের পূর্ণতা';
+
+  @override
+  String get pfVerifiedMember => 'যাচাই করা সদস্য';
+
+  @override
+  String get pfAddInfo => 'যোগ করুন';
+
+  @override
+  String get pfLocation => 'অবস্থান';
+
+  @override
+  String get pfContactLinks => 'লিংক';
 }

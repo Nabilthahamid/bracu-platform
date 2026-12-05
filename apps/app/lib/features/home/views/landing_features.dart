@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../core/widgets/brand_widgets.dart';
 import '../../../l10n/app_localizations.dart';
 import '../controllers/landing_controller.dart';
 import '../models/landing_models.dart';
@@ -152,52 +153,54 @@ class _FeatureCard extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l = AppLocalizations.of(context);
     final scheme = Theme.of(context).colorScheme;
-    return Card(
-      key: Key('feature-${info.code}'),
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
-        onTap: () => ref
-            .read(landingControllerProvider.notifier)
-            .toggleFeature(info.number),
-        child: Padding(
-          padding: const EdgeInsets.all(16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                children: [
-                  Icon(featureIcon(info.number), color: scheme.primary),
-                  const SizedBox(width: 8),
-                  Expanded(
-                    child: Text(
-                      featureTitle(l, info.number),
-                      style: Theme.of(context).textTheme.titleMedium,
+    return HoverLift(
+      child: Card(
+        key: Key('feature-${info.code}'),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: () => ref
+              .read(landingControllerProvider.notifier)
+              .toggleFeature(info.number),
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    IconBadge(featureIcon(info.number)),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: Text(
+                        featureTitle(l, info.number),
+                        style: Theme.of(context).textTheme.titleMedium,
+                      ),
                     ),
-                  ),
-                  Icon(open ? Icons.expand_less : Icons.expand_more),
-                ],
-              ),
-              const SizedBox(height: 8),
-              Chip(
-                key: Key('status-${info.code}'),
-                visualDensity: VisualDensity.compact,
-                label: Text(info.live ? l.statusLive : l.statusSoon),
-                backgroundColor: info.live
-                    ? scheme.primaryContainer
-                    : scheme.surfaceContainerHighest,
-              ),
-              AnimatedSize(
-                duration: const Duration(milliseconds: 200),
-                alignment: Alignment.topCenter,
-                child: open
-                    ? Padding(
-                        key: Key('detail-${info.code}'),
-                        padding: const EdgeInsets.only(top: 8),
-                        child: Text(featureDesc(l, info.number)),
-                      )
-                    : const SizedBox(width: double.infinity),
-              ),
-            ],
+                    Icon(open ? Icons.expand_less : Icons.expand_more),
+                  ],
+                ),
+                const SizedBox(height: 8),
+                Chip(
+                  key: Key('status-${info.code}'),
+                  visualDensity: VisualDensity.compact,
+                  label: Text(info.live ? l.statusLive : l.statusSoon),
+                  backgroundColor: info.live
+                      ? scheme.primaryContainer
+                      : scheme.surfaceContainerHighest,
+                ),
+                AnimatedSize(
+                  duration: const Duration(milliseconds: 200),
+                  alignment: Alignment.topCenter,
+                  child: open
+                      ? Padding(
+                          key: Key('detail-${info.code}'),
+                          padding: const EdgeInsets.only(top: 8),
+                          child: Text(featureDesc(l, info.number)),
+                        )
+                      : const SizedBox(width: double.infinity),
+                ),
+              ],
+            ),
           ),
         ),
       ),

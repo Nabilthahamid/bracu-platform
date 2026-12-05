@@ -1872,4 +1872,169 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get hubOppSettings => 'Who can post';
+
+  @override
+  String get lpNavFeatures => 'Features';
+
+  @override
+  String get lpNavHow => 'How it works';
+
+  @override
+  String get lpNavFaq => 'FAQ';
+
+  @override
+  String get lpHeroBadge => 'Pilot · BRAC University';
+
+  @override
+  String get lpTabOpps => 'Opportunities';
+
+  @override
+  String get lpTabReferral => 'Referrals';
+
+  @override
+  String get lpTabForum => 'Q&A forum';
+
+  @override
+  String get lpTabProfile => 'Profile';
+
+  @override
+  String get lpSample => 'Sample data, not real people';
+
+  @override
+  String get lpTryIt => 'Tap a tab to preview the app';
+
+  @override
+  String get lpFit => 'Fit score';
+
+  @override
+  String get lpMockJob => 'Junior backend developer';
+
+  @override
+  String get lpMockOrg => 'Sample Company Ltd · Dhaka';
+
+  @override
+  String get lpMockMatch => 'Matches your skills: Python, SQL';
+
+  @override
+  String get lpMockApply => 'Apply';
+
+  @override
+  String get lpMockAsk => 'Ask for a referral';
+
+  @override
+  String get lpStep1 => 'Requested';
+
+  @override
+  String get lpStep2 => 'Referred';
+
+  @override
+  String get lpStep3 => 'Interview';
+
+  @override
+  String get lpStep4 => 'Offer';
+
+  @override
+  String get lpMockRefTitle => 'Your referral request';
+
+  @override
+  String get lpMockRefNote => 'An alumna passed your CV to her team.';
+
+  @override
+  String get lpMockQuestion =>
+      'How do I prepare for a software internship interview?';
+
+  @override
+  String get lpMockAnswers => '3 answers · 1 from an alumna';
+
+  @override
+  String get lpMockName => 'Fake Student';
+
+  @override
+  String get lpMockHeadline => 'CSE student · Python, Flutter';
+
+  @override
+  String get lpMockStrength => 'Profile strength';
+
+  @override
+  String get lpPill1 => 'Verified members only';
+
+  @override
+  String get lpPill2 => 'Staff-approved posts';
+
+  @override
+  String get lpPill3 => 'You choose who sees your data';
+
+  @override
+  String get navHome => 'Home';
+
+  @override
+  String get navOpportunities => 'Opportunities';
+
+  @override
+  String get navForum => 'Forum';
+
+  @override
+  String get navReferrals => 'Referrals';
+
+  @override
+  String get navProfile => 'Profile';
+
+  @override
+  String get navDarkMode => 'Dark mode';
+
+  @override
+  String dashGreeting(String name) {
+    return 'Welcome back, $name';
+  }
+
+  @override
+  String get dashSubtitle => 'Here is what is happening on your network.';
+
+  @override
+  String get dashStrength => 'Profile strength';
+
+  @override
+  String get dashComplete => 'Complete your profile';
+
+  @override
+  String get dashOpenReferrals => 'Open referrals';
+
+  @override
+  String get dashOpenOpps => 'Open opportunities';
+
+  @override
+  String get dashLatest => 'Latest opportunities';
+
+  @override
+  String get dashSeeAll => 'See all';
+
+  @override
+  String get dashQuick => 'Quick actions';
+
+  @override
+  String get dashStaff => 'Staff tools';
+
+  @override
+  String get dashNoOpps => 'No opportunities yet.';
+
+  @override
+  String get dashYou => 'You';
+
+  @override
+  String get pfAbout => 'About';
+
+  @override
+  String get pfStrength => 'Profile strength';
+
+  @override
+  String get pfVerifiedMember => 'Verified member';
+
+  @override
+  String get pfAddInfo => 'Add';
+
+  @override
+  String get pfLocation => 'Location';
+
+  @override
+  String get pfContactLinks => 'Links';
 }

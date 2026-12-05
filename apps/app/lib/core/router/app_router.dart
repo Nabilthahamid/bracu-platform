@@ -81,7 +81,8 @@ GoRouter buildRouter(Ref ref) {
       }
       if (signedIn && path == '/sign-in') {
         final next = state.uri.queryParameters['next'];
-        final safe = next != null && next.startsWith('/') && !next.startsWith('//');
+        final safe =
+            next != null && next.startsWith('/') && !next.startsWith('//');
         return safe ? next : '/account';
       }
       return null;
@@ -156,21 +157,39 @@ GoRouter buildRouter(Ref ref) {
       ),
       GoRoute(
         path: '/opportunities/edit',
-        builder: (context, state) => PostOpportunityScreen(editing: state.extra as Opportunity?),
+        builder: (context, state) =>
+            PostOpportunityScreen(editing: state.extra as Opportunity?),
       ),
       GoRoute(
         path: '/opportunities/:id',
-        builder: (context, state) => OpportunityDetailScreen(id: state.pathParameters['id']!),
+        builder: (context, state) =>
+            OpportunityDetailScreen(id: state.pathParameters['id']!),
       ),
       GoRoute(
         path: '/opportunities/:id/referral',
-        builder: (context, state) => ReferralRequestScreen(opportunityId: state.pathParameters['id']!),
+        builder: (context, state) =>
+            ReferralRequestScreen(opportunityId: state.pathParameters['id']!),
       ),
-      GoRoute(path: '/referrals/mine', builder: (context, state) => const MyReferralsScreen()),
-      GoRoute(path: '/referrals/inbox', builder: (context, state) => const ReferralInboxScreen()),
-      GoRoute(path: '/staff/opportunities', builder: (context, state) => const OpportunityModerationScreen()),
-      GoRoute(path: '/staff/placements', builder: (context, state) => const PlacementReviewScreen()),
-      GoRoute(path: '/staff/settings', builder: (context, state) => const PostingSettingScreen()),
+      GoRoute(
+        path: '/referrals/mine',
+        builder: (context, state) => const MyReferralsScreen(),
+      ),
+      GoRoute(
+        path: '/referrals/inbox',
+        builder: (context, state) => const ReferralInboxScreen(),
+      ),
+      GoRoute(
+        path: '/staff/opportunities',
+        builder: (context, state) => const OpportunityModerationScreen(),
+      ),
+      GoRoute(
+        path: '/staff/placements',
+        builder: (context, state) => const PlacementReviewScreen(),
+      ),
+      GoRoute(
+        path: '/staff/settings',
+        builder: (context, state) => const PostingSettingScreen(),
+      ),
       GoRoute(
         path: '/forum',
         builder: (context, state) => const ForumHomeScreen(),
