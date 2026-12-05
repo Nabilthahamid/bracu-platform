@@ -4,7 +4,7 @@ import 'package:bracu_platform/core/files/file_picker_service.dart';
 import 'package:bracu_platform/features/auth/models/auth_models.dart';
 import 'package:bracu_platform/features/auth/repositories/auth_repository.dart';
 import 'package:bracu_platform/features/privacy/repositories/privacy_repository.dart';
-import 'package:bracu_platform/features/profile/models/profile_models.dart';
+import 'package:bracu_platform/features/profile/models/profile.dart';
 import 'package:bracu_platform/features/profile/repositories/profile_repository.dart';
 import 'package:bracu_platform/features/resume/controllers/resume_controller.dart';
 import 'package:bracu_platform/features/resume/models/resume_models.dart';

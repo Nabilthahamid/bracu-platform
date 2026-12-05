@@ -1081,7 +1081,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'BRAC University entries can be verified by staff.';
 
   @override
-  String get pfErrBioLong => 'Keep it under 1000 characters';
+  String get pfErrBioLong => 'Keep it under 500 characters';
 
   @override
   String get pfErrCgpa => 'Enter a number from 0 to 4.00';
@@ -1090,7 +1090,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pfErrDateOrder => 'End date must be after the start date';
 
   @override
-  String get pfErrDescriptionLong => 'Keep it under 2000 characters';
+  String get pfErrDescriptionLong => 'Keep it under 500 characters';
 
   @override
   String get pfErrDob => 'Enter a valid date of birth';
@@ -1108,7 +1108,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pfErrHeadlineLong => 'Keep it under 160 characters';
 
   @override
-  String get pfErrObjectiveLong => 'Keep it under 1000 characters';
+  String get pfErrObjectiveLong => 'Keep it under 300 characters';
 
   @override
   String get pfErrPhone => 'Enter a valid phone number';

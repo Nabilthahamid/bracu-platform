@@ -1086,7 +1086,7 @@ class AppLocalizationsBn extends AppLocalizations {
       'ব্র্যাক বিশ্ববিদ্যালয়ের তথ্য স্টাফ যাচাই করতে পারেন।';
 
   @override
-  String get pfErrBioLong => '১০০০ অক্ষরের মধ্যে রাখুন';
+  String get pfErrBioLong => '৫০০ অক্ষরের মধ্যে রাখুন';
 
   @override
   String get pfErrCgpa => '০ থেকে ৪.০০ এর মধ্যে সংখ্যা দিন';
@@ -1095,7 +1095,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get pfErrDateOrder => 'শেষের তারিখ শুরুর পরে হতে হবে';
 
   @override
-  String get pfErrDescriptionLong => '২০০০ অক্ষরের মধ্যে রাখুন';
+  String get pfErrDescriptionLong => '৫০০ অক্ষরের মধ্যে রাখুন';
 
   @override
   String get pfErrDob => 'সঠিক জন্ম তারিখ দিন';
@@ -1113,7 +1113,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get pfErrHeadlineLong => '১৬০ অক্ষরের মধ্যে রাখুন';
 
   @override
-  String get pfErrObjectiveLong => '১০০০ অক্ষরের মধ্যে রাখুন';
+  String get pfErrObjectiveLong => '৩০০ অক্ষরের মধ্যে রাখুন';
 
   @override
   String get pfErrPhone => 'সঠিক ফোন নম্বর দিন';

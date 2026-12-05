@@ -2066,7 +2066,7 @@ abstract class AppLocalizations {
   /// No description provided for @pfErrBioLong.
   ///
   /// In en, this message translates to:
-  /// **'Keep it under 1000 characters'**
+  /// **'Keep it under 500 characters'**
   String get pfErrBioLong;
 
   /// No description provided for @pfErrCgpa.
@@ -2084,7 +2084,7 @@ abstract class AppLocalizations {
   /// No description provided for @pfErrDescriptionLong.
   ///
   /// In en, this message translates to:
-  /// **'Keep it under 2000 characters'**
+  /// **'Keep it under 500 characters'**
   String get pfErrDescriptionLong;
 
   /// No description provided for @pfErrDob.
@@ -2120,7 +2120,7 @@ abstract class AppLocalizations {
   /// No description provided for @pfErrObjectiveLong.
   ///
   /// In en, this message translates to:
-  /// **'Keep it under 1000 characters'**
+  /// **'Keep it under 300 characters'**
   String get pfErrObjectiveLong;
 
   /// No description provided for @pfErrPhone.

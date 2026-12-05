@@ -1,85 +1,103 @@
 import 'package:bracu_platform/features/profile/controllers/profile_validators.dart';
-import 'package:bracu_platform/features/profile/models/profile_models.dart';
+import 'package:bracu_platform/features/profile/models/education.dart';
+import 'package:bracu_platform/features/profile/models/employment.dart';
+import 'package:bracu_platform/features/profile/models/profile_field_error.dart';
+import 'package:bracu_platform/features/profile/models/project.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  const year = 2026;
-  group('validateProfileForm', () {
-    ProfileFieldError? run({
-      String? h,
-      String? b,
-      int? batch,
-      String? li,
-      String? gh,
-    }) => validateProfileForm(
-      headline: h,
-      bio: b,
-      batchYear: batch,
-      linkedin: li,
-      github: gh,
-      thisYear: year,
-    );
+  final now = DateTime(2026, 12, 6);
 
-    test('empty form is fine', () => expect(run(), isNull));
-    test('valid values are fine', () {
+  test('https links only', () {
+    expect(isHttpsUrl('https://github.com/x'), isTrue);
+    expect(isHttpsUrl('http://github.com/x'), isFalse);
+    expect(isHttpsUrl('javascript:alert(1)'), isFalse);
+    expect(checkOptionalUrl(''), isNull);
+    expect(checkOptionalUrl('ftp://x.y'), ProfileFieldError.urlInvalid);
+  });
+
+  group('personal', () {
+    test('name required', () {
+      expect(validatePersonal(fullName: ' ', now: now), ProfileFieldError.required);
+    });
+    test('bio over 500', () {
       expect(
-        run(
-          h: 'Dev',
-          b: 'Hi',
-          batch: 2022,
-          li: 'https://linkedin.com/in/x',
-          gh: 'https://github.com/x',
-        ),
-        isNull,
+        validatePersonal(fullName: 'A', bio: 'x' * 501, now: now),
+        ProfileFieldError.bioTooLong,
       );
+      expect(validatePersonal(fullName: 'A', bio: 'x' * 500, now: now), isNull);
     });
-    test(
-      'headline over 200',
-      () => expect(run(h: 'x' * 201), ProfileFieldError.headlineTooLong),
-    );
-    test('headline exactly 200 is ok', () => expect(run(h: 'x' * 200), isNull));
-    test(
-      'bio over 2000',
-      () => expect(run(b: 'x' * 2001), ProfileFieldError.bioTooLong),
-    );
-    test('batch year limits', () {
-      expect(run(batch: 1989), ProfileFieldError.yearInvalid);
-      expect(run(batch: year + 7), ProfileFieldError.yearInvalid);
-      expect(run(batch: year + 6), isNull);
-    });
-    test('links must be https', () {
-      expect(run(li: 'http://x.com'), ProfileFieldError.urlInvalid);
-      expect(run(gh: 'javascript:alert(1)'), ProfileFieldError.urlInvalid);
-      expect(run(li: 'not a url'), ProfileFieldError.urlInvalid);
-      expect(run(li: '  '), isNull);
+    test('date of birth in the future', () {
+      expect(
+        validatePersonal(fullName: 'A', dateOfBirth: DateTime(2030), now: now),
+        ProfileFieldError.dobInvalid,
+      );
     });
   });
 
-  group('validateEducation', () {
-    test(
-      'ok',
-      () => expect(
-        validateEducation(start: 2015, end: 2019, thisYear: year),
+  group('contact', () {
+    test('email, phone, links', () {
+      expect(validateContact(email: 'bad'), ProfileFieldError.emailInvalid);
+      expect(validateContact(phone: 'abc'), ProfileFieldError.phoneInvalid);
+      expect(validateContact(github: 'http://x.io'), ProfileFieldError.urlInvalid);
+      expect(
+        validateContact(email: 'a@b.co', phone: '+880 1700-000000', github: 'https://g.io/a'),
         isNull,
+      );
+    });
+  });
+
+  test('objective limit is 300', () {
+    expect(validateObjective('x' * 301), ProfileFieldError.objectiveTooLong);
+    expect(validateObjective('x' * 300), isNull);
+  });
+
+  test('education needs institution and degree; years in order', () {
+    expect(validateEducationEntry(const Education(), 2026), ProfileFieldError.required);
+    expect(
+      validateEducationEntry(
+        const Education(institution: 'U', degree: 'BSc', startYear: 2022, endYear: 2020),
+        2026,
       ),
+      ProfileFieldError.yearOrder,
     );
-    test(
-      'end before start',
-      () => expect(
-        validateEducation(start: 2019, end: 2015, thisYear: year),
-        ProfileFieldError.yearOrder,
+    expect(
+      validateEducationEntry(
+        const Education(institution: 'U', degree: 'BSc', startYear: 2020, endYear: 2024),
+        2026,
       ),
+      isNull,
     );
-    test(
-      'absurd year',
-      () => expect(
-        validateEducation(start: 1800, thisYear: year),
-        ProfileFieldError.yearInvalid,
+  });
+
+  test('employment end date must follow start date', () {
+    expect(
+      validateEmploymentEntry(
+        Employment(
+          title: 'Dev',
+          companyName: 'Co',
+          startDate: DateTime(2024, 5),
+          endDate: DateTime(2024, 1),
+        ),
       ),
+      ProfileFieldError.dateOrder,
     );
-    test(
-      'open ended is ok',
-      () => expect(validateEducation(start: 2020, thisYear: year), isNull),
+  });
+
+  test('project title required, link must be https', () {
+    expect(validateProjectEntry(const Project(), 2026), ProfileFieldError.required);
+    expect(
+      validateProjectEntry(const Project(title: 'P', link: 'http://x.io'), 2026),
+      ProfileFieldError.urlInvalid,
+    );
+  });
+
+  test('cv: pdf up to 5 MB', () {
+    expect(validateCvFile('application/pdf', 100), isNull);
+    expect(validateCvFile('image/png', 100), ProfileFieldError.fileTypeInvalid);
+    expect(
+      validateCvFile('application/pdf', 5 * 1024 * 1024 + 1),
+      ProfileFieldError.fileTooLarge,
     );
   });
 }
