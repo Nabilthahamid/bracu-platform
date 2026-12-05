@@ -80,3 +80,79 @@ insert into public.work_entries (user_id, company_id, title, start_date, is_curr
   ('a0000000-0000-0000-0000-000000000003', 'd2000000-0000-0000-0000-000000000001', 'Software Engineer', '2020-01-01', true);
 insert into public.education_entries (user_id, institution, degree, field, start_year, end_year) values
   ('a0000000-0000-0000-0000-000000000003', 'Fake University', 'BSc', 'Computer Science', 2015, 2019);
+
+-- ---------------------------------------------------------------- F6 forum: fake tags, questions, answers
+insert into public.tags (id, name) values
+  ('f1000000-0000-0000-0000-000000000001', 'Career'),
+  ('f1000000-0000-0000-0000-000000000002', 'Internship'),
+  ('f1000000-0000-0000-0000-000000000003', 'Resume'),
+  ('f1000000-0000-0000-0000-000000000004', 'Interview'),
+  ('f1000000-0000-0000-0000-000000000005', 'Higher studies'),
+  ('f1000000-0000-0000-0000-000000000006', 'Scholarship'),
+  ('f1000000-0000-0000-0000-000000000007', 'GRE'),
+  ('f1000000-0000-0000-0000-000000000008', 'IELTS'),
+  ('f1000000-0000-0000-0000-000000000009', 'Software'),
+  ('f1000000-0000-0000-0000-00000000000a', 'Data science'),
+  ('f1000000-0000-0000-0000-00000000000b', 'Banking'),
+  ('f1000000-0000-0000-0000-00000000000c', 'Freelancing'),
+  ('f1000000-0000-0000-0000-00000000000d', 'Courses'),
+  ('f1000000-0000-0000-0000-00000000000e', 'Research'),
+  ('f1000000-0000-0000-0000-00000000000f', 'Startups'),
+  ('f1000000-0000-0000-0000-000000000010', 'Abroad'),
+  ('f1000000-0000-0000-0000-000000000011', 'Networking'),
+  ('f1000000-0000-0000-0000-000000000012', 'Soft skills');
+
+insert into public.questions (id, author_id, title, body, is_anonymous, created_at) values
+  ('f2000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000001',
+   'How do I find a first internship in software?', 'I am in my third year and have only class projects. Where should I start?', false, now() - interval '9 days'),
+  ('f2000000-0000-0000-0000-000000000002', 'a0000000-0000-0000-0000-000000000002',
+   'Is a 3.2 CGPA too low for a masters scholarship?', 'I worry my grades will block every scholarship. Is it still worth applying?', true, now() - interval '8 days'),
+  ('f2000000-0000-0000-0000-000000000003', 'a0000000-0000-0000-0000-000000000001',
+   'What should a one page resume include?', 'Should projects come before education? I have no job history yet.', false, now() - interval '7 days'),
+  ('f2000000-0000-0000-0000-000000000004', 'a0000000-0000-0000-0000-000000000002',
+   'ইন্টার্নশিপের জন্য সিভিতে কী কী থাকা উচিত?', 'আমি তৃতীয় বর্ষের ছাত্র। সিভিতে প্রজেক্ট আগে দেব নাকি শিক্ষাগত যোগ্যতা?', false, now() - interval '6 days'),
+  ('f2000000-0000-0000-0000-000000000005', 'a0000000-0000-0000-0000-000000000001',
+   'How long should I prepare for the IELTS exam?', 'My English is average. I want a band 7 in about three months.', false, now() - interval '5 days'),
+  ('f2000000-0000-0000-0000-000000000006', 'a0000000-0000-0000-0000-000000000002',
+   'বিদেশে উচ্চশিক্ষার জন্য স্কলারশিপ কীভাবে পাব?', 'কোন দেশে আবেদন করলে সুযোগ বেশি এবং কখন শুরু করা ভালো?', true, now() - interval '4 days'),
+  ('f2000000-0000-0000-0000-000000000007', 'a0000000-0000-0000-0000-000000000001',
+   'How do I prepare for a banking management trainee interview?', 'Any advice on the written test and the viva?', false, now() - interval '3 days'),
+  ('f2000000-0000-0000-0000-000000000008', 'a0000000-0000-0000-0000-000000000002',
+   'Should I learn data science or web development first?', 'I like maths but web jobs seem easier to find.', false, now() - interval '2 days'),
+  ('f2000000-0000-0000-0000-000000000009', 'a0000000-0000-0000-0000-000000000001',
+   'How can I network with alumni without sounding desperate?', 'I am shy and never know what to write in the first message.', true, now() - interval '1 day'),
+  ('f2000000-0000-0000-0000-00000000000a', 'a0000000-0000-0000-0000-000000000002',
+   'Is freelancing a good start before a full time job?', 'I can do small design work. Will employers care about it?', false, now() - interval '5 hours');
+
+insert into public.question_tags (question_id, tag_id) values
+  ('f2000000-0000-0000-0000-000000000001', 'f1000000-0000-0000-0000-000000000002'),
+  ('f2000000-0000-0000-0000-000000000001', 'f1000000-0000-0000-0000-000000000009'),
+  ('f2000000-0000-0000-0000-000000000002', 'f1000000-0000-0000-0000-000000000006'),
+  ('f2000000-0000-0000-0000-000000000002', 'f1000000-0000-0000-0000-000000000005'),
+  ('f2000000-0000-0000-0000-000000000003', 'f1000000-0000-0000-0000-000000000003'),
+  ('f2000000-0000-0000-0000-000000000004', 'f1000000-0000-0000-0000-000000000003'),
+  ('f2000000-0000-0000-0000-000000000004', 'f1000000-0000-0000-0000-000000000002'),
+  ('f2000000-0000-0000-0000-000000000005', 'f1000000-0000-0000-0000-000000000008'),
+  ('f2000000-0000-0000-0000-000000000006', 'f1000000-0000-0000-0000-000000000006'),
+  ('f2000000-0000-0000-0000-000000000006', 'f1000000-0000-0000-0000-000000000010'),
+  ('f2000000-0000-0000-0000-000000000007', 'f1000000-0000-0000-0000-00000000000b'),
+  ('f2000000-0000-0000-0000-000000000007', 'f1000000-0000-0000-0000-000000000004'),
+  ('f2000000-0000-0000-0000-000000000008', 'f1000000-0000-0000-0000-00000000000a'),
+  ('f2000000-0000-0000-0000-000000000009', 'f1000000-0000-0000-0000-000000000011'),
+  ('f2000000-0000-0000-0000-00000000000a', 'f1000000-0000-0000-0000-00000000000c');
+
+insert into public.answers (id, question_id, author_id, body, created_at) values
+  ('f3000000-0000-0000-0000-000000000001', 'f2000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000003',
+   'Start with one small project you can show, then apply to ten companies at a time. Ask your seniors for referrals.', now() - interval '8 days'),
+  ('f3000000-0000-0000-0000-000000000002', 'f2000000-0000-0000-0000-000000000003', 'a0000000-0000-0000-0000-000000000003',
+   'Put education first, then projects with one line of result each, then skills. Keep it to one page.', now() - interval '6 days'),
+  ('f3000000-0000-0000-0000-000000000003', 'f2000000-0000-0000-0000-000000000002', 'a0000000-0000-0000-0000-000000000003',
+   'Yes, apply. Many scholarships weigh research and recommendation letters as much as the CGPA.', now() - interval '7 days'),
+  ('f3000000-0000-0000-0000-000000000004', 'f2000000-0000-0000-0000-000000000002', 'a0000000-0000-0000-0000-000000000001',
+   'Look at the funding pages of each university and write to the professors early.', now() - interval '7 days');
+
+insert into public.comments (target_kind, target_id, author_id, body, created_at) values
+  ('question', 'f2000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000002', 'Same question here, following.', now() - interval '8 days'),
+  ('answer', 'f3000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000001', 'Thank you, this helped.', now() - interval '7 days');
+
+select public.forum_recompute_score('question', 'f2000000-0000-0000-0000-000000000001');
