@@ -1,0 +1,26 @@
+"""Settings, read from environment variables only. No secret has a default value."""
+
+from functools import lru_cache
+from typing import Literal
+
+from pydantic import Field
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(env_file=None, extra="ignore")
+
+    ai_provider: Literal["fake", "bedrock"] = "fake"
+    aws_region: str = "ap-southeast-1"
+    bedrock_model_id: str = ""
+    bedrock_embedding_model_id: str = "amazon.titan-embed-text-v2:0"
+    embedding_dimensions: int = Field(default=1024, gt=0)
+    ai_daily_limit: int = Field(default=20, gt=0)
+    retrieval_top_k: int = Field(default=4, gt=0)
+    supabase_jwt_secret: str = ""
+    database_url: str = ""
+
+
+@lru_cache
+def get_settings() -> Settings:
+    return Settings()

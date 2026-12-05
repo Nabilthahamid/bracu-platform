@@ -1,0 +1,56 @@
+"""FastAPI app. Dependencies are injected so tests use fakes."""
+
+from dataclasses import dataclass
+
+from fastapi import FastAPI
+from langchain_core.embeddings import Embeddings
+from langchain_core.language_models import BaseChatModel
+
+from app.config import Settings, get_settings
+from app.providers.factory import build_chat_model, build_embeddings
+from app.providers.vectorstore import InMemoryVectorStore, PgVectorStore, VectorStore
+from app.routers import admin, assistant, health
+from app.services.access import (
+    ConsentStore,
+    DailyLimiter,
+    InMemoryConsentStore,
+    InMemoryStaffStore,
+    StaffStore,
+)
+from app.services.graph import build_graph
+
+
+@dataclass
+class Deps:
+    settings: Settings
+    llm: BaseChatModel
+    embeddings: Embeddings
+    store: VectorStore
+    consents: ConsentStore
+    staff: StaffStore
+    limiter: DailyLimiter
+    graph: object
+
+
+def build_deps(settings: Settings) -> Deps:
+    llm = build_chat_model(settings)
+    embeddings = build_embeddings(settings)
+    store: VectorStore = (
+        PgVectorStore(settings.database_url) if settings.database_url else InMemoryVectorStore()
+    )
+    # ASSUMPTION: Postgres-backed consent/staff stores arrive once the DBML defines `consents`.
+    # Until then nobody has consent, so the service fails closed.
+    consents = InMemoryConsentStore()
+    staff = InMemoryStaffStore()
+    limiter = DailyLimiter(settings.ai_daily_limit)
+    graph = build_graph(llm, embeddings, store, consents, limiter, settings.retrieval_top_k)
+    return Deps(settings, llm, embeddings, store, consents, staff, limiter, graph)
+
+
+def create_app(deps: Deps | None = None) -> FastAPI:
+    app = FastAPI(title="BRACU AI service")
+    app.state.deps = deps or build_deps(get_settings())
+    app.include_router(health.router)
+    app.include_router(assistant.router)
+    app.include_router(admin.router)
+    return app

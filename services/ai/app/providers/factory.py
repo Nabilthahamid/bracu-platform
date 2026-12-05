@@ -1,0 +1,34 @@
+"""Build the chat model and embeddings from settings. Bedrock is imported lazily."""
+
+from langchain_core.embeddings import DeterministicFakeEmbedding, Embeddings
+from langchain_core.language_models import BaseChatModel
+from langchain_core.language_models.fake_chat_models import FakeListChatModel
+
+from app.config import Settings
+
+
+def build_chat_model(settings: Settings) -> BaseChatModel:
+    if settings.ai_provider == "bedrock":
+        if not settings.bedrock_model_id:
+            raise ValueError("BEDROCK_MODEL_ID is required when AI_PROVIDER=bedrock")
+        from langchain_aws import ChatBedrockConverse
+
+        return ChatBedrockConverse(
+            model=settings.bedrock_model_id,
+            region_name=settings.aws_region,
+            temperature=0.2,
+            max_tokens=800,
+        )
+    return FakeListChatModel(responses=["This is a fake answer."])
+
+
+def build_embeddings(settings: Settings) -> Embeddings:
+    if settings.ai_provider == "bedrock":
+        from langchain_aws import BedrockEmbeddings
+
+        return BedrockEmbeddings(
+            model_id=settings.bedrock_embedding_model_id,
+            region_name=settings.aws_region,
+            model_kwargs={"dimensions": settings.embedding_dimensions},
+        )
+    return DeterministicFakeEmbedding(size=settings.embedding_dimensions)
