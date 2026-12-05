@@ -27,6 +27,6 @@ VerifyView -> VerificationController -> SupabaseVerificationRepository -> table 
 ## Where the rules really live (database)
 `claim_alumni_record(p_token)` in migration `0005_identity_functions`:
 - OCSAR staff import alumni with `import_alumni_batch`. It returns each plain code once and stores only a sha256 hash.
-- A code works once, and only for the email it was issued to; the account must have a confirmed email.
+- A code works once, and only for the email it was issued to; the account must be active (sign-up no longer needs an email confirmation, see migration 0014).
 - On success the record is linked, the alumni role and an approved verification are recorded.
 The app cannot bypass this: it only calls the function and shows the result.

@@ -32,10 +32,6 @@ class AccountView extends ConsumerWidget {
                 l.signedInAs(user?.email ?? ''),
                 key: const Key('signedInAs'),
               ),
-              if (user != null && !user.emailConfirmed) ...[
-                const SizedBox(height: 8),
-                Text(l.emailNotConfirmedYet),
-              ],
               const SizedBox(height: 16),
               ListTile(
                 key: const Key('hubProfile'),

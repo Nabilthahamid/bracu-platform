@@ -1,5 +1,5 @@
 begin;
-select plan(40);
+select plan(41);
 -- seed users: a..01 student, a..02 student (private profile), a..03 alumna, a..04 staff (ocsar_staff)
 
 create or replace function pg_temp.as_user(uid text) returns void language plpgsql as $f$
@@ -49,15 +49,15 @@ select set_config('request.jwt.claims', '', true);
 set local role authenticated;
 select throws_ok($$ select public.claim_alumni_record('whatever') $$, '42501', 'login required', 'a claim without a login is refused');
 reset role;
-update auth.users set email_confirmed_at = now() where id in
-  ('d0000000-0000-0000-0000-0000000000a1','d0000000-0000-0000-0000-0000000000a2','d0000000-0000-0000-0000-0000000000b1');
-select is((select method::text from public.verifications where user_id = 'd0000000-0000-0000-0000-0000000000a1'), 'alumni_record',
-  'a confirmed personal-email alumnus is verified by alumni_record');
+select is((select status::text from public.users where id = 'd0000000-0000-0000-0000-0000000000a1'), 'active',
+  'a personal-email alumnus is active at sign-up');
+select is((select count(*)::int from public.verifications where user_id = 'd0000000-0000-0000-0000-0000000000a1'), 0,
+  'but is not verified until they claim a record');
 select is((select count(*)::int from public.user_roles ur join public.roles r on r.id = ur.role_id
            where ur.user_id = 'd0000000-0000-0000-0000-0000000000a1'), 0, 'but gets no role until they claim');
 select is((select count(*)::int from public.user_roles ur join public.roles r on r.id = ur.role_id
            where ur.user_id = 'd0000000-0000-0000-0000-0000000000b1' and r.code = 'student'), 1,
-  'a confirmed @g.bracu.ac.bd address becomes a student');
+  'a @g.bracu.ac.bd address becomes a student at sign-up');
 
 -- ================= claim =================
 select pg_temp.as_user('d0000000-0000-0000-0000-0000000000a2');
