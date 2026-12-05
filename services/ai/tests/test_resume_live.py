@@ -88,7 +88,10 @@ def _clean() -> None:
             [f"{STUDENT_ONE}/resume/scripted.pdf", f"{STUDENT_ONE}/resume/ollama.pdf"],
         )
     with psycopg.connect(DB, autocommit=True) as c:
-        c.execute("delete from public.jobs where type = 'resume_parse'")
+        c.execute(
+            "delete from public.jobs where type = 'resume_parse' and payload->>'user_id' = %s",
+            (STUDENT_ONE,),
+        )
         c.execute("delete from public.profile_suggestions where user_id = %s", (STUDENT_ONE,))
 
 
