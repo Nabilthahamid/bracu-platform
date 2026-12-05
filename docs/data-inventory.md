@@ -1,0 +1,34 @@
+# Data Inventory
+
+All retention periods below are **ASSUMPTION** and must be confirmed (see open-questions.md).
+"Storage" = Supabase (Singapore region) unless noted. Region itself is an ASSUMPTION pending open question Q8.
+
+Roles: **Owner** = the person the data is about. **Staff** = OCSAR staff. **Mod** = moderators. **Mentor** = the alumnus involved.
+
+| Data item | Why we need it | Feature | Who can see it | Retention (ASSUMPTION) | Stored where |
+|---|---|---|---|---|---|
+| Name | Identify people | F1–F10 | Owner; others per profile_visibility consent; Staff | Life of account + 12 months | Supabase database |
+| BRACU email | Verify identity, sign-in | F1 | Owner; Staff. Not shown to other users | Life of account + 12 months | Supabase auth + database |
+| Batch, department | Matching, verification | F1, F2, F10 | Owner; others per profile_visibility; Staff | Life of account + 12 months | Supabase database |
+| Work history | Mentor matching, profile | F1, F2, F4 | Owner; others per profile_visibility | Life of account + 12 months | Supabase database |
+| Education history | Mentor matching, profile | F1, F2 | Owner; others per profile_visibility | Life of account + 12 months | Supabase database |
+| Goals / interests | Mentor matching | F2, F3 | Owner; matching logic; matched mentor | Life of account + 12 months | Supabase database |
+| CVs, resumes, SOPs (files) | Review feedback | F8 | Owner; assigned reviewer only. AI only with ai_processing consent | 90 days after review closes | Supabase private storage |
+| Review feedback | Return advice | F8 | Owner; the reviewer | 12 months | Supabase database |
+| Admission results | Help future applicants | F9 | Verified users, if admissions_sharing consent given; Staff | 3 years | Supabase database |
+| Admission proofs (images/PDF) | Check results are real | F9 | Staff/verifier only. Never public | Delete 30 days after verification | Supabase private storage |
+| Questions and answers | Forum, Ask Router | F3, F6 | Forum: logged-in users. Ask Router: chosen alumni. Anonymous author hidden from users and mods; see threat-model | 3 years | Supabase database |
+| Anonymous-author link | Allow abuse handling | F6 | Named admin only, with logged reason | Same as the post | Supabase database (restricted table) |
+| Bookings, ratings | Run office hours | F7 | The two parties; Staff (counts only) | 12 months | Supabase database |
+| Referral and application status | Track opportunities | F4 | Owner; the referrer | 12 months after the posting closes | Supabase database |
+| AI conversations and sources | Career assistant | F5 | Owner. Needs ai_processing consent | 90 days | Supabase database |
+| Consent records (4 purposes, timestamp, version) | Prove consent; honour withdrawal | All | Owner; Staff (audit) | Life of account + 3 years | Supabase database |
+| Usage and impact counts | Dashboard | F10 | Staff (aggregates only). Needs analytics consent for per-person events | Aggregates: 3 years. Per-person events: 12 months | Supabase database |
+| Push tokens | Notifications | F10 | System only | Until sign-out or 90 days unused | Firebase (push only) |
+| Error logs | Fix bugs | All | Developers | 30 days. No personal content logged | Sentry |
+| Audit log (staff actions) | Detect misuse | All | Named admin | 12 months | Supabase database |
+| Backups | Recovery | All | Admin only, encrypted | 30 days rolling | Supabase backups |
+
+Notes:
+- Data sent to the language-model provider (F5, F8 AI help) leaves our database. ASSUMPTION: only with ai_processing consent, and only the minimum text needed. Provider retention terms to confirm.
+- Alumni records imported from OCSAR's list: source still unknown (Q2).
