@@ -179,3 +179,29 @@ insert into public.profile_projects (user_id, title, link, description, year) va
   ('a0000000-0000-0000-0000-000000000001', 'Fake library system', 'https://example.test/library', 'A small database project.', 2024);
 insert into public.profile_references (user_id, name, position, organization, relation, contact) values
   ('a0000000-0000-0000-0000-000000000001', 'Fake Referee One', 'Lecturer', 'Fake University', 'Course teacher', 'referee.one@example.test');
+
+-- ---------------------------------------------------------------- F4 opportunities (fake)
+insert into public.companies (id, name, industry, country, is_verified) values
+  ('c1000000-0000-0000-0000-0000000000a1', 'Fake Software Ltd', 'Software', 'Bangladesh', true)
+on conflict (id) do nothing;
+insert into public.alumni_open_to (user_id, referrals, mentoring)
+  values ('a0000000-0000-0000-0000-000000000003', true, true)
+on conflict (user_id) do nothing;
+insert into public.opportunities (id, type, title, organization, company_id, posted_by, description, requirements,
+                                  location, is_remote, has_referral, deadline_at, apply_url, apply_email, moderation, scam_score, reviewed_by, reviewed_at) values
+  ('0f000000-0000-0000-0000-000000000001', 'job', 'Junior backend developer', 'Fake Software Ltd', 'c1000000-0000-0000-0000-0000000000a1',
+   'a0000000-0000-0000-0000-000000000003', 'Build and test small services in Python. Fresh graduates are welcome. This is a fake post for local development.',
+   '{"skills": ["Python", "SQL"], "min_cgpa": 3.0, "degree": "BSc"}', 'Dhaka', false, true, now() + interval '30 days',
+   'https://example.test/jobs/backend', 'jobs@example.test', 'approved', 0, 'a0000000-0000-0000-0000-000000000004', now()),
+  ('0f000000-0000-0000-0000-000000000002', 'internship', 'Data analyst intern', 'Fake Software Ltd', 'c1000000-0000-0000-0000-0000000000a1',
+   'a0000000-0000-0000-0000-000000000003', 'A three month internship with the data team. Fake post for local development.',
+   '{"skills": ["SQL"], "min_cgpa": null, "degree": null}', 'Dhaka', true, false, now() + interval '10 days',
+   'https://example.test/jobs/data-intern', null, 'approved', 0, 'a0000000-0000-0000-0000-000000000004', now()),
+  ('0f000000-0000-0000-0000-000000000003', 'scholarship', 'স্নাতক বৃত্তি (ফেক)', 'ফেক ফাউন্ডেশন', null,
+   'a0000000-0000-0000-0000-000000000004', 'স্নাতক শিক্ষার্থীদের জন্য একটি কাল্পনিক বৃত্তি। এটি শুধু স্থানীয় উন্নয়নের জন্য।',
+   '{"skills": [], "min_cgpa": 3.5, "degree": null}', 'Dhaka', false, false, now() + interval '60 days',
+   'https://example.test/scholarship', null, 'approved', 0.15, 'a0000000-0000-0000-0000-000000000004', now()),
+  ('0f000000-0000-0000-0000-000000000004', 'job', 'Earn daily from home (fake scam example)', 'Easy Money Co', null,
+   'a0000000-0000-0000-0000-000000000002', 'Pay a registration fee first and send your NID. Contact on WhatsApp only. Apply today!',
+   '{"skills": [], "min_cgpa": null, "degree": null}', null, true, false, null,
+   'https://wa.me/8801700000000', null, 'flagged', 1, null, null);

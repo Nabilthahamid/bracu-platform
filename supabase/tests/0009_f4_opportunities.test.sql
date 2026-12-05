@@ -29,7 +29,8 @@ create function pg_temp.id(k text) returns uuid language sql stable as $f$ selec
 insert into public.companies (id, name) values ('c1000000-0000-0000-0000-000000000001', 'Fake Tech Ltd');
 insert into public.work_entries (user_id, company_id, title, is_current)
   values ('a0000000-0000-0000-0000-000000000003', 'c1000000-0000-0000-0000-000000000001', 'Engineer', true);
-insert into public.alumni_open_to (user_id, referrals) values ('a0000000-0000-0000-0000-000000000003', true);
+insert into public.alumni_open_to (user_id, referrals) values ('a0000000-0000-0000-0000-000000000003', true)
+  on conflict (user_id) do update set referrals = true;
 
 -- ================================================================ posting setting
 select pg_temp.as_user('a0000000-0000-0000-0000-000000000001');

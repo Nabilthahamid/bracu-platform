@@ -14,28 +14,13 @@ class OpportunityModerationScreen extends ConsumerWidget {
   const OpportunityModerationScreen({super.key});
 
   Future<void> _reject(BuildContext context, WidgetRef ref, String id) async {
-    final l = AppLocalizations.of(context);
-    final reason = TextEditingController();
-    final go = await showDialog<bool>(
+    final reason = await showDialog<String>(
       context: context,
-      builder: (ctx) => AlertDialog(
-        title: Text(l.opRejectTitle),
-        content: TextField(
-          key: const Key('omReasonField'),
-          controller: reason,
-          maxLength: 300,
-          decoration: InputDecoration(labelText: l.opRejectReason),
-        ),
-        actions: [
-          TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(l.opCancel)),
-          FilledButton(key: const Key('omReasonSend'), onPressed: () => Navigator.pop(ctx, true), child: Text(l.opReject)),
-        ],
-      ),
+      builder: (ctx) => const _RejectDialog(),
     );
-    if (go == true) {
-      await ref.read(opportunityModerationControllerProvider.notifier).reject(id, reason.text);
+    if (reason != null) {
+      await ref.read(opportunityModerationControllerProvider.notifier).reject(id, reason);
     }
-    reason.dispose();
   }
 
   @override
@@ -114,6 +99,46 @@ class OpportunityModerationScreen extends ConsumerWidget {
           );
         },
       ),
+    );
+  }
+}
+
+/// Asks for the reason. It owns its text controller so the controller outlives the closing animation.
+class _RejectDialog extends StatefulWidget {
+  const _RejectDialog();
+
+  @override
+  State<_RejectDialog> createState() => _RejectDialogState();
+}
+
+class _RejectDialogState extends State<_RejectDialog> {
+  final _reason = TextEditingController();
+
+  @override
+  void dispose() {
+    _reason.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    return AlertDialog(
+      title: Text(l.opRejectTitle),
+      content: TextField(
+        key: const Key('omReasonField'),
+        controller: _reason,
+        maxLength: 300,
+        decoration: InputDecoration(labelText: l.opRejectReason),
+      ),
+      actions: [
+        TextButton(onPressed: () => Navigator.pop(context), child: Text(l.opCancel)),
+        FilledButton(
+          key: const Key('omReasonSend'),
+          onPressed: () => Navigator.pop(context, _reason.text),
+          child: Text(l.opReject),
+        ),
+      ],
     );
   }
 }

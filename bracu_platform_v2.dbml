@@ -69,6 +69,7 @@ Enum referral_status {
   outcome_offer
   outcome_rejected
   withdrawn
+  declined
 }
 Enum review_kind {
   resume
@@ -638,11 +639,18 @@ Table opportunities {
   is_remote boolean
   has_referral boolean [default: false]
   deadline_at timestamptz
-  apply_url varchar(500)
+  apply_url varchar(500) [note: 'https only, no IP host, no shortener. apply_url or apply_email is required']
+  apply_email varchar(200) [note: 'shown only to active members, through opportunities_public']
   moderation moderation_status [default: 'pending', note: 'nothing is shown to students until approved']
-  scam_score numeric(4,3)
-  embedding vector(1024)
+  scam_score numeric(4,3) [note: 'hint for staff, never proof. 0.6 or more sets moderation to flagged']
+  embedding vector(1024) [note: 'Part B (AI), not filled in this version']
+  reviewed_by uuid [ref: > users.id]
+  reviewed_at timestamptz
+  reject_reason varchar(300)
+  closed_at timestamptz
   created_at timestamptz [default: `now()`]
+  updated_at timestamptz
+  search tsvector [note: 'generated: title weight A, organization B, description C, simple config. GIN index']
   indexes {
     (type, deadline_at)
     moderation
@@ -669,9 +677,13 @@ Table referral_requests {
   student_id uuid [ref: > users.id]
   alumni_id uuid [ref: > users.id]
   resume_file_id uuid [ref: > files.id]
-  message text
+  message text [note: 'at most 500 characters']
   status referral_status [default: 'requested']
+  created_at timestamptz [default: `now()`]
   updated_at timestamptz
+  indexes {
+    (opportunity_id, student_id, alumni_id) [unique]
+  }
   Note: 'RLS: only the student and the alumnus see a row. Status changes only through referral_transition(), which checks who is allowed to make each move.'
 }
 
@@ -682,7 +694,28 @@ Table referral_status_history {
   to_status referral_status
   changed_by uuid [ref: > users.id]
   changed_at timestamptz [default: `now()`]
+  note varchar(300)
   Note: 'Append-only. No update or delete policy exists for any client.'
+}
+
+Table app_settings {
+  key text [pk]
+  value jsonb [not null]
+  updated_by uuid [ref: > users.id]
+  updated_at timestamptz [default: `now()`]
+  Note: 'key opportunity_posting: verified_users (default) | alumni_and_staff | staff_only. Changed only by staff_set_opportunity_posting().'
+}
+
+Table scam_signals {
+  signal text [pk, note: 'upfront_fee 0.40, chat_app_only 0.20, unverified_company 0.15, sensitive_data 0.30, pressure 0.10, too_good 0.15']
+  weight numeric(3,2) [not null]
+}
+
+Table scam_patterns {
+  id uuid [pk, default: `gen_random_uuid()`]
+  signal text [ref: > scam_signals.signal, not null]
+  pattern text [not null, note: 'case-insensitive POSIX regex, English or Bangla. Staff can edit without a code change']
+  is_active boolean [default: true]
 }
 
 Table scam_checks {
@@ -932,7 +965,13 @@ Table placements {
   source varchar(30) [note: 'referral | ocsar_portal | self_reported']
   role_title varchar(150)
   start_date date
-  is_verified boolean [default: false]
+  is_verified boolean [default: false, note: 'only verified placements are counted anywhere']
+  verified_by uuid [ref: > users.id]
+  verified_at timestamptz
+  created_at timestamptz [default: `now()`]
+  indexes {
+    referral_id [unique]
+  }
 }
 
 // ============================================================
