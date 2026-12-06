@@ -8,6 +8,7 @@ import '../controllers/business_controllers.dart';
 import '../models/business_models.dart';
 import 'business_card.dart';
 import 'business_text.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// The form to list a business (or edit one). Shows a live preview of the card and says that
 /// staff review it first. No price, no payment: only a link that sends visitors out.
@@ -250,17 +251,17 @@ class _PostBusinessScreenState extends ConsumerState<PostBusinessScreen> {
                         child: Text(l.bizFSaved, key: const Key('bizSent')),
                       ),
                     const SizedBox(height: 12),
-                    FilledButton(
+                    BusyButton(
                       key: const Key('bizSubmit'),
-                      onPressed: state.submitting
-                          ? null
-                          : () async {
-                              final ok = await c.submit();
-                              if (ok && context.mounted) {
-                                context.go('/business/mine');
-                              }
-                            },
-                      child: Text(l.bizFSubmit),
+                      busy: state.submitting,
+                      label: l.bizFSubmit,
+                      onPressed: () async {
+                        final ok = await c.submit();
+                        if (ok && context.mounted) {
+                          showFeedback(context, l.bizFSaved);
+                          context.go('/business/mine');
+                        }
+                      },
                     ),
                     const SizedBox(height: 24),
                   ],

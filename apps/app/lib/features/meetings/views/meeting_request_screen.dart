@@ -9,6 +9,7 @@ import '../../opportunities/views/opportunity_text.dart';
 import '../controllers/meeting_controllers.dart';
 import 'meeting_text.dart';
 import 'time_offer_dialog.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// A student asks an alumnus for a meeting and may suggest up to 3 times.
 class MeetingRequestScreen extends ConsumerStatefulWidget {
@@ -199,17 +200,17 @@ class _MeetingRequestScreenState extends ConsumerState<MeetingRequestScreen> {
                       if (state.submitted)
                         Text(l.mtSent, key: const Key('mtSent')),
                       const SizedBox(height: 12),
-                      FilledButton(
+                      BusyButton(
                         key: const Key('mtSubmit'),
-                        onPressed: state.submitting
-                            ? null
-                            : () async {
-                                final ok = await c.submit();
-                                if (ok && context.mounted) {
-                                  context.go('/meetings');
-                                }
-                              },
-                        child: Text(l.mtSend),
+                        busy: state.submitting,
+                        label: l.mtSend,
+                        onPressed: () async {
+                          final ok = await c.submit();
+                          if (ok && context.mounted) {
+                            showFeedback(context, l.mtSent);
+                            context.go('/meetings');
+                          }
+                        },
                       ),
                     ],
                     const SizedBox(height: 24),
