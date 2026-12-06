@@ -2472,4 +2472,10 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get mtReminderNote => 'মিটিংয়ের ১ ঘণ্টা আগে আপনি নোটিফিকেশন পাবেন।';
+
+  @override
+  String get mtSearch => 'নাম বা বিষয় দিয়ে অ্যালামনাই খুঁজুন';
+
+  @override
+  String get mtNoMatch => 'আপনার খোঁজের সাথে কোনো অ্যালামনাই মেলেনি।';
 }

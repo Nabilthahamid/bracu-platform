@@ -955,5 +955,7 @@
   "mtErrOverlap": "One of you already has a meeting at that time.",
   "hubMeetings": "Meetings",
   "hubMeetingsSub": "Ask for or offer a time",
-  "mtReminderNote": "You get a notification 1 hour before a meeting."
+  "mtReminderNote": "You get a notification 1 hour before a meeting.",
+  "mtSearch": "Search alumni by name or topic",
+  "mtNoMatch": "No alumnus matches your search."
 }

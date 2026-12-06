@@ -2466,4 +2466,10 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get mtReminderNote =>
       'You get a notification 1 hour before a meeting.';
+
+  @override
+  String get mtSearch => 'Search alumni by name or topic';
+
+  @override
+  String get mtNoMatch => 'No alumnus matches your search.';
 }

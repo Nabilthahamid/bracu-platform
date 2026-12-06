@@ -4720,6 +4720,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'You get a notification 1 hour before a meeting.'**
   String get mtReminderNote;
+
+  /// No description provided for @mtSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search alumni by name or topic'**
+  String get mtSearch;
+
+  /// No description provided for @mtNoMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'No alumnus matches your search.'**
+  String get mtNoMatch;
 }
 
 class _AppLocalizationsDelegate

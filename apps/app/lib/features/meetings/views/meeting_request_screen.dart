@@ -22,6 +22,8 @@ class MeetingRequestScreen extends ConsumerStatefulWidget {
 class _MeetingRequestScreenState extends ConsumerState<MeetingRequestScreen> {
   final _topic = TextEditingController();
   final _message = TextEditingController();
+  final _search = TextEditingController();
+  String _query = '';
 
   @override
   void initState() {
@@ -35,6 +37,7 @@ class _MeetingRequestScreenState extends ConsumerState<MeetingRequestScreen> {
   void dispose() {
     _topic.dispose();
     _message.dispose();
+    _search.dispose();
     super.dispose();
   }
 
@@ -45,6 +48,15 @@ class _MeetingRequestScreenState extends ConsumerState<MeetingRequestScreen> {
     final c = ref.read(meetingRequestControllerProvider.notifier);
     final d = state.draft;
     final fmt = DateFormat.yMMMEd().add_jm();
+    final q = _query.trim().toLowerCase();
+    final matches = [
+      for (final a in state.candidates)
+        if (q.isEmpty ||
+            '${a.fullName} ${a.headline ?? ''} ${a.topics.join(' ')}'
+                .toLowerCase()
+                .contains(q))
+          a,
+    ];
     return Scaffold(
       appBar: AppBar(
         title: Text(l.mtFormTitle),
@@ -68,26 +80,60 @@ class _MeetingRequestScreenState extends ConsumerState<MeetingRequestScreen> {
                         ),
                       )
                     else ...[
-                      DropdownButtonFormField<String>(
-                        key: const Key('mtWho'),
-                        initialValue: d.alumniId,
-                        decoration: InputDecoration(labelText: l.mtWho),
-                        items: [
-                          for (final a in state.candidates)
-                            DropdownMenuItem(
-                              value: a.userId,
-                              child: Text(
-                                [
-                                  a.fullName,
-                                  if ((a.headline ?? '').isNotEmpty)
-                                    a.headline!,
-                                ].join(' · '),
-                              ),
-                            ),
-                        ],
-                        onChanged: (v) =>
-                            c.edit((x) => x.copyWith(alumniId: v)),
+                      Text(
+                        l.mtWho,
+                        style: Theme.of(context).textTheme.titleSmall,
                       ),
+                      const SizedBox(height: 8),
+                      TextField(
+                        key: const Key('mtSearch'),
+                        controller: _search,
+                        onChanged: (v) => setState(() => _query = v),
+                        decoration: InputDecoration(
+                          hintText: l.mtSearch,
+                          prefixIcon: const Icon(Icons.search),
+                        ),
+                      ),
+                      const SizedBox(height: 8),
+                      if (matches.isEmpty)
+                        Padding(
+                          padding: const EdgeInsets.all(12),
+                          child: Text(l.mtNoMatch, key: const Key('mtNoMatch')),
+                        )
+                      else
+                        ConstrainedBox(
+                          constraints: const BoxConstraints(maxHeight: 240),
+                          child: Card(
+                            margin: EdgeInsets.zero,
+                            child: ListView(
+                              shrinkWrap: true,
+                              children: [
+                                for (final a in matches)
+                                  ListTile(
+                                    key: Key('mtPick-${a.userId}'),
+                                    selected: a.userId == d.alumniId,
+                                    leading: CircleAvatar(
+                                      child: Text(
+                                        a.fullName.isEmpty
+                                            ? '?'
+                                            : a.fullName[0].toUpperCase(),
+                                      ),
+                                    ),
+                                    title: Text(a.fullName),
+                                    subtitle: (a.headline ?? '').isEmpty
+                                        ? null
+                                        : Text(a.headline!),
+                                    trailing: a.userId == d.alumniId
+                                        ? const Icon(Icons.check_circle)
+                                        : null,
+                                    onTap: () => c.edit(
+                                      (x) => x.copyWith(alumniId: a.userId),
+                                    ),
+                                  ),
+                              ],
+                            ),
+                          ),
+                        ),
                       const SizedBox(height: 12),
                       TextField(
                         key: const Key('mtTopic'),

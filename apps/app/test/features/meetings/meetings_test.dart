@@ -208,6 +208,32 @@ void main() {
       expect(find.byKey(const Key('mtReminderNote')), findsOneWidget);
     });
 
+    testWidgets('search narrows the alumni list and a tap selects one', (
+      t,
+    ) async {
+      final repo = FakeMeetingsRepository()
+        ..candidateList = const [
+          MeetingCandidate(userId: 'a1', fullName: 'Fake Alumna One'),
+          MeetingCandidate(
+            userId: 'a2',
+            fullName: 'Fake Alumnus Two',
+            headline: 'Data engineer',
+          ),
+        ];
+      await open(t, '/meetings/new', repo);
+      expect(find.byKey(const Key('mtPick-a1')), findsOneWidget);
+      expect(find.byKey(const Key('mtPick-a2')), findsOneWidget);
+      await t.enterText(find.byKey(const Key('mtSearch')), 'data');
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('mtPick-a1')), findsNothing);
+      await t.tap(find.byKey(const Key('mtPick-a2')));
+      await t.pumpAndSettle();
+      expect(find.byIcon(Icons.check_circle), findsOneWidget);
+      await t.enterText(find.byKey(const Key('mtSearch')), 'zzz');
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('mtNoMatch')), findsOneWidget);
+    });
+
     testWidgets('the form shows issues and makes no call', (t) async {
       final repo = FakeMeetingsRepository();
       await open(t, '/meetings/new', repo);
