@@ -17,6 +17,9 @@ To confirm you belong to the BRACU community, match you with mentors, run Q&A, b
 - Admission proofs are seen only by the person who checks them, then deleted.
 - Anonymous posts: other users and moderators cannot see who wrote them. A named administrator can look up the author only to handle serious abuse, and every lookup is logged.
 
+## Business listings (to confirm with a lawyer)
+If you list a business, we show its name, category, description, city, link and logo to signed-in members after staff approve it. If you choose "show my contact details", members also see the email and phone you typed for the listing. The page says "Listed by a member, not verified by OCSAR": OCSAR does not check or guarantee any business. The link opens the owner's own website outside this app. We count one visit per member per listing per day; we do not show who visited. You can hide or delete your listing at any time.
+
 ## How long we keep it (ASSUMPTION)
 Account data: while your account is open, plus 12 months. Documents: 90 days after review. Admission proofs: 30 days after checking. Admission results and forum posts: 3 years. AI conversations: 90 days. Backups: 30 days. Full table: data-inventory.md.
 

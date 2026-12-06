@@ -19,6 +19,9 @@ Roles: **Owner** = the person the data is about. **Staff** = OCSAR staff. **Mod*
 | Admission proofs (images/PDF) | Check results are real | F9 | Staff/verifier only. Never public | Delete 30 days after verification | Supabase private storage |
 | Questions and answers | Forum, Ask Router | F3, F6 | Forum: logged-in users. Ask Router: chosen alumni. Anonymous author hidden from users and mods; see threat-model | 3 years | Supabase database |
 | Anonymous-author link | Allow abuse handling | F6 | Named admin only, with logged reason | Same as the post | Supabase database (restricted table) |
+| Business listing (name, category, short description, details, link, city, optional logo) | Show a member's business in the directory | F11 | Active members, after staff approve. The owner and staff see pending and rejected ones. The owner's display name and role (student or alumnus) are shown; email and student id are not | While the listing exists (the owner can hide or delete it; deleted rows are kept 12 months, ASSUMPTION) | Supabase database; logo in a private bucket |
+| Business contact email and phone (optional) | Let visitors reach the owner, only if the owner switches "show contact" on | F11 | Active members, only when show_contact is true. Staff | Same as the listing | Supabase database |
+| Business reports and click counts | Handle abuse; honest visit numbers | F11 | Staff (reports). The owner sees only a count. Who clicked is not shown to anyone | 12 months | Supabase database |
 | Bookings, ratings | Run office hours | F7 | The two parties; Staff (counts only) | 12 months | Supabase database |
 | Referral and application status | Track opportunities | F4 | Owner; the referrer | 12 months after the posting closes | Supabase database |
 | AI conversations and sources | Career assistant | F5 | Owner. Needs ai_processing consent | 90 days | Supabase database |
