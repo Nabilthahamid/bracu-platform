@@ -4451,18 +4451,6 @@ abstract class AppLocalizations {
   /// **'No meetings yet. Ask an alumnus for a chat or a mock interview.'**
   String get mtEmpty;
 
-  /// No description provided for @mtEmailReminder.
-  ///
-  /// In en, this message translates to:
-  /// **'Email me 1 hour before a meeting'**
-  String get mtEmailReminder;
-
-  /// No description provided for @mtEmailReminderSub.
-  ///
-  /// In en, this message translates to:
-  /// **'You always get a notification in the app.'**
-  String get mtEmailReminderSub;
-
   /// No description provided for @mtStatusRequested.
   ///
   /// In en, this message translates to:
@@ -4726,6 +4714,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Ask for or offer a time'**
   String get hubMeetingsSub;
+
+  /// No description provided for @mtReminderNote.
+  ///
+  /// In en, this message translates to:
+  /// **'You get a notification 1 hour before a meeting.'**
+  String get mtReminderNote;
 }
 
 class _AppLocalizationsDelegate

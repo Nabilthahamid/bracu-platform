@@ -129,7 +129,7 @@ select is((select count(*)::int from public.meeting_offers where meeting_id = pg
 update public.meeting_requests set scheduled_at = now() + interval '30 minutes' where id = pg_temp.id('m1');
 select is(public.send_meeting_reminders(), 1, 'the job reminds a meeting that starts within the hour');
 select is((select count(*)::int from public.notifications where type = 'meeting_reminder'), 2, 'both people get an in-app reminder');
-select is((select count(*)::int from public.outbound_messages where template_key = 'meeting_reminder' and channel = 'email'), 2, 'and both get a queued email');
+select is((select count(*)::int from public.outbound_messages), 0, 'and no email is queued: reminders are in-app only');
 select is(public.send_meeting_reminders(), 0, 'running it again sends nothing: nobody is reminded twice');
 
 -- a meeting 3 hours away is not reminded yet
@@ -145,29 +145,13 @@ select lives_ok($$ select public.accept_offer(pg_temp.id('o_move')) $$, 'a sched
 reset role;
 select is((select reminder_sent_at is null from public.meeting_requests where id = pg_temp.id('m1')), true, 'the reminder mark is cleared');
 
--- opt out of email: the in-app reminder still goes
-select pg_temp.as_user('a0000000-0000-0000-0000-000000000001');
-select is(public.get_reminder_email(), true, 'email reminders are on by default');
-select lives_ok($$ select public.set_reminder_email(false) $$, 'a person can switch email reminders off');
-select is(public.get_reminder_email(), false, 'and it sticks');
-reset role;
+-- reminded again after a move
 update public.meeting_requests set scheduled_at = now() + interval '20 minutes' where id = pg_temp.id('m1');
-delete from public.outbound_messages;
 delete from public.notifications where type = 'meeting_reminder';
 select is(public.send_meeting_reminders(), 1, 'reminded again after the move');
-select is((select count(*)::int from public.outbound_messages where user_id = 'a0000000-0000-0000-0000-000000000001'), 0, 'no email for the person who opted out');
-select is((select count(*)::int from public.outbound_messages where user_id = 'a0000000-0000-0000-0000-000000000003'), 1, 'the other person still gets one');
-select is((select count(*)::int from public.notifications where type = 'meeting_reminder'), 2, 'both still get the in-app reminder');
+select is((select count(*)::int from public.notifications where type = 'meeting_reminder'), 2, 'both get the in-app reminder');
+select ok(not exists (select 1 from pg_proc where proname in ('get_reminder_email','set_reminder_email','claim_outbound_emails','mark_outbound')), 'the email functions are gone');
 
--- ================================================================ the mail worker's queue
-select is((select count(*)::int from public.claim_outbound_emails(10)), 1, 'the worker claims the queued email');
-select is((select count(*)::int from public.claim_outbound_emails(10)), 0, 'and nobody else can claim it');
-select lives_ok($$ select public.mark_outbound((select id from public.outbound_messages limit 1), false, 'smtp down') $$, 'a failed send is recorded');
-select is((select status from public.outbound_messages limit 1), 'queued', 'and goes back in the queue for a retry');
-select lives_ok($$ select public.claim_outbound_emails(10) $$, 'claimed again');
-select lives_ok($$ select public.mark_outbound((select id from public.outbound_messages limit 1), true) $$, 'a good send is recorded');
-select is((select status from public.outbound_messages limit 1), 'sent', 'as sent');
-select ok(not has_function_privilege('authenticated', 'public.claim_outbound_emails(int)', 'execute'), 'members cannot call the mail queue functions');
 select ok(not has_function_privilege('authenticated', 'public.send_meeting_reminders()', 'execute'), 'members cannot run the reminder job');
 select ok(exists (select 1 from cron.job where jobname = 'meeting-reminders' and schedule = '* * * * *' and active), 'the reminder job is scheduled every minute');
 

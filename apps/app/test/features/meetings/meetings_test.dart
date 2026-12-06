@@ -89,29 +89,17 @@ void main() {
       expect(repo.calls, contains('propose:m1'));
     });
 
-    test('cancel, decline and the email switch', () async {
+    test('decline refreshes the list', () async {
       final (c, repo) = make();
       final m = fakeMeeting('m1', myRole: 'alumni');
       repo.items = [m];
       final n = c.read(meetingListControllerProvider.notifier);
       await n.load();
-      expect(c.read(meetingListControllerProvider).emailReminders, isTrue);
-      await n.setEmailReminders(false);
-      expect(repo.email, isFalse);
       await n.decline(m);
       expect(
         c.read(meetingListControllerProvider).items.single.status,
         MeetingStatus.declined,
       );
-    });
-
-    test('a failed email switch goes back', () async {
-      final (c, repo) = make();
-      final n = c.read(meetingListControllerProvider.notifier);
-      await n.load();
-      repo.failNextWith = const Network();
-      await n.setEmailReminders(false);
-      expect(c.read(meetingListControllerProvider).emailReminders, isTrue);
     });
   });
 
@@ -217,7 +205,7 @@ void main() {
     testWidgets('an empty list says so', (t) async {
       await open(t, '/meetings', FakeMeetingsRepository());
       expect(find.byKey(const Key('mtEmpty')), findsOneWidget);
-      expect(find.byKey(const Key('mtEmailSwitch')), findsOneWidget);
+      expect(find.byKey(const Key('mtReminderNote')), findsOneWidget);
     });
 
     testWidgets('the form shows issues and makes no call', (t) async {

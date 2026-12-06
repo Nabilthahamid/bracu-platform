@@ -18,8 +18,6 @@ abstract class MeetingsRepository {
   Future<void> declineMeeting(String meetingId);
   Future<void> cancel(String meetingId);
   Future<void> complete(String meetingId);
-  Future<bool> emailReminders();
-  Future<void> setEmailReminders(bool enabled);
 }
 
 class SupabaseMeetingsRepository implements MeetingsRepository {
@@ -107,15 +105,6 @@ class SupabaseMeetingsRepository implements MeetingsRepository {
   @override
   Future<void> complete(String id) =>
       _guard(() => _c.rpc('complete_meeting', params: {'p_meeting': id}));
-
-  @override
-  Future<bool> emailReminders() =>
-      _guard(() async => (await _c.rpc('get_reminder_email')) as bool);
-
-  @override
-  Future<void> setEmailReminders(bool enabled) => _guard(
-    () => _c.rpc('set_reminder_email', params: {'p_enabled': enabled}),
-  );
 }
 
 final meetingsRepositoryProvider = Provider<MeetingsRepository>(

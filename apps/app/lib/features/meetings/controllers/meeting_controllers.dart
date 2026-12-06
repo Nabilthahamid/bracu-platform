@@ -15,13 +15,8 @@ class MeetingListController extends Notifier<MeetingListState> {
     state = state.copyWith(error: null);
     try {
       final items = await _repo.meetings();
-      final email = await _repo.emailReminders();
       if (!ref.mounted) return;
-      state = state.copyWith(
-        loading: false,
-        items: items,
-        emailReminders: email,
-      );
+      state = state.copyWith(loading: false, items: items);
     } on OpportunityError catch (e) {
       if (!ref.mounted) return;
       state = state.copyWith(loading: false, error: e);
@@ -61,16 +56,6 @@ class MeetingListController extends Notifier<MeetingListState> {
       return Future.value(false);
     }
     return _act(m.id, () => _repo.propose(m.id, offer));
-  }
-
-  Future<void> setEmailReminders(bool enabled) async {
-    final before = state.emailReminders;
-    state = state.copyWith(emailReminders: enabled, error: null);
-    try {
-      await _repo.setEmailReminders(enabled);
-    } on OpportunityError catch (e) {
-      if (ref.mounted) state = state.copyWith(emailReminders: before, error: e);
-    }
   }
 }
 

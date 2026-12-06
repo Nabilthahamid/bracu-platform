@@ -2326,12 +2326,6 @@ class AppLocalizationsEn extends AppLocalizations {
       'No meetings yet. Ask an alumnus for a chat or a mock interview.';
 
   @override
-  String get mtEmailReminder => 'Email me 1 hour before a meeting';
-
-  @override
-  String get mtEmailReminderSub => 'You always get a notification in the app.';
-
-  @override
   String get mtStatusRequested => 'Waiting for a time';
 
   @override
@@ -2470,4 +2464,8 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get hubMeetingsSub => 'Ask for or offer a time';
+
+  @override
+  String get mtReminderNote =>
+      'You get a notification 1 hour before a meeting.';
 }

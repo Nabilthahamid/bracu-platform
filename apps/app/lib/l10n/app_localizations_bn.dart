@@ -2332,12 +2332,6 @@ class AppLocalizationsBn extends AppLocalizations {
       'এখনও কোনো মিটিং নেই। কোনো অ্যালামনাইকে আলাপ বা মক ইন্টারভিউয়ের জন্য বলুন।';
 
   @override
-  String get mtEmailReminder => 'মিটিংয়ের ১ ঘণ্টা আগে ইমেইল পাঠান';
-
-  @override
-  String get mtEmailReminderSub => 'অ্যাপে নোটিফিকেশন সবসময়ই পাবেন।';
-
-  @override
   String get mtStatusRequested => 'সময়ের অপেক্ষায়';
 
   @override
@@ -2476,4 +2470,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get hubMeetingsSub => 'সময় চান বা প্রস্তাব করুন';
+
+  @override
+  String get mtReminderNote => 'মিটিংয়ের ১ ঘণ্টা আগে আপনি নোটিফিকেশন পাবেন।';
 }

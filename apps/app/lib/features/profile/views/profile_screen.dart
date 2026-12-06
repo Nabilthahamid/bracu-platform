@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/brand_widgets.dart';
 import '../../../core/widgets/failure_text.dart';
+import '../../notifications/views/notification_bell.dart';
 import '../../../l10n/app_localizations.dart';
 import '../controllers/completeness_controller.dart';
 import '../controllers/profile_controller.dart';
@@ -54,6 +55,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
       appBar: AppBar(
         title: Text(l.profileTitle),
         leading: BackButton(onPressed: () => context.go('/account')),
+        actions: const [NotificationBell(), SizedBox(width: 8)],
       ),
       body: state.loading && bundle == null
           ? const Center(child: CircularProgressIndicator())

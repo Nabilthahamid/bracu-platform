@@ -1433,7 +1433,7 @@ as List<TimeOffer>,
 /// @nodoc
 mixin _$MeetingListState {
 
- bool get loading; List<Meeting> get items; String? get busyId; bool get emailReminders; OpportunityError? get error;
+ bool get loading; List<Meeting> get items; String? get busyId; OpportunityError? get error;
 /// Create a copy of MeetingListState
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -1445,20 +1445,20 @@ $MeetingListStateCopyWith<MeetingListState> get copyWith => _$MeetingListStateCo
 @override
 bool operator ==(Object other) {
   final _this = this as MeetingListState;
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MeetingListState&&(identical(other.loading, _this.loading) || other.loading == _this.loading)&&const DeepCollectionEquality().equals(other.items, _this.items)&&(identical(other.busyId, _this.busyId) || other.busyId == _this.busyId)&&(identical(other.emailReminders, _this.emailReminders) || other.emailReminders == _this.emailReminders)&&(identical(other.error, _this.error) || other.error == _this.error));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MeetingListState&&(identical(other.loading, _this.loading) || other.loading == _this.loading)&&const DeepCollectionEquality().equals(other.items, _this.items)&&(identical(other.busyId, _this.busyId) || other.busyId == _this.busyId)&&(identical(other.error, _this.error) || other.error == _this.error));
 }
 
 
 @override
 int get hashCode {
   final _this = this as MeetingListState;
-  return Object.hash(runtimeType,_this.loading,const DeepCollectionEquality().hash(_this.items),_this.busyId,_this.emailReminders,_this.error);
+  return Object.hash(runtimeType,_this.loading,const DeepCollectionEquality().hash(_this.items),_this.busyId,_this.error);
 }
 
 @override
 String toString() {
   final _this = this as MeetingListState;
-  return 'MeetingListState(loading: ${_this.loading}, items: ${_this.items}, busyId: ${_this.busyId}, emailReminders: ${_this.emailReminders}, error: ${_this.error})';
+  return 'MeetingListState(loading: ${_this.loading}, items: ${_this.items}, busyId: ${_this.busyId}, error: ${_this.error})';
 }
 
 
@@ -1469,7 +1469,7 @@ abstract mixin class $MeetingListStateCopyWith<$Res>  {
   factory $MeetingListStateCopyWith(MeetingListState value, $Res Function(MeetingListState) _then) = _$MeetingListStateCopyWithImpl;
 @useResult
 $Res call({
- bool loading, List<Meeting> items, String? busyId, bool emailReminders, OpportunityError? error
+ bool loading, List<Meeting> items, String? busyId, OpportunityError? error
 });
 
 
@@ -1486,13 +1486,12 @@ class _$MeetingListStateCopyWithImpl<$Res>
 
 /// Create a copy of MeetingListState
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? loading = null,Object? items = null,Object? busyId = freezed,Object? emailReminders = null,Object? error = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? loading = null,Object? items = null,Object? busyId = freezed,Object? error = freezed,}) {
   return _then(MeetingListState(
 loading: null == loading ? _self.loading : loading // ignore: cast_nullable_to_non_nullable
 as bool,items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
 as List<Meeting>,busyId: freezed == busyId ? _self.busyId : busyId // ignore: cast_nullable_to_non_nullable
-as String?,emailReminders: null == emailReminders ? _self.emailReminders : emailReminders // ignore: cast_nullable_to_non_nullable
-as bool,error: freezed == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
+as String?,error: freezed == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
 as OpportunityError?,
   ));
 }
@@ -1578,10 +1577,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( bool loading,  List<Meeting> items,  String? busyId,  bool emailReminders,  OpportunityError? error)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( bool loading,  List<Meeting> items,  String? busyId,  OpportunityError? error)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _MeetingListState() when $default != null:
-return $default(_that.loading,_that.items,_that.busyId,_that.emailReminders,_that.error);case _:
+return $default(_that.loading,_that.items,_that.busyId,_that.error);case _:
   return orElse();
 
 }
@@ -1599,10 +1598,10 @@ return $default(_that.loading,_that.items,_that.busyId,_that.emailReminders,_tha
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( bool loading,  List<Meeting> items,  String? busyId,  bool emailReminders,  OpportunityError? error)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( bool loading,  List<Meeting> items,  String? busyId,  OpportunityError? error)  $default,) {final _that = this;
 switch (_that) {
 case _MeetingListState():
-return $default(_that.loading,_that.items,_that.busyId,_that.emailReminders,_that.error);case _:
+return $default(_that.loading,_that.items,_that.busyId,_that.error);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -1619,10 +1618,10 @@ return $default(_that.loading,_that.items,_that.busyId,_that.emailReminders,_tha
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( bool loading,  List<Meeting> items,  String? busyId,  bool emailReminders,  OpportunityError? error)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( bool loading,  List<Meeting> items,  String? busyId,  OpportunityError? error)?  $default,) {final _that = this;
 switch (_that) {
 case _MeetingListState() when $default != null:
-return $default(_that.loading,_that.items,_that.busyId,_that.emailReminders,_that.error);case _:
+return $default(_that.loading,_that.items,_that.busyId,_that.error);case _:
   return null;
 
 }
@@ -1634,7 +1633,7 @@ return $default(_that.loading,_that.items,_that.busyId,_that.emailReminders,_tha
 
 
 class _MeetingListState implements MeetingListState {
-  const _MeetingListState({this.loading = true,  List<Meeting> items = const [], this.busyId, this.emailReminders = true, this.error}): _items = items;
+  const _MeetingListState({this.loading = true,  List<Meeting> items = const [], this.busyId, this.error}): _items = items;
   
 
 @override@JsonKey() final  bool loading;
@@ -1646,7 +1645,6 @@ class _MeetingListState implements MeetingListState {
 }
 
 @override final  String? busyId;
-@override@JsonKey() final  bool emailReminders;
 @override final  OpportunityError? error;
 
 /// Create a copy of MeetingListState
@@ -1659,18 +1657,18 @@ _$MeetingListStateCopyWith<_MeetingListState> get copyWith => __$MeetingListStat
 
 @override
 bool operator ==(Object other) {
-    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MeetingListState&&(identical(other.loading, loading) || other.loading == loading)&&const DeepCollectionEquality().equals(other.items, _items)&&(identical(other.busyId, busyId) || other.busyId == busyId)&&(identical(other.emailReminders, emailReminders) || other.emailReminders == emailReminders)&&(identical(other.error, error) || other.error == error));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MeetingListState&&(identical(other.loading, loading) || other.loading == loading)&&const DeepCollectionEquality().equals(other.items, _items)&&(identical(other.busyId, busyId) || other.busyId == busyId)&&(identical(other.error, error) || other.error == error));
 }
 
 
 @override
 int get hashCode {
-    return Object.hash(runtimeType,loading,const DeepCollectionEquality().hash(_items),busyId,emailReminders,error);
+    return Object.hash(runtimeType,loading,const DeepCollectionEquality().hash(_items),busyId,error);
 }
 
 @override
 String toString() {
-    return 'MeetingListState(loading: $loading, items: $items, busyId: $busyId, emailReminders: $emailReminders, error: $error)';
+    return 'MeetingListState(loading: $loading, items: $items, busyId: $busyId, error: $error)';
 }
 
 
@@ -1681,7 +1679,7 @@ abstract mixin class _$MeetingListStateCopyWith<$Res> implements $MeetingListSta
   factory _$MeetingListStateCopyWith(_MeetingListState value, $Res Function(_MeetingListState) _then) = __$MeetingListStateCopyWithImpl;
 @override @useResult
 $Res call({
- bool loading, List<Meeting> items, String? busyId, bool emailReminders, OpportunityError? error
+ bool loading, List<Meeting> items, String? busyId, OpportunityError? error
 });
 
 
@@ -1698,13 +1696,12 @@ class __$MeetingListStateCopyWithImpl<$Res>
 
 /// Create a copy of MeetingListState
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? loading = null,Object? items = null,Object? busyId = freezed,Object? emailReminders = null,Object? error = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? loading = null,Object? items = null,Object? busyId = freezed,Object? error = freezed,}) {
   return _then(_MeetingListState(
 loading: null == loading ? _self.loading : loading // ignore: cast_nullable_to_non_nullable
 as bool,items: null == items ? _self._items : items // ignore: cast_nullable_to_non_nullable
 as List<Meeting>,busyId: freezed == busyId ? _self.busyId : busyId // ignore: cast_nullable_to_non_nullable
-as String?,emailReminders: null == emailReminders ? _self.emailReminders : emailReminders // ignore: cast_nullable_to_non_nullable
-as bool,error: freezed == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
+as String?,error: freezed == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
 as OpportunityError?,
   ));
 }

@@ -33,7 +33,6 @@ class _MeetingsScreenState extends ConsumerState<MeetingsScreen> {
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final state = ref.watch(meetingListControllerProvider);
-    final c = ref.read(meetingListControllerProvider.notifier);
     return Scaffold(
       appBar: AppBar(
         title: Text(l.mtTitle),
@@ -53,14 +52,9 @@ class _MeetingsScreenState extends ConsumerState<MeetingsScreen> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               const SizedBox(height: 8),
-              Card(
-                child: SwitchListTile(
-                  key: const Key('mtEmailSwitch'),
-                  title: Text(l.mtEmailReminder),
-                  subtitle: Text(l.mtEmailReminderSub),
-                  value: state.emailReminders,
-                  onChanged: c.setEmailReminders,
-                ),
+              Padding(
+                padding: const EdgeInsets.symmetric(vertical: 8),
+                child: Text(l.mtReminderNote, key: const Key('mtReminderNote')),
               ),
               if (state.error != null)
                 Padding(

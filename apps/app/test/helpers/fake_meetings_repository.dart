@@ -30,7 +30,6 @@ class FakeMeetingsRepository implements MeetingsRepository {
     MeetingCandidate(userId: 'a1', fullName: 'Fake Alumna'),
   ];
   List<Meeting> items = [];
-  bool email = true;
   OpportunityError? failNextWith;
   final calls = <String>[];
   MeetingDraft? lastDraft;
@@ -117,15 +116,5 @@ class FakeMeetingsRepository implements MeetingsRepository {
   Future<void> complete(String meetingId) async {
     calls.add('complete:$meetingId');
     _maybeFail();
-  }
-
-  @override
-  Future<bool> emailReminders() async => email;
-
-  @override
-  Future<void> setEmailReminders(bool enabled) async {
-    calls.add('email:$enabled');
-    _maybeFail();
-    email = enabled;
   }
 }

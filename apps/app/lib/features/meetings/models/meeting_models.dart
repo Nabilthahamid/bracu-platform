@@ -157,7 +157,6 @@ abstract class MeetingListState with _$MeetingListState {
     @Default(true) bool loading,
     @Default([]) List<Meeting> items,
     String? busyId,
-    @Default(true) bool emailReminders,
     OpportunityError? error,
   }) = _MeetingListState;
 }

@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../notifications/views/notification_bell.dart';
 import '../../../l10n/app_localizations.dart';
 import '../controllers/opportunity_list_controller.dart';
 import '../models/opportunity.dart';
@@ -125,6 +126,7 @@ class _OpportunityListScreenState extends ConsumerState<OpportunityListScreen> {
         title: Text(l.opTitle),
         leading: BackButton(onPressed: () => context.go('/account')),
         actions: [
+          const NotificationBell(),
           IconButton(
             key: const Key('opFilterButton'),
             tooltip: l.opFilters,
