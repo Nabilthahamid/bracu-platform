@@ -7,7 +7,6 @@ import '../../../core/widgets/brand_widgets.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../opportunities/views/opportunity_text.dart';
 import '../controllers/meeting_controllers.dart';
-import '../models/meeting_models.dart';
 import 'meeting_text.dart';
 import 'time_offer_dialog.dart';
 
@@ -88,20 +87,6 @@ class _MeetingRequestScreenState extends ConsumerState<MeetingRequestScreen> {
                         ],
                         onChanged: (v) =>
                             c.edit((x) => x.copyWith(alumniId: v)),
-                      ),
-                      const SizedBox(height: 12),
-                      SegmentedButton<MeetingKind>(
-                        key: const Key('mtKind'),
-                        segments: [
-                          for (final k in MeetingKind.values)
-                            ButtonSegment(
-                              value: k,
-                              label: Text(meetingKindText(l, k)),
-                            ),
-                        ],
-                        selected: {d.kind},
-                        onSelectionChanged: (s) =>
-                            c.edit((x) => x.copyWith(kind: s.first)),
                       ),
                       const SizedBox(height: 12),
                       TextField(

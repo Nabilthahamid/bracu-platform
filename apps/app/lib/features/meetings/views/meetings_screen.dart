@@ -128,16 +128,6 @@ class _MeetingCard extends ConsumerWidget {
                 ),
               ],
             ),
-            const SizedBox(height: 8),
-            Wrap(
-              spacing: 6,
-              children: [
-                Chip(
-                  label: Text(meetingKindText(l, m.kind)),
-                  visualDensity: VisualDensity.compact,
-                ),
-              ],
-            ),
             if ((m.message ?? '').isNotEmpty)
               Padding(
                 padding: const EdgeInsets.only(top: 6),

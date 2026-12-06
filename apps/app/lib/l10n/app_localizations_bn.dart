@@ -2329,7 +2329,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get mtEmpty =>
-      'এখনও কোনো মিটিং নেই। কোনো অ্যালামনাইকে আলাপ বা মক ইন্টারভিউয়ের জন্য বলুন।';
+      'এখনও কোনো মিটিং নেই। কোনো অ্যালামনাইকে মিটিংয়ের জন্য বলুন।';
 
   @override
   String get mtStatusRequested => 'সময়ের অপেক্ষায়';

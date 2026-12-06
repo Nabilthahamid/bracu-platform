@@ -1352,7 +1352,7 @@ return $default(_that.alumniId,_that.kind,_that.topic,_that.message,_that.times)
 
 
 class _MeetingDraft implements MeetingDraft {
-  const _MeetingDraft({this.alumniId, this.kind = MeetingKind.officeHour, this.topic = '', this.message = '',  List<TimeOffer> times = const []}): _times = times;
+  const _MeetingDraft({this.alumniId, this.kind = MeetingKind.other, this.topic = '', this.message = '',  List<TimeOffer> times = const []}): _times = times;
   
 
 @override final  String? alumniId;

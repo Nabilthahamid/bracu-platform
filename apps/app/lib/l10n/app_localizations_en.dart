@@ -2322,8 +2322,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get mtAsk => 'Ask for a meeting';
 
   @override
-  String get mtEmpty =>
-      'No meetings yet. Ask an alumnus for a chat or a mock interview.';
+  String get mtEmpty => 'No meetings yet. Ask an alumnus for a meeting.';
 
   @override
   String get mtStatusRequested => 'Waiting for a time';

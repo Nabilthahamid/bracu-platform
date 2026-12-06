@@ -144,7 +144,7 @@ enum MeetingIssue { candidate, topic, message, time, tooManyTimes }
 abstract class MeetingDraft with _$MeetingDraft {
   const factory MeetingDraft({
     String? alumniId,
-    @Default(MeetingKind.officeHour) MeetingKind kind,
+    @Default(MeetingKind.other) MeetingKind kind,
     @Default('') String topic,
     @Default('') String message,
     @Default([]) List<TimeOffer> times,

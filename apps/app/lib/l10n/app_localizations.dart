@@ -4448,7 +4448,7 @@ abstract class AppLocalizations {
   /// No description provided for @mtEmpty.
   ///
   /// In en, this message translates to:
-  /// **'No meetings yet. Ask an alumnus for a chat or a mock interview.'**
+  /// **'No meetings yet. Ask an alumnus for a meeting.'**
   String get mtEmpty;
 
   /// No description provided for @mtStatusRequested.

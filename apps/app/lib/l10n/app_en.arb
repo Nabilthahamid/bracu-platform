@@ -896,7 +896,7 @@
   },
   "mtTitle": "Meetings",
   "mtAsk": "Ask for a meeting",
-  "mtEmpty": "No meetings yet. Ask an alumnus for a chat or a mock interview.",
+  "mtEmpty": "No meetings yet. Ask an alumnus for a meeting.",
   "mtStatusRequested": "Waiting for a time",
   "mtStatusScheduled": "Scheduled",
   "mtStatusCompleted": "Done",
