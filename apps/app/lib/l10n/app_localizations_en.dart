@@ -477,11 +477,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get audStudentDesc =>
-      'Find a mentor, ask alumni, book mock interviews, get your CV reviewed and learn from real admission results.';
+      'Find a mentor, ask alumni for a meeting, get your CV reviewed and learn from real admission results.';
 
   @override
   String get audAlumniDesc =>
-      'Share your experience on your terms: offer office hours, answer questions, post opportunities and give referrals. Pause any time.';
+      'Share your experience on your terms: meet students, answer questions, post opportunities and give referrals. Pause any time.';
 
   @override
   String get audStaffDesc =>
@@ -542,11 +542,11 @@ class AppLocalizationsEn extends AppLocalizations {
       'Ask in public or privately, even anonymously. Moderators keep it respectful.';
 
   @override
-  String get feature7Title => 'Office hours and mock interviews';
+  String get feature7Title => 'Meetings with alumni';
 
   @override
   String get feature7Desc =>
-      'Book a slot with an alumnus and add it to your calendar.';
+      'Ask an alumnus for a meeting, agree a time together and get a notification an hour before.';
 
   @override
   String get feature8Title => 'Resume, SOP and CV review';
@@ -2059,11 +2059,10 @@ class AppLocalizationsEn extends AppLocalizations {
       'Students may ask you to refer them for a role.';
 
   @override
-  String get offerMeetings => 'Meetings and office hours';
+  String get offerMeetings => 'Meetings';
 
   @override
-  String get offerMeetingsSub =>
-      'Students may ask you for a short meeting or a mock interview.';
+  String get offerMeetingsSub => 'Students may ask you for a short meeting.';
 
   @override
   String get offerMentoring => 'Mentoring';

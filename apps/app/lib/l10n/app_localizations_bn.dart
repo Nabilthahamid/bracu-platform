@@ -482,11 +482,11 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get audStudentDesc =>
-      'মেন্টর খুঁজুন, প্রাক্তনদের প্রশ্ন করুন, মক ইন্টারভিউ বুক করুন, সিভি দেখিয়ে নিন এবং ভর্তির সত্যিকারের ফলাফল থেকে শিখুন।';
+      'মেন্টর খুঁজুন, প্রাক্তনদের কাছে মিটিং চান, সিভি দেখিয়ে নিন এবং ভর্তির সত্যিকারের ফলাফল থেকে শিখুন।';
 
   @override
   String get audAlumniDesc =>
-      'নিজের শর্তে অভিজ্ঞতা ভাগ করুন: অফিস আওয়ার দিন, প্রশ্নের উত্তর দিন, সুযোগ ও রেফারেল দিন। যখন খুশি থামিয়ে রাখতে পারবেন।';
+      'নিজের শর্তে অভিজ্ঞতা ভাগ করুন: শিক্ষার্থীদের সঙ্গে মিটিং করুন, প্রশ্নের উত্তর দিন, সুযোগ ও রেফারেল দিন। যখন খুশি থামিয়ে রাখতে পারবেন।';
 
   @override
   String get audStaffDesc =>
@@ -547,11 +547,11 @@ class AppLocalizationsBn extends AppLocalizations {
       'প্রকাশ্যে বা ব্যক্তিগতভাবে, এমনকি নাম গোপন রেখেও প্রশ্ন করুন। মডারেটররা আলোচনা ভদ্র রাখেন।';
 
   @override
-  String get feature7Title => 'অফিস আওয়ার ও মক ইন্টারভিউ';
+  String get feature7Title => 'প্রাক্তনদের সঙ্গে মিটিং';
 
   @override
   String get feature7Desc =>
-      'একজন প্রাক্তনের সঙ্গে সময় বুক করুন এবং ক্যালেন্ডারে যোগ করে নিন।';
+      'একজন প্রাক্তনের কাছে মিটিং চান, দুজনে সময় ঠিক করুন, এক ঘণ্টা আগে নোটিফিকেশন পান।';
 
   @override
   String get feature8Title => 'রিজিউমি, এসওপি ও সিভি পর্যালোচনা';
@@ -2062,11 +2062,10 @@ class AppLocalizationsBn extends AppLocalizations {
       'শিক্ষার্থীরা কোনো পদের জন্য আপনার রেফারেল চাইতে পারে।';
 
   @override
-  String get offerMeetings => 'মিটিং ও অফিস আওয়ার';
+  String get offerMeetings => 'মিটিং';
 
   @override
-  String get offerMeetingsSub =>
-      'শিক্ষার্থীরা ছোট মিটিং বা মক ইন্টারভিউ চাইতে পারে।';
+  String get offerMeetingsSub => 'শিক্ষার্থীরা ছোট মিটিং চাইতে পারে।';
 
   @override
   String get offerMentoring => 'মেন্টরিং';

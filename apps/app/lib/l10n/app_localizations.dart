@@ -986,13 +986,13 @@ abstract class AppLocalizations {
   /// No description provided for @audStudentDesc.
   ///
   /// In en, this message translates to:
-  /// **'Find a mentor, ask alumni, book mock interviews, get your CV reviewed and learn from real admission results.'**
+  /// **'Find a mentor, ask alumni for a meeting, get your CV reviewed and learn from real admission results.'**
   String get audStudentDesc;
 
   /// No description provided for @audAlumniDesc.
   ///
   /// In en, this message translates to:
-  /// **'Share your experience on your terms: offer office hours, answer questions, post opportunities and give referrals. Pause any time.'**
+  /// **'Share your experience on your terms: meet students, answer questions, post opportunities and give referrals. Pause any time.'**
   String get audAlumniDesc;
 
   /// No description provided for @audStaffDesc.
@@ -1100,13 +1100,13 @@ abstract class AppLocalizations {
   /// No description provided for @feature7Title.
   ///
   /// In en, this message translates to:
-  /// **'Office hours and mock interviews'**
+  /// **'Meetings with alumni'**
   String get feature7Title;
 
   /// No description provided for @feature7Desc.
   ///
   /// In en, this message translates to:
-  /// **'Book a slot with an alumnus and add it to your calendar.'**
+  /// **'Ask an alumnus for a meeting, agree a time together and get a notification an hour before.'**
   String get feature7Desc;
 
   /// No description provided for @feature8Title.
@@ -3944,13 +3944,13 @@ abstract class AppLocalizations {
   /// No description provided for @offerMeetings.
   ///
   /// In en, this message translates to:
-  /// **'Meetings and office hours'**
+  /// **'Meetings'**
   String get offerMeetings;
 
   /// No description provided for @offerMeetingsSub.
   ///
   /// In en, this message translates to:
-  /// **'Students may ask you for a short meeting or a mock interview.'**
+  /// **'Students may ask you for a short meeting.'**
   String get offerMeetingsSub;
 
   /// No description provided for @offerMentoring.
