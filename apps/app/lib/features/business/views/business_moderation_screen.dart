@@ -7,6 +7,7 @@ import '../../opportunities/views/staff_gate.dart';
 import '../controllers/business_controllers.dart';
 import '../models/business_models.dart';
 import 'business_text.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// Staff: pending and reported listings, flagged first. The link host is shown in plain text and
 /// "Check link" opens the site outside the app.
@@ -72,7 +73,7 @@ class _Queue extends ConsumerWidget {
     final state = ref.watch(businessModerationControllerProvider);
     final c = ref.read(businessModerationControllerProvider.notifier);
     if (state.loading) {
-      return const Center(child: CircularProgressIndicator());
+      return const SkeletonList();
     }
     return SingleChildScrollView(
       child: PageBody(

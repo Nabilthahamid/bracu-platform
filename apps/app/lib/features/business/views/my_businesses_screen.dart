@@ -8,6 +8,7 @@ import '../controllers/business_controllers.dart';
 import '../models/business_models.dart';
 import 'business_card.dart';
 import 'business_text.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// The owner's listings: status, reject reason, edit, hide or show, delete.
 class MyBusinessesScreen extends ConsumerStatefulWidget {
@@ -86,10 +87,7 @@ class _MyBusinessesScreenState extends ConsumerState<MyBusinessesScreen> {
                         ),
                       ),
                     if (state.items.isEmpty)
-                      Padding(
-                        padding: const EdgeInsets.all(24),
-                        child: Text(l.bizMineEmpty, key: const Key('bizEmpty')),
-                      ),
+                      EmptyState(key: const Key('bizEmpty'), icon: Icons.inbox_outlined, title: l.bizMineEmpty),
                     for (final b in state.items)
                       Card(
                         key: Key('bizMine-${b.id}'),

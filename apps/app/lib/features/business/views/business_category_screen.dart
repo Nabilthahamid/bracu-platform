@@ -9,6 +9,7 @@ import '../../../l10n/app_localizations.dart';
 import '../controllers/business_controllers.dart';
 import 'business_card.dart';
 import 'business_text.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// Cards for one category (or `all`), with search and a city filter.
 class BusinessCategoryScreen extends ConsumerStatefulWidget {
@@ -122,10 +123,7 @@ class _BusinessCategoryScreenState
               if (state.loading)
                 const Center(child: CircularProgressIndicator())
               else if (state.items.isEmpty && state.error == null)
-                Padding(
-                  padding: const EdgeInsets.all(16),
-                  child: Text(l.bizEmpty, key: const Key('bizEmpty')),
-                )
+                EmptyState(key: const Key('bizEmpty'), icon: Icons.inbox_outlined, title: l.bizEmpty)
               else ...[
                 BusinessCardGrid(items: state.items),
                 if (state.hasMore)

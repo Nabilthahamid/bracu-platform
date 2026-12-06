@@ -7,6 +7,7 @@ import '../../../core/widgets/brand_widgets.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../opportunities/views/opportunity_text.dart';
 import '../controllers/notification_controller.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// The list of notifications. Tapping one marks it read and opens its link inside the app.
 class NotificationsScreen extends ConsumerStatefulWidget {
@@ -60,10 +61,7 @@ class _NotificationsScreenState extends ConsumerState<NotificationsScreen> {
                         ),
                       ),
                     if (state.items.isEmpty && state.error == null)
-                      Padding(
-                        padding: const EdgeInsets.all(32),
-                        child: Text(l.notifEmpty, key: const Key('notifEmpty')),
-                      ),
+                      EmptyState(key: const Key('notifEmpty'), icon: Icons.inbox_outlined, title: l.notifEmpty),
                     for (final n in state.items)
                       Card(
                         key: Key('notif-${n.id}'),

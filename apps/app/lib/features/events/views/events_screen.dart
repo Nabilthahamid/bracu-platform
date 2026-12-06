@@ -11,6 +11,7 @@ import '../../staff/controllers/staff_controller.dart';
 import '../../staff/models/staff_models.dart';
 import '../controllers/events_controllers.dart';
 import '../models/event_models.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// Events: upcoming or past, with "I'm going". Staff also see New event and Cancel event.
 class EventsScreen extends ConsumerStatefulWidget {
@@ -81,15 +82,9 @@ class _EventsScreenState extends ConsumerState<EventsScreen> {
                   ),
                 ),
               if (state.loading)
-                const Padding(
-                  padding: EdgeInsets.all(32),
-                  child: Center(child: CircularProgressIndicator()),
-                )
+                const SkeletonList(count: 3, shrinkWrap: true)
               else if (state.items.isEmpty)
-                Padding(
-                  padding: const EdgeInsets.all(32),
-                  child: Text(l.evEmpty, key: const Key('evEmpty')),
-                )
+                EmptyState(key: const Key('evEmpty'), icon: Icons.inbox_outlined, title: l.evEmpty)
               else
                 for (final e in state.items)
                   _EventCard(

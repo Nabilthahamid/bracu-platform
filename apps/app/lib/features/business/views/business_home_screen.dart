@@ -8,6 +8,7 @@ import '../../notifications/views/notification_bell.dart';
 import '../controllers/business_controllers.dart';
 import 'business_card.dart';
 import 'business_text.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// The shelf: category tiles, then the newest cards.
 class BusinessHomeScreen extends ConsumerStatefulWidget {
@@ -106,10 +107,7 @@ class _BusinessHomeScreenState extends ConsumerState<BusinessHomeScreen> {
               if (list.loading)
                 const Center(child: CircularProgressIndicator())
               else if (list.items.isEmpty && error == null)
-                Padding(
-                  padding: const EdgeInsets.all(16),
-                  child: Text(l.bizEmpty, key: const Key('bizEmpty')),
-                )
+                EmptyState(key: const Key('bizEmpty'), icon: Icons.inbox_outlined, title: l.bizEmpty)
               else
                 BusinessCardGrid(items: list.items.take(6).toList()),
             ],

@@ -8,6 +8,7 @@ import '../controllers/forum_list_controller.dart';
 import '../models/forum_states.dart';
 import 'forum_error_text.dart';
 import 'question_tile.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// The forum front page: Newest / Top / Unanswered tabs, a search box, tag chips and an
 /// endless list. It talks only to [forumListControllerProvider].
@@ -141,7 +142,7 @@ class _ForumHomeScreenState extends ConsumerState<ForumHomeScreen>
     ForumListState state,
     ForumListController notifier,
   ) {
-    if (state.loading) return const Center(child: CircularProgressIndicator());
+    if (state.loading) return const SkeletonList();
     if (state.error != null && state.items.isEmpty) {
       return Center(
         child: Column(

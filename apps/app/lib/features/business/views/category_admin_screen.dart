@@ -7,6 +7,7 @@ import '../../opportunities/views/staff_gate.dart';
 import '../controllers/business_controllers.dart';
 import '../models/business_models.dart';
 import 'business_text.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// Staff: add, rename, reorder, disable or enable business categories. A category that has
 /// listings can only be disabled (the server refuses a delete).
@@ -80,7 +81,7 @@ class _BodyState extends ConsumerState<_Body> {
     final state = ref.watch(categoryAdminControllerProvider);
     final c = ref.read(categoryAdminControllerProvider.notifier);
     if (state.loading) {
-      return const Center(child: CircularProgressIndicator());
+      return const SkeletonList();
     }
     final cats = [...state.categories]
       ..sort((a, b) {

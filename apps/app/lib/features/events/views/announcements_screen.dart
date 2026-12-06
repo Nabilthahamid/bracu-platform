@@ -9,6 +9,7 @@ import '../../opportunities/views/opportunity_text.dart';
 import '../../staff/controllers/staff_controller.dart';
 import '../../staff/models/staff_models.dart';
 import '../controllers/events_controllers.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// The announcements feed. Staff can also post (every active member gets a notification) and delete.
 class AnnouncementsScreen extends ConsumerStatefulWidget {
@@ -106,15 +107,9 @@ class _AnnouncementsScreenState extends ConsumerState<AnnouncementsScreen> {
                   style: TextStyle(color: Theme.of(context).colorScheme.error),
                 ),
               if (state.loading)
-                const Padding(
-                  padding: EdgeInsets.all(32),
-                  child: Center(child: CircularProgressIndicator()),
-                )
+                const SkeletonList(count: 3, shrinkWrap: true)
               else if (state.items.isEmpty)
-                Padding(
-                  padding: const EdgeInsets.all(32),
-                  child: Text(l.anEmpty, key: const Key('anEmpty')),
-                )
+                EmptyState(key: const Key('anEmpty'), icon: Icons.inbox_outlined, title: l.anEmpty)
               else
                 for (final a in state.items)
                   Card(

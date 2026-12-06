@@ -60,13 +60,22 @@ class _SkeletonState extends State<Skeleton>
 
 /// A few card-shaped skeletons, used instead of a bare spinner while a list loads.
 class SkeletonList extends StatelessWidget {
-  const SkeletonList({super.key, this.count = 5, this.itemHeight = 84});
+  const SkeletonList({
+    super.key,
+    this.count = 5,
+    this.itemHeight = 84,
+    this.shrinkWrap = false,
+  });
   final int count;
   final double itemHeight;
+
+  /// True inside a page that already scrolls (a Column in a scroll view).
+  final bool shrinkWrap;
 
   @override
   Widget build(BuildContext context) {
     return ListView.builder(
+      shrinkWrap: shrinkWrap,
       key: const Key('skeletonList'),
       physics: const NeverScrollableScrollPhysics(),
       padding: const EdgeInsets.all(12),

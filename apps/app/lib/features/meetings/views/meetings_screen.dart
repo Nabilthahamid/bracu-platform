@@ -10,6 +10,7 @@ import '../controllers/meeting_controllers.dart';
 import '../models/meeting_models.dart';
 import 'meeting_text.dart';
 import 'time_offer_dialog.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// "Meetings": requests, offered times and scheduled meetings. A student can ask for a new one;
 /// both people can offer times, accept one, cancel or finish. The server decides every move.
@@ -68,15 +69,9 @@ class _MeetingsScreenState extends ConsumerState<MeetingsScreen> {
                   ),
                 ),
               if (state.loading)
-                const Padding(
-                  padding: EdgeInsets.all(32),
-                  child: Center(child: CircularProgressIndicator()),
-                )
+                const SkeletonList(count: 3, shrinkWrap: true)
               else if (state.items.isEmpty)
-                Padding(
-                  padding: const EdgeInsets.all(32),
-                  child: Text(l.mtEmpty, key: const Key('mtEmpty')),
-                )
+                EmptyState(key: const Key('mtEmpty'), icon: Icons.inbox_outlined, title: l.mtEmpty)
               else
                 for (final m in state.items)
                   _MeetingCard(meeting: m, busy: state.busyId == m.id),
