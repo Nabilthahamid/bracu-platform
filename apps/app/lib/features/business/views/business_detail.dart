@@ -150,6 +150,19 @@ class _BusinessDetailScreenState extends ConsumerState<BusinessDetailScreen> {
     );
   }
 
+  // The same screen is reused when the link changes to another listing.
+  @override
+  void didUpdateWidget(BusinessDetailScreen old) {
+    super.didUpdateWidget(old);
+    if (old.id != widget.id) {
+      Future.microtask(
+        () => ref
+            .read(businessDetailControllerProvider(widget.id).notifier)
+            .load(),
+      );
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);

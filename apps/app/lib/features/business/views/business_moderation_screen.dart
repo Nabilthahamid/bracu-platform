@@ -37,7 +37,7 @@ class _Queue extends ConsumerWidget {
     final reason = TextEditingController();
     final ok = await showDialog<bool>(
       context: context,
-      builder: (_) => AlertDialog(
+      builder: (dialogContext) => AlertDialog(
         title: Text(l.bizReject),
         content: TextField(
           key: const Key('bizRejectReason'),
@@ -47,19 +47,18 @@ class _Queue extends ConsumerWidget {
         ),
         actions: [
           TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
+            onPressed: () => Navigator.of(dialogContext).pop(false),
             child: Text(l.bizCancel),
           ),
           FilledButton(
             key: const Key('bizRejectConfirm'),
-            onPressed: () => Navigator.of(context).pop(true),
+            onPressed: () => Navigator.of(dialogContext).pop(true),
             child: Text(l.bizReject),
           ),
         ],
       ),
     );
     final text = reason.text;
-    reason.dispose();
     if (ok == true) {
       await ref
           .read(businessModerationControllerProvider.notifier)

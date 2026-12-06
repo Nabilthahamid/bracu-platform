@@ -36,6 +36,18 @@ class _BusinessCategoryScreenState
   }
 
   @override
+  void didUpdateWidget(BusinessCategoryScreen old) {
+    super.didUpdateWidget(old);
+    if (old.categoryId != widget.categoryId) {
+      Future.microtask(
+        () => ref
+            .read(businessListControllerProvider(widget.categoryId).notifier)
+            .load(),
+      );
+    }
+  }
+
+  @override
   void dispose() {
     _debounce?.cancel();
     super.dispose();

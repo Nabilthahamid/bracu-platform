@@ -46,7 +46,7 @@ class _BodyState extends ConsumerState<_Body> {
     final field = TextEditingController(text: cat.name);
     final ok = await showDialog<bool>(
       context: context,
-      builder: (_) => AlertDialog(
+      builder: (dialogContext) => AlertDialog(
         title: Text(l.bizCatRename),
         content: TextField(
           key: const Key('bizCatRenameField'),
@@ -55,19 +55,18 @@ class _BodyState extends ConsumerState<_Body> {
         ),
         actions: [
           TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
+            onPressed: () => Navigator.of(dialogContext).pop(false),
             child: Text(l.bizCancel),
           ),
           FilledButton(
             key: const Key('bizCatRenameOk'),
-            onPressed: () => Navigator.of(context).pop(true),
+            onPressed: () => Navigator.of(dialogContext).pop(true),
             child: Text(l.bizCatRename),
           ),
         ],
       ),
     );
     final text = field.text;
-    field.dispose();
     if (ok == true) {
       await ref
           .read(categoryAdminControllerProvider.notifier)

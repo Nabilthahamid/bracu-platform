@@ -30,17 +30,17 @@ class _MyBusinessesScreenState extends ConsumerState<MyBusinessesScreen> {
     final l = AppLocalizations.of(context);
     final ok = await showDialog<bool>(
       context: context,
-      builder: (_) => AlertDialog(
+      builder: (dialogContext) => AlertDialog(
         title: Text(l.bizDeleteConfirm),
         content: Text(b.name),
         actions: [
           TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
+            onPressed: () => Navigator.of(dialogContext).pop(false),
             child: Text(l.bizCancel),
           ),
           FilledButton(
             key: const Key('bizDeleteConfirm'),
-            onPressed: () => Navigator.of(context).pop(true),
+            onPressed: () => Navigator.of(dialogContext).pop(true),
             child: Text(l.bizDelete),
           ),
         ],
