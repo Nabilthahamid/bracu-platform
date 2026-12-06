@@ -5,6 +5,7 @@ import '../../../l10n/app_localizations.dart';
 import '../../opportunities/views/opportunity_text.dart';
 import '../../opportunities/views/staff_gate.dart';
 import '../controllers/placement_review_controller.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// Section i (staff only): offers waiting for a placement (Create) and placements waiting for
 /// confirmation (Verify). Only a verified placement is ever counted.
@@ -21,7 +22,7 @@ class PlacementReviewScreen extends ConsumerWidget {
         builder: (context, ref, _) {
           final state = ref.watch(placementReviewControllerProvider);
           final ctrl = ref.read(placementReviewControllerProvider.notifier);
-          if (state.loading) return const Center(child: CircularProgressIndicator());
+          if (state.loading) return const SkeletonList();
           return Center(
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 720),

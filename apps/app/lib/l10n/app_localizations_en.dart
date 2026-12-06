@@ -477,11 +477,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get audStudentDesc =>
-      'Find a mentor, ask alumni, book mock interviews, get your CV reviewed and learn from real admission results.';
+      'Find a mentor, ask alumni for a meeting, get your CV reviewed and learn from real admission results.';
 
   @override
   String get audAlumniDesc =>
-      'Share your experience on your terms: offer office hours, answer questions, post opportunities and give referrals. Pause any time.';
+      'Share your experience on your terms: meet students, answer questions, post opportunities and give referrals. Pause any time.';
 
   @override
   String get audStaffDesc =>
@@ -542,11 +542,11 @@ class AppLocalizationsEn extends AppLocalizations {
       'Ask in public or privately, even anonymously. Moderators keep it respectful.';
 
   @override
-  String get feature7Title => 'Office hours and mock interviews';
+  String get feature7Title => 'Meetings with alumni';
 
   @override
   String get feature7Desc =>
-      'Book a slot with an alumnus and add it to your calendar.';
+      'Ask an alumnus for a meeting, agree a time together and get a notification an hour before.';
 
   @override
   String get feature8Title => 'Resume, SOP and CV review';
@@ -584,7 +584,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get step2Desc =>
-      'Confirm your email. Staff check the rest by hand when needed.';
+      'Add your details and you are in at once. Staff check the rest by hand when needed.';
 
   @override
   String get step3Title => '3. Connect and grow';
@@ -1872,4 +1872,944 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get hubOppSettings => 'Who can post';
+
+  @override
+  String get lpNavFeatures => 'Features';
+
+  @override
+  String get lpNavHow => 'How it works';
+
+  @override
+  String get lpNavFaq => 'FAQ';
+
+  @override
+  String get lpHeroBadge => 'Pilot · BRAC University';
+
+  @override
+  String get lpTabOpps => 'Opportunities';
+
+  @override
+  String get lpTabReferral => 'Referrals';
+
+  @override
+  String get lpTabForum => 'Q&A forum';
+
+  @override
+  String get lpTabProfile => 'Profile';
+
+  @override
+  String get lpSample => 'Sample data, not real people';
+
+  @override
+  String get lpTryIt => 'Tap a tab to preview the app';
+
+  @override
+  String get lpFit => 'Fit score';
+
+  @override
+  String get lpMockJob => 'Junior backend developer';
+
+  @override
+  String get lpMockOrg => 'Sample Company Ltd · Dhaka';
+
+  @override
+  String get lpMockMatch => 'Matches your skills: Python, SQL';
+
+  @override
+  String get lpMockApply => 'Apply';
+
+  @override
+  String get lpMockAsk => 'Ask for a referral';
+
+  @override
+  String get lpStep1 => 'Requested';
+
+  @override
+  String get lpStep2 => 'Referred';
+
+  @override
+  String get lpStep3 => 'Interview';
+
+  @override
+  String get lpStep4 => 'Offer';
+
+  @override
+  String get lpMockRefTitle => 'Your referral request';
+
+  @override
+  String get lpMockRefNote => 'An alumna passed your CV to her team.';
+
+  @override
+  String get lpMockQuestion =>
+      'How do I prepare for a software internship interview?';
+
+  @override
+  String get lpMockAnswers => '3 answers · 1 from an alumna';
+
+  @override
+  String get lpMockName => 'Fake Student';
+
+  @override
+  String get lpMockHeadline => 'CSE student · Python, Flutter';
+
+  @override
+  String get lpMockStrength => 'Profile strength';
+
+  @override
+  String get lpPill1 => 'Verified members only';
+
+  @override
+  String get lpPill2 => 'Staff-approved posts';
+
+  @override
+  String get lpPill3 => 'You choose who sees your data';
+
+  @override
+  String get navHome => 'Home';
+
+  @override
+  String get navOpportunities => 'Opportunities';
+
+  @override
+  String get navForum => 'Forum';
+
+  @override
+  String get navReferrals => 'Referrals';
+
+  @override
+  String get navProfile => 'Profile';
+
+  @override
+  String get navDarkMode => 'Dark mode';
+
+  @override
+  String dashGreeting(String name) {
+    return 'Welcome back, $name';
+  }
+
+  @override
+  String get dashSubtitle => 'Here is what is happening on your network.';
+
+  @override
+  String get dashStrength => 'Profile strength';
+
+  @override
+  String get dashComplete => 'Complete your profile';
+
+  @override
+  String get dashOpenReferrals => 'Open referrals';
+
+  @override
+  String get dashOpenOpps => 'Open opportunities';
+
+  @override
+  String get dashLatest => 'Latest opportunities';
+
+  @override
+  String get dashSeeAll => 'See all';
+
+  @override
+  String get dashQuick => 'Quick actions';
+
+  @override
+  String get dashStaff => 'Staff tools';
+
+  @override
+  String get dashNoOpps => 'No opportunities yet.';
+
+  @override
+  String get dashYou => 'You';
+
+  @override
+  String get pfAbout => 'About';
+
+  @override
+  String get pfStrength => 'Profile strength';
+
+  @override
+  String get pfVerifiedMember => 'Verified member';
+
+  @override
+  String get pfAddInfo => 'Add';
+
+  @override
+  String get pfLocation => 'Location';
+
+  @override
+  String get pfContactLinks => 'Links';
+
+  @override
+  String get sendResetLink => 'Send reset link';
+
+  @override
+  String get backToSignIn => 'Back to sign in';
+
+  @override
+  String get offersTitle => 'What I offer';
+
+  @override
+  String get offersHelp =>
+      'Choose what students may ask you for. You can change this at any time.';
+
+  @override
+  String get offerReferrals => 'Referrals';
+
+  @override
+  String get offerReferralsSub =>
+      'Students may ask you to refer them for a role.';
+
+  @override
+  String get offerMeetings => 'Meetings';
+
+  @override
+  String get offerMeetingsSub => 'Students may ask you for a short meeting.';
+
+  @override
+  String get offerMentoring => 'Mentoring';
+
+  @override
+  String get offerMentoringSub => 'Ongoing guidance for a few students.';
+
+  @override
+  String get offerResumeReview => 'Resume review';
+
+  @override
+  String get offerResumeReviewSub =>
+      'Look over a student\'s CV or statement of purpose.';
+
+  @override
+  String get offerTalks => 'Give talks';
+
+  @override
+  String get offerTalksSub => 'Speak at events organised by OCSAR.';
+
+  @override
+  String get offersSave => 'Save';
+
+  @override
+  String get offersSaved => 'Saved.';
+
+  @override
+  String get hubOffers => 'What I offer';
+
+  @override
+  String get hubOffersSub => 'Referrals, meetings, mentoring';
+
+  @override
+  String get scamTitle => 'Scam keywords';
+
+  @override
+  String get scamHelp =>
+      'Words that raise a post\'s scam score. Each is a case-insensitive pattern. The weights are fixed.';
+
+  @override
+  String get scamSignal => 'Signal';
+
+  @override
+  String get scamPattern => 'Keyword or pattern';
+
+  @override
+  String get scamAdd => 'Add';
+
+  @override
+  String get scamDelete => 'Delete';
+
+  @override
+  String get scamUpfrontFee => 'Upfront fee';
+
+  @override
+  String get scamChatApp => 'Chat app only';
+
+  @override
+  String get scamSensitive => 'Sensitive data';
+
+  @override
+  String get scamPressure => 'Pressure';
+
+  @override
+  String get scamTooGood => 'Too good to be true';
+
+  @override
+  String get scamErrPattern =>
+      'That pattern is not valid. Use 2 to 300 characters and a valid regular expression.';
+
+  @override
+  String get hubScam => 'Scam keywords';
+
+  @override
+  String get notifTitle => 'Notifications';
+
+  @override
+  String get notifEmpty => 'No notifications yet.';
+
+  @override
+  String get notifMarkAll => 'Mark all as read';
+
+  @override
+  String get evTitle => 'Events';
+
+  @override
+  String get evUpcoming => 'Upcoming';
+
+  @override
+  String get evPast => 'Past';
+
+  @override
+  String get evEmpty => 'No events here yet.';
+
+  @override
+  String get evGoing => 'I\'m going';
+
+  @override
+  String get evNotGoing => 'Cancel my seat';
+
+  @override
+  String get evFull => 'Full';
+
+  @override
+  String get evCancelled => 'Cancelled';
+
+  @override
+  String get evJoinLink => 'Join link';
+
+  @override
+  String get evNew => 'New event';
+
+  @override
+  String get evCancelEvent => 'Cancel event';
+
+  @override
+  String get evFormTitle => 'New event';
+
+  @override
+  String get evFieldTitle => 'Title';
+
+  @override
+  String get evFieldDescription => 'Description';
+
+  @override
+  String get evFieldVenue => 'Venue';
+
+  @override
+  String get evFieldCity => 'City';
+
+  @override
+  String get evFieldUrl => 'Online link (optional)';
+
+  @override
+  String get evFieldCapacity => 'Capacity (optional)';
+
+  @override
+  String get evStarts => 'Starts';
+
+  @override
+  String get evEnds => 'Ends';
+
+  @override
+  String get evCreate => 'Create event';
+
+  @override
+  String get evCreated => 'Event created.';
+
+  @override
+  String get evIssueTitle => 'The title must be 4 to 200 characters.';
+
+  @override
+  String get evIssueTime => 'Pick a start in the future and an end after it.';
+
+  @override
+  String get evIssueCapacity => 'Capacity must be between 1 and 10000.';
+
+  @override
+  String get evIssueLink => 'The link must start with https://';
+
+  @override
+  String get anTitle => 'Announcements';
+
+  @override
+  String get anEmpty => 'No announcements right now.';
+
+  @override
+  String get anPost => 'Post announcement';
+
+  @override
+  String get anFieldTitle => 'Title';
+
+  @override
+  String get anFieldBody => 'Message';
+
+  @override
+  String get anPosted => 'Posted. Every active member got a notification.';
+
+  @override
+  String get anDelete => 'Delete';
+
+  @override
+  String get imTitle => 'Impact dashboard';
+
+  @override
+  String get imHelp =>
+      'Totals only, no names. Placements count only after staff have verified them.';
+
+  @override
+  String get imMembers => 'Active members';
+
+  @override
+  String get imNew => 'New members';
+
+  @override
+  String get imPlacements => 'Verified placements';
+
+  @override
+  String get imOpps => 'Open opportunities';
+
+  @override
+  String get imReferrals => 'Referral requests';
+
+  @override
+  String get imQuestions => 'Forum questions';
+
+  @override
+  String get imEvents => 'Upcoming events';
+
+  @override
+  String get imRsvps => 'Event sign-ups';
+
+  @override
+  String get imByStatus => 'Referrals by status';
+
+  @override
+  String get imNoReferrals => 'No referral requests yet.';
+
+  @override
+  String get hubEvents => 'Events';
+
+  @override
+  String get hubEventsSub => 'Meet the community';
+
+  @override
+  String get hubAnnouncements => 'Announcements';
+
+  @override
+  String get hubAnnouncementsSub => 'News from OCSAR';
+
+  @override
+  String get hubImpact => 'Impact dashboard';
+
+  @override
+  String get hubImpactSub => 'Verified outcomes and activity';
+
+  @override
+  String evSpotsLeft(int n) {
+    return '$n spots left';
+  }
+
+  @override
+  String evGoingCount(int n) {
+    return '$n going';
+  }
+
+  @override
+  String imDaysLabel(int n) {
+    return 'Last $n days';
+  }
+
+  @override
+  String get mtTitle => 'Meetings';
+
+  @override
+  String get mtAsk => 'Ask for a meeting';
+
+  @override
+  String get mtEmpty => 'No meetings yet. Ask an alumnus for a meeting.';
+
+  @override
+  String get mtStatusRequested => 'Waiting for a time';
+
+  @override
+  String get mtStatusScheduled => 'Scheduled';
+
+  @override
+  String get mtStatusCompleted => 'Done';
+
+  @override
+  String get mtStatusCancelled => 'Cancelled';
+
+  @override
+  String get mtStatusDeclined => 'Declined';
+
+  @override
+  String get mtKindOfficeHour => 'Office hour';
+
+  @override
+  String get mtKindMock => 'Mock interview';
+
+  @override
+  String get mtKindOther => 'Other';
+
+  @override
+  String mtWith(String name) {
+    return 'With $name';
+  }
+
+  @override
+  String get mtOffers => 'Offered times';
+
+  @override
+  String get mtNoOffers => 'No time offered yet. Offer one.';
+
+  @override
+  String get mtOfferedByYou => 'You offered';
+
+  @override
+  String get mtOfferedByThem => 'They offered';
+
+  @override
+  String get mtAccept => 'Accept';
+
+  @override
+  String get mtDeclineOffer => 'Decline';
+
+  @override
+  String get mtWithdraw => 'Withdraw';
+
+  @override
+  String get mtOfferTime => 'Offer a time';
+
+  @override
+  String get mtDeclineRequest => 'Decline request';
+
+  @override
+  String get mtCancel => 'Cancel meeting';
+
+  @override
+  String get mtDone => 'Mark as done';
+
+  @override
+  String mtMinutes(int n) {
+    return '$n min';
+  }
+
+  @override
+  String get mtFormTitle => 'Ask for a meeting';
+
+  @override
+  String get mtWho => 'Who do you want to ask?';
+
+  @override
+  String get mtNoCandidates =>
+      'No alumni are offering meetings right now. Please check again later.';
+
+  @override
+  String get mtTopic => 'What is it about?';
+
+  @override
+  String get mtMessage => 'Message (optional)';
+
+  @override
+  String get mtTimes => 'Times that suit you (optional, up to 3)';
+
+  @override
+  String get mtAddTime => 'Add a time';
+
+  @override
+  String get mtSend => 'Send request';
+
+  @override
+  String get mtSent => 'Request sent. The alumnus will reply with a time.';
+
+  @override
+  String get mtPickDate => 'Pick date and time';
+
+  @override
+  String get mtDuration => 'Length';
+
+  @override
+  String get mtTimeNote => 'Note: a link or a place (optional)';
+
+  @override
+  String get mtOfferSend => 'Send offer';
+
+  @override
+  String get mtDialogCancel => 'Close';
+
+  @override
+  String get mtIssueCandidate => 'Choose who to ask.';
+
+  @override
+  String get mtIssueTopic => 'The topic must be 4 to 200 characters.';
+
+  @override
+  String get mtIssueMessage =>
+      'The message is too long (500 characters at most).';
+
+  @override
+  String get mtIssueTime =>
+      'Each time must be from 15 minutes to 60 days from now.';
+
+  @override
+  String get mtIssueTooMany => 'You can add up to 3 times.';
+
+  @override
+  String get mtErrTime =>
+      'That time is not valid. Choose a time from 15 minutes to 60 days ahead.';
+
+  @override
+  String get mtErrOverlap => 'One of you already has a meeting at that time.';
+
+  @override
+  String get hubMeetings => 'Meetings';
+
+  @override
+  String get hubMeetingsSub => 'Ask for or offer a time';
+
+  @override
+  String get mtReminderNote =>
+      'You get a notification 1 hour before a meeting.';
+
+  @override
+  String get mtSearch => 'Search alumni by name or topic';
+
+  @override
+  String get mtNoMatch => 'No alumnus matches your search.';
+
+  @override
+  String get bizTitle => 'Member businesses';
+
+  @override
+  String get bizNotVerified => 'Listed by a member, not verified by OCSAR';
+
+  @override
+  String get bizCategories => 'Categories';
+
+  @override
+  String get bizAllListings => 'All listings';
+
+  @override
+  String get bizNewListings => 'New listings';
+
+  @override
+  String get bizEmpty => 'No listings here yet.';
+
+  @override
+  String get bizSearch => 'Search businesses';
+
+  @override
+  String get bizCityFilter => 'City';
+
+  @override
+  String get bizAdd => 'List my business';
+
+  @override
+  String get bizMine => 'My businesses';
+
+  @override
+  String get bizMemberStudent => 'Member: student';
+
+  @override
+  String get bizMemberAlumnus => 'Member: alumnus';
+
+  @override
+  String get bizLeaveTitle => 'You are leaving the app';
+
+  @override
+  String get bizLeaveBody => 'OCSAR does not check or guarantee this business.';
+
+  @override
+  String bizLeaveHost(String host) {
+    return 'Website: $host';
+  }
+
+  @override
+  String get bizOpen => 'Open';
+
+  @override
+  String get bizCancel => 'Cancel';
+
+  @override
+  String get bizDetails => 'Details';
+
+  @override
+  String get bizOpenLink => 'Open link';
+
+  @override
+  String get bizShare => 'Share';
+
+  @override
+  String get bizReport => 'Report';
+
+  @override
+  String get bizContact => 'Contact';
+
+  @override
+  String bizShareText(String name, String link) {
+    return '$name on the BRACU platform: $link';
+  }
+
+  @override
+  String get bizPostTitle => 'List your business';
+
+  @override
+  String get bizEditTitle => 'Edit listing';
+
+  @override
+  String get bizFName => 'Business name';
+
+  @override
+  String get bizFCategory => 'Category';
+
+  @override
+  String get bizFShort => 'Short description';
+
+  @override
+  String get bizFDetails => 'Details (optional)';
+
+  @override
+  String get bizFLink => 'Link to your website or page';
+
+  @override
+  String get bizFCity => 'City (optional)';
+
+  @override
+  String get bizFEmail => 'Contact email (optional)';
+
+  @override
+  String get bizFPhone => 'Contact phone (optional)';
+
+  @override
+  String get bizFShowContact => 'Show my contact details to members';
+
+  @override
+  String get bizFLogo => 'Logo (PNG or JPG, up to 2 MB)';
+
+  @override
+  String get bizFLogoPick => 'Choose a logo';
+
+  @override
+  String get bizFLogoRemove => 'Remove logo';
+
+  @override
+  String get bizFPreview => 'Preview';
+
+  @override
+  String get bizFReviewNote => 'Staff review your listing before it appears.';
+
+  @override
+  String get bizFSubmit => 'Send for review';
+
+  @override
+  String get bizFSaved => 'Sent. Staff will review it before it appears.';
+
+  @override
+  String get bizStatusPending => 'Waiting for review';
+
+  @override
+  String get bizStatusApproved => 'Visible';
+
+  @override
+  String get bizStatusRejected => 'Not approved';
+
+  @override
+  String get bizStatusFlagged => 'Under review (reported)';
+
+  @override
+  String get bizStatusHidden => 'Hidden';
+
+  @override
+  String bizRejectedWhy(String reason) {
+    return 'Reason: $reason';
+  }
+
+  @override
+  String get bizEdit => 'Edit';
+
+  @override
+  String get bizHide => 'Hide';
+
+  @override
+  String get bizUnhide => 'Show';
+
+  @override
+  String get bizDelete => 'Delete';
+
+  @override
+  String get bizDeleteConfirm => 'Delete this listing?';
+
+  @override
+  String bizVisits(int n) {
+    return '$n visits';
+  }
+
+  @override
+  String get bizMineEmpty => 'You have no listings yet.';
+
+  @override
+  String get bizReportTitle => 'Report this listing';
+
+  @override
+  String get bizReasonScam => 'Scam';
+
+  @override
+  String get bizReasonOffensive => 'Offensive';
+
+  @override
+  String get bizReasonWrongLink => 'Wrong or broken link';
+
+  @override
+  String get bizReasonNotBusiness => 'Not a business';
+
+  @override
+  String get bizReasonOther => 'Other';
+
+  @override
+  String get bizReportDetail => 'Details (optional)';
+
+  @override
+  String get bizReportSend => 'Send report';
+
+  @override
+  String get bizReportSent => 'Thanks. Staff will look at it.';
+
+  @override
+  String get bizModTitle => 'Review listings';
+
+  @override
+  String get bizModEmpty => 'Nothing to review.';
+
+  @override
+  String get bizApprove => 'Approve';
+
+  @override
+  String get bizReject => 'Reject';
+
+  @override
+  String get bizHold => 'Hold';
+
+  @override
+  String get bizCheckLink => 'Check link';
+
+  @override
+  String get bizRejectReason => 'Reason (shown to the owner)';
+
+  @override
+  String bizOwnerBy(String name) {
+    return 'By $name';
+  }
+
+  @override
+  String bizReportCount(int n) {
+    return '$n reports';
+  }
+
+  @override
+  String get bizFlagged => 'Reported';
+
+  @override
+  String get bizCatTitle => 'Business categories';
+
+  @override
+  String get bizCatAdd => 'Add a category';
+
+  @override
+  String get bizCatName => 'Category name';
+
+  @override
+  String get bizCatRename => 'Rename';
+
+  @override
+  String get bizCatDisable => 'Disable';
+
+  @override
+  String get bizCatEnable => 'Enable';
+
+  @override
+  String get bizCatDelete => 'Delete';
+
+  @override
+  String get bizCatUp => 'Move up';
+
+  @override
+  String get bizCatDown => 'Move down';
+
+  @override
+  String get bizCatDisabled => 'Disabled';
+
+  @override
+  String get bizIssueCategory => 'Choose a category.';
+
+  @override
+  String get bizIssueName => 'The name must be 2 to 120 characters.';
+
+  @override
+  String get bizIssueShort =>
+      'The short description must be 10 to 280 characters.';
+
+  @override
+  String get bizIssueDetails =>
+      'The details are too long (2000 characters at most).';
+
+  @override
+  String get bizIssueLink =>
+      'The link must start with https:// and be the real address of a website or page (no short links, no IP addresses).';
+
+  @override
+  String get bizIssueCity => 'The city is too long.';
+
+  @override
+  String get bizIssueEmail => 'That email does not look right.';
+
+  @override
+  String get bizIssuePhone => 'That phone number does not look right.';
+
+  @override
+  String get bizIssueContact => 'Add an email or a phone number to show.';
+
+  @override
+  String get bizErrNotAllowed => 'You cannot do that.';
+
+  @override
+  String get bizErrNotFound => 'This listing is gone.';
+
+  @override
+  String get bizErrLimit =>
+      'You reached a limit: 3 listings, and 5 new ones a day.';
+
+  @override
+  String get bizErrNetwork => 'No connection. Try again.';
+
+  @override
+  String get bizErrUnknown => 'Something went wrong.';
+
+  @override
+  String get bizErrLogo => 'The logo must be a PNG or JPG up to 2 MB.';
+
+  @override
+  String get bizErrDuplicate => 'You already reported this listing.';
+
+  @override
+  String get bizErrInUse => 'A category with listings can only be disabled.';
+
+  @override
+  String get bizErrReason => 'Please write a reason (at least 3 characters).';
+
+  @override
+  String get bizErrInvalid => 'Please check the form.';
+
+  @override
+  String get hubBusiness => 'Business';
+
+  @override
+  String get hubBusinessSub => 'Businesses run by members';
+
+  @override
+  String get hubBizReview => 'Review business listings';
+
+  @override
+  String get hubBizCats => 'Business categories';
+
+  @override
+  String get bizClose => 'Close';
+
+  @override
+  String get bizMore => 'Show more';
 }

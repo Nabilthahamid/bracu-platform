@@ -13,6 +13,7 @@ import 'content_menu.dart';
 import 'forum_error_text.dart';
 import 'report_dialog.dart';
 import 'vote_column.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// One question with its answers and comments. The accepted answer is listed first
 /// (the server orders it that way). Accept shows only to the asker; Edit and Delete only
@@ -134,7 +135,7 @@ class _QuestionDetailScreenState extends ConsumerState<QuestionDetailScreen> {
     AppLocalizations l,
     QuestionDetailState state,
   ) {
-    if (state.loading) return const Center(child: CircularProgressIndicator());
+    if (state.loading) return const SkeletonList();
     final q = state.question;
     if (q == null) {
       return Center(

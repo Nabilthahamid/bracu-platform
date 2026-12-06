@@ -60,6 +60,7 @@ void main() {
     await t.pumpAndSettle();
     expect(find.text('Email or password is wrong.'), findsOneWidget);
 
+    await t.ensureVisible(find.text('বাংলা'));
     await t.tap(find.text('বাংলা'));
     await t.pumpAndSettle();
     expect(find.text('ইমেইল বা পাসওয়ার্ড ভুল।'), findsOneWidget);
@@ -116,5 +117,51 @@ void main() {
     await t.tap(find.byKey(const Key('homeAuthButton')));
     await t.pumpAndSettle();
     expect(find.byKey(const Key('signedInAs')), findsOneWidget);
+  });
+
+  testWidgets(
+    'forgot password sends a reset link and shows the neutral notice',
+    (t) async {
+      final repo = await pump(t);
+      await t.tap(find.byKey(const Key('homeAuthButton')));
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('forgotButton')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('passwordField')), findsNothing);
+      await t.enterText(find.byKey(const Key('emailField')), 'a@g.bracu.ac.bd');
+      await t.tap(find.byKey(const Key('submitButton')));
+      await t.pumpAndSettle();
+      expect(repo.calls, contains('reset:a@g.bracu.ac.bd'));
+      expect(find.byKey(const Key('authNotice')), findsOneWidget);
+      await t.tap(find.byKey(const Key('backToSignIn')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('passwordField')), findsOneWidget);
+    },
+  );
+
+  testWidgets('a reset link opens the new-password screen', (t) async {
+    final repo = await pump(
+      t,
+      repo: FakeAuthRepository(
+        user: const SessionUser(
+          id: 'u1',
+          email: 'a@g.bracu.ac.bd',
+          emailConfirmed: true,
+        ),
+      ),
+    );
+    repo.triggerRecovery();
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('newPasswordField')), findsOneWidget);
+    await t.enterText(find.byKey(const Key('newPasswordField')), 'short');
+    await t.tap(find.byKey(const Key('updatePasswordButton')));
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('authError')), findsOneWidget);
+    expect(repo.calls, isNot(contains('updatePassword')));
+    await t.enterText(find.byKey(const Key('newPasswordField')), 'Abcdefgh12');
+    await t.tap(find.byKey(const Key('updatePasswordButton')));
+    await t.pumpAndSettle();
+    expect(repo.calls, contains('updatePassword'));
+    expect(find.byKey(const Key('resetDone')), findsOneWidget);
   });
 }

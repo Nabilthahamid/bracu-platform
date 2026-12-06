@@ -18,6 +18,9 @@ String opportunityErrorText(AppLocalizations l, OpportunityError e) => switch (e
   Invalid(reason: 'transition') => l.opErrTransition,
   Invalid(reason: 'reason') => l.opErrReason,
   Invalid(reason: 'has_referral') => l.opErrHasReferral,
+  Invalid(reason: 'pattern') => l.scamErrPattern,
+  Invalid(reason: 'time') => l.mtErrTime,
+  Invalid(reason: 'overlap') => l.mtErrOverlap,
   Invalid(reason: 'already_reported') => l.opErrAlreadyReported,
   Invalid() => l.opErrInvalid,
 };

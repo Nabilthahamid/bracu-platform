@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../../core/widgets/brand_widgets.dart';
 import '../../../l10n/app_localizations.dart';
 
 class StepsSection extends StatelessWidget {
@@ -31,10 +32,7 @@ class StepsSection extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Icon(
-                          s.$1,
-                          color: Theme.of(context).colorScheme.primary,
-                        ),
+                        IconBadge(s.$1),
                         const SizedBox(height: 8),
                         Text(
                           s.$2,

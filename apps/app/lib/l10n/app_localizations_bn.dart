@@ -482,11 +482,11 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get audStudentDesc =>
-      'মেন্টর খুঁজুন, প্রাক্তনদের প্রশ্ন করুন, মক ইন্টারভিউ বুক করুন, সিভি দেখিয়ে নিন এবং ভর্তির সত্যিকারের ফলাফল থেকে শিখুন।';
+      'মেন্টর খুঁজুন, প্রাক্তনদের কাছে মিটিং চান, সিভি দেখিয়ে নিন এবং ভর্তির সত্যিকারের ফলাফল থেকে শিখুন।';
 
   @override
   String get audAlumniDesc =>
-      'নিজের শর্তে অভিজ্ঞতা ভাগ করুন: অফিস আওয়ার দিন, প্রশ্নের উত্তর দিন, সুযোগ ও রেফারেল দিন। যখন খুশি থামিয়ে রাখতে পারবেন।';
+      'নিজের শর্তে অভিজ্ঞতা ভাগ করুন: শিক্ষার্থীদের সঙ্গে মিটিং করুন, প্রশ্নের উত্তর দিন, সুযোগ ও রেফারেল দিন। যখন খুশি থামিয়ে রাখতে পারবেন।';
 
   @override
   String get audStaffDesc =>
@@ -547,11 +547,11 @@ class AppLocalizationsBn extends AppLocalizations {
       'প্রকাশ্যে বা ব্যক্তিগতভাবে, এমনকি নাম গোপন রেখেও প্রশ্ন করুন। মডারেটররা আলোচনা ভদ্র রাখেন।';
 
   @override
-  String get feature7Title => 'অফিস আওয়ার ও মক ইন্টারভিউ';
+  String get feature7Title => 'প্রাক্তনদের সঙ্গে মিটিং';
 
   @override
   String get feature7Desc =>
-      'একজন প্রাক্তনের সঙ্গে সময় বুক করুন এবং ক্যালেন্ডারে যোগ করে নিন।';
+      'একজন প্রাক্তনের কাছে মিটিং চান, দুজনে সময় ঠিক করুন, এক ঘণ্টা আগে নোটিফিকেশন পান।';
 
   @override
   String get feature8Title => 'রিজিউমি, এসওপি ও সিভি পর্যালোচনা';
@@ -589,7 +589,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get step2Desc =>
-      'ইমেইল নিশ্চিত করুন। প্রয়োজনে বাকিটা কর্মীরা হাতে যাচাই করেন।';
+      'আপনার তথ্য দিলেই সঙ্গে সঙ্গে অ্যাকাউন্ট চালু হয়। প্রয়োজনে বাকিটা স্টাফ হাতে যাচাই করেন।';
 
   @override
   String get step3Title => '৩. যুক্ত হোন, এগিয়ে যান';
@@ -1875,4 +1875,946 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get hubOppSettings => 'কে পোস্ট করতে পারবে';
+
+  @override
+  String get lpNavFeatures => 'ফিচার';
+
+  @override
+  String get lpNavHow => 'কীভাবে কাজ করে';
+
+  @override
+  String get lpNavFaq => 'প্রশ্নোত্তর';
+
+  @override
+  String get lpHeroBadge => 'পাইলট · ব্র্যাক বিশ্ববিদ্যালয়';
+
+  @override
+  String get lpTabOpps => 'সুযোগ';
+
+  @override
+  String get lpTabReferral => 'রেফারেল';
+
+  @override
+  String get lpTabForum => 'প্রশ্নোত্তর ফোরাম';
+
+  @override
+  String get lpTabProfile => 'প্রোফাইল';
+
+  @override
+  String get lpSample => 'নমুনা তথ্য, আসল মানুষ নয়';
+
+  @override
+  String get lpTryIt => 'অ্যাপের প্রিভিউ দেখতে একটি ট্যাবে চাপুন';
+
+  @override
+  String get lpFit => 'ফিট স্কোর';
+
+  @override
+  String get lpMockJob => 'জুনিয়র ব্যাকএন্ড ডেভেলপার';
+
+  @override
+  String get lpMockOrg => 'স্যাম্পল কোম্পানি লিমিটেড · ঢাকা';
+
+  @override
+  String get lpMockMatch => 'আপনার দক্ষতার সাথে মেলে: Python, SQL';
+
+  @override
+  String get lpMockApply => 'আবেদন করুন';
+
+  @override
+  String get lpMockAsk => 'রেফারেল চান';
+
+  @override
+  String get lpStep1 => 'অনুরোধ';
+
+  @override
+  String get lpStep2 => 'রেফার করা হয়েছে';
+
+  @override
+  String get lpStep3 => 'ইন্টারভিউ';
+
+  @override
+  String get lpStep4 => 'অফার';
+
+  @override
+  String get lpMockRefTitle => 'আপনার রেফারেল অনুরোধ';
+
+  @override
+  String get lpMockRefNote => 'একজন অ্যালামনা আপনার সিভি তার টিমে দিয়েছেন।';
+
+  @override
+  String get lpMockQuestion =>
+      'সফটওয়্যার ইন্টার্নশিপ ইন্টারভিউয়ের জন্য কীভাবে প্রস্তুতি নেব?';
+
+  @override
+  String get lpMockAnswers => '৩টি উত্তর · ১টি একজন অ্যালামনার';
+
+  @override
+  String get lpMockName => 'ফেক স্টুডেন্ট';
+
+  @override
+  String get lpMockHeadline => 'সিএসই শিক্ষার্থী · Python, Flutter';
+
+  @override
+  String get lpMockStrength => 'প্রোফাইলের পূর্ণতা';
+
+  @override
+  String get lpPill1 => 'শুধু যাচাই করা সদস্য';
+
+  @override
+  String get lpPill2 => 'স্টাফ-অনুমোদিত পোস্ট';
+
+  @override
+  String get lpPill3 => 'আপনার তথ্য কে দেখবে তা আপনি ঠিক করেন';
+
+  @override
+  String get navHome => 'হোম';
+
+  @override
+  String get navOpportunities => 'সুযোগ';
+
+  @override
+  String get navForum => 'ফোরাম';
+
+  @override
+  String get navReferrals => 'রেফারেল';
+
+  @override
+  String get navProfile => 'প্রোফাইল';
+
+  @override
+  String get navDarkMode => 'ডার্ক মোড';
+
+  @override
+  String dashGreeting(String name) {
+    return 'স্বাগতম, $name';
+  }
+
+  @override
+  String get dashSubtitle => 'আপনার নেটওয়ার্কে এখন যা চলছে।';
+
+  @override
+  String get dashStrength => 'প্রোফাইলের পূর্ণতা';
+
+  @override
+  String get dashComplete => 'প্রোফাইল সম্পূর্ণ করুন';
+
+  @override
+  String get dashOpenReferrals => 'চলমান রেফারেল';
+
+  @override
+  String get dashOpenOpps => 'খোলা সুযোগ';
+
+  @override
+  String get dashLatest => 'সাম্প্রতিক সুযোগ';
+
+  @override
+  String get dashSeeAll => 'সব দেখুন';
+
+  @override
+  String get dashQuick => 'দ্রুত কাজ';
+
+  @override
+  String get dashStaff => 'স্টাফ টুল';
+
+  @override
+  String get dashNoOpps => 'এখনও কোনো সুযোগ নেই।';
+
+  @override
+  String get dashYou => 'আপনি';
+
+  @override
+  String get pfAbout => 'পরিচিতি';
+
+  @override
+  String get pfStrength => 'প্রোফাইলের পূর্ণতা';
+
+  @override
+  String get pfVerifiedMember => 'যাচাই করা সদস্য';
+
+  @override
+  String get pfAddInfo => 'যোগ করুন';
+
+  @override
+  String get pfLocation => 'অবস্থান';
+
+  @override
+  String get pfContactLinks => 'লিংক';
+
+  @override
+  String get sendResetLink => 'রিসেট লিংক পাঠান';
+
+  @override
+  String get backToSignIn => 'সাইন ইনে ফিরুন';
+
+  @override
+  String get offersTitle => 'আমি যা দিতে পারি';
+
+  @override
+  String get offersHelp =>
+      'শিক্ষার্থীরা আপনার কাছে কী চাইতে পারবে তা বেছে নিন। যেকোনো সময় বদলাতে পারবেন।';
+
+  @override
+  String get offerReferrals => 'রেফারেল';
+
+  @override
+  String get offerReferralsSub =>
+      'শিক্ষার্থীরা কোনো পদের জন্য আপনার রেফারেল চাইতে পারে।';
+
+  @override
+  String get offerMeetings => 'মিটিং';
+
+  @override
+  String get offerMeetingsSub => 'শিক্ষার্থীরা ছোট মিটিং চাইতে পারে।';
+
+  @override
+  String get offerMentoring => 'মেন্টরিং';
+
+  @override
+  String get offerMentoringSub =>
+      'অল্প কয়েকজন শিক্ষার্থীকে ধারাবাহিক দিকনির্দেশনা।';
+
+  @override
+  String get offerResumeReview => 'রেজিউমে রিভিউ';
+
+  @override
+  String get offerResumeReviewSub =>
+      'শিক্ষার্থীর সিভি বা স্টেটমেন্ট অফ পারপাস দেখে দেওয়া।';
+
+  @override
+  String get offerTalks => 'বক্তব্য দেওয়া';
+
+  @override
+  String get offerTalksSub => 'ওসিএসএআরের অনুষ্ঠানে কথা বলা।';
+
+  @override
+  String get offersSave => 'সংরক্ষণ';
+
+  @override
+  String get offersSaved => 'সংরক্ষিত হয়েছে।';
+
+  @override
+  String get hubOffers => 'আমি যা দিতে পারি';
+
+  @override
+  String get hubOffersSub => 'রেফারেল, মিটিং, মেন্টরিং';
+
+  @override
+  String get scamTitle => 'স্ক্যাম কীওয়ার্ড';
+
+  @override
+  String get scamHelp =>
+      'যে শব্দ পোস্টের স্ক্যাম স্কোর বাড়ায়। প্রতিটি ছোট-বড় হাতের পার্থক্যহীন প্যাটার্ন। ওজন নির্দিষ্ট।';
+
+  @override
+  String get scamSignal => 'সংকেত';
+
+  @override
+  String get scamPattern => 'কীওয়ার্ড বা প্যাটার্ন';
+
+  @override
+  String get scamAdd => 'যোগ করুন';
+
+  @override
+  String get scamDelete => 'মুছুন';
+
+  @override
+  String get scamUpfrontFee => 'আগাম ফি';
+
+  @override
+  String get scamChatApp => 'শুধু চ্যাট অ্যাপ';
+
+  @override
+  String get scamSensitive => 'সংবেদনশীল তথ্য';
+
+  @override
+  String get scamPressure => 'তাড়াহুড়োর চাপ';
+
+  @override
+  String get scamTooGood => 'অবিশ্বাস্য রকম ভালো';
+
+  @override
+  String get scamErrPattern =>
+      'প্যাটার্নটি সঠিক নয়। ২ থেকে ৩০০ অক্ষর এবং সঠিক রেগুলার এক্সপ্রেশন দিন।';
+
+  @override
+  String get hubScam => 'স্ক্যাম কীওয়ার্ড';
+
+  @override
+  String get notifTitle => 'নোটিফিকেশন';
+
+  @override
+  String get notifEmpty => 'এখনও কোনো নোটিফিকেশন নেই।';
+
+  @override
+  String get notifMarkAll => 'সব পঠিত করুন';
+
+  @override
+  String get evTitle => 'ইভেন্ট';
+
+  @override
+  String get evUpcoming => 'আসন্ন';
+
+  @override
+  String get evPast => 'অতীত';
+
+  @override
+  String get evEmpty => 'এখনও কোনো ইভেন্ট নেই।';
+
+  @override
+  String get evGoing => 'আমি যাচ্ছি';
+
+  @override
+  String get evNotGoing => 'আমার সিট বাতিল';
+
+  @override
+  String get evFull => 'পূর্ণ';
+
+  @override
+  String get evCancelled => 'বাতিল';
+
+  @override
+  String get evJoinLink => 'যোগদানের লিংক';
+
+  @override
+  String get evNew => 'নতুন ইভেন্ট';
+
+  @override
+  String get evCancelEvent => 'ইভেন্ট বাতিল';
+
+  @override
+  String get evFormTitle => 'নতুন ইভেন্ট';
+
+  @override
+  String get evFieldTitle => 'শিরোনাম';
+
+  @override
+  String get evFieldDescription => 'বিবরণ';
+
+  @override
+  String get evFieldVenue => 'স্থান';
+
+  @override
+  String get evFieldCity => 'শহর';
+
+  @override
+  String get evFieldUrl => 'অনলাইন লিংক (ঐচ্ছিক)';
+
+  @override
+  String get evFieldCapacity => 'ধারণক্ষমতা (ঐচ্ছিক)';
+
+  @override
+  String get evStarts => 'শুরু';
+
+  @override
+  String get evEnds => 'শেষ';
+
+  @override
+  String get evCreate => 'ইভেন্ট তৈরি করুন';
+
+  @override
+  String get evCreated => 'ইভেন্ট তৈরি হয়েছে।';
+
+  @override
+  String get evIssueTitle => 'শিরোনাম ৪ থেকে ২০০ অক্ষরের হতে হবে।';
+
+  @override
+  String get evIssueTime =>
+      'ভবিষ্যতের একটি শুরুর সময় এবং তার পরের একটি শেষ সময় দিন।';
+
+  @override
+  String get evIssueCapacity => 'ধারণক্ষমতা ১ থেকে ১০০০০ এর মধ্যে হতে হবে।';
+
+  @override
+  String get evIssueLink => 'লিংক https:// দিয়ে শুরু হতে হবে';
+
+  @override
+  String get anTitle => 'ঘোষণা';
+
+  @override
+  String get anEmpty => 'এখন কোনো ঘোষণা নেই।';
+
+  @override
+  String get anPost => 'ঘোষণা দিন';
+
+  @override
+  String get anFieldTitle => 'শিরোনাম';
+
+  @override
+  String get anFieldBody => 'বার্তা';
+
+  @override
+  String get anPosted =>
+      'প্রকাশিত হয়েছে। প্রতিটি সক্রিয় সদস্য নোটিফিকেশন পেয়েছেন।';
+
+  @override
+  String get anDelete => 'মুছুন';
+
+  @override
+  String get imTitle => 'প্রভাব ড্যাশবোর্ড';
+
+  @override
+  String get imHelp =>
+      'শুধু মোট সংখ্যা, কোনো নাম নেই। স্টাফ যাচাই করার পরই প্লেসমেন্ট গণনা হয়।';
+
+  @override
+  String get imMembers => 'সক্রিয় সদস্য';
+
+  @override
+  String get imNew => 'নতুন সদস্য';
+
+  @override
+  String get imPlacements => 'যাচাই করা প্লেসমেন্ট';
+
+  @override
+  String get imOpps => 'খোলা সুযোগ';
+
+  @override
+  String get imReferrals => 'রেফারেল অনুরোধ';
+
+  @override
+  String get imQuestions => 'ফোরামের প্রশ্ন';
+
+  @override
+  String get imEvents => 'আসন্ন ইভেন্ট';
+
+  @override
+  String get imRsvps => 'ইভেন্টে নিবন্ধন';
+
+  @override
+  String get imByStatus => 'অবস্থা অনুযায়ী রেফারেল';
+
+  @override
+  String get imNoReferrals => 'এখনও কোনো রেফারেল অনুরোধ নেই।';
+
+  @override
+  String get hubEvents => 'ইভেন্ট';
+
+  @override
+  String get hubEventsSub => 'কমিউনিটির সাথে দেখা';
+
+  @override
+  String get hubAnnouncements => 'ঘোষণা';
+
+  @override
+  String get hubAnnouncementsSub => 'ওসিএসএআর থেকে খবর';
+
+  @override
+  String get hubImpact => 'প্রভাব ড্যাশবোর্ড';
+
+  @override
+  String get hubImpactSub => 'যাচাই করা ফলাফল ও কার্যক্রম';
+
+  @override
+  String evSpotsLeft(int n) {
+    return 'আর $nটি সিট বাকি';
+  }
+
+  @override
+  String evGoingCount(int n) {
+    return '$n জন যাচ্ছেন';
+  }
+
+  @override
+  String imDaysLabel(int n) {
+    return 'শেষ $n দিন';
+  }
+
+  @override
+  String get mtTitle => 'মিটিং';
+
+  @override
+  String get mtAsk => 'মিটিং চান';
+
+  @override
+  String get mtEmpty =>
+      'এখনও কোনো মিটিং নেই। কোনো অ্যালামনাইকে মিটিংয়ের জন্য বলুন।';
+
+  @override
+  String get mtStatusRequested => 'সময়ের অপেক্ষায়';
+
+  @override
+  String get mtStatusScheduled => 'নির্ধারিত';
+
+  @override
+  String get mtStatusCompleted => 'সম্পন্ন';
+
+  @override
+  String get mtStatusCancelled => 'বাতিল';
+
+  @override
+  String get mtStatusDeclined => 'প্রত্যাখ্যাত';
+
+  @override
+  String get mtKindOfficeHour => 'অফিস আওয়ার';
+
+  @override
+  String get mtKindMock => 'মক ইন্টারভিউ';
+
+  @override
+  String get mtKindOther => 'অন্যান্য';
+
+  @override
+  String mtWith(String name) {
+    return '$name এর সাথে';
+  }
+
+  @override
+  String get mtOffers => 'প্রস্তাবিত সময়';
+
+  @override
+  String get mtNoOffers =>
+      'এখনও কোনো সময় প্রস্তাব করা হয়নি। একটি প্রস্তাব দিন।';
+
+  @override
+  String get mtOfferedByYou => 'আপনি প্রস্তাব করেছেন';
+
+  @override
+  String get mtOfferedByThem => 'তারা প্রস্তাব করেছেন';
+
+  @override
+  String get mtAccept => 'গ্রহণ';
+
+  @override
+  String get mtDeclineOffer => 'প্রত্যাখ্যান';
+
+  @override
+  String get mtWithdraw => 'প্রত্যাহার';
+
+  @override
+  String get mtOfferTime => 'সময় প্রস্তাব করুন';
+
+  @override
+  String get mtDeclineRequest => 'অনুরোধ প্রত্যাখ্যান';
+
+  @override
+  String get mtCancel => 'মিটিং বাতিল';
+
+  @override
+  String get mtDone => 'সম্পন্ন করুন';
+
+  @override
+  String mtMinutes(int n) {
+    return '$n মিনিট';
+  }
+
+  @override
+  String get mtFormTitle => 'মিটিং চান';
+
+  @override
+  String get mtWho => 'কার কাছে চাইবেন?';
+
+  @override
+  String get mtNoCandidates =>
+      'এখন কোনো অ্যালামনাই মিটিংয়ের জন্য প্রস্তুত নেই। পরে আবার দেখুন।';
+
+  @override
+  String get mtTopic => 'বিষয় কী?';
+
+  @override
+  String get mtMessage => 'বার্তা (ঐচ্ছিক)';
+
+  @override
+  String get mtTimes => 'আপনার সুবিধার সময় (ঐচ্ছিক, সর্বোচ্চ ৩টি)';
+
+  @override
+  String get mtAddTime => 'সময় যোগ করুন';
+
+  @override
+  String get mtSend => 'অনুরোধ পাঠান';
+
+  @override
+  String get mtSent => 'অনুরোধ পাঠানো হয়েছে। অ্যালামনাই একটি সময় জানাবেন।';
+
+  @override
+  String get mtPickDate => 'তারিখ ও সময় বাছুন';
+
+  @override
+  String get mtDuration => 'সময়কাল';
+
+  @override
+  String get mtTimeNote => 'নোট: লিংক বা স্থান (ঐচ্ছিক)';
+
+  @override
+  String get mtOfferSend => 'প্রস্তাব পাঠান';
+
+  @override
+  String get mtDialogCancel => 'বন্ধ করুন';
+
+  @override
+  String get mtIssueCandidate => 'কার কাছে চাইবেন তা বাছুন।';
+
+  @override
+  String get mtIssueTopic => 'বিষয় ৪ থেকে ২০০ অক্ষরের হতে হবে।';
+
+  @override
+  String get mtIssueMessage => 'বার্তা খুব বড় (সর্বোচ্চ ৫০০ অক্ষর)।';
+
+  @override
+  String get mtIssueTime =>
+      'প্রতিটি সময় এখন থেকে ১৫ মিনিট থেকে ৬০ দিনের মধ্যে হতে হবে।';
+
+  @override
+  String get mtIssueTooMany => 'সর্বোচ্চ ৩টি সময় যোগ করা যায়।';
+
+  @override
+  String get mtErrTime =>
+      'সময়টি সঠিক নয়। ১৫ মিনিট থেকে ৬০ দিনের মধ্যে একটি সময় বাছুন।';
+
+  @override
+  String get mtErrOverlap => 'আপনাদের একজনের ওই সময়ে আগে থেকেই মিটিং আছে।';
+
+  @override
+  String get hubMeetings => 'মিটিং';
+
+  @override
+  String get hubMeetingsSub => 'সময় চান বা প্রস্তাব করুন';
+
+  @override
+  String get mtReminderNote => 'মিটিংয়ের ১ ঘণ্টা আগে আপনি নোটিফিকেশন পাবেন।';
+
+  @override
+  String get mtSearch => 'নাম বা বিষয় দিয়ে অ্যালামনাই খুঁজুন';
+
+  @override
+  String get mtNoMatch => 'আপনার খোঁজের সাথে কোনো অ্যালামনাই মেলেনি।';
+
+  @override
+  String get bizTitle => 'সদস্যদের ব্যবসা';
+
+  @override
+  String get bizNotVerified =>
+      'একজন সদস্য তালিকাভুক্ত করেছেন, OCSAR যাচাই করেনি';
+
+  @override
+  String get bizCategories => 'বিভাগ';
+
+  @override
+  String get bizAllListings => 'সব তালিকা';
+
+  @override
+  String get bizNewListings => 'নতুন তালিকা';
+
+  @override
+  String get bizEmpty => 'এখানে এখনও কোনো তালিকা নেই।';
+
+  @override
+  String get bizSearch => 'ব্যবসা খুঁজুন';
+
+  @override
+  String get bizCityFilter => 'শহর';
+
+  @override
+  String get bizAdd => 'আমার ব্যবসা যোগ করুন';
+
+  @override
+  String get bizMine => 'আমার ব্যবসা';
+
+  @override
+  String get bizMemberStudent => 'সদস্য: শিক্ষার্থী';
+
+  @override
+  String get bizMemberAlumnus => 'সদস্য: প্রাক্তন';
+
+  @override
+  String get bizLeaveTitle => 'আপনি অ্যাপ ছেড়ে যাচ্ছেন';
+
+  @override
+  String get bizLeaveBody =>
+      'OCSAR এই ব্যবসা যাচাই করে না বা এর নিশ্চয়তা দেয় না।';
+
+  @override
+  String bizLeaveHost(String host) {
+    return 'ওয়েবসাইট: $host';
+  }
+
+  @override
+  String get bizOpen => 'খুলুন';
+
+  @override
+  String get bizCancel => 'বাতিল';
+
+  @override
+  String get bizDetails => 'বিস্তারিত';
+
+  @override
+  String get bizOpenLink => 'লিংক খুলুন';
+
+  @override
+  String get bizShare => 'শেয়ার';
+
+  @override
+  String get bizReport => 'রিপোর্ট';
+
+  @override
+  String get bizContact => 'যোগাযোগ';
+
+  @override
+  String bizShareText(String name, String link) {
+    return 'BRACU প্ল্যাটফর্মে $name: $link';
+  }
+
+  @override
+  String get bizPostTitle => 'আপনার ব্যবসা যোগ করুন';
+
+  @override
+  String get bizEditTitle => 'তালিকা সম্পাদনা';
+
+  @override
+  String get bizFName => 'ব্যবসার নাম';
+
+  @override
+  String get bizFCategory => 'বিভাগ';
+
+  @override
+  String get bizFShort => 'সংক্ষিপ্ত বর্ণনা';
+
+  @override
+  String get bizFDetails => 'বিস্তারিত (ঐচ্ছিক)';
+
+  @override
+  String get bizFLink => 'আপনার ওয়েবসাইট বা পেজের লিংক';
+
+  @override
+  String get bizFCity => 'শহর (ঐচ্ছিক)';
+
+  @override
+  String get bizFEmail => 'যোগাযোগের ইমেইল (ঐচ্ছিক)';
+
+  @override
+  String get bizFPhone => 'যোগাযোগের ফোন (ঐচ্ছিক)';
+
+  @override
+  String get bizFShowContact => 'সদস্যদের আমার যোগাযোগের তথ্য দেখান';
+
+  @override
+  String get bizFLogo => 'লোগো (PNG বা JPG, সর্বোচ্চ ২ MB)';
+
+  @override
+  String get bizFLogoPick => 'লোগো বাছুন';
+
+  @override
+  String get bizFLogoRemove => 'লোগো সরান';
+
+  @override
+  String get bizFPreview => 'প্রিভিউ';
+
+  @override
+  String get bizFReviewNote => 'তালিকা দেখানোর আগে স্টাফ পর্যালোচনা করবেন।';
+
+  @override
+  String get bizFSubmit => 'পর্যালোচনার জন্য পাঠান';
+
+  @override
+  String get bizFSaved => 'পাঠানো হয়েছে। দেখানোর আগে স্টাফ পর্যালোচনা করবেন।';
+
+  @override
+  String get bizStatusPending => 'পর্যালোচনার অপেক্ষায়';
+
+  @override
+  String get bizStatusApproved => 'দৃশ্যমান';
+
+  @override
+  String get bizStatusRejected => 'অনুমোদিত হয়নি';
+
+  @override
+  String get bizStatusFlagged => 'পর্যালোচনায় (রিপোর্ট হয়েছে)';
+
+  @override
+  String get bizStatusHidden => 'লুকানো';
+
+  @override
+  String bizRejectedWhy(String reason) {
+    return 'কারণ: $reason';
+  }
+
+  @override
+  String get bizEdit => 'সম্পাদনা';
+
+  @override
+  String get bizHide => 'লুকান';
+
+  @override
+  String get bizUnhide => 'দেখান';
+
+  @override
+  String get bizDelete => 'মুছুন';
+
+  @override
+  String get bizDeleteConfirm => 'এই তালিকা মুছবেন?';
+
+  @override
+  String bizVisits(int n) {
+    return '$n বার দেখা';
+  }
+
+  @override
+  String get bizMineEmpty => 'আপনার এখনও কোনো তালিকা নেই।';
+
+  @override
+  String get bizReportTitle => 'এই তালিকা রিপোর্ট করুন';
+
+  @override
+  String get bizReasonScam => 'প্রতারণা';
+
+  @override
+  String get bizReasonOffensive => 'আপত্তিকর';
+
+  @override
+  String get bizReasonWrongLink => 'ভুল বা নষ্ট লিংক';
+
+  @override
+  String get bizReasonNotBusiness => 'ব্যবসা নয়';
+
+  @override
+  String get bizReasonOther => 'অন্যান্য';
+
+  @override
+  String get bizReportDetail => 'বিস্তারিত (ঐচ্ছিক)';
+
+  @override
+  String get bizReportSend => 'রিপোর্ট পাঠান';
+
+  @override
+  String get bizReportSent => 'ধন্যবাদ। স্টাফ দেখবেন।';
+
+  @override
+  String get bizModTitle => 'তালিকা পর্যালোচনা';
+
+  @override
+  String get bizModEmpty => 'পর্যালোচনার কিছু নেই।';
+
+  @override
+  String get bizApprove => 'অনুমোদন';
+
+  @override
+  String get bizReject => 'প্রত্যাখ্যান';
+
+  @override
+  String get bizHold => 'স্থগিত';
+
+  @override
+  String get bizCheckLink => 'লিংক দেখুন';
+
+  @override
+  String get bizRejectReason => 'কারণ (মালিককে দেখানো হবে)';
+
+  @override
+  String bizOwnerBy(String name) {
+    return '$name এর';
+  }
+
+  @override
+  String bizReportCount(int n) {
+    return '$nটি রিপোর্ট';
+  }
+
+  @override
+  String get bizFlagged => 'রিপোর্ট হয়েছে';
+
+  @override
+  String get bizCatTitle => 'ব্যবসার বিভাগ';
+
+  @override
+  String get bizCatAdd => 'বিভাগ যোগ করুন';
+
+  @override
+  String get bizCatName => 'বিভাগের নাম';
+
+  @override
+  String get bizCatRename => 'নাম বদলান';
+
+  @override
+  String get bizCatDisable => 'বন্ধ করুন';
+
+  @override
+  String get bizCatEnable => 'চালু করুন';
+
+  @override
+  String get bizCatDelete => 'মুছুন';
+
+  @override
+  String get bizCatUp => 'উপরে নিন';
+
+  @override
+  String get bizCatDown => 'নিচে নিন';
+
+  @override
+  String get bizCatDisabled => 'বন্ধ';
+
+  @override
+  String get bizIssueCategory => 'একটি বিভাগ বাছুন।';
+
+  @override
+  String get bizIssueName => 'নাম ২ থেকে ১২০ অক্ষরের হতে হবে।';
+
+  @override
+  String get bizIssueShort => 'সংক্ষিপ্ত বর্ণনা ১০ থেকে ২৮০ অক্ষরের হতে হবে।';
+
+  @override
+  String get bizIssueDetails => 'বিস্তারিত খুব বড় (সর্বোচ্চ ২০০০ অক্ষর)।';
+
+  @override
+  String get bizIssueLink =>
+      'লিংক https:// দিয়ে শুরু হতে হবে এবং কোনো ওয়েবসাইট বা পেজের আসল ঠিকানা হতে হবে (ছোট লিংক বা IP ঠিকানা নয়)।';
+
+  @override
+  String get bizIssueCity => 'শহরের নাম খুব বড়।';
+
+  @override
+  String get bizIssueEmail => 'ইমেইলটি ঠিক মনে হচ্ছে না।';
+
+  @override
+  String get bizIssuePhone => 'ফোন নম্বরটি ঠিক মনে হচ্ছে না।';
+
+  @override
+  String get bizIssueContact => 'দেখানোর জন্য একটি ইমেইল বা ফোন নম্বর দিন।';
+
+  @override
+  String get bizErrNotAllowed => 'আপনি এটি করতে পারবেন না।';
+
+  @override
+  String get bizErrNotFound => 'এই তালিকা আর নেই।';
+
+  @override
+  String get bizErrLimit => 'সীমা পূর্ণ: ৩টি তালিকা, আর দিনে ৫টি নতুন।';
+
+  @override
+  String get bizErrNetwork => 'সংযোগ নেই। আবার চেষ্টা করুন।';
+
+  @override
+  String get bizErrUnknown => 'কিছু একটা ভুল হয়েছে।';
+
+  @override
+  String get bizErrLogo => 'লোগো PNG বা JPG হতে হবে, সর্বোচ্চ ২ MB।';
+
+  @override
+  String get bizErrDuplicate => 'আপনি এই তালিকা আগেই রিপোর্ট করেছেন।';
+
+  @override
+  String get bizErrInUse => 'যে বিভাগে তালিকা আছে তা শুধু বন্ধ করা যায়।';
+
+  @override
+  String get bizErrReason => 'একটি কারণ লিখুন (কমপক্ষে ৩ অক্ষর)।';
+
+  @override
+  String get bizErrInvalid => 'ফর্মটি দেখে নিন।';
+
+  @override
+  String get hubBusiness => 'ব্যবসা';
+
+  @override
+  String get hubBusinessSub => 'সদস্যদের চালানো ব্যবসা';
+
+  @override
+  String get hubBizReview => 'ব্যবসার তালিকা পর্যালোচনা';
+
+  @override
+  String get hubBizCats => 'ব্যবসার বিভাগ';
+
+  @override
+  String get bizClose => 'বন্ধ করুন';
+
+  @override
+  String get bizMore => 'আরও দেখুন';
 }

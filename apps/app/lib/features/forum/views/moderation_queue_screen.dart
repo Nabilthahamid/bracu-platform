@@ -8,6 +8,7 @@ import '../../staff/models/staff_models.dart';
 import '../controllers/moderation_controller.dart';
 import '../models/forum_report.dart';
 import 'forum_error_text.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// Staff only: reported posts with Dismiss, Remove and Restore, a logged "Reveal author"
 /// for anonymous questions, and tag management. A student who opens this address sees
@@ -97,7 +98,7 @@ class _QueueState extends ConsumerState<_Queue> {
     final l = AppLocalizations.of(context);
     final state = ref.watch(moderationControllerProvider);
     final c = ref.read(moderationControllerProvider.notifier);
-    if (state.loading) return const Center(child: CircularProgressIndicator());
+    if (state.loading) return const SkeletonList();
     return Center(
       child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: 720),

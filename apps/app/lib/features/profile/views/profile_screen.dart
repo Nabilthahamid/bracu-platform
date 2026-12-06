@@ -2,7 +2,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../core/theme/app_theme.dart';
+import '../../../core/widgets/brand_widgets.dart';
 import '../../../core/widgets/failure_text.dart';
+import '../../notifications/views/notification_bell.dart';
 import '../../../l10n/app_localizations.dart';
 import '../controllers/completeness_controller.dart';
 import '../controllers/profile_controller.dart';
@@ -25,8 +28,9 @@ const profileSections = [
   'cv',
 ];
 
-/// "My profile": the photo, name and completeness bar, then an expandable card for each
-/// of the 11 sections with an edit icon. A View talks only to its controllers.
+/// "My profile": a banner with the photo, name and completeness ring, then one card per
+/// section (11) in two columns on wide screens, each with an edit button. A View talks only
+/// to its controllers.
 class ProfileScreen extends ConsumerStatefulWidget {
   const ProfileScreen({super.key});
 
@@ -51,14 +55,16 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
       appBar: AppBar(
         title: Text(l.profileTitle),
         leading: BackButton(onPressed: () => context.go('/account')),
+        actions: const [NotificationBell(), SizedBox(width: 8)],
       ),
       body: state.loading && bundle == null
           ? const Center(child: CircularProgressIndicator())
-          : Center(
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 640),
-                child: ListView(
-                  padding: const EdgeInsets.all(16),
+          : SingleChildScrollView(
+              padding: const EdgeInsets.only(bottom: 32),
+              child: PageBody(
+                maxWidth: 1000,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     if (state.failure != null)
                       Padding(
@@ -66,11 +72,19 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                         child: Text(
                           dataFailureText(l, state.failure!),
                           key: const Key('profileFailure'),
-                          style: TextStyle(color: Theme.of(context).colorScheme.error),
+                          style: TextStyle(
+                            color: Theme.of(context).colorScheme.error,
+                          ),
                         ),
                       ),
                     if (bundle != null) ...[
-                      _Header(bundle: bundle, photoUrl: state.photoUrl),
+                      Reveal(
+                        child: _Header(
+                          bundle: bundle,
+                          photoUrl: state.photoUrl,
+                          score: done.score,
+                        ),
+                      ),
                       const SizedBox(height: 12),
                       _Completeness(score: done.score, missing: done.missing),
                       const SizedBox(height: 8),
@@ -84,8 +98,29 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                         ),
                       ),
                       const SizedBox(height: 8),
-                      for (final code in profileSections)
-                        _SectionCard(code: code, bundle: bundle),
+                      LayoutBuilder(
+                        builder: (context, box) {
+                          final two = box.maxWidth >= 760;
+                          const gap = 12.0;
+                          final w = two
+                              ? (box.maxWidth - gap) / 2
+                              : box.maxWidth;
+                          return Wrap(
+                            spacing: gap,
+                            runSpacing: 0,
+                            children: [
+                              for (final code in profileSections)
+                                SizedBox(
+                                  width: w,
+                                  child: _SectionCard(
+                                    code: code,
+                                    bundle: bundle,
+                                  ),
+                                ),
+                            ],
+                          );
+                        },
+                      ),
                     ],
                   ],
                 ),
@@ -96,47 +131,136 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
 }
 
 class _Header extends StatelessWidget {
-  const _Header({required this.bundle, required this.photoUrl});
+  const _Header({
+    required this.bundle,
+    required this.photoUrl,
+    required this.score,
+  });
   final ProfileBundle bundle;
   final String? photoUrl;
+  final int score;
 
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
+    final theme = Theme.of(context);
     final p = bundle.profile;
     final name = p?.fullName ?? '';
-    return Row(
-      children: [
-        CircleAvatar(
-          key: const Key('profilePhoto'),
-          radius: 36,
-          backgroundImage: photoUrl == null ? null : NetworkImage(photoUrl!),
-          child: photoUrl == null
-              ? Text(name.isEmpty ? '?' : name.characters.first.toUpperCase())
-              : null,
-        ),
-        const SizedBox(width: 16),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                name,
-                key: const Key('profileName'),
-                style: Theme.of(context).textTheme.titleLarge,
-              ),
-              if ((p?.headline ?? '').isNotEmpty) Text(p!.headline!),
-              if (p?.isAlumni ?? false)
-                Chip(
-                  key: const Key('alumniBadge'),
-                  avatar: const Icon(Icons.verified, size: 18),
-                  label: Text(l.alumniBadge),
-                  visualDensity: VisualDensity.compact,
+    final place = [
+      p?.currentCity,
+      p?.currentCountry,
+    ].where((x) => x != null && x.isNotEmpty).join(', ');
+    return Card(
+      margin: EdgeInsets.zero,
+      clipBehavior: Clip.antiAlias,
+      child: Column(
+        children: [
+          Container(height: 96, decoration: brandGradient(radius: 0)),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 0, 20, 18),
+            child: Wrap(
+              crossAxisAlignment: WrapCrossAlignment.end,
+              alignment: WrapAlignment.spaceBetween,
+              runSpacing: 12,
+              children: [
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.end,
+                  children: [
+                    Transform.translate(
+                      offset: const Offset(0, -34),
+                      child: Container(
+                        padding: const EdgeInsets.all(4),
+                        decoration: BoxDecoration(
+                          shape: BoxShape.circle,
+                          color: theme.cardTheme.color,
+                        ),
+                        child: CircleAvatar(
+                          key: const Key('profilePhoto'),
+                          radius: 42,
+                          backgroundColor: theme.colorScheme.primary,
+                          foregroundColor: theme.colorScheme.onPrimary,
+                          backgroundImage: photoUrl == null
+                              ? null
+                              : NetworkImage(photoUrl!),
+                          child: photoUrl == null
+                              ? Text(
+                                  name.isEmpty
+                                      ? '?'
+                                      : name.characters.first.toUpperCase(),
+                                  style: const TextStyle(
+                                    fontSize: 30,
+                                    fontWeight: FontWeight.w800,
+                                  ),
+                                )
+                              : null,
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 14),
+                    Flexible(
+                      child: Padding(
+                        padding: const EdgeInsets.only(top: 12),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              name,
+                              key: const Key('profileName'),
+                              style: theme.textTheme.headlineSmall?.copyWith(
+                                fontWeight: FontWeight.w800,
+                              ),
+                            ),
+                            if ((p?.headline ?? '').isNotEmpty)
+                              Text(p!.headline!),
+                            if (place.isNotEmpty)
+                              Padding(
+                                padding: const EdgeInsets.only(top: 4),
+                                child: Row(
+                                  mainAxisSize: MainAxisSize.min,
+                                  children: [
+                                    const Icon(Icons.place_outlined, size: 16),
+                                    const SizedBox(width: 4),
+                                    Text(
+                                      place,
+                                      style: theme.textTheme.bodySmall,
+                                    ),
+                                  ],
+                                ),
+                              ),
+                            if (p?.isAlumni ?? false)
+                              Padding(
+                                padding: const EdgeInsets.only(top: 6),
+                                child: Chip(
+                                  key: const Key('alumniBadge'),
+                                  avatar: const Icon(
+                                    Icons.verified,
+                                    size: 18,
+                                    color: Brand.gold,
+                                  ),
+                                  label: Text(l.alumniBadge),
+                                  visualDensity: VisualDensity.compact,
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
-            ],
+                Transform.translate(
+                  offset: const Offset(0, -6),
+                  child: ScoreRing(
+                    value: score / 100,
+                    label: '$score%',
+                    size: 72,
+                  ),
+                ),
+              ],
+            ),
           ),
-        ),
-      ],
+        ],
+      ),
     );
   }
 }
@@ -154,10 +278,13 @@ class _Completeness extends StatelessWidget {
       children: [
         Text(l.pfCompleteness(score), key: const Key('completenessText')),
         const SizedBox(height: 4),
-        LinearProgressIndicator(
-          key: const Key('completenessBar'),
-          value: score / 100,
-          minHeight: 8,
+        ClipRRect(
+          borderRadius: BorderRadius.circular(8),
+          child: LinearProgressIndicator(
+            key: const Key('completenessBar'),
+            value: score / 100,
+            minHeight: 8,
+          ),
         ),
         if (missing.isNotEmpty) ...[
           const SizedBox(height: 8),
@@ -168,6 +295,7 @@ class _Completeness extends StatelessWidget {
               for (final m in missing)
                 ActionChip(
                   key: Key('missing-$m'),
+                  avatar: const Icon(Icons.add, size: 16),
                   label: Text(sectionTitle(l, m)),
                   onPressed: () => context.go('/profile/edit/${_route(m)}'),
                 ),
@@ -181,6 +309,20 @@ class _Completeness extends StatelessWidget {
 
 String _route(String code) => code == 'trainings' ? 'training' : code;
 
+IconData _sectionIcon(String code) => switch (code) {
+  'personal' => Icons.badge_outlined,
+  'contact' => Icons.alternate_email,
+  'objective' => Icons.flag_outlined,
+  'education' => Icons.school_outlined,
+  'employment' => Icons.work_outline,
+  'training' => Icons.workspace_premium_outlined,
+  'skills' => Icons.bolt_outlined,
+  'languages' => Icons.translate,
+  'projects' => Icons.code,
+  'references' => Icons.groups_2_outlined,
+  _ => Icons.description_outlined,
+};
+
 class _SectionCard extends StatelessWidget {
   const _SectionCard({required this.code, required this.bundle});
   final String code;
@@ -189,78 +331,179 @@ class _SectionCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
-    final lines = _lines(l);
-    return Card(
-      child: ExpansionTile(
+    final lines = _lines(context, l);
+    return HoverLift(
+      child: Card(
         key: Key('card-$code'),
-        title: Text(sectionTitle(l, code)),
-        subtitle: lines.isEmpty ? Text(l.pfNothingYet) : null,
-        trailing: IconButton(
-          key: Key('edit-$code'),
-          tooltip: l.pfEdit,
-          icon: const Icon(Icons.edit_outlined),
-          onPressed: () => context.go('/profile/edit/$code'),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 12, 8, 14),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  IconBadge(_sectionIcon(code), size: 38),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Text(
+                      sectionTitle(l, code),
+                      style: Theme.of(context).textTheme.titleMedium,
+                    ),
+                  ),
+                  IconButton(
+                    key: Key('edit-$code'),
+                    tooltip: l.pfEdit,
+                    icon: const Icon(Icons.edit_outlined),
+                    onPressed: () => context.go('/profile/edit/$code'),
+                  ),
+                ],
+              ),
+              Padding(
+                padding: const EdgeInsets.only(right: 8, top: 4),
+                child: lines.isEmpty
+                    ? Align(
+                        alignment: Alignment.centerLeft,
+                        child: TextButton.icon(
+                          icon: const Icon(Icons.add, size: 18),
+                          label: Text('${l.pfAddInfo} · ${l.pfNothingYet}'),
+                          onPressed: () => context.go('/profile/edit/$code'),
+                        ),
+                      )
+                    : Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          for (final w in lines)
+                            Padding(
+                              padding: const EdgeInsets.only(bottom: 6),
+                              child: w,
+                            ),
+                        ],
+                      ),
+              ),
+            ],
+          ),
         ),
-        childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
-        expandedAlignment: Alignment.centerLeft,
-        expandedCrossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          for (final w in lines) Padding(padding: const EdgeInsets.only(bottom: 4), child: w),
-        ],
       ),
     );
   }
 
-  List<Widget> _lines(AppLocalizations l) {
+  List<Widget> _lines(BuildContext context, AppLocalizations l) {
     final p = bundle.profile;
     String join(Iterable<String?> parts) =>
         parts.where((s) => s != null && s.isNotEmpty).join(' · ');
+    final sub = Theme.of(context).textTheme.bodySmall;
+    Widget entry(String title, String? subtitle, {Widget? trailing}) => Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Padding(
+          padding: const EdgeInsets.only(top: 6, right: 10),
+          child: Icon(
+            Icons.circle,
+            size: 8,
+            color: Theme.of(context).colorScheme.primary,
+          ),
+        ),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(title, style: Theme.of(context).textTheme.titleSmall),
+              if (subtitle != null && subtitle.isNotEmpty)
+                Text(subtitle, style: sub),
+            ],
+          ),
+        ),
+        ?trailing,
+      ],
+    );
     switch (code) {
       case 'personal':
         final t = join([p?.nationality, p?.gender, p?.bio]);
         return t.isEmpty ? [] : [Text(t)];
       case 'contact':
-        final t = join([p?.contactEmail, p?.phone, p?.currentCity, p?.currentCountry]);
+        final t = join([
+          p?.contactEmail,
+          p?.phone,
+          p?.currentCity,
+          p?.currentCountry,
+        ]);
         final links = join([p?.linkedinUrl, p?.githubUrl, p?.portfolioUrl]);
-        return [if (t.isNotEmpty) Text(t), if (links.isNotEmpty) Text(links)];
+        return [
+          if (t.isNotEmpty) Text(t),
+          if (links.isNotEmpty) Text(links, style: sub),
+        ];
       case 'objective':
         return [
           if ((p?.objective ?? '').isNotEmpty) Text(p!.objective!),
-          if ((p?.openTo ?? []).isNotEmpty) Text(p!.openTo.join(', ')),
+          if ((p?.openTo ?? []).isNotEmpty)
+            Wrap(
+              spacing: 6,
+              runSpacing: 4,
+              children: [
+                for (final o in p!.openTo)
+                  Chip(label: Text(o), visualDensity: VisualDensity.compact),
+              ],
+            ),
         ];
       case 'education':
         return [
           for (final e in bundle.education)
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(join([e.degree, e.program, e.institution])),
-                if (e.verified) const VerifiedBadge(),
-              ],
+            entry(
+              join([e.degree, e.program]),
+              e.institution,
+              trailing: e.verified ? const VerifiedBadge() : null,
             ),
         ];
       case 'employment':
         return [
           for (final e in bundle.employment)
-            Text(join([e.title, e.companyName, e.department])),
+            entry(e.title ?? '', join([e.companyName, e.department])),
         ];
       case 'training':
         return [
-          for (final t in bundle.trainings) Text(join([t.title, t.provider, t.year?.toString()])),
+          for (final t in bundle.trainings)
+            entry(t.title ?? '', join([t.provider, t.year?.toString()])),
         ];
       case 'skills':
-        return [
-          for (final u in bundle.skills)
-            Text('${u.skill.name} · ${skillLevelText(l, SkillLevel.fromInt(u.level))}'),
-        ];
+        return bundle.skills.isEmpty
+            ? []
+            : [
+                Wrap(
+                  spacing: 6,
+                  runSpacing: 6,
+                  children: [
+                    for (final u in bundle.skills)
+                      Chip(
+                        label: Text(
+                          '${u.skill.name} · ${skillLevelText(l, SkillLevel.fromInt(u.level))}',
+                        ),
+                      ),
+                  ],
+                ),
+              ];
       case 'languages':
         return [for (final x in bundle.languages) Text(x.name ?? '')];
       case 'projects':
-        return [for (final x in bundle.projects) Text(join([x.title, x.year?.toString()]))];
+        return [
+          for (final x in bundle.projects)
+            entry(x.title ?? '', x.year?.toString()),
+        ];
       case 'references':
-        return [for (final x in bundle.references) Text(join([x.name, x.organization]))];
+        return [
+          for (final x in bundle.references)
+            entry(x.name ?? '', x.organization),
+        ];
       case 'cv':
-        return [if (p?.cvFileId != null) Text(l.pfCvHave)];
+        return [
+          if (p?.cvFileId != null)
+            Row(
+              children: [
+                const Icon(Icons.check_circle, size: 18, color: Colors.green),
+                const SizedBox(width: 6),
+                Text(l.pfCvHave),
+              ],
+            ),
+        ];
     }
     return [];
   }

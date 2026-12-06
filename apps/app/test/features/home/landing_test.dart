@@ -30,9 +30,9 @@ Future<void> openHome(
 
 void main() {
   group('landing model', () {
-    test('there are ten features and only F1 is live', () {
+    test('there are ten features and F1, F4 and F6 are live', () {
       expect(features, hasLength(10));
-      expect(features.where((f) => f.live).map((f) => f.code), ['F1']);
+      expect(features.where((f) => f.live).map((f) => f.code), ['F1', 'F4', 'F6']);
       expect(features.map((f) => f.number), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
     });
 

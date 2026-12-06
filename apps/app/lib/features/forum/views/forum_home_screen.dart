@@ -2,11 +2,13 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../notifications/views/notification_bell.dart';
 import '../../../l10n/app_localizations.dart';
 import '../controllers/forum_list_controller.dart';
 import '../models/forum_states.dart';
 import 'forum_error_text.dart';
 import 'question_tile.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 
 /// The forum front page: Newest / Top / Unanswered tabs, a search box, tag chips and an
 /// endless list. It talks only to [forumListControllerProvider].
@@ -61,6 +63,7 @@ class _ForumHomeScreenState extends ConsumerState<ForumHomeScreen>
       appBar: AppBar(
         title: Text(l.forumTitle),
         leading: BackButton(onPressed: () => context.go('/account')),
+        actions: const [NotificationBell(), SizedBox(width: 8)],
         bottom: TabBar(
           key: const Key('forumTabs'),
           controller: _tabs,
@@ -139,7 +142,7 @@ class _ForumHomeScreenState extends ConsumerState<ForumHomeScreen>
     ForumListState state,
     ForumListController notifier,
   ) {
-    if (state.loading) return const Center(child: CircularProgressIndicator());
+    if (state.loading) return const SkeletonList();
     if (state.error != null && state.items.isEmpty) {
       return Center(
         child: Column(

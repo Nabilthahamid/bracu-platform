@@ -986,13 +986,13 @@ abstract class AppLocalizations {
   /// No description provided for @audStudentDesc.
   ///
   /// In en, this message translates to:
-  /// **'Find a mentor, ask alumni, book mock interviews, get your CV reviewed and learn from real admission results.'**
+  /// **'Find a mentor, ask alumni for a meeting, get your CV reviewed and learn from real admission results.'**
   String get audStudentDesc;
 
   /// No description provided for @audAlumniDesc.
   ///
   /// In en, this message translates to:
-  /// **'Share your experience on your terms: offer office hours, answer questions, post opportunities and give referrals. Pause any time.'**
+  /// **'Share your experience on your terms: meet students, answer questions, post opportunities and give referrals. Pause any time.'**
   String get audAlumniDesc;
 
   /// No description provided for @audStaffDesc.
@@ -1100,13 +1100,13 @@ abstract class AppLocalizations {
   /// No description provided for @feature7Title.
   ///
   /// In en, this message translates to:
-  /// **'Office hours and mock interviews'**
+  /// **'Meetings with alumni'**
   String get feature7Title;
 
   /// No description provided for @feature7Desc.
   ///
   /// In en, this message translates to:
-  /// **'Book a slot with an alumnus and add it to your calendar.'**
+  /// **'Ask an alumnus for a meeting, agree a time together and get a notification an hour before.'**
   String get feature7Desc;
 
   /// No description provided for @feature8Title.
@@ -1172,7 +1172,7 @@ abstract class AppLocalizations {
   /// No description provided for @step2Desc.
   ///
   /// In en, this message translates to:
-  /// **'Confirm your email. Staff check the rest by hand when needed.'**
+  /// **'Add your details and you are in at once. Staff check the rest by hand when needed.'**
   String get step2Desc;
 
   /// No description provided for @step3Title.
@@ -3580,6 +3580,1806 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Who can post'**
   String get hubOppSettings;
+
+  /// No description provided for @lpNavFeatures.
+  ///
+  /// In en, this message translates to:
+  /// **'Features'**
+  String get lpNavFeatures;
+
+  /// No description provided for @lpNavHow.
+  ///
+  /// In en, this message translates to:
+  /// **'How it works'**
+  String get lpNavHow;
+
+  /// No description provided for @lpNavFaq.
+  ///
+  /// In en, this message translates to:
+  /// **'FAQ'**
+  String get lpNavFaq;
+
+  /// No description provided for @lpHeroBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Pilot · BRAC University'**
+  String get lpHeroBadge;
+
+  /// No description provided for @lpTabOpps.
+  ///
+  /// In en, this message translates to:
+  /// **'Opportunities'**
+  String get lpTabOpps;
+
+  /// No description provided for @lpTabReferral.
+  ///
+  /// In en, this message translates to:
+  /// **'Referrals'**
+  String get lpTabReferral;
+
+  /// No description provided for @lpTabForum.
+  ///
+  /// In en, this message translates to:
+  /// **'Q&A forum'**
+  String get lpTabForum;
+
+  /// No description provided for @lpTabProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile'**
+  String get lpTabProfile;
+
+  /// No description provided for @lpSample.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample data, not real people'**
+  String get lpSample;
+
+  /// No description provided for @lpTryIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap a tab to preview the app'**
+  String get lpTryIt;
+
+  /// No description provided for @lpFit.
+  ///
+  /// In en, this message translates to:
+  /// **'Fit score'**
+  String get lpFit;
+
+  /// No description provided for @lpMockJob.
+  ///
+  /// In en, this message translates to:
+  /// **'Junior backend developer'**
+  String get lpMockJob;
+
+  /// No description provided for @lpMockOrg.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample Company Ltd · Dhaka'**
+  String get lpMockOrg;
+
+  /// No description provided for @lpMockMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Matches your skills: Python, SQL'**
+  String get lpMockMatch;
+
+  /// No description provided for @lpMockApply.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply'**
+  String get lpMockApply;
+
+  /// No description provided for @lpMockAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for a referral'**
+  String get lpMockAsk;
+
+  /// No description provided for @lpStep1.
+  ///
+  /// In en, this message translates to:
+  /// **'Requested'**
+  String get lpStep1;
+
+  /// No description provided for @lpStep2.
+  ///
+  /// In en, this message translates to:
+  /// **'Referred'**
+  String get lpStep2;
+
+  /// No description provided for @lpStep3.
+  ///
+  /// In en, this message translates to:
+  /// **'Interview'**
+  String get lpStep3;
+
+  /// No description provided for @lpStep4.
+  ///
+  /// In en, this message translates to:
+  /// **'Offer'**
+  String get lpStep4;
+
+  /// No description provided for @lpMockRefTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your referral request'**
+  String get lpMockRefTitle;
+
+  /// No description provided for @lpMockRefNote.
+  ///
+  /// In en, this message translates to:
+  /// **'An alumna passed your CV to her team.'**
+  String get lpMockRefNote;
+
+  /// No description provided for @lpMockQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'How do I prepare for a software internship interview?'**
+  String get lpMockQuestion;
+
+  /// No description provided for @lpMockAnswers.
+  ///
+  /// In en, this message translates to:
+  /// **'3 answers · 1 from an alumna'**
+  String get lpMockAnswers;
+
+  /// No description provided for @lpMockName.
+  ///
+  /// In en, this message translates to:
+  /// **'Fake Student'**
+  String get lpMockName;
+
+  /// No description provided for @lpMockHeadline.
+  ///
+  /// In en, this message translates to:
+  /// **'CSE student · Python, Flutter'**
+  String get lpMockHeadline;
+
+  /// No description provided for @lpMockStrength.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile strength'**
+  String get lpMockStrength;
+
+  /// No description provided for @lpPill1.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified members only'**
+  String get lpPill1;
+
+  /// No description provided for @lpPill2.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff-approved posts'**
+  String get lpPill2;
+
+  /// No description provided for @lpPill3.
+  ///
+  /// In en, this message translates to:
+  /// **'You choose who sees your data'**
+  String get lpPill3;
+
+  /// No description provided for @navHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get navHome;
+
+  /// No description provided for @navOpportunities.
+  ///
+  /// In en, this message translates to:
+  /// **'Opportunities'**
+  String get navOpportunities;
+
+  /// No description provided for @navForum.
+  ///
+  /// In en, this message translates to:
+  /// **'Forum'**
+  String get navForum;
+
+  /// No description provided for @navReferrals.
+  ///
+  /// In en, this message translates to:
+  /// **'Referrals'**
+  String get navReferrals;
+
+  /// No description provided for @navProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile'**
+  String get navProfile;
+
+  /// No description provided for @navDarkMode.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark mode'**
+  String get navDarkMode;
+
+  /// No description provided for @dashGreeting.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome back, {name}'**
+  String dashGreeting(String name);
+
+  /// No description provided for @dashSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Here is what is happening on your network.'**
+  String get dashSubtitle;
+
+  /// No description provided for @dashStrength.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile strength'**
+  String get dashStrength;
+
+  /// No description provided for @dashComplete.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete your profile'**
+  String get dashComplete;
+
+  /// No description provided for @dashOpenReferrals.
+  ///
+  /// In en, this message translates to:
+  /// **'Open referrals'**
+  String get dashOpenReferrals;
+
+  /// No description provided for @dashOpenOpps.
+  ///
+  /// In en, this message translates to:
+  /// **'Open opportunities'**
+  String get dashOpenOpps;
+
+  /// No description provided for @dashLatest.
+  ///
+  /// In en, this message translates to:
+  /// **'Latest opportunities'**
+  String get dashLatest;
+
+  /// No description provided for @dashSeeAll.
+  ///
+  /// In en, this message translates to:
+  /// **'See all'**
+  String get dashSeeAll;
+
+  /// No description provided for @dashQuick.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick actions'**
+  String get dashQuick;
+
+  /// No description provided for @dashStaff.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff tools'**
+  String get dashStaff;
+
+  /// No description provided for @dashNoOpps.
+  ///
+  /// In en, this message translates to:
+  /// **'No opportunities yet.'**
+  String get dashNoOpps;
+
+  /// No description provided for @dashYou.
+  ///
+  /// In en, this message translates to:
+  /// **'You'**
+  String get dashYou;
+
+  /// No description provided for @pfAbout.
+  ///
+  /// In en, this message translates to:
+  /// **'About'**
+  String get pfAbout;
+
+  /// No description provided for @pfStrength.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile strength'**
+  String get pfStrength;
+
+  /// No description provided for @pfVerifiedMember.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified member'**
+  String get pfVerifiedMember;
+
+  /// No description provided for @pfAddInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get pfAddInfo;
+
+  /// No description provided for @pfLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Location'**
+  String get pfLocation;
+
+  /// No description provided for @pfContactLinks.
+  ///
+  /// In en, this message translates to:
+  /// **'Links'**
+  String get pfContactLinks;
+
+  /// No description provided for @sendResetLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Send reset link'**
+  String get sendResetLink;
+
+  /// No description provided for @backToSignIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to sign in'**
+  String get backToSignIn;
+
+  /// No description provided for @offersTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'What I offer'**
+  String get offersTitle;
+
+  /// No description provided for @offersHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose what students may ask you for. You can change this at any time.'**
+  String get offersHelp;
+
+  /// No description provided for @offerReferrals.
+  ///
+  /// In en, this message translates to:
+  /// **'Referrals'**
+  String get offerReferrals;
+
+  /// No description provided for @offerReferralsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Students may ask you to refer them for a role.'**
+  String get offerReferralsSub;
+
+  /// No description provided for @offerMeetings.
+  ///
+  /// In en, this message translates to:
+  /// **'Meetings'**
+  String get offerMeetings;
+
+  /// No description provided for @offerMeetingsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Students may ask you for a short meeting.'**
+  String get offerMeetingsSub;
+
+  /// No description provided for @offerMentoring.
+  ///
+  /// In en, this message translates to:
+  /// **'Mentoring'**
+  String get offerMentoring;
+
+  /// No description provided for @offerMentoringSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Ongoing guidance for a few students.'**
+  String get offerMentoringSub;
+
+  /// No description provided for @offerResumeReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume review'**
+  String get offerResumeReview;
+
+  /// No description provided for @offerResumeReviewSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Look over a student\'s CV or statement of purpose.'**
+  String get offerResumeReviewSub;
+
+  /// No description provided for @offerTalks.
+  ///
+  /// In en, this message translates to:
+  /// **'Give talks'**
+  String get offerTalks;
+
+  /// No description provided for @offerTalksSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Speak at events organised by OCSAR.'**
+  String get offerTalksSub;
+
+  /// No description provided for @offersSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get offersSave;
+
+  /// No description provided for @offersSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved.'**
+  String get offersSaved;
+
+  /// No description provided for @hubOffers.
+  ///
+  /// In en, this message translates to:
+  /// **'What I offer'**
+  String get hubOffers;
+
+  /// No description provided for @hubOffersSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Referrals, meetings, mentoring'**
+  String get hubOffersSub;
+
+  /// No description provided for @scamTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Scam keywords'**
+  String get scamTitle;
+
+  /// No description provided for @scamHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Words that raise a post\'s scam score. Each is a case-insensitive pattern. The weights are fixed.'**
+  String get scamHelp;
+
+  /// No description provided for @scamSignal.
+  ///
+  /// In en, this message translates to:
+  /// **'Signal'**
+  String get scamSignal;
+
+  /// No description provided for @scamPattern.
+  ///
+  /// In en, this message translates to:
+  /// **'Keyword or pattern'**
+  String get scamPattern;
+
+  /// No description provided for @scamAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get scamAdd;
+
+  /// No description provided for @scamDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get scamDelete;
+
+  /// No description provided for @scamUpfrontFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Upfront fee'**
+  String get scamUpfrontFee;
+
+  /// No description provided for @scamChatApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Chat app only'**
+  String get scamChatApp;
+
+  /// No description provided for @scamSensitive.
+  ///
+  /// In en, this message translates to:
+  /// **'Sensitive data'**
+  String get scamSensitive;
+
+  /// No description provided for @scamPressure.
+  ///
+  /// In en, this message translates to:
+  /// **'Pressure'**
+  String get scamPressure;
+
+  /// No description provided for @scamTooGood.
+  ///
+  /// In en, this message translates to:
+  /// **'Too good to be true'**
+  String get scamTooGood;
+
+  /// No description provided for @scamErrPattern.
+  ///
+  /// In en, this message translates to:
+  /// **'That pattern is not valid. Use 2 to 300 characters and a valid regular expression.'**
+  String get scamErrPattern;
+
+  /// No description provided for @hubScam.
+  ///
+  /// In en, this message translates to:
+  /// **'Scam keywords'**
+  String get hubScam;
+
+  /// No description provided for @notifTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get notifTitle;
+
+  /// No description provided for @notifEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No notifications yet.'**
+  String get notifEmpty;
+
+  /// No description provided for @notifMarkAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark all as read'**
+  String get notifMarkAll;
+
+  /// No description provided for @evTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Events'**
+  String get evTitle;
+
+  /// No description provided for @evUpcoming.
+  ///
+  /// In en, this message translates to:
+  /// **'Upcoming'**
+  String get evUpcoming;
+
+  /// No description provided for @evPast.
+  ///
+  /// In en, this message translates to:
+  /// **'Past'**
+  String get evPast;
+
+  /// No description provided for @evEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No events here yet.'**
+  String get evEmpty;
+
+  /// No description provided for @evGoing.
+  ///
+  /// In en, this message translates to:
+  /// **'I\'m going'**
+  String get evGoing;
+
+  /// No description provided for @evNotGoing.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel my seat'**
+  String get evNotGoing;
+
+  /// No description provided for @evFull.
+  ///
+  /// In en, this message translates to:
+  /// **'Full'**
+  String get evFull;
+
+  /// No description provided for @evCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled'**
+  String get evCancelled;
+
+  /// No description provided for @evJoinLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Join link'**
+  String get evJoinLink;
+
+  /// No description provided for @evNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New event'**
+  String get evNew;
+
+  /// No description provided for @evCancelEvent.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel event'**
+  String get evCancelEvent;
+
+  /// No description provided for @evFormTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'New event'**
+  String get evFormTitle;
+
+  /// No description provided for @evFieldTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Title'**
+  String get evFieldTitle;
+
+  /// No description provided for @evFieldDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Description'**
+  String get evFieldDescription;
+
+  /// No description provided for @evFieldVenue.
+  ///
+  /// In en, this message translates to:
+  /// **'Venue'**
+  String get evFieldVenue;
+
+  /// No description provided for @evFieldCity.
+  ///
+  /// In en, this message translates to:
+  /// **'City'**
+  String get evFieldCity;
+
+  /// No description provided for @evFieldUrl.
+  ///
+  /// In en, this message translates to:
+  /// **'Online link (optional)'**
+  String get evFieldUrl;
+
+  /// No description provided for @evFieldCapacity.
+  ///
+  /// In en, this message translates to:
+  /// **'Capacity (optional)'**
+  String get evFieldCapacity;
+
+  /// No description provided for @evStarts.
+  ///
+  /// In en, this message translates to:
+  /// **'Starts'**
+  String get evStarts;
+
+  /// No description provided for @evEnds.
+  ///
+  /// In en, this message translates to:
+  /// **'Ends'**
+  String get evEnds;
+
+  /// No description provided for @evCreate.
+  ///
+  /// In en, this message translates to:
+  /// **'Create event'**
+  String get evCreate;
+
+  /// No description provided for @evCreated.
+  ///
+  /// In en, this message translates to:
+  /// **'Event created.'**
+  String get evCreated;
+
+  /// No description provided for @evIssueTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'The title must be 4 to 200 characters.'**
+  String get evIssueTitle;
+
+  /// No description provided for @evIssueTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick a start in the future and an end after it.'**
+  String get evIssueTime;
+
+  /// No description provided for @evIssueCapacity.
+  ///
+  /// In en, this message translates to:
+  /// **'Capacity must be between 1 and 10000.'**
+  String get evIssueCapacity;
+
+  /// No description provided for @evIssueLink.
+  ///
+  /// In en, this message translates to:
+  /// **'The link must start with https://'**
+  String get evIssueLink;
+
+  /// No description provided for @anTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Announcements'**
+  String get anTitle;
+
+  /// No description provided for @anEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No announcements right now.'**
+  String get anEmpty;
+
+  /// No description provided for @anPost.
+  ///
+  /// In en, this message translates to:
+  /// **'Post announcement'**
+  String get anPost;
+
+  /// No description provided for @anFieldTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Title'**
+  String get anFieldTitle;
+
+  /// No description provided for @anFieldBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Message'**
+  String get anFieldBody;
+
+  /// No description provided for @anPosted.
+  ///
+  /// In en, this message translates to:
+  /// **'Posted. Every active member got a notification.'**
+  String get anPosted;
+
+  /// No description provided for @anDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get anDelete;
+
+  /// No description provided for @imTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Impact dashboard'**
+  String get imTitle;
+
+  /// No description provided for @imHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Totals only, no names. Placements count only after staff have verified them.'**
+  String get imHelp;
+
+  /// No description provided for @imMembers.
+  ///
+  /// In en, this message translates to:
+  /// **'Active members'**
+  String get imMembers;
+
+  /// No description provided for @imNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New members'**
+  String get imNew;
+
+  /// No description provided for @imPlacements.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified placements'**
+  String get imPlacements;
+
+  /// No description provided for @imOpps.
+  ///
+  /// In en, this message translates to:
+  /// **'Open opportunities'**
+  String get imOpps;
+
+  /// No description provided for @imReferrals.
+  ///
+  /// In en, this message translates to:
+  /// **'Referral requests'**
+  String get imReferrals;
+
+  /// No description provided for @imQuestions.
+  ///
+  /// In en, this message translates to:
+  /// **'Forum questions'**
+  String get imQuestions;
+
+  /// No description provided for @imEvents.
+  ///
+  /// In en, this message translates to:
+  /// **'Upcoming events'**
+  String get imEvents;
+
+  /// No description provided for @imRsvps.
+  ///
+  /// In en, this message translates to:
+  /// **'Event sign-ups'**
+  String get imRsvps;
+
+  /// No description provided for @imByStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Referrals by status'**
+  String get imByStatus;
+
+  /// No description provided for @imNoReferrals.
+  ///
+  /// In en, this message translates to:
+  /// **'No referral requests yet.'**
+  String get imNoReferrals;
+
+  /// No description provided for @hubEvents.
+  ///
+  /// In en, this message translates to:
+  /// **'Events'**
+  String get hubEvents;
+
+  /// No description provided for @hubEventsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Meet the community'**
+  String get hubEventsSub;
+
+  /// No description provided for @hubAnnouncements.
+  ///
+  /// In en, this message translates to:
+  /// **'Announcements'**
+  String get hubAnnouncements;
+
+  /// No description provided for @hubAnnouncementsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'News from OCSAR'**
+  String get hubAnnouncementsSub;
+
+  /// No description provided for @hubImpact.
+  ///
+  /// In en, this message translates to:
+  /// **'Impact dashboard'**
+  String get hubImpact;
+
+  /// No description provided for @hubImpactSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified outcomes and activity'**
+  String get hubImpactSub;
+
+  /// No description provided for @evSpotsLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} spots left'**
+  String evSpotsLeft(int n);
+
+  /// No description provided for @evGoingCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} going'**
+  String evGoingCount(int n);
+
+  /// No description provided for @imDaysLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Last {n} days'**
+  String imDaysLabel(int n);
+
+  /// No description provided for @mtTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Meetings'**
+  String get mtTitle;
+
+  /// No description provided for @mtAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for a meeting'**
+  String get mtAsk;
+
+  /// No description provided for @mtEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No meetings yet. Ask an alumnus for a meeting.'**
+  String get mtEmpty;
+
+  /// No description provided for @mtStatusRequested.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for a time'**
+  String get mtStatusRequested;
+
+  /// No description provided for @mtStatusScheduled.
+  ///
+  /// In en, this message translates to:
+  /// **'Scheduled'**
+  String get mtStatusScheduled;
+
+  /// No description provided for @mtStatusCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get mtStatusCompleted;
+
+  /// No description provided for @mtStatusCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled'**
+  String get mtStatusCancelled;
+
+  /// No description provided for @mtStatusDeclined.
+  ///
+  /// In en, this message translates to:
+  /// **'Declined'**
+  String get mtStatusDeclined;
+
+  /// No description provided for @mtKindOfficeHour.
+  ///
+  /// In en, this message translates to:
+  /// **'Office hour'**
+  String get mtKindOfficeHour;
+
+  /// No description provided for @mtKindMock.
+  ///
+  /// In en, this message translates to:
+  /// **'Mock interview'**
+  String get mtKindMock;
+
+  /// No description provided for @mtKindOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get mtKindOther;
+
+  /// No description provided for @mtWith.
+  ///
+  /// In en, this message translates to:
+  /// **'With {name}'**
+  String mtWith(String name);
+
+  /// No description provided for @mtOffers.
+  ///
+  /// In en, this message translates to:
+  /// **'Offered times'**
+  String get mtOffers;
+
+  /// No description provided for @mtNoOffers.
+  ///
+  /// In en, this message translates to:
+  /// **'No time offered yet. Offer one.'**
+  String get mtNoOffers;
+
+  /// No description provided for @mtOfferedByYou.
+  ///
+  /// In en, this message translates to:
+  /// **'You offered'**
+  String get mtOfferedByYou;
+
+  /// No description provided for @mtOfferedByThem.
+  ///
+  /// In en, this message translates to:
+  /// **'They offered'**
+  String get mtOfferedByThem;
+
+  /// No description provided for @mtAccept.
+  ///
+  /// In en, this message translates to:
+  /// **'Accept'**
+  String get mtAccept;
+
+  /// No description provided for @mtDeclineOffer.
+  ///
+  /// In en, this message translates to:
+  /// **'Decline'**
+  String get mtDeclineOffer;
+
+  /// No description provided for @mtWithdraw.
+  ///
+  /// In en, this message translates to:
+  /// **'Withdraw'**
+  String get mtWithdraw;
+
+  /// No description provided for @mtOfferTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Offer a time'**
+  String get mtOfferTime;
+
+  /// No description provided for @mtDeclineRequest.
+  ///
+  /// In en, this message translates to:
+  /// **'Decline request'**
+  String get mtDeclineRequest;
+
+  /// No description provided for @mtCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel meeting'**
+  String get mtCancel;
+
+  /// No description provided for @mtDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark as done'**
+  String get mtDone;
+
+  /// No description provided for @mtMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} min'**
+  String mtMinutes(int n);
+
+  /// No description provided for @mtFormTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for a meeting'**
+  String get mtFormTitle;
+
+  /// No description provided for @mtWho.
+  ///
+  /// In en, this message translates to:
+  /// **'Who do you want to ask?'**
+  String get mtWho;
+
+  /// No description provided for @mtNoCandidates.
+  ///
+  /// In en, this message translates to:
+  /// **'No alumni are offering meetings right now. Please check again later.'**
+  String get mtNoCandidates;
+
+  /// No description provided for @mtTopic.
+  ///
+  /// In en, this message translates to:
+  /// **'What is it about?'**
+  String get mtTopic;
+
+  /// No description provided for @mtMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Message (optional)'**
+  String get mtMessage;
+
+  /// No description provided for @mtTimes.
+  ///
+  /// In en, this message translates to:
+  /// **'Times that suit you (optional, up to 3)'**
+  String get mtTimes;
+
+  /// No description provided for @mtAddTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a time'**
+  String get mtAddTime;
+
+  /// No description provided for @mtSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send request'**
+  String get mtSend;
+
+  /// No description provided for @mtSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Request sent. The alumnus will reply with a time.'**
+  String get mtSent;
+
+  /// No description provided for @mtPickDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick date and time'**
+  String get mtPickDate;
+
+  /// No description provided for @mtDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'Length'**
+  String get mtDuration;
+
+  /// No description provided for @mtTimeNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Note: a link or a place (optional)'**
+  String get mtTimeNote;
+
+  /// No description provided for @mtOfferSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send offer'**
+  String get mtOfferSend;
+
+  /// No description provided for @mtDialogCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get mtDialogCancel;
+
+  /// No description provided for @mtIssueCandidate.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose who to ask.'**
+  String get mtIssueCandidate;
+
+  /// No description provided for @mtIssueTopic.
+  ///
+  /// In en, this message translates to:
+  /// **'The topic must be 4 to 200 characters.'**
+  String get mtIssueTopic;
+
+  /// No description provided for @mtIssueMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'The message is too long (500 characters at most).'**
+  String get mtIssueMessage;
+
+  /// No description provided for @mtIssueTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Each time must be from 15 minutes to 60 days from now.'**
+  String get mtIssueTime;
+
+  /// No description provided for @mtIssueTooMany.
+  ///
+  /// In en, this message translates to:
+  /// **'You can add up to 3 times.'**
+  String get mtIssueTooMany;
+
+  /// No description provided for @mtErrTime.
+  ///
+  /// In en, this message translates to:
+  /// **'That time is not valid. Choose a time from 15 minutes to 60 days ahead.'**
+  String get mtErrTime;
+
+  /// No description provided for @mtErrOverlap.
+  ///
+  /// In en, this message translates to:
+  /// **'One of you already has a meeting at that time.'**
+  String get mtErrOverlap;
+
+  /// No description provided for @hubMeetings.
+  ///
+  /// In en, this message translates to:
+  /// **'Meetings'**
+  String get hubMeetings;
+
+  /// No description provided for @hubMeetingsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for or offer a time'**
+  String get hubMeetingsSub;
+
+  /// No description provided for @mtReminderNote.
+  ///
+  /// In en, this message translates to:
+  /// **'You get a notification 1 hour before a meeting.'**
+  String get mtReminderNote;
+
+  /// No description provided for @mtSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search alumni by name or topic'**
+  String get mtSearch;
+
+  /// No description provided for @mtNoMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'No alumnus matches your search.'**
+  String get mtNoMatch;
+
+  /// No description provided for @bizTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Member businesses'**
+  String get bizTitle;
+
+  /// No description provided for @bizNotVerified.
+  ///
+  /// In en, this message translates to:
+  /// **'Listed by a member, not verified by OCSAR'**
+  String get bizNotVerified;
+
+  /// No description provided for @bizCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'Categories'**
+  String get bizCategories;
+
+  /// No description provided for @bizAllListings.
+  ///
+  /// In en, this message translates to:
+  /// **'All listings'**
+  String get bizAllListings;
+
+  /// No description provided for @bizNewListings.
+  ///
+  /// In en, this message translates to:
+  /// **'New listings'**
+  String get bizNewListings;
+
+  /// No description provided for @bizEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No listings here yet.'**
+  String get bizEmpty;
+
+  /// No description provided for @bizSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search businesses'**
+  String get bizSearch;
+
+  /// No description provided for @bizCityFilter.
+  ///
+  /// In en, this message translates to:
+  /// **'City'**
+  String get bizCityFilter;
+
+  /// No description provided for @bizAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'List my business'**
+  String get bizAdd;
+
+  /// No description provided for @bizMine.
+  ///
+  /// In en, this message translates to:
+  /// **'My businesses'**
+  String get bizMine;
+
+  /// No description provided for @bizMemberStudent.
+  ///
+  /// In en, this message translates to:
+  /// **'Member: student'**
+  String get bizMemberStudent;
+
+  /// No description provided for @bizMemberAlumnus.
+  ///
+  /// In en, this message translates to:
+  /// **'Member: alumnus'**
+  String get bizMemberAlumnus;
+
+  /// No description provided for @bizLeaveTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'You are leaving the app'**
+  String get bizLeaveTitle;
+
+  /// No description provided for @bizLeaveBody.
+  ///
+  /// In en, this message translates to:
+  /// **'OCSAR does not check or guarantee this business.'**
+  String get bizLeaveBody;
+
+  /// No description provided for @bizLeaveHost.
+  ///
+  /// In en, this message translates to:
+  /// **'Website: {host}'**
+  String bizLeaveHost(String host);
+
+  /// No description provided for @bizOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get bizOpen;
+
+  /// No description provided for @bizCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get bizCancel;
+
+  /// No description provided for @bizDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Details'**
+  String get bizDetails;
+
+  /// No description provided for @bizOpenLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Open link'**
+  String get bizOpenLink;
+
+  /// No description provided for @bizShare.
+  ///
+  /// In en, this message translates to:
+  /// **'Share'**
+  String get bizShare;
+
+  /// No description provided for @bizReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Report'**
+  String get bizReport;
+
+  /// No description provided for @bizContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact'**
+  String get bizContact;
+
+  /// No description provided for @bizShareText.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} on the BRACU platform: {link}'**
+  String bizShareText(String name, String link);
+
+  /// No description provided for @bizPostTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'List your business'**
+  String get bizPostTitle;
+
+  /// No description provided for @bizEditTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit listing'**
+  String get bizEditTitle;
+
+  /// No description provided for @bizFName.
+  ///
+  /// In en, this message translates to:
+  /// **'Business name'**
+  String get bizFName;
+
+  /// No description provided for @bizFCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Category'**
+  String get bizFCategory;
+
+  /// No description provided for @bizFShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Short description'**
+  String get bizFShort;
+
+  /// No description provided for @bizFDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Details (optional)'**
+  String get bizFDetails;
+
+  /// No description provided for @bizFLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Link to your website or page'**
+  String get bizFLink;
+
+  /// No description provided for @bizFCity.
+  ///
+  /// In en, this message translates to:
+  /// **'City (optional)'**
+  String get bizFCity;
+
+  /// No description provided for @bizFEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact email (optional)'**
+  String get bizFEmail;
+
+  /// No description provided for @bizFPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact phone (optional)'**
+  String get bizFPhone;
+
+  /// No description provided for @bizFShowContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Show my contact details to members'**
+  String get bizFShowContact;
+
+  /// No description provided for @bizFLogo.
+  ///
+  /// In en, this message translates to:
+  /// **'Logo (PNG or JPG, up to 2 MB)'**
+  String get bizFLogo;
+
+  /// No description provided for @bizFLogoPick.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a logo'**
+  String get bizFLogoPick;
+
+  /// No description provided for @bizFLogoRemove.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove logo'**
+  String get bizFLogoRemove;
+
+  /// No description provided for @bizFPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'Preview'**
+  String get bizFPreview;
+
+  /// No description provided for @bizFReviewNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff review your listing before it appears.'**
+  String get bizFReviewNote;
+
+  /// No description provided for @bizFSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Send for review'**
+  String get bizFSubmit;
+
+  /// No description provided for @bizFSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent. Staff will review it before it appears.'**
+  String get bizFSaved;
+
+  /// No description provided for @bizStatusPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for review'**
+  String get bizStatusPending;
+
+  /// No description provided for @bizStatusApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Visible'**
+  String get bizStatusApproved;
+
+  /// No description provided for @bizStatusRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Not approved'**
+  String get bizStatusRejected;
+
+  /// No description provided for @bizStatusFlagged.
+  ///
+  /// In en, this message translates to:
+  /// **'Under review (reported)'**
+  String get bizStatusFlagged;
+
+  /// No description provided for @bizStatusHidden.
+  ///
+  /// In en, this message translates to:
+  /// **'Hidden'**
+  String get bizStatusHidden;
+
+  /// No description provided for @bizRejectedWhy.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason: {reason}'**
+  String bizRejectedWhy(String reason);
+
+  /// No description provided for @bizEdit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get bizEdit;
+
+  /// No description provided for @bizHide.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide'**
+  String get bizHide;
+
+  /// No description provided for @bizUnhide.
+  ///
+  /// In en, this message translates to:
+  /// **'Show'**
+  String get bizUnhide;
+
+  /// No description provided for @bizDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get bizDelete;
+
+  /// No description provided for @bizDeleteConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete this listing?'**
+  String get bizDeleteConfirm;
+
+  /// No description provided for @bizVisits.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} visits'**
+  String bizVisits(int n);
+
+  /// No description provided for @bizMineEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no listings yet.'**
+  String get bizMineEmpty;
+
+  /// No description provided for @bizReportTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Report this listing'**
+  String get bizReportTitle;
+
+  /// No description provided for @bizReasonScam.
+  ///
+  /// In en, this message translates to:
+  /// **'Scam'**
+  String get bizReasonScam;
+
+  /// No description provided for @bizReasonOffensive.
+  ///
+  /// In en, this message translates to:
+  /// **'Offensive'**
+  String get bizReasonOffensive;
+
+  /// No description provided for @bizReasonWrongLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong or broken link'**
+  String get bizReasonWrongLink;
+
+  /// No description provided for @bizReasonNotBusiness.
+  ///
+  /// In en, this message translates to:
+  /// **'Not a business'**
+  String get bizReasonNotBusiness;
+
+  /// No description provided for @bizReasonOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get bizReasonOther;
+
+  /// No description provided for @bizReportDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'Details (optional)'**
+  String get bizReportDetail;
+
+  /// No description provided for @bizReportSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send report'**
+  String get bizReportSend;
+
+  /// No description provided for @bizReportSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Thanks. Staff will look at it.'**
+  String get bizReportSent;
+
+  /// No description provided for @bizModTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Review listings'**
+  String get bizModTitle;
+
+  /// No description provided for @bizModEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to review.'**
+  String get bizModEmpty;
+
+  /// No description provided for @bizApprove.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve'**
+  String get bizApprove;
+
+  /// No description provided for @bizReject.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject'**
+  String get bizReject;
+
+  /// No description provided for @bizHold.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold'**
+  String get bizHold;
+
+  /// No description provided for @bizCheckLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Check link'**
+  String get bizCheckLink;
+
+  /// No description provided for @bizRejectReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason (shown to the owner)'**
+  String get bizRejectReason;
+
+  /// No description provided for @bizOwnerBy.
+  ///
+  /// In en, this message translates to:
+  /// **'By {name}'**
+  String bizOwnerBy(String name);
+
+  /// No description provided for @bizReportCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} reports'**
+  String bizReportCount(int n);
+
+  /// No description provided for @bizFlagged.
+  ///
+  /// In en, this message translates to:
+  /// **'Reported'**
+  String get bizFlagged;
+
+  /// No description provided for @bizCatTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Business categories'**
+  String get bizCatTitle;
+
+  /// No description provided for @bizCatAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a category'**
+  String get bizCatAdd;
+
+  /// No description provided for @bizCatName.
+  ///
+  /// In en, this message translates to:
+  /// **'Category name'**
+  String get bizCatName;
+
+  /// No description provided for @bizCatRename.
+  ///
+  /// In en, this message translates to:
+  /// **'Rename'**
+  String get bizCatRename;
+
+  /// No description provided for @bizCatDisable.
+  ///
+  /// In en, this message translates to:
+  /// **'Disable'**
+  String get bizCatDisable;
+
+  /// No description provided for @bizCatEnable.
+  ///
+  /// In en, this message translates to:
+  /// **'Enable'**
+  String get bizCatEnable;
+
+  /// No description provided for @bizCatDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get bizCatDelete;
+
+  /// No description provided for @bizCatUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Move up'**
+  String get bizCatUp;
+
+  /// No description provided for @bizCatDown.
+  ///
+  /// In en, this message translates to:
+  /// **'Move down'**
+  String get bizCatDown;
+
+  /// No description provided for @bizCatDisabled.
+  ///
+  /// In en, this message translates to:
+  /// **'Disabled'**
+  String get bizCatDisabled;
+
+  /// No description provided for @bizIssueCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a category.'**
+  String get bizIssueCategory;
+
+  /// No description provided for @bizIssueName.
+  ///
+  /// In en, this message translates to:
+  /// **'The name must be 2 to 120 characters.'**
+  String get bizIssueName;
+
+  /// No description provided for @bizIssueShort.
+  ///
+  /// In en, this message translates to:
+  /// **'The short description must be 10 to 280 characters.'**
+  String get bizIssueShort;
+
+  /// No description provided for @bizIssueDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'The details are too long (2000 characters at most).'**
+  String get bizIssueDetails;
+
+  /// No description provided for @bizIssueLink.
+  ///
+  /// In en, this message translates to:
+  /// **'The link must start with https:// and be the real address of a website or page (no short links, no IP addresses).'**
+  String get bizIssueLink;
+
+  /// No description provided for @bizIssueCity.
+  ///
+  /// In en, this message translates to:
+  /// **'The city is too long.'**
+  String get bizIssueCity;
+
+  /// No description provided for @bizIssueEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'That email does not look right.'**
+  String get bizIssueEmail;
+
+  /// No description provided for @bizIssuePhone.
+  ///
+  /// In en, this message translates to:
+  /// **'That phone number does not look right.'**
+  String get bizIssuePhone;
+
+  /// No description provided for @bizIssueContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Add an email or a phone number to show.'**
+  String get bizIssueContact;
+
+  /// No description provided for @bizErrNotAllowed.
+  ///
+  /// In en, this message translates to:
+  /// **'You cannot do that.'**
+  String get bizErrNotAllowed;
+
+  /// No description provided for @bizErrNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This listing is gone.'**
+  String get bizErrNotFound;
+
+  /// No description provided for @bizErrLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'You reached a limit: 3 listings, and 5 new ones a day.'**
+  String get bizErrLimit;
+
+  /// No description provided for @bizErrNetwork.
+  ///
+  /// In en, this message translates to:
+  /// **'No connection. Try again.'**
+  String get bizErrNetwork;
+
+  /// No description provided for @bizErrUnknown.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong.'**
+  String get bizErrUnknown;
+
+  /// No description provided for @bizErrLogo.
+  ///
+  /// In en, this message translates to:
+  /// **'The logo must be a PNG or JPG up to 2 MB.'**
+  String get bizErrLogo;
+
+  /// No description provided for @bizErrDuplicate.
+  ///
+  /// In en, this message translates to:
+  /// **'You already reported this listing.'**
+  String get bizErrDuplicate;
+
+  /// No description provided for @bizErrInUse.
+  ///
+  /// In en, this message translates to:
+  /// **'A category with listings can only be disabled.'**
+  String get bizErrInUse;
+
+  /// No description provided for @bizErrReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Please write a reason (at least 3 characters).'**
+  String get bizErrReason;
+
+  /// No description provided for @bizErrInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Please check the form.'**
+  String get bizErrInvalid;
+
+  /// No description provided for @hubBusiness.
+  ///
+  /// In en, this message translates to:
+  /// **'Business'**
+  String get hubBusiness;
+
+  /// No description provided for @hubBusinessSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Businesses run by members'**
+  String get hubBusinessSub;
+
+  /// No description provided for @hubBizReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Review business listings'**
+  String get hubBizReview;
+
+  /// No description provided for @hubBizCats.
+  ///
+  /// In en, this message translates to:
+  /// **'Business categories'**
+  String get hubBizCats;
+
+  /// No description provided for @bizClose.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get bizClose;
+
+  /// No description provided for @bizMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Show more'**
+  String get bizMore;
 }
 
 class _AppLocalizationsDelegate

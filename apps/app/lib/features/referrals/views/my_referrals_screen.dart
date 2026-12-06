@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../notifications/views/notification_bell.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../opportunities/views/opportunity_text.dart';
 import '../controllers/my_referrals_controller.dart';
@@ -32,6 +33,7 @@ class _MyReferralsScreenState extends ConsumerState<MyReferralsScreen> {
       appBar: AppBar(
         title: Text(l.rfMyReferrals),
         leading: BackButton(onPressed: () => context.go('/opportunities')),
+        actions: const [NotificationBell(), SizedBox(width: 8)],
       ),
       body: Center(
         child: ConstrainedBox(

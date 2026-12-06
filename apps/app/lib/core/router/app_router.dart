@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../features/auth/controllers/auth_controller.dart';
 import '../../features/auth/views/account_view.dart';
+import '../../features/auth/views/reset_password_view.dart';
 import '../../features/auth/views/sign_in_view.dart';
 import '../../features/forum/views/ask_question_screen.dart';
 import '../../features/opportunities/models/opportunity.dart';
@@ -38,6 +39,24 @@ import '../../features/profile/views/training_edit_screen.dart';
 import '../../features/resume/views/resume_view.dart';
 import '../../features/staff/views/staff_queue_view.dart';
 import '../../features/verification/views/verify_view.dart';
+import '../../features/notifications/views/notifications_screen.dart';
+import '../../features/offers/views/offers_screen.dart';
+import '../../features/opportunities/views/scam_keywords_screen.dart';
+import '../../features/events/views/announcements_screen.dart';
+import '../../features/events/views/event_form_screen.dart';
+import '../../features/events/views/events_screen.dart';
+import '../../features/events/views/impact_screen.dart';
+import '../../features/meetings/views/meeting_request_screen.dart';
+import '../../features/meetings/views/meetings_screen.dart';
+import '../../features/business/models/business_models.dart';
+import '../../features/business/views/business_category_screen.dart';
+import '../../features/business/views/business_detail.dart';
+import '../../features/business/views/business_home_screen.dart';
+import '../../features/business/views/business_moderation_screen.dart';
+import '../../features/business/views/category_admin_screen.dart';
+import '../../features/business/views/my_businesses_screen.dart';
+import '../../features/business/views/post_business_screen.dart';
+import 'app_shell.dart';
 
 /// Builds the router. Signed-out people are sent to /sign-in when they ask for /account,
 /// and signed-in people are sent to /account when they open /sign-in.
@@ -47,6 +66,10 @@ GoRouter buildRouter(Ref ref) {
     authControllerProvider.select((s) => s.user?.id),
     (_, _) => refresh.value++,
   );
+  ref.listen(
+    authControllerProvider.select((s) => s.recovery),
+    (_, _) => refresh.value++,
+  );
   ref.onDispose(refresh.dispose);
 
   return GoRouter(
@@ -54,6 +77,11 @@ GoRouter buildRouter(Ref ref) {
     redirect: (context, state) {
       final signedIn = ref.read(authControllerProvider).user != null;
       final path = state.matchedLocation;
+      // A password-reset link signs the person in for one purpose: choosing a new password.
+      if (ref.read(authControllerProvider).recovery &&
+          path != '/reset-password') {
+        return '/reset-password';
+      }
       const protectedPaths = [
         '/account',
         '/profile',
@@ -69,6 +97,11 @@ GoRouter buildRouter(Ref ref) {
           path.startsWith('/forum/') ||
           path.startsWith('/profile') ||
           path.startsWith('/members/') ||
+          path.startsWith('/notifications') ||
+          path.startsWith('/events') ||
+          path.startsWith('/meetings') ||
+          path.startsWith('/business') ||
+          path.startsWith('/announcements') ||
           path.startsWith('/opportunities') ||
           path.startsWith('/referrals') ||
           path.startsWith('/staff/');
@@ -81,7 +114,8 @@ GoRouter buildRouter(Ref ref) {
       }
       if (signedIn && path == '/sign-in') {
         final next = state.uri.queryParameters['next'];
-        final safe = next != null && next.startsWith('/') && !next.startsWith('//');
+        final safe =
+            next != null && next.startsWith('/') && !next.startsWith('//');
         return safe ? next : '/account';
       }
       return null;
@@ -89,101 +123,206 @@ GoRouter buildRouter(Ref ref) {
     routes: [
       GoRoute(path: '/', builder: (context, state) => const HomeView()),
       GoRoute(
+        path: '/reset-password',
+        builder: (context, state) => const ResetPasswordView(),
+      ),
+      GoRoute(
         path: '/sign-in',
         builder: (context, state) => SignInView(
           startCreating: state.uri.queryParameters['mode'] == 'create',
         ),
       ),
-      GoRoute(
-        path: '/account',
-        builder: (context, state) => const AccountView(),
-      ),
-      GoRoute(
-        path: '/profile',
-        builder: (context, state) => const ProfileScreen(),
-      ),
-      GoRoute(
-        path: '/profile/edit/:section',
-        builder: (context, state) => switch (state.pathParameters['section']) {
-          'personal' => const PersonalEditScreen(),
-          'contact' => const ContactEditScreen(),
-          'objective' => const ObjectiveEditScreen(),
-          'education' => const EducationEditScreen(),
-          'employment' => const EmploymentEditScreen(),
-          'training' => const TrainingEditScreen(),
-          'skills' => const SkillsEditScreen(),
-          'languages' => const LanguagesEditScreen(),
-          'projects' => const ProjectsEditScreen(),
-          'references' => const ReferencesEditScreen(),
-          'cv' => const CvUploadScreen(),
-          _ => const ProfileScreen(),
-        },
-      ),
-      GoRoute(
-        path: '/members/:id',
-        builder: (context, state) =>
-            MemberProfileScreen(userId: state.pathParameters['id']!),
-      ),
-      GoRoute(
-        path: '/privacy',
-        builder: (context, state) => const PrivacyView(),
-      ),
-      GoRoute(path: '/verify', builder: (context, state) => const VerifyView()),
-      GoRoute(
-        path: '/profile/resume',
-        builder: (context, state) => const ResumeView(),
-      ),
-      GoRoute(
-        path: '/staff/verifications',
-        builder: (context, state) => const StaffQueueView(),
-      ),
-      GoRoute(
-        path: '/staff/moderation',
-        builder: (context, state) => const ModerationQueueScreen(),
-      ),
-      // F4. Fixed paths come before '/opportunities/:id'.
-      GoRoute(
-        path: '/opportunities',
-        builder: (context, state) => const OpportunityListScreen(),
-      ),
-      GoRoute(
-        path: '/opportunities/post',
-        builder: (context, state) => const PostOpportunityScreen(),
-      ),
-      GoRoute(
-        path: '/opportunities/mine',
-        builder: (context, state) => const MyPostsScreen(),
-      ),
-      GoRoute(
-        path: '/opportunities/edit',
-        builder: (context, state) => PostOpportunityScreen(editing: state.extra as Opportunity?),
-      ),
-      GoRoute(
-        path: '/opportunities/:id',
-        builder: (context, state) => OpportunityDetailScreen(id: state.pathParameters['id']!),
-      ),
-      GoRoute(
-        path: '/opportunities/:id/referral',
-        builder: (context, state) => ReferralRequestScreen(opportunityId: state.pathParameters['id']!),
-      ),
-      GoRoute(path: '/referrals/mine', builder: (context, state) => const MyReferralsScreen()),
-      GoRoute(path: '/referrals/inbox', builder: (context, state) => const ReferralInboxScreen()),
-      GoRoute(path: '/staff/opportunities', builder: (context, state) => const OpportunityModerationScreen()),
-      GoRoute(path: '/staff/placements', builder: (context, state) => const PlacementReviewScreen()),
-      GoRoute(path: '/staff/settings', builder: (context, state) => const PostingSettingScreen()),
-      GoRoute(
-        path: '/forum',
-        builder: (context, state) => const ForumHomeScreen(),
-      ),
-      // '/forum/ask' must come before '/forum/:id', or "ask" would be read as an id.
-      GoRoute(
-        path: '/forum/ask',
-        builder: (context, state) => const AskQuestionScreen(),
-      ),
-      GoRoute(
-        path: '/forum/:id',
-        builder: (context, state) =>
-            QuestionDetailScreen(questionId: state.pathParameters['id']!),
+      ShellRoute(
+        builder: (context, state, child) =>
+            AppShell(location: state.uri.path, child: child),
+        routes: [
+          GoRoute(
+            path: '/account',
+            builder: (context, state) => const AccountView(),
+          ),
+          GoRoute(
+            path: '/profile/offers',
+            builder: (context, state) => const OffersScreen(),
+          ),
+          GoRoute(
+            path: '/profile',
+            builder: (context, state) => const ProfileScreen(),
+          ),
+          GoRoute(
+            path: '/profile/edit/:section',
+            builder: (context, state) =>
+                switch (state.pathParameters['section']) {
+                  'personal' => const PersonalEditScreen(),
+                  'contact' => const ContactEditScreen(),
+                  'objective' => const ObjectiveEditScreen(),
+                  'education' => const EducationEditScreen(),
+                  'employment' => const EmploymentEditScreen(),
+                  'training' => const TrainingEditScreen(),
+                  'skills' => const SkillsEditScreen(),
+                  'languages' => const LanguagesEditScreen(),
+                  'projects' => const ProjectsEditScreen(),
+                  'references' => const ReferencesEditScreen(),
+                  'cv' => const CvUploadScreen(),
+                  _ => const ProfileScreen(),
+                },
+          ),
+          GoRoute(
+            path: '/members/:id',
+            builder: (context, state) =>
+                MemberProfileScreen(userId: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/privacy',
+            builder: (context, state) => const PrivacyView(),
+          ),
+          GoRoute(
+            path: '/verify',
+            builder: (context, state) => const VerifyView(),
+          ),
+          GoRoute(
+            path: '/profile/resume',
+            builder: (context, state) => const ResumeView(),
+          ),
+          GoRoute(
+            path: '/staff/verifications',
+            builder: (context, state) => const StaffQueueView(),
+          ),
+          GoRoute(
+            path: '/staff/moderation',
+            builder: (context, state) => const ModerationQueueScreen(),
+          ),
+          // F4. Fixed paths come before '/opportunities/:id'.
+          GoRoute(
+            path: '/opportunities',
+            builder: (context, state) => const OpportunityListScreen(),
+          ),
+          GoRoute(
+            path: '/opportunities/post',
+            builder: (context, state) => const PostOpportunityScreen(),
+          ),
+          GoRoute(
+            path: '/opportunities/mine',
+            builder: (context, state) => const MyPostsScreen(),
+          ),
+          GoRoute(
+            path: '/business',
+            builder: (context, state) => const BusinessHomeScreen(),
+          ),
+          GoRoute(
+            path: '/business/category/:id',
+            builder: (context, state) => BusinessCategoryScreen(
+              categoryId: state.pathParameters['id']!,
+            ),
+          ),
+          GoRoute(
+            path: '/business/new',
+            builder: (context, state) => const PostBusinessScreen(),
+          ),
+          GoRoute(
+            path: '/business/edit',
+            builder: (context, state) =>
+                PostBusinessScreen(editing: state.extra as BusinessListing?),
+          ),
+          GoRoute(
+            path: '/business/mine',
+            builder: (context, state) => const MyBusinessesScreen(),
+          ),
+          GoRoute(
+            path: '/business/:id',
+            builder: (context, state) =>
+                BusinessDetailScreen(id: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/staff/business',
+            builder: (context, state) => const BusinessModerationScreen(),
+          ),
+          GoRoute(
+            path: '/staff/business/categories',
+            builder: (context, state) => const CategoryAdminScreen(),
+          ),
+          GoRoute(
+            path: '/opportunities/edit',
+            builder: (context, state) =>
+                PostOpportunityScreen(editing: state.extra as Opportunity?),
+          ),
+          GoRoute(
+            path: '/opportunities/:id',
+            builder: (context, state) =>
+                OpportunityDetailScreen(id: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/opportunities/:id/referral',
+            builder: (context, state) => ReferralRequestScreen(
+              opportunityId: state.pathParameters['id']!,
+            ),
+          ),
+          GoRoute(
+            path: '/referrals/mine',
+            builder: (context, state) => const MyReferralsScreen(),
+          ),
+          GoRoute(
+            path: '/referrals/inbox',
+            builder: (context, state) => const ReferralInboxScreen(),
+          ),
+          GoRoute(
+            path: '/staff/opportunities',
+            builder: (context, state) => const OpportunityModerationScreen(),
+          ),
+          GoRoute(
+            path: '/staff/placements',
+            builder: (context, state) => const PlacementReviewScreen(),
+          ),
+          GoRoute(
+            path: '/staff/scam-keywords',
+            builder: (context, state) => const ScamKeywordsScreen(),
+          ),
+          GoRoute(
+            path: '/meetings',
+            builder: (context, state) => const MeetingsScreen(),
+          ),
+          GoRoute(
+            path: '/meetings/new',
+            builder: (context, state) => const MeetingRequestScreen(),
+          ),
+          GoRoute(
+            path: '/events',
+            builder: (context, state) => const EventsScreen(),
+          ),
+          GoRoute(
+            path: '/staff/events/new',
+            builder: (context, state) => const EventFormScreen(),
+          ),
+          GoRoute(
+            path: '/announcements',
+            builder: (context, state) => const AnnouncementsScreen(),
+          ),
+          GoRoute(
+            path: '/staff/impact',
+            builder: (context, state) => const ImpactScreen(),
+          ),
+          GoRoute(
+            path: '/notifications',
+            builder: (context, state) => const NotificationsScreen(),
+          ),
+          GoRoute(
+            path: '/staff/settings',
+            builder: (context, state) => const PostingSettingScreen(),
+          ),
+          GoRoute(
+            path: '/forum',
+            builder: (context, state) => const ForumHomeScreen(),
+          ),
+          // '/forum/ask' must come before '/forum/:id', or "ask" would be read as an id.
+          GoRoute(
+            path: '/forum/ask',
+            builder: (context, state) => const AskQuestionScreen(),
+          ),
+          GoRoute(
+            path: '/forum/:id',
+            builder: (context, state) =>
+                QuestionDetailScreen(questionId: state.pathParameters['id']!),
+          ),
+        ],
       ),
     ],
   );
