@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/brand_widgets.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 import '../../../core/widgets/language_switch.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../notifications/views/notification_bell.dart';
@@ -421,36 +422,38 @@ class _Stat extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = Theme.of(context).textTheme;
     return HoverLift(
-      child: Card(
-        clipBehavior: Clip.antiAlias,
-        child: InkWell(
-          onTap: onTap,
-          child: Padding(
-            padding: const EdgeInsets.all(16),
-            child: Row(
-              children: [
-                IconBadge(icon, color: color),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        value,
-                        style: t.headlineSmall?.copyWith(
-                          fontWeight: FontWeight.w800,
+      child: Pressable(
+        child: Card(
+          clipBehavior: Clip.antiAlias,
+          child: InkWell(
+            onTap: onTap,
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Row(
+                children: [
+                  IconBadge(icon, color: color),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          value,
+                          style: t.headlineSmall?.copyWith(
+                            fontWeight: FontWeight.w800,
+                          ),
                         ),
-                      ),
-                      Text(
-                        label,
-                        style: t.bodySmall,
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                      ),
-                    ],
+                        Text(
+                          label,
+                          style: t.bodySmall,
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ],
+                    ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
           ),
         ),
@@ -474,46 +477,52 @@ class _ActionGrid extends StatelessWidget {
           spacing: gap,
           runSpacing: gap,
           children: [
-            for (final a in actions)
+            for (final (i, a) in actions.indexed)
               SizedBox(
                 width: w,
-                child: HoverLift(
-                  child: Card(
-                    margin: EdgeInsets.zero,
-                    clipBehavior: Clip.antiAlias,
-                    child: InkWell(
-                      key: Key(a.key),
-                      onTap: () => context.go(a.path),
-                      child: Padding(
-                        padding: const EdgeInsets.all(14),
-                        child: Row(
-                          children: [
-                            IconBadge(a.icon),
-                            const SizedBox(width: 12),
-                            Expanded(
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  Text(
-                                    a.title,
-                                    style: Theme.of(context)
-                                        .textTheme
-                                        .titleSmall,
+                child: StaggerIn(
+                  index: i,
+                  child: HoverLift(
+                    child: Pressable(
+                      child: Card(
+                        margin: EdgeInsets.zero,
+                        clipBehavior: Clip.antiAlias,
+                        child: InkWell(
+                          key: Key(a.key),
+                          onTap: () => context.go(a.path),
+                          child: Padding(
+                            padding: const EdgeInsets.all(14),
+                            child: Row(
+                              children: [
+                                IconBadge(a.icon),
+                                const SizedBox(width: 12),
+                                Expanded(
+                                  child: Column(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
+                                    children: [
+                                      Text(
+                                        a.title,
+                                        style: Theme.of(context)
+                                            .textTheme
+                                            .titleSmall,
+                                      ),
+                                      if (a.subtitle != null)
+                                        Text(
+                                          a.subtitle!,
+                                          style: Theme.of(context)
+                                              .textTheme
+                                              .bodySmall,
+                                          maxLines: 2,
+                                          overflow: TextOverflow.ellipsis,
+                                        ),
+                                    ],
                                   ),
-                                  if (a.subtitle != null)
-                                    Text(
-                                      a.subtitle!,
-                                      style: Theme.of(context)
-                                          .textTheme
-                                          .bodySmall,
-                                      maxLines: 2,
-                                      overflow: TextOverflow.ellipsis,
-                                    ),
-                                ],
-                              ),
+                                ),
+                                const Icon(Icons.chevron_right),
+                              ],
                             ),
-                            const Icon(Icons.chevron_right),
-                          ],
+                          ),
                         ),
                       ),
                     ),

@@ -41,6 +41,18 @@ ThemeData _build(Brightness b) {
       titleMedium: t.titleMedium?.copyWith(fontWeight: FontWeight.w700),
     ),
     useMaterial3: true,
+    // The same soft fade-and-rise on every platform, so moving between pages feels smooth.
+    pageTransitionsTheme: const PageTransitionsTheme(
+      builders: {
+        TargetPlatform.android: FadeForwardsPageTransitionsBuilder(),
+        TargetPlatform.iOS: FadeForwardsPageTransitionsBuilder(),
+        TargetPlatform.windows: FadeForwardsPageTransitionsBuilder(),
+        TargetPlatform.linux: FadeForwardsPageTransitionsBuilder(),
+        TargetPlatform.macOS: FadeForwardsPageTransitionsBuilder(),
+        TargetPlatform.fuchsia: FadeForwardsPageTransitionsBuilder(),
+      },
+    ),
+    splashFactory: InkSparkle.splashFactory,
     scaffoldBackgroundColor: scheme.surface,
     // Used for any character the main font lacks, so Bangla always shows.
     fontFamilyFallback: const ['NotoSansBengali'],

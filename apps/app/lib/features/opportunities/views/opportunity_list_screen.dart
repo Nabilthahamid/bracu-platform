@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../core/widgets/interactive_widgets.dart';
 import '../../notifications/views/notification_bell.dart';
 import '../../../l10n/app_localizations.dart';
 import '../controllers/opportunity_list_controller.dart';
@@ -15,7 +16,8 @@ class OpportunityListScreen extends ConsumerStatefulWidget {
   const OpportunityListScreen({super.key});
 
   @override
-  ConsumerState<OpportunityListScreen> createState() => _OpportunityListScreenState();
+  ConsumerState<OpportunityListScreen> createState() =>
+      _OpportunityListScreenState();
 }
 
 class _OpportunityListScreenState extends ConsumerState<OpportunityListScreen> {
@@ -30,7 +32,9 @@ class _OpportunityListScreenState extends ConsumerState<OpportunityListScreen> {
         ref.read(opportunityListControllerProvider.notifier).loadMore();
       }
     });
-    Future.microtask(() => ref.read(opportunityListControllerProvider.notifier).load());
+    Future.microtask(
+      () => ref.read(opportunityListControllerProvider.notifier).load(),
+    );
   }
 
   @override
@@ -53,7 +57,12 @@ class _OpportunityListScreenState extends ConsumerState<OpportunityListScreen> {
       isScrollControlled: true,
       builder: (ctx) => StatefulBuilder(
         builder: (ctx, setSheet) => Padding(
-          padding: EdgeInsets.fromLTRB(16, 16, 16, 16 + MediaQuery.of(ctx).viewInsets.bottom),
+          padding: EdgeInsets.fromLTRB(
+            16,
+            16,
+            16,
+            16 + MediaQuery.of(ctx).viewInsets.bottom,
+          ),
           child: Column(
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -169,7 +178,10 @@ class _OpportunityListScreenState extends ConsumerState<OpportunityListScreen> {
               ),
               SingleChildScrollView(
                 scrollDirection: Axis.horizontal,
-                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 8,
+                ),
                 child: Row(
                   children: [
                     for (final t in OpportunityType.values)
@@ -207,20 +219,37 @@ class _OpportunityListScreenState extends ConsumerState<OpportunityListScreen> {
     );
   }
 
-  Widget _body(AppLocalizations l, OpportunityListState state, OpportunityListController ctrl) {
-    if (state.loading) return const Center(child: CircularProgressIndicator());
+  Widget _body(
+    AppLocalizations l,
+    OpportunityListState state,
+    OpportunityListController ctrl,
+  ) {
+    if (state.loading) return const SkeletonList();
     if (state.error != null && state.items.isEmpty) {
       return Center(
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(opportunityErrorText(l, state.error!), key: const Key('opError')),
-            TextButton(key: const Key('opRetry'), onPressed: ctrl.refresh, child: Text(l.opRetry)),
+            Text(
+              opportunityErrorText(l, state.error!),
+              key: const Key('opError'),
+            ),
+            TextButton(
+              key: const Key('opRetry'),
+              onPressed: ctrl.refresh,
+              child: Text(l.opRetry),
+            ),
           ],
         ),
       );
     }
-    if (state.items.isEmpty) return Center(child: Text(l.opEmpty, key: const Key('opEmpty')));
+    if (state.items.isEmpty) {
+      return EmptyState(
+        key: const Key('opEmpty'),
+        icon: Icons.work_outline,
+        title: l.opEmpty,
+      );
+    }
     return RefreshIndicator(
       onRefresh: ctrl.refresh,
       child: ListView.builder(
@@ -228,8 +257,16 @@ class _OpportunityListScreenState extends ConsumerState<OpportunityListScreen> {
         padding: const EdgeInsets.all(12),
         itemCount: state.items.length + (state.loadingMore ? 1 : 0),
         itemBuilder: (_, i) => i >= state.items.length
-            ? const Center(child: Padding(padding: EdgeInsets.all(12), child: CircularProgressIndicator()))
-            : OpportunityTile(item: state.items[i]),
+            ? const Center(
+                child: Padding(
+                  padding: EdgeInsets.all(12),
+                  child: CircularProgressIndicator(),
+                ),
+              )
+            : StaggerIn(
+                index: i,
+                child: Pressable(child: OpportunityTile(item: state.items[i])),
+              ),
       ),
     );
   }
