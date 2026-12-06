@@ -855,7 +855,7 @@ Table business_categories {
   slug varchar(80) [unique, not null]
   sort_order smallint [default: 0]
   is_active boolean [default: true]
-  Note: 'F11. The category list is managed by staff, for example Food, Fashion, Tech and gadgets, Services, Education, Design (examples only).'
+  Note: 'F11. Managed by staff. Eight seeded: Food and Catering, Fashion and Clothing, Tech and Services, Education and Tutoring, Art and Design, Handmade and Gifts, Events and Photography, Other. A category with listings is disabled, never deleted.'
 }
 
 Table business_listings {
@@ -864,25 +864,49 @@ Table business_listings {
   category_id uuid [not null, ref: > business_categories.id]
   name varchar(120) [not null]
   short_description varchar(280) [not null, note: 'shown on the card']
-  details text
-  link_url varchar(500) [not null, note: 'https only. Tapping the card opens this page outside the app, after a "you are leaving the app" notice']
-  logo_file_id uuid [ref: > files.id]
-  city varchar(100)
+  details text [note: 'up to 2000 characters']
+  link_url varchar(500) [not null, note: 'https only, host with a dot, no IP, no user:pass@, no shortener. Tapping the card opens it outside the app, after a "you are leaving the app" notice']
+  logo_file_id uuid [ref: > files.id, note: 'PNG or JPG, at most 2 MB, in the private business-logos bucket']
+  city varchar(80)
   contact_email varchar(200)
   contact_phone varchar(40)
-  show_contact boolean [default: false, note: 'contact details are shown only when the owner turns this on']
-  moderation moderation_status [default: 'pending', note: 'nothing is shown to others until staff approve']
+  show_contact boolean [not null, default: false, note: 'contact details are shown only when the owner turns this on, and only to active members']
+  moderation moderation_status [not null, default: 'pending', note: 'pending | approved | rejected | flagged. Nothing is shown to others until staff approve']
   reviewed_by uuid [ref: > users.id]
   reviewed_at timestamptz
   reject_reason varchar(300)
+  is_hidden boolean [not null, default: false, note: 'the owner can hide a listing']
+  click_count integer [not null, default: 0, note: 'one count per member per listing per day']
   created_at timestamptz [default: `now()`]
-  updated_at timestamptz
+  updated_at timestamptz [default: `now()`]
   deleted_at timestamptz
   indexes {
     (category_id, moderation)
     owner_id
   }
-  Note: 'F11 business showcase. One card per listing: logo, name, short description, category. Posted by verified students and alumni, approved by staff. Listed by a member, not verified by OCSAR. No payments, no ordering, no chat. Reports use content_reports with target_kind = business_listing.'
+  Note: 'F11 business showcase. One card per listing. Posted by active members, approved by staff. Listed by a member, not verified by OCSAR. No payments, no ordering, no chat. Clients never write moderation, click_count or deleted_at: only SQL functions do. Others read the view business_listings_public.'
+}
+
+Table business_reports {
+  listing_id uuid [not null, ref: > business_listings.id]
+  reporter_id uuid [not null, ref: > users.id]
+  reason varchar(30) [not null, note: 'scam | offensive | wrong_link | not_a_business | other']
+  detail varchar(300)
+  created_at timestamptz [default: `now()`]
+  indexes {
+    (listing_id, reporter_id) [pk]
+  }
+  Note: 'F11. Three different members flag a listing; it leaves the public view until staff decide.'
+}
+
+Table business_clicks {
+  listing_id uuid [not null, ref: > business_listings.id]
+  user_id uuid [not null, ref: > users.id]
+  day date [not null]
+  indexes {
+    (listing_id, user_id, day) [pk]
+  }
+  Note: 'F11. Makes click_count honest: one count per member, listing and day.'
 }
 
 Table document_reviews {
@@ -1139,6 +1163,8 @@ TableGroup admissions_documents {
 TableGroup business_showcase {
   business_categories
   business_listings
+  business_reports
+  business_clicks
 }
 
 TableGroup ai_assistant {
