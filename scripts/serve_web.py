@@ -3,6 +3,7 @@ always loads the newest build after a rebuild. Local development only."""
 import functools
 import http.server
 import pathlib
+import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "apps" / "app" / "build" / "web"
 
@@ -36,4 +37,4 @@ class NoCache(http.server.SimpleHTTPRequestHandler):
 
 if __name__ == "__main__":
     handler = functools.partial(NoCache, directory=str(ROOT))
-    http.server.ThreadingHTTPServer(("127.0.0.1", 8080), handler).serve_forever()
+    http.server.ThreadingHTTPServer(("127.0.0.1", int(sys.argv[1]) if len(sys.argv) > 1 else 8080), handler).serve_forever()
