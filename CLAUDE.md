@@ -17,7 +17,8 @@ Mobile and web app (Flutter + Supabase + a FastAPI AI service) for BRAC Universi
 - F9 Admission results database
 - F10 Impact dashboard, events and announcements
 
-Planned later, not yet approved by OCSAR: F11 business showcase (P3), alumni search (P4). Pilot after P4 decides whether P5 to P8 (AI) are built.
+Built, awaiting OCSAR approval (to confirm with OCSAR): F11 business showcase (docs/features/09-business.md).
+Planned later, not yet approved by OCSAR: alumni search (P4). Pilot after P4 decides whether P5 to P8 (AI) are built.
 Not in v1: payments, in-app chat, wellbeing, SMS, full calendar sync, job crawlers, fundraising.
 
 ## Working method
