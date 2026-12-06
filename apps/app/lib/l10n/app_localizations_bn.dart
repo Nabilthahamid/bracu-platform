@@ -2478,4 +2478,343 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get mtNoMatch => 'আপনার খোঁজের সাথে কোনো অ্যালামনাই মেলেনি।';
+
+  @override
+  String get bizTitle => 'সদস্যদের ব্যবসা';
+
+  @override
+  String get bizNotVerified =>
+      'একজন সদস্য তালিকাভুক্ত করেছেন, OCSAR যাচাই করেনি';
+
+  @override
+  String get bizCategories => 'বিভাগ';
+
+  @override
+  String get bizAllListings => 'সব তালিকা';
+
+  @override
+  String get bizNewListings => 'নতুন তালিকা';
+
+  @override
+  String get bizEmpty => 'এখানে এখনও কোনো তালিকা নেই।';
+
+  @override
+  String get bizSearch => 'ব্যবসা খুঁজুন';
+
+  @override
+  String get bizCityFilter => 'শহর';
+
+  @override
+  String get bizAdd => 'আমার ব্যবসা যোগ করুন';
+
+  @override
+  String get bizMine => 'আমার ব্যবসা';
+
+  @override
+  String get bizMemberStudent => 'সদস্য: শিক্ষার্থী';
+
+  @override
+  String get bizMemberAlumnus => 'সদস্য: প্রাক্তন';
+
+  @override
+  String get bizLeaveTitle => 'আপনি অ্যাপ ছেড়ে যাচ্ছেন';
+
+  @override
+  String get bizLeaveBody =>
+      'OCSAR এই ব্যবসা যাচাই করে না বা এর নিশ্চয়তা দেয় না।';
+
+  @override
+  String bizLeaveHost(String host) {
+    return 'ওয়েবসাইট: $host';
+  }
+
+  @override
+  String get bizOpen => 'খুলুন';
+
+  @override
+  String get bizCancel => 'বাতিল';
+
+  @override
+  String get bizDetails => 'বিস্তারিত';
+
+  @override
+  String get bizOpenLink => 'লিংক খুলুন';
+
+  @override
+  String get bizShare => 'শেয়ার';
+
+  @override
+  String get bizReport => 'রিপোর্ট';
+
+  @override
+  String get bizContact => 'যোগাযোগ';
+
+  @override
+  String bizShareText(String name, String link) {
+    return 'BRACU প্ল্যাটফর্মে $name: $link';
+  }
+
+  @override
+  String get bizPostTitle => 'আপনার ব্যবসা যোগ করুন';
+
+  @override
+  String get bizEditTitle => 'তালিকা সম্পাদনা';
+
+  @override
+  String get bizFName => 'ব্যবসার নাম';
+
+  @override
+  String get bizFCategory => 'বিভাগ';
+
+  @override
+  String get bizFShort => 'সংক্ষিপ্ত বর্ণনা';
+
+  @override
+  String get bizFDetails => 'বিস্তারিত (ঐচ্ছিক)';
+
+  @override
+  String get bizFLink => 'আপনার ওয়েবসাইট বা পেজের লিংক';
+
+  @override
+  String get bizFCity => 'শহর (ঐচ্ছিক)';
+
+  @override
+  String get bizFEmail => 'যোগাযোগের ইমেইল (ঐচ্ছিক)';
+
+  @override
+  String get bizFPhone => 'যোগাযোগের ফোন (ঐচ্ছিক)';
+
+  @override
+  String get bizFShowContact => 'সদস্যদের আমার যোগাযোগের তথ্য দেখান';
+
+  @override
+  String get bizFLogo => 'লোগো (PNG বা JPG, সর্বোচ্চ ২ MB)';
+
+  @override
+  String get bizFLogoPick => 'লোগো বাছুন';
+
+  @override
+  String get bizFLogoRemove => 'লোগো সরান';
+
+  @override
+  String get bizFPreview => 'প্রিভিউ';
+
+  @override
+  String get bizFReviewNote => 'তালিকা দেখানোর আগে স্টাফ পর্যালোচনা করবেন।';
+
+  @override
+  String get bizFSubmit => 'পর্যালোচনার জন্য পাঠান';
+
+  @override
+  String get bizFSaved => 'পাঠানো হয়েছে। দেখানোর আগে স্টাফ পর্যালোচনা করবেন।';
+
+  @override
+  String get bizStatusPending => 'পর্যালোচনার অপেক্ষায়';
+
+  @override
+  String get bizStatusApproved => 'দৃশ্যমান';
+
+  @override
+  String get bizStatusRejected => 'অনুমোদিত হয়নি';
+
+  @override
+  String get bizStatusFlagged => 'পর্যালোচনায় (রিপোর্ট হয়েছে)';
+
+  @override
+  String get bizStatusHidden => 'লুকানো';
+
+  @override
+  String bizRejectedWhy(String reason) {
+    return 'কারণ: $reason';
+  }
+
+  @override
+  String get bizEdit => 'সম্পাদনা';
+
+  @override
+  String get bizHide => 'লুকান';
+
+  @override
+  String get bizUnhide => 'দেখান';
+
+  @override
+  String get bizDelete => 'মুছুন';
+
+  @override
+  String get bizDeleteConfirm => 'এই তালিকা মুছবেন?';
+
+  @override
+  String bizVisits(int n) {
+    return '$n বার দেখা';
+  }
+
+  @override
+  String get bizMineEmpty => 'আপনার এখনও কোনো তালিকা নেই।';
+
+  @override
+  String get bizReportTitle => 'এই তালিকা রিপোর্ট করুন';
+
+  @override
+  String get bizReasonScam => 'প্রতারণা';
+
+  @override
+  String get bizReasonOffensive => 'আপত্তিকর';
+
+  @override
+  String get bizReasonWrongLink => 'ভুল বা নষ্ট লিংক';
+
+  @override
+  String get bizReasonNotBusiness => 'ব্যবসা নয়';
+
+  @override
+  String get bizReasonOther => 'অন্যান্য';
+
+  @override
+  String get bizReportDetail => 'বিস্তারিত (ঐচ্ছিক)';
+
+  @override
+  String get bizReportSend => 'রিপোর্ট পাঠান';
+
+  @override
+  String get bizReportSent => 'ধন্যবাদ। স্টাফ দেখবেন।';
+
+  @override
+  String get bizModTitle => 'তালিকা পর্যালোচনা';
+
+  @override
+  String get bizModEmpty => 'পর্যালোচনার কিছু নেই।';
+
+  @override
+  String get bizApprove => 'অনুমোদন';
+
+  @override
+  String get bizReject => 'প্রত্যাখ্যান';
+
+  @override
+  String get bizHold => 'স্থগিত';
+
+  @override
+  String get bizCheckLink => 'লিংক দেখুন';
+
+  @override
+  String get bizRejectReason => 'কারণ (মালিককে দেখানো হবে)';
+
+  @override
+  String bizOwnerBy(String name) {
+    return '$name এর';
+  }
+
+  @override
+  String bizReportCount(int n) {
+    return '$nটি রিপোর্ট';
+  }
+
+  @override
+  String get bizFlagged => 'রিপোর্ট হয়েছে';
+
+  @override
+  String get bizCatTitle => 'ব্যবসার বিভাগ';
+
+  @override
+  String get bizCatAdd => 'বিভাগ যোগ করুন';
+
+  @override
+  String get bizCatName => 'বিভাগের নাম';
+
+  @override
+  String get bizCatRename => 'নাম বদলান';
+
+  @override
+  String get bizCatDisable => 'বন্ধ করুন';
+
+  @override
+  String get bizCatEnable => 'চালু করুন';
+
+  @override
+  String get bizCatDelete => 'মুছুন';
+
+  @override
+  String get bizCatUp => 'উপরে নিন';
+
+  @override
+  String get bizCatDown => 'নিচে নিন';
+
+  @override
+  String get bizCatDisabled => 'বন্ধ';
+
+  @override
+  String get bizIssueCategory => 'একটি বিভাগ বাছুন।';
+
+  @override
+  String get bizIssueName => 'নাম ২ থেকে ১২০ অক্ষরের হতে হবে।';
+
+  @override
+  String get bizIssueShort => 'সংক্ষিপ্ত বর্ণনা ১০ থেকে ২৮০ অক্ষরের হতে হবে।';
+
+  @override
+  String get bizIssueDetails => 'বিস্তারিত খুব বড় (সর্বোচ্চ ২০০০ অক্ষর)।';
+
+  @override
+  String get bizIssueLink =>
+      'লিংক https:// দিয়ে শুরু হতে হবে এবং কোনো ওয়েবসাইট বা পেজের আসল ঠিকানা হতে হবে (ছোট লিংক বা IP ঠিকানা নয়)।';
+
+  @override
+  String get bizIssueCity => 'শহরের নাম খুব বড়।';
+
+  @override
+  String get bizIssueEmail => 'ইমেইলটি ঠিক মনে হচ্ছে না।';
+
+  @override
+  String get bizIssuePhone => 'ফোন নম্বরটি ঠিক মনে হচ্ছে না।';
+
+  @override
+  String get bizIssueContact => 'দেখানোর জন্য একটি ইমেইল বা ফোন নম্বর দিন।';
+
+  @override
+  String get bizErrNotAllowed => 'আপনি এটি করতে পারবেন না।';
+
+  @override
+  String get bizErrNotFound => 'এই তালিকা আর নেই।';
+
+  @override
+  String get bizErrLimit => 'সীমা পূর্ণ: ৩টি তালিকা, আর দিনে ৫টি নতুন।';
+
+  @override
+  String get bizErrNetwork => 'সংযোগ নেই। আবার চেষ্টা করুন।';
+
+  @override
+  String get bizErrUnknown => 'কিছু একটা ভুল হয়েছে।';
+
+  @override
+  String get bizErrLogo => 'লোগো PNG বা JPG হতে হবে, সর্বোচ্চ ২ MB।';
+
+  @override
+  String get bizErrDuplicate => 'আপনি এই তালিকা আগেই রিপোর্ট করেছেন।';
+
+  @override
+  String get bizErrInUse => 'যে বিভাগে তালিকা আছে তা শুধু বন্ধ করা যায়।';
+
+  @override
+  String get bizErrReason => 'একটি কারণ লিখুন (কমপক্ষে ৩ অক্ষর)।';
+
+  @override
+  String get bizErrInvalid => 'ফর্মটি দেখে নিন।';
+
+  @override
+  String get hubBusiness => 'ব্যবসা';
+
+  @override
+  String get hubBusinessSub => 'সদস্যদের চালানো ব্যবসা';
+
+  @override
+  String get hubBizReview => 'ব্যবসার তালিকা পর্যালোচনা';
+
+  @override
+  String get hubBizCats => 'ব্যবসার বিভাগ';
+
+  @override
+  String get bizClose => 'বন্ধ করুন';
+
+  @override
+  String get bizMore => 'আরও দেখুন';
 }

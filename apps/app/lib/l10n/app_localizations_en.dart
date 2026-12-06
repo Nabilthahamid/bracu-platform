@@ -2472,4 +2472,344 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get mtNoMatch => 'No alumnus matches your search.';
+
+  @override
+  String get bizTitle => 'Member businesses';
+
+  @override
+  String get bizNotVerified => 'Listed by a member, not verified by OCSAR';
+
+  @override
+  String get bizCategories => 'Categories';
+
+  @override
+  String get bizAllListings => 'All listings';
+
+  @override
+  String get bizNewListings => 'New listings';
+
+  @override
+  String get bizEmpty => 'No listings here yet.';
+
+  @override
+  String get bizSearch => 'Search businesses';
+
+  @override
+  String get bizCityFilter => 'City';
+
+  @override
+  String get bizAdd => 'List my business';
+
+  @override
+  String get bizMine => 'My businesses';
+
+  @override
+  String get bizMemberStudent => 'Member: student';
+
+  @override
+  String get bizMemberAlumnus => 'Member: alumnus';
+
+  @override
+  String get bizLeaveTitle => 'You are leaving the app';
+
+  @override
+  String get bizLeaveBody => 'OCSAR does not check or guarantee this business.';
+
+  @override
+  String bizLeaveHost(String host) {
+    return 'Website: $host';
+  }
+
+  @override
+  String get bizOpen => 'Open';
+
+  @override
+  String get bizCancel => 'Cancel';
+
+  @override
+  String get bizDetails => 'Details';
+
+  @override
+  String get bizOpenLink => 'Open link';
+
+  @override
+  String get bizShare => 'Share';
+
+  @override
+  String get bizReport => 'Report';
+
+  @override
+  String get bizContact => 'Contact';
+
+  @override
+  String bizShareText(String name, String link) {
+    return '$name on the BRACU platform: $link';
+  }
+
+  @override
+  String get bizPostTitle => 'List your business';
+
+  @override
+  String get bizEditTitle => 'Edit listing';
+
+  @override
+  String get bizFName => 'Business name';
+
+  @override
+  String get bizFCategory => 'Category';
+
+  @override
+  String get bizFShort => 'Short description';
+
+  @override
+  String get bizFDetails => 'Details (optional)';
+
+  @override
+  String get bizFLink => 'Link to your website or page';
+
+  @override
+  String get bizFCity => 'City (optional)';
+
+  @override
+  String get bizFEmail => 'Contact email (optional)';
+
+  @override
+  String get bizFPhone => 'Contact phone (optional)';
+
+  @override
+  String get bizFShowContact => 'Show my contact details to members';
+
+  @override
+  String get bizFLogo => 'Logo (PNG or JPG, up to 2 MB)';
+
+  @override
+  String get bizFLogoPick => 'Choose a logo';
+
+  @override
+  String get bizFLogoRemove => 'Remove logo';
+
+  @override
+  String get bizFPreview => 'Preview';
+
+  @override
+  String get bizFReviewNote => 'Staff review your listing before it appears.';
+
+  @override
+  String get bizFSubmit => 'Send for review';
+
+  @override
+  String get bizFSaved => 'Sent. Staff will review it before it appears.';
+
+  @override
+  String get bizStatusPending => 'Waiting for review';
+
+  @override
+  String get bizStatusApproved => 'Visible';
+
+  @override
+  String get bizStatusRejected => 'Not approved';
+
+  @override
+  String get bizStatusFlagged => 'Under review (reported)';
+
+  @override
+  String get bizStatusHidden => 'Hidden';
+
+  @override
+  String bizRejectedWhy(String reason) {
+    return 'Reason: $reason';
+  }
+
+  @override
+  String get bizEdit => 'Edit';
+
+  @override
+  String get bizHide => 'Hide';
+
+  @override
+  String get bizUnhide => 'Show';
+
+  @override
+  String get bizDelete => 'Delete';
+
+  @override
+  String get bizDeleteConfirm => 'Delete this listing?';
+
+  @override
+  String bizVisits(int n) {
+    return '$n visits';
+  }
+
+  @override
+  String get bizMineEmpty => 'You have no listings yet.';
+
+  @override
+  String get bizReportTitle => 'Report this listing';
+
+  @override
+  String get bizReasonScam => 'Scam';
+
+  @override
+  String get bizReasonOffensive => 'Offensive';
+
+  @override
+  String get bizReasonWrongLink => 'Wrong or broken link';
+
+  @override
+  String get bizReasonNotBusiness => 'Not a business';
+
+  @override
+  String get bizReasonOther => 'Other';
+
+  @override
+  String get bizReportDetail => 'Details (optional)';
+
+  @override
+  String get bizReportSend => 'Send report';
+
+  @override
+  String get bizReportSent => 'Thanks. Staff will look at it.';
+
+  @override
+  String get bizModTitle => 'Review listings';
+
+  @override
+  String get bizModEmpty => 'Nothing to review.';
+
+  @override
+  String get bizApprove => 'Approve';
+
+  @override
+  String get bizReject => 'Reject';
+
+  @override
+  String get bizHold => 'Hold';
+
+  @override
+  String get bizCheckLink => 'Check link';
+
+  @override
+  String get bizRejectReason => 'Reason (shown to the owner)';
+
+  @override
+  String bizOwnerBy(String name) {
+    return 'By $name';
+  }
+
+  @override
+  String bizReportCount(int n) {
+    return '$n reports';
+  }
+
+  @override
+  String get bizFlagged => 'Reported';
+
+  @override
+  String get bizCatTitle => 'Business categories';
+
+  @override
+  String get bizCatAdd => 'Add a category';
+
+  @override
+  String get bizCatName => 'Category name';
+
+  @override
+  String get bizCatRename => 'Rename';
+
+  @override
+  String get bizCatDisable => 'Disable';
+
+  @override
+  String get bizCatEnable => 'Enable';
+
+  @override
+  String get bizCatDelete => 'Delete';
+
+  @override
+  String get bizCatUp => 'Move up';
+
+  @override
+  String get bizCatDown => 'Move down';
+
+  @override
+  String get bizCatDisabled => 'Disabled';
+
+  @override
+  String get bizIssueCategory => 'Choose a category.';
+
+  @override
+  String get bizIssueName => 'The name must be 2 to 120 characters.';
+
+  @override
+  String get bizIssueShort =>
+      'The short description must be 10 to 280 characters.';
+
+  @override
+  String get bizIssueDetails =>
+      'The details are too long (2000 characters at most).';
+
+  @override
+  String get bizIssueLink =>
+      'The link must start with https:// and be the real address of a website or page (no short links, no IP addresses).';
+
+  @override
+  String get bizIssueCity => 'The city is too long.';
+
+  @override
+  String get bizIssueEmail => 'That email does not look right.';
+
+  @override
+  String get bizIssuePhone => 'That phone number does not look right.';
+
+  @override
+  String get bizIssueContact => 'Add an email or a phone number to show.';
+
+  @override
+  String get bizErrNotAllowed => 'You cannot do that.';
+
+  @override
+  String get bizErrNotFound => 'This listing is gone.';
+
+  @override
+  String get bizErrLimit =>
+      'You reached a limit: 3 listings, and 5 new ones a day.';
+
+  @override
+  String get bizErrNetwork => 'No connection. Try again.';
+
+  @override
+  String get bizErrUnknown => 'Something went wrong.';
+
+  @override
+  String get bizErrLogo => 'The logo must be a PNG or JPG up to 2 MB.';
+
+  @override
+  String get bizErrDuplicate => 'You already reported this listing.';
+
+  @override
+  String get bizErrInUse => 'A category with listings can only be disabled.';
+
+  @override
+  String get bizErrReason => 'Please write a reason (at least 3 characters).';
+
+  @override
+  String get bizErrInvalid => 'Please check the form.';
+
+  @override
+  String get hubBusiness => 'Business';
+
+  @override
+  String get hubBusinessSub => 'Businesses run by members';
+
+  @override
+  String get hubBizReview => 'Review business listings';
+
+  @override
+  String get hubBizCats => 'Business categories';
+
+  @override
+  String get bizClose => 'Close';
+
+  @override
+  String get bizMore => 'Show more';
 }

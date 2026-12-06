@@ -12,6 +12,10 @@ const appBaseUrl = String.fromEnvironment(
 String opportunityLink(String id, {String base = appBaseUrl}) =>
     '$base/opportunities/$id';
 
+/// The deep link for one business listing.
+String businessLink(String id, {String base = appBaseUrl}) =>
+    '$base/business/$id';
+
 /// A seam so tests do not open the system share sheet.
 abstract class ShareService {
   Future<void> share({required String text, String? subject});

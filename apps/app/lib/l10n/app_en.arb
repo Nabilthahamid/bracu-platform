@@ -957,5 +957,158 @@
   "hubMeetingsSub": "Ask for or offer a time",
   "mtReminderNote": "You get a notification 1 hour before a meeting.",
   "mtSearch": "Search alumni by name or topic",
-  "mtNoMatch": "No alumnus matches your search."
+  "mtNoMatch": "No alumnus matches your search.",
+  "bizTitle": "Member businesses",
+  "bizNotVerified": "Listed by a member, not verified by OCSAR",
+  "bizCategories": "Categories",
+  "bizAllListings": "All listings",
+  "bizNewListings": "New listings",
+  "bizEmpty": "No listings here yet.",
+  "bizSearch": "Search businesses",
+  "bizCityFilter": "City",
+  "bizAdd": "List my business",
+  "bizMine": "My businesses",
+  "bizMemberStudent": "Member: student",
+  "bizMemberAlumnus": "Member: alumnus",
+  "bizLeaveTitle": "You are leaving the app",
+  "bizLeaveBody": "OCSAR does not check or guarantee this business.",
+  "bizLeaveHost": "Website: {host}",
+  "@bizLeaveHost": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "bizOpen": "Open",
+  "bizCancel": "Cancel",
+  "bizDetails": "Details",
+  "bizOpenLink": "Open link",
+  "bizShare": "Share",
+  "bizReport": "Report",
+  "bizContact": "Contact",
+  "bizShareText": "{name} on the BRACU platform: {link}",
+  "@bizShareText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "bizPostTitle": "List your business",
+  "bizEditTitle": "Edit listing",
+  "bizFName": "Business name",
+  "bizFCategory": "Category",
+  "bizFShort": "Short description",
+  "bizFDetails": "Details (optional)",
+  "bizFLink": "Link to your website or page",
+  "bizFCity": "City (optional)",
+  "bizFEmail": "Contact email (optional)",
+  "bizFPhone": "Contact phone (optional)",
+  "bizFShowContact": "Show my contact details to members",
+  "bizFLogo": "Logo (PNG or JPG, up to 2 MB)",
+  "bizFLogoPick": "Choose a logo",
+  "bizFLogoRemove": "Remove logo",
+  "bizFPreview": "Preview",
+  "bizFReviewNote": "Staff review your listing before it appears.",
+  "bizFSubmit": "Send for review",
+  "bizFSaved": "Sent. Staff will review it before it appears.",
+  "bizStatusPending": "Waiting for review",
+  "bizStatusApproved": "Visible",
+  "bizStatusRejected": "Not approved",
+  "bizStatusFlagged": "Under review (reported)",
+  "bizStatusHidden": "Hidden",
+  "bizRejectedWhy": "Reason: {reason}",
+  "@bizRejectedWhy": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "bizEdit": "Edit",
+  "bizHide": "Hide",
+  "bizUnhide": "Show",
+  "bizDelete": "Delete",
+  "bizDeleteConfirm": "Delete this listing?",
+  "bizVisits": "{n} visits",
+  "@bizVisits": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "bizMineEmpty": "You have no listings yet.",
+  "bizReportTitle": "Report this listing",
+  "bizReasonScam": "Scam",
+  "bizReasonOffensive": "Offensive",
+  "bizReasonWrongLink": "Wrong or broken link",
+  "bizReasonNotBusiness": "Not a business",
+  "bizReasonOther": "Other",
+  "bizReportDetail": "Details (optional)",
+  "bizReportSend": "Send report",
+  "bizReportSent": "Thanks. Staff will look at it.",
+  "bizModTitle": "Review listings",
+  "bizModEmpty": "Nothing to review.",
+  "bizApprove": "Approve",
+  "bizReject": "Reject",
+  "bizHold": "Hold",
+  "bizCheckLink": "Check link",
+  "bizRejectReason": "Reason (shown to the owner)",
+  "bizOwnerBy": "By {name}",
+  "@bizOwnerBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "bizReportCount": "{n} reports",
+  "@bizReportCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "bizFlagged": "Reported",
+  "bizCatTitle": "Business categories",
+  "bizCatAdd": "Add a category",
+  "bizCatName": "Category name",
+  "bizCatRename": "Rename",
+  "bizCatDisable": "Disable",
+  "bizCatEnable": "Enable",
+  "bizCatDelete": "Delete",
+  "bizCatUp": "Move up",
+  "bizCatDown": "Move down",
+  "bizCatDisabled": "Disabled",
+  "bizIssueCategory": "Choose a category.",
+  "bizIssueName": "The name must be 2 to 120 characters.",
+  "bizIssueShort": "The short description must be 10 to 280 characters.",
+  "bizIssueDetails": "The details are too long (2000 characters at most).",
+  "bizIssueLink": "The link must start with https:// and be the real address of a website or page (no short links, no IP addresses).",
+  "bizIssueCity": "The city is too long.",
+  "bizIssueEmail": "That email does not look right.",
+  "bizIssuePhone": "That phone number does not look right.",
+  "bizIssueContact": "Add an email or a phone number to show.",
+  "bizErrNotAllowed": "You cannot do that.",
+  "bizErrNotFound": "This listing is gone.",
+  "bizErrLimit": "You reached a limit: 3 listings, and 5 new ones a day.",
+  "bizErrNetwork": "No connection. Try again.",
+  "bizErrUnknown": "Something went wrong.",
+  "bizErrLogo": "The logo must be a PNG or JPG up to 2 MB.",
+  "bizErrDuplicate": "You already reported this listing.",
+  "bizErrInUse": "A category with listings can only be disabled.",
+  "bizErrReason": "Please write a reason (at least 3 characters).",
+  "bizErrInvalid": "Please check the form.",
+  "hubBusiness": "Business",
+  "hubBusinessSub": "Businesses run by members",
+  "hubBizReview": "Review business listings",
+  "hubBizCats": "Business categories",
+  "bizClose": "Close",
+  "bizMore": "Show more"
 }

@@ -110,6 +110,13 @@ class _AccountViewState extends ConsumerState<AccountView> {
         '/meetings',
       ),
       _Action(
+        'hubBusiness',
+        Icons.storefront_outlined,
+        l.hubBusiness,
+        l.hubBusinessSub,
+        '/business',
+      ),
+      _Action(
         'hubEvents',
         Icons.event_outlined,
         l.hubEvents,
@@ -152,6 +159,20 @@ class _AccountViewState extends ConsumerState<AccountView> {
         l.hubOppModeration,
         null,
         '/staff/opportunities',
+      ),
+      _Action(
+        'hubBizReview',
+        Icons.fact_check_outlined,
+        l.hubBizReview,
+        null,
+        '/staff/business',
+      ),
+      _Action(
+        'hubBizCats',
+        Icons.category_outlined,
+        l.hubBizCats,
+        null,
+        '/staff/business/categories',
       ),
       _Action(
         'hubPlacements',

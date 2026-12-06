@@ -48,6 +48,14 @@ import '../../features/events/views/events_screen.dart';
 import '../../features/events/views/impact_screen.dart';
 import '../../features/meetings/views/meeting_request_screen.dart';
 import '../../features/meetings/views/meetings_screen.dart';
+import '../../features/business/models/business_models.dart';
+import '../../features/business/views/business_category_screen.dart';
+import '../../features/business/views/business_detail.dart';
+import '../../features/business/views/business_home_screen.dart';
+import '../../features/business/views/business_moderation_screen.dart';
+import '../../features/business/views/category_admin_screen.dart';
+import '../../features/business/views/my_businesses_screen.dart';
+import '../../features/business/views/post_business_screen.dart';
 import 'app_shell.dart';
 
 /// Builds the router. Signed-out people are sent to /sign-in when they ask for /account,
@@ -92,6 +100,7 @@ GoRouter buildRouter(Ref ref) {
           path.startsWith('/notifications') ||
           path.startsWith('/events') ||
           path.startsWith('/meetings') ||
+          path.startsWith('/business') ||
           path.startsWith('/announcements') ||
           path.startsWith('/opportunities') ||
           path.startsWith('/referrals') ||
@@ -194,6 +203,42 @@ GoRouter buildRouter(Ref ref) {
           GoRoute(
             path: '/opportunities/mine',
             builder: (context, state) => const MyPostsScreen(),
+          ),
+          GoRoute(
+            path: '/business',
+            builder: (context, state) => const BusinessHomeScreen(),
+          ),
+          GoRoute(
+            path: '/business/category/:id',
+            builder: (context, state) => BusinessCategoryScreen(
+              categoryId: state.pathParameters['id']!,
+            ),
+          ),
+          GoRoute(
+            path: '/business/new',
+            builder: (context, state) => const PostBusinessScreen(),
+          ),
+          GoRoute(
+            path: '/business/edit',
+            builder: (context, state) =>
+                PostBusinessScreen(editing: state.extra as BusinessListing?),
+          ),
+          GoRoute(
+            path: '/business/mine',
+            builder: (context, state) => const MyBusinessesScreen(),
+          ),
+          GoRoute(
+            path: '/business/:id',
+            builder: (context, state) =>
+                BusinessDetailScreen(id: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/staff/business',
+            builder: (context, state) => const BusinessModerationScreen(),
+          ),
+          GoRoute(
+            path: '/staff/business/categories',
+            builder: (context, state) => const CategoryAdminScreen(),
           ),
           GoRoute(
             path: '/opportunities/edit',

@@ -842,5 +842,158 @@
   "hubMeetingsSub": "সময় চান বা প্রস্তাব করুন",
   "mtReminderNote": "মিটিংয়ের ১ ঘণ্টা আগে আপনি নোটিফিকেশন পাবেন।",
   "mtSearch": "নাম বা বিষয় দিয়ে অ্যালামনাই খুঁজুন",
-  "mtNoMatch": "আপনার খোঁজের সাথে কোনো অ্যালামনাই মেলেনি।"
+  "mtNoMatch": "আপনার খোঁজের সাথে কোনো অ্যালামনাই মেলেনি।",
+  "bizTitle": "সদস্যদের ব্যবসা",
+  "bizNotVerified": "একজন সদস্য তালিকাভুক্ত করেছেন, OCSAR যাচাই করেনি",
+  "bizCategories": "বিভাগ",
+  "bizAllListings": "সব তালিকা",
+  "bizNewListings": "নতুন তালিকা",
+  "bizEmpty": "এখানে এখনও কোনো তালিকা নেই।",
+  "bizSearch": "ব্যবসা খুঁজুন",
+  "bizCityFilter": "শহর",
+  "bizAdd": "আমার ব্যবসা যোগ করুন",
+  "bizMine": "আমার ব্যবসা",
+  "bizMemberStudent": "সদস্য: শিক্ষার্থী",
+  "bizMemberAlumnus": "সদস্য: প্রাক্তন",
+  "bizLeaveTitle": "আপনি অ্যাপ ছেড়ে যাচ্ছেন",
+  "bizLeaveBody": "OCSAR এই ব্যবসা যাচাই করে না বা এর নিশ্চয়তা দেয় না।",
+  "bizLeaveHost": "ওয়েবসাইট: {host}",
+  "@bizLeaveHost": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "bizOpen": "খুলুন",
+  "bizCancel": "বাতিল",
+  "bizDetails": "বিস্তারিত",
+  "bizOpenLink": "লিংক খুলুন",
+  "bizShare": "শেয়ার",
+  "bizReport": "রিপোর্ট",
+  "bizContact": "যোগাযোগ",
+  "bizShareText": "BRACU প্ল্যাটফর্মে {name}: {link}",
+  "@bizShareText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "bizPostTitle": "আপনার ব্যবসা যোগ করুন",
+  "bizEditTitle": "তালিকা সম্পাদনা",
+  "bizFName": "ব্যবসার নাম",
+  "bizFCategory": "বিভাগ",
+  "bizFShort": "সংক্ষিপ্ত বর্ণনা",
+  "bizFDetails": "বিস্তারিত (ঐচ্ছিক)",
+  "bizFLink": "আপনার ওয়েবসাইট বা পেজের লিংক",
+  "bizFCity": "শহর (ঐচ্ছিক)",
+  "bizFEmail": "যোগাযোগের ইমেইল (ঐচ্ছিক)",
+  "bizFPhone": "যোগাযোগের ফোন (ঐচ্ছিক)",
+  "bizFShowContact": "সদস্যদের আমার যোগাযোগের তথ্য দেখান",
+  "bizFLogo": "লোগো (PNG বা JPG, সর্বোচ্চ ২ MB)",
+  "bizFLogoPick": "লোগো বাছুন",
+  "bizFLogoRemove": "লোগো সরান",
+  "bizFPreview": "প্রিভিউ",
+  "bizFReviewNote": "তালিকা দেখানোর আগে স্টাফ পর্যালোচনা করবেন।",
+  "bizFSubmit": "পর্যালোচনার জন্য পাঠান",
+  "bizFSaved": "পাঠানো হয়েছে। দেখানোর আগে স্টাফ পর্যালোচনা করবেন।",
+  "bizStatusPending": "পর্যালোচনার অপেক্ষায়",
+  "bizStatusApproved": "দৃশ্যমান",
+  "bizStatusRejected": "অনুমোদিত হয়নি",
+  "bizStatusFlagged": "পর্যালোচনায় (রিপোর্ট হয়েছে)",
+  "bizStatusHidden": "লুকানো",
+  "bizRejectedWhy": "কারণ: {reason}",
+  "@bizRejectedWhy": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "bizEdit": "সম্পাদনা",
+  "bizHide": "লুকান",
+  "bizUnhide": "দেখান",
+  "bizDelete": "মুছুন",
+  "bizDeleteConfirm": "এই তালিকা মুছবেন?",
+  "bizVisits": "{n} বার দেখা",
+  "@bizVisits": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "bizMineEmpty": "আপনার এখনও কোনো তালিকা নেই।",
+  "bizReportTitle": "এই তালিকা রিপোর্ট করুন",
+  "bizReasonScam": "প্রতারণা",
+  "bizReasonOffensive": "আপত্তিকর",
+  "bizReasonWrongLink": "ভুল বা নষ্ট লিংক",
+  "bizReasonNotBusiness": "ব্যবসা নয়",
+  "bizReasonOther": "অন্যান্য",
+  "bizReportDetail": "বিস্তারিত (ঐচ্ছিক)",
+  "bizReportSend": "রিপোর্ট পাঠান",
+  "bizReportSent": "ধন্যবাদ। স্টাফ দেখবেন।",
+  "bizModTitle": "তালিকা পর্যালোচনা",
+  "bizModEmpty": "পর্যালোচনার কিছু নেই।",
+  "bizApprove": "অনুমোদন",
+  "bizReject": "প্রত্যাখ্যান",
+  "bizHold": "স্থগিত",
+  "bizCheckLink": "লিংক দেখুন",
+  "bizRejectReason": "কারণ (মালিককে দেখানো হবে)",
+  "bizOwnerBy": "{name} এর",
+  "@bizOwnerBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "bizReportCount": "{n}টি রিপোর্ট",
+  "@bizReportCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "bizFlagged": "রিপোর্ট হয়েছে",
+  "bizCatTitle": "ব্যবসার বিভাগ",
+  "bizCatAdd": "বিভাগ যোগ করুন",
+  "bizCatName": "বিভাগের নাম",
+  "bizCatRename": "নাম বদলান",
+  "bizCatDisable": "বন্ধ করুন",
+  "bizCatEnable": "চালু করুন",
+  "bizCatDelete": "মুছুন",
+  "bizCatUp": "উপরে নিন",
+  "bizCatDown": "নিচে নিন",
+  "bizCatDisabled": "বন্ধ",
+  "bizIssueCategory": "একটি বিভাগ বাছুন।",
+  "bizIssueName": "নাম ২ থেকে ১২০ অক্ষরের হতে হবে।",
+  "bizIssueShort": "সংক্ষিপ্ত বর্ণনা ১০ থেকে ২৮০ অক্ষরের হতে হবে।",
+  "bizIssueDetails": "বিস্তারিত খুব বড় (সর্বোচ্চ ২০০০ অক্ষর)।",
+  "bizIssueLink": "লিংক https:// দিয়ে শুরু হতে হবে এবং কোনো ওয়েবসাইট বা পেজের আসল ঠিকানা হতে হবে (ছোট লিংক বা IP ঠিকানা নয়)।",
+  "bizIssueCity": "শহরের নাম খুব বড়।",
+  "bizIssueEmail": "ইমেইলটি ঠিক মনে হচ্ছে না।",
+  "bizIssuePhone": "ফোন নম্বরটি ঠিক মনে হচ্ছে না।",
+  "bizIssueContact": "দেখানোর জন্য একটি ইমেইল বা ফোন নম্বর দিন।",
+  "bizErrNotAllowed": "আপনি এটি করতে পারবেন না।",
+  "bizErrNotFound": "এই তালিকা আর নেই।",
+  "bizErrLimit": "সীমা পূর্ণ: ৩টি তালিকা, আর দিনে ৫টি নতুন।",
+  "bizErrNetwork": "সংযোগ নেই। আবার চেষ্টা করুন।",
+  "bizErrUnknown": "কিছু একটা ভুল হয়েছে।",
+  "bizErrLogo": "লোগো PNG বা JPG হতে হবে, সর্বোচ্চ ২ MB।",
+  "bizErrDuplicate": "আপনি এই তালিকা আগেই রিপোর্ট করেছেন।",
+  "bizErrInUse": "যে বিভাগে তালিকা আছে তা শুধু বন্ধ করা যায়।",
+  "bizErrReason": "একটি কারণ লিখুন (কমপক্ষে ৩ অক্ষর)।",
+  "bizErrInvalid": "ফর্মটি দেখে নিন।",
+  "hubBusiness": "ব্যবসা",
+  "hubBusinessSub": "সদস্যদের চালানো ব্যবসা",
+  "hubBizReview": "ব্যবসার তালিকা পর্যালোচনা",
+  "hubBizCats": "ব্যবসার বিভাগ",
+  "bizClose": "বন্ধ করুন",
+  "bizMore": "আরও দেখুন"
 }

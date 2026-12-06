@@ -4732,6 +4732,654 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No alumnus matches your search.'**
   String get mtNoMatch;
+
+  /// No description provided for @bizTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Member businesses'**
+  String get bizTitle;
+
+  /// No description provided for @bizNotVerified.
+  ///
+  /// In en, this message translates to:
+  /// **'Listed by a member, not verified by OCSAR'**
+  String get bizNotVerified;
+
+  /// No description provided for @bizCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'Categories'**
+  String get bizCategories;
+
+  /// No description provided for @bizAllListings.
+  ///
+  /// In en, this message translates to:
+  /// **'All listings'**
+  String get bizAllListings;
+
+  /// No description provided for @bizNewListings.
+  ///
+  /// In en, this message translates to:
+  /// **'New listings'**
+  String get bizNewListings;
+
+  /// No description provided for @bizEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No listings here yet.'**
+  String get bizEmpty;
+
+  /// No description provided for @bizSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search businesses'**
+  String get bizSearch;
+
+  /// No description provided for @bizCityFilter.
+  ///
+  /// In en, this message translates to:
+  /// **'City'**
+  String get bizCityFilter;
+
+  /// No description provided for @bizAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'List my business'**
+  String get bizAdd;
+
+  /// No description provided for @bizMine.
+  ///
+  /// In en, this message translates to:
+  /// **'My businesses'**
+  String get bizMine;
+
+  /// No description provided for @bizMemberStudent.
+  ///
+  /// In en, this message translates to:
+  /// **'Member: student'**
+  String get bizMemberStudent;
+
+  /// No description provided for @bizMemberAlumnus.
+  ///
+  /// In en, this message translates to:
+  /// **'Member: alumnus'**
+  String get bizMemberAlumnus;
+
+  /// No description provided for @bizLeaveTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'You are leaving the app'**
+  String get bizLeaveTitle;
+
+  /// No description provided for @bizLeaveBody.
+  ///
+  /// In en, this message translates to:
+  /// **'OCSAR does not check or guarantee this business.'**
+  String get bizLeaveBody;
+
+  /// No description provided for @bizLeaveHost.
+  ///
+  /// In en, this message translates to:
+  /// **'Website: {host}'**
+  String bizLeaveHost(String host);
+
+  /// No description provided for @bizOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get bizOpen;
+
+  /// No description provided for @bizCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get bizCancel;
+
+  /// No description provided for @bizDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Details'**
+  String get bizDetails;
+
+  /// No description provided for @bizOpenLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Open link'**
+  String get bizOpenLink;
+
+  /// No description provided for @bizShare.
+  ///
+  /// In en, this message translates to:
+  /// **'Share'**
+  String get bizShare;
+
+  /// No description provided for @bizReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Report'**
+  String get bizReport;
+
+  /// No description provided for @bizContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact'**
+  String get bizContact;
+
+  /// No description provided for @bizShareText.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} on the BRACU platform: {link}'**
+  String bizShareText(String name, String link);
+
+  /// No description provided for @bizPostTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'List your business'**
+  String get bizPostTitle;
+
+  /// No description provided for @bizEditTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit listing'**
+  String get bizEditTitle;
+
+  /// No description provided for @bizFName.
+  ///
+  /// In en, this message translates to:
+  /// **'Business name'**
+  String get bizFName;
+
+  /// No description provided for @bizFCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Category'**
+  String get bizFCategory;
+
+  /// No description provided for @bizFShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Short description'**
+  String get bizFShort;
+
+  /// No description provided for @bizFDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Details (optional)'**
+  String get bizFDetails;
+
+  /// No description provided for @bizFLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Link to your website or page'**
+  String get bizFLink;
+
+  /// No description provided for @bizFCity.
+  ///
+  /// In en, this message translates to:
+  /// **'City (optional)'**
+  String get bizFCity;
+
+  /// No description provided for @bizFEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact email (optional)'**
+  String get bizFEmail;
+
+  /// No description provided for @bizFPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact phone (optional)'**
+  String get bizFPhone;
+
+  /// No description provided for @bizFShowContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Show my contact details to members'**
+  String get bizFShowContact;
+
+  /// No description provided for @bizFLogo.
+  ///
+  /// In en, this message translates to:
+  /// **'Logo (PNG or JPG, up to 2 MB)'**
+  String get bizFLogo;
+
+  /// No description provided for @bizFLogoPick.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a logo'**
+  String get bizFLogoPick;
+
+  /// No description provided for @bizFLogoRemove.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove logo'**
+  String get bizFLogoRemove;
+
+  /// No description provided for @bizFPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'Preview'**
+  String get bizFPreview;
+
+  /// No description provided for @bizFReviewNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff review your listing before it appears.'**
+  String get bizFReviewNote;
+
+  /// No description provided for @bizFSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Send for review'**
+  String get bizFSubmit;
+
+  /// No description provided for @bizFSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent. Staff will review it before it appears.'**
+  String get bizFSaved;
+
+  /// No description provided for @bizStatusPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for review'**
+  String get bizStatusPending;
+
+  /// No description provided for @bizStatusApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Visible'**
+  String get bizStatusApproved;
+
+  /// No description provided for @bizStatusRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Not approved'**
+  String get bizStatusRejected;
+
+  /// No description provided for @bizStatusFlagged.
+  ///
+  /// In en, this message translates to:
+  /// **'Under review (reported)'**
+  String get bizStatusFlagged;
+
+  /// No description provided for @bizStatusHidden.
+  ///
+  /// In en, this message translates to:
+  /// **'Hidden'**
+  String get bizStatusHidden;
+
+  /// No description provided for @bizRejectedWhy.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason: {reason}'**
+  String bizRejectedWhy(String reason);
+
+  /// No description provided for @bizEdit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get bizEdit;
+
+  /// No description provided for @bizHide.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide'**
+  String get bizHide;
+
+  /// No description provided for @bizUnhide.
+  ///
+  /// In en, this message translates to:
+  /// **'Show'**
+  String get bizUnhide;
+
+  /// No description provided for @bizDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get bizDelete;
+
+  /// No description provided for @bizDeleteConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete this listing?'**
+  String get bizDeleteConfirm;
+
+  /// No description provided for @bizVisits.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} visits'**
+  String bizVisits(int n);
+
+  /// No description provided for @bizMineEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no listings yet.'**
+  String get bizMineEmpty;
+
+  /// No description provided for @bizReportTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Report this listing'**
+  String get bizReportTitle;
+
+  /// No description provided for @bizReasonScam.
+  ///
+  /// In en, this message translates to:
+  /// **'Scam'**
+  String get bizReasonScam;
+
+  /// No description provided for @bizReasonOffensive.
+  ///
+  /// In en, this message translates to:
+  /// **'Offensive'**
+  String get bizReasonOffensive;
+
+  /// No description provided for @bizReasonWrongLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong or broken link'**
+  String get bizReasonWrongLink;
+
+  /// No description provided for @bizReasonNotBusiness.
+  ///
+  /// In en, this message translates to:
+  /// **'Not a business'**
+  String get bizReasonNotBusiness;
+
+  /// No description provided for @bizReasonOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get bizReasonOther;
+
+  /// No description provided for @bizReportDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'Details (optional)'**
+  String get bizReportDetail;
+
+  /// No description provided for @bizReportSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send report'**
+  String get bizReportSend;
+
+  /// No description provided for @bizReportSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Thanks. Staff will look at it.'**
+  String get bizReportSent;
+
+  /// No description provided for @bizModTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Review listings'**
+  String get bizModTitle;
+
+  /// No description provided for @bizModEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to review.'**
+  String get bizModEmpty;
+
+  /// No description provided for @bizApprove.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve'**
+  String get bizApprove;
+
+  /// No description provided for @bizReject.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject'**
+  String get bizReject;
+
+  /// No description provided for @bizHold.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold'**
+  String get bizHold;
+
+  /// No description provided for @bizCheckLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Check link'**
+  String get bizCheckLink;
+
+  /// No description provided for @bizRejectReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason (shown to the owner)'**
+  String get bizRejectReason;
+
+  /// No description provided for @bizOwnerBy.
+  ///
+  /// In en, this message translates to:
+  /// **'By {name}'**
+  String bizOwnerBy(String name);
+
+  /// No description provided for @bizReportCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} reports'**
+  String bizReportCount(int n);
+
+  /// No description provided for @bizFlagged.
+  ///
+  /// In en, this message translates to:
+  /// **'Reported'**
+  String get bizFlagged;
+
+  /// No description provided for @bizCatTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Business categories'**
+  String get bizCatTitle;
+
+  /// No description provided for @bizCatAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a category'**
+  String get bizCatAdd;
+
+  /// No description provided for @bizCatName.
+  ///
+  /// In en, this message translates to:
+  /// **'Category name'**
+  String get bizCatName;
+
+  /// No description provided for @bizCatRename.
+  ///
+  /// In en, this message translates to:
+  /// **'Rename'**
+  String get bizCatRename;
+
+  /// No description provided for @bizCatDisable.
+  ///
+  /// In en, this message translates to:
+  /// **'Disable'**
+  String get bizCatDisable;
+
+  /// No description provided for @bizCatEnable.
+  ///
+  /// In en, this message translates to:
+  /// **'Enable'**
+  String get bizCatEnable;
+
+  /// No description provided for @bizCatDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get bizCatDelete;
+
+  /// No description provided for @bizCatUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Move up'**
+  String get bizCatUp;
+
+  /// No description provided for @bizCatDown.
+  ///
+  /// In en, this message translates to:
+  /// **'Move down'**
+  String get bizCatDown;
+
+  /// No description provided for @bizCatDisabled.
+  ///
+  /// In en, this message translates to:
+  /// **'Disabled'**
+  String get bizCatDisabled;
+
+  /// No description provided for @bizIssueCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a category.'**
+  String get bizIssueCategory;
+
+  /// No description provided for @bizIssueName.
+  ///
+  /// In en, this message translates to:
+  /// **'The name must be 2 to 120 characters.'**
+  String get bizIssueName;
+
+  /// No description provided for @bizIssueShort.
+  ///
+  /// In en, this message translates to:
+  /// **'The short description must be 10 to 280 characters.'**
+  String get bizIssueShort;
+
+  /// No description provided for @bizIssueDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'The details are too long (2000 characters at most).'**
+  String get bizIssueDetails;
+
+  /// No description provided for @bizIssueLink.
+  ///
+  /// In en, this message translates to:
+  /// **'The link must start with https:// and be the real address of a website or page (no short links, no IP addresses).'**
+  String get bizIssueLink;
+
+  /// No description provided for @bizIssueCity.
+  ///
+  /// In en, this message translates to:
+  /// **'The city is too long.'**
+  String get bizIssueCity;
+
+  /// No description provided for @bizIssueEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'That email does not look right.'**
+  String get bizIssueEmail;
+
+  /// No description provided for @bizIssuePhone.
+  ///
+  /// In en, this message translates to:
+  /// **'That phone number does not look right.'**
+  String get bizIssuePhone;
+
+  /// No description provided for @bizIssueContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Add an email or a phone number to show.'**
+  String get bizIssueContact;
+
+  /// No description provided for @bizErrNotAllowed.
+  ///
+  /// In en, this message translates to:
+  /// **'You cannot do that.'**
+  String get bizErrNotAllowed;
+
+  /// No description provided for @bizErrNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This listing is gone.'**
+  String get bizErrNotFound;
+
+  /// No description provided for @bizErrLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'You reached a limit: 3 listings, and 5 new ones a day.'**
+  String get bizErrLimit;
+
+  /// No description provided for @bizErrNetwork.
+  ///
+  /// In en, this message translates to:
+  /// **'No connection. Try again.'**
+  String get bizErrNetwork;
+
+  /// No description provided for @bizErrUnknown.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong.'**
+  String get bizErrUnknown;
+
+  /// No description provided for @bizErrLogo.
+  ///
+  /// In en, this message translates to:
+  /// **'The logo must be a PNG or JPG up to 2 MB.'**
+  String get bizErrLogo;
+
+  /// No description provided for @bizErrDuplicate.
+  ///
+  /// In en, this message translates to:
+  /// **'You already reported this listing.'**
+  String get bizErrDuplicate;
+
+  /// No description provided for @bizErrInUse.
+  ///
+  /// In en, this message translates to:
+  /// **'A category with listings can only be disabled.'**
+  String get bizErrInUse;
+
+  /// No description provided for @bizErrReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Please write a reason (at least 3 characters).'**
+  String get bizErrReason;
+
+  /// No description provided for @bizErrInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Please check the form.'**
+  String get bizErrInvalid;
+
+  /// No description provided for @hubBusiness.
+  ///
+  /// In en, this message translates to:
+  /// **'Business'**
+  String get hubBusiness;
+
+  /// No description provided for @hubBusinessSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Businesses run by members'**
+  String get hubBusinessSub;
+
+  /// No description provided for @hubBizReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Review business listings'**
+  String get hubBizReview;
+
+  /// No description provided for @hubBizCats.
+  ///
+  /// In en, this message translates to:
+  /// **'Business categories'**
+  String get hubBizCats;
+
+  /// No description provided for @bizClose.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get bizClose;
+
+  /// No description provided for @bizMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Show more'**
+  String get bizMore;
 }
 
 class _AppLocalizationsDelegate

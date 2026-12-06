@@ -491,6 +491,36 @@ class CategoryAdminController extends Notifier<CategoryAdminState> {
       _act(() => _repo.manageCategory('rename', id: id, name: name.trim()));
   Future<bool> reorder(String id, int sort) =>
       _act(() => _repo.manageCategory('reorder', id: id, sort: sort));
+
+  /// Swap places with the neighbour above (delta -1) or below (delta 1).
+  Future<bool> move(String id, int delta) async {
+    final list = [...state.categories]
+      ..sort((a, b) {
+        final c = a.sortOrder.compareTo(b.sortOrder);
+        return c != 0 ? c : a.name.compareTo(b.name);
+      });
+    final i = list.indexWhere((c) => c.id == id);
+    final j = i + delta;
+    if (i < 0 || j < 0 || j >= list.length) return false;
+    final mine = list[i];
+    final other = list[j];
+    final tie = mine.sortOrder == other.sortOrder;
+    final mineSort = tie ? other.sortOrder + delta : other.sortOrder;
+    final otherSort = mine.sortOrder;
+    return _act(() async {
+      await _repo.manageCategory(
+        'reorder',
+        id: mine.id,
+        sort: mineSort.clamp(0, 1000),
+      );
+      await _repo.manageCategory(
+        'reorder',
+        id: other.id,
+        sort: otherSort.clamp(0, 1000),
+      );
+    });
+  }
+
   Future<bool> setActive(String id, bool active) =>
       _act(() => _repo.manageCategory(active ? 'enable' : 'disable', id: id));
   Future<bool> delete(String id) =>
