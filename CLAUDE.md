@@ -28,7 +28,7 @@ Not in v1: payments, in-app chat, wellbeing, SMS, full calendar sync, job crawle
 - Never hide or skip a failing test.
 - If a rule here conflicts with a request, stop and ask.
 - Fake data only. Never print or commit secrets.
-- Never connect to a hosted Supabase project. Local only (`supabase start`).
+- Local Supabase (`supabase start`) is the default. One hosted project is allowed, by the owner's decision on 2026-12-06: ref `jrhgliyonyrmggxvohtf`, for the demo, fake data only. Use only its URL and publishable key. Never ask for, store or use its `service_role` key or database password; the owner runs `supabase link` and `supabase db push` themselves. Any other hosted project stays forbidden.
 - Never state a legal conclusion as fact; write "to confirm with a lawyer". Mark guesses ASSUMPTION.
 
 ## Safety rules
