@@ -112,7 +112,9 @@ select l.id, l.category_id, c.name::text as category_name, l.name, l.short_descr
        case when l.show_contact and public.is_active_user() then l.contact_email end as contact_email,
        case when l.show_contact and public.is_active_user() then l.contact_phone end as contact_phone,
        u.full_name as owner_name,
-       case when public.user_has_role(l.owner_id, 'alumni') then 'alumnus' else 'student' end as owner_role,
+       case when exists (select 1 from public.user_roles ur join public.roles r on r.id = ur.role_id
+                         where ur.user_id = l.owner_id and r.code = 'alumni')
+            then 'alumnus' else 'student' end as owner_role,
        l.created_at, l.updated_at, (l.owner_id = (select auth.uid())) as is_mine, l.search
 from public.business_listings l
 join public.business_categories c on c.id = l.category_id

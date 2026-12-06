@@ -210,3 +210,25 @@ insert into public.opportunities (id, type, title, organization, company_id, pos
 insert into public.alumni_open_to (user_id, referrals, office_hours, topics)
 values ('a0000000-0000-0000-0000-000000000003', true, true, array['careers', 'backend'])
 on conflict (user_id) do update set office_hours = true, topics = excluded.topics;
+
+-- F11: fake business listings (three approved, one waiting for review). Fake names and links only.
+insert into public.business_listings (id, owner_id, category_id, name, short_description, link_url, city,
+                                      moderation, reviewed_by, reviewed_at)
+select v.id::uuid, v.owner::uuid, c.id, v.name, v.descr, v.url, v.city, v.mod::public.moderation_status,
+       case when v.mod = 'approved' then 'a0000000-0000-0000-0000-000000000004'::uuid end,
+       case when v.mod = 'approved' then now() end
+from (values
+  ('b1000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000001', 'food-and-catering',
+   'Fake Home Kitchen', 'Home-cooked lunch boxes for students and staff near campus (fake example).',
+   'https://example.test/home-kitchen', 'Dhaka', 'approved'),
+  ('b1000000-0000-0000-0000-000000000002', 'a0000000-0000-0000-0000-000000000003', 'tech-and-services',
+   'Fake Web Studio', 'Small websites and landing pages for student clubs and new shops (fake example).',
+   'https://example.test/web-studio', 'Dhaka', 'approved'),
+  ('b1000000-0000-0000-0000-000000000003', 'a0000000-0000-0000-0000-000000000003', 'handmade-and-gifts',
+   'Fake Craft Corner', 'Handmade cards, notebooks and small gifts made to order (fake example).',
+   'https://example.test/craft-corner', 'Chattogram', 'approved'),
+  ('b1000000-0000-0000-0000-000000000004', 'a0000000-0000-0000-0000-000000000002', 'art-and-design',
+   'Fake Poster Design', 'Posters and social media graphics for events (fake example, waiting for review).',
+   'https://example.test/poster-design', 'Dhaka', 'pending')
+) as v(id, owner, slug, name, descr, url, city, mod)
+join public.business_categories c on c.slug = v.slug;
