@@ -118,6 +118,13 @@ class _AccountViewState extends ConsumerState<AccountView> {
         '/classes',
       ),
       _Action(
+        'hubUpcoming',
+        Icons.event_available_outlined,
+        l.hubUpcoming,
+        l.hubUpcomingSub,
+        '/upcoming',
+      ),
+      _Action(
         'hubJoinClass',
         Icons.login,
         l.clsJoin,

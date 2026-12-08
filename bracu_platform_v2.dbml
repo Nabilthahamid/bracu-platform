@@ -1288,3 +1288,106 @@ TableGroup classroom_l1 {
   teacher_requests
   class_join_attempts
 }
+
+// ---------------------------------------------------------------- Classroom L2 (migrations 0024, 0025)
+// Planned, not yet approved by OCSAR (to confirm with OCSAR). Submissions and grades are student education records (to confirm with a lawyer).
+Table assignments {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  author_id uuid [not null, ref: > users.id]
+  title varchar(200) [not null]
+  instructions varchar(6000) [not null, default: '']
+  due_at timestamptz [not null]
+  max_points numeric(6,2) [not null]
+  allow_late boolean [not null, default: false]
+  late_penalty_percent smallint [not null, default: 0]
+  allow_resubmit boolean [not null, default: false]
+  kind varchar(5) [not null, default: 'text', note: 'text | file | both']
+  status varchar(10) [not null, default: 'draft', note: 'draft | published | closed. Changed only by SQL functions.']
+  published_at timestamptz
+  created_at timestamptz [not null, default: `now()`]
+  deleted_at timestamptz
+}
+
+Table assignment_rubric_items {
+  id uuid [pk]
+  assignment_id uuid [not null, ref: > assignments.id]
+  label varchar(200) [not null]
+  max_points numeric(6,2) [not null]
+  sort_order smallint [not null, default: 0]
+}
+
+Table submissions {
+  id uuid [pk]
+  assignment_id uuid [not null, ref: > assignments.id]
+  student_id uuid [not null, ref: > users.id]
+  body varchar(10000)
+  status varchar(10) [not null, note: 'submitted | late | returned. Late is decided by the server clock.']
+  submitted_at timestamptz [not null, default: `now()`]
+  version smallint [not null, default: 1]
+  return_note varchar(500)
+  indexes { (assignment_id, student_id) [unique] }
+}
+
+Table submission_files {
+  submission_id uuid [not null, ref: > submissions.id]
+  file_id uuid [not null, ref: > files.id]
+  indexes { (submission_id, file_id) [pk] }
+}
+
+Table submission_history {
+  id uuid [pk]
+  submission_id uuid [not null, ref: > submissions.id]
+  version smallint [not null]
+  body varchar(10000)
+  status varchar(10) [not null]
+  submitted_at timestamptz [not null]
+  file_ids uuid[] [not null]
+  saved_at timestamptz [not null, default: `now()`]
+}
+
+Table grades {
+  id uuid [pk]
+  submission_id uuid [not null, unique, ref: - submissions.id]
+  points numeric(6,2) [not null]
+  feedback varchar(3000)
+  rubric_scores jsonb
+  graded_by uuid [not null, ref: > users.id]
+  graded_at timestamptz [not null, default: `now()`]
+  is_published boolean [not null, default: false, note: 'A student sees the grade only when true.']
+  published_at timestamptz
+}
+
+Table exams {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  title varchar(200) [not null]
+  kind varchar(10) [not null, note: 'midterm | final | quiz | viva']
+  scheduled_at timestamptz [not null]
+  duration_minutes int [not null]
+  room varchar(100)
+  max_points numeric(6,2) [not null]
+  status varchar(20) [not null, default: 'scheduled', note: 'scheduled | held | scores_published']
+  created_by uuid [not null, ref: > users.id]
+  created_at timestamptz [not null, default: `now()`]
+}
+
+Table exam_scores {
+  exam_id uuid [not null, ref: > exams.id]
+  student_id uuid [not null, ref: > users.id]
+  points numeric(6,2) [not null]
+  remarks varchar(300)
+  is_published boolean [not null, default: false]
+  indexes { (exam_id, student_id) [pk] }
+}
+
+TableGroup classroom_l2 {
+  assignments
+  assignment_rubric_items
+  submissions
+  submission_files
+  submission_history
+  grades
+  exams
+  exam_scores
+}

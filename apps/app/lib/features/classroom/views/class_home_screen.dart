@@ -10,6 +10,8 @@ import '../../staff/models/staff_models.dart';
 import '../controllers/classroom_controllers.dart';
 import '../models/classroom_models.dart';
 import 'class_text.dart';
+import 'assignments_tab.dart';
+import 'exams_tab.dart';
 import 'people_screen.dart';
 
 class ClassHomeScreen extends ConsumerStatefulWidget {
@@ -50,12 +52,18 @@ class _ClassHomeScreenState extends ConsumerState<ClassHomeScreen> {
 
     final isStaff = hasStaffRole(ref.watch(myRolesProvider).value ?? const {});
     return DefaultTabController(
-      length: 3,
+      length: 5,
       child: Scaffold(
         appBar: AppBar(
           leading: BackButton(onPressed: () => context.go('/classes')),
           title: Text(c.title),
           actions: [
+            IconButton(
+              key: const Key('openGradebook'),
+              tooltip: l.gbTitle,
+              icon: const Icon(Icons.grading_outlined),
+              onPressed: () => context.push('/classes/${c.id}/gradebook', extra: c.canWrite),
+            ),
             PopupMenuButton<String>(
               key: const Key('classMenu'),
               onSelected: (v) async {
@@ -84,9 +92,12 @@ class _ClassHomeScreenState extends ConsumerState<ClassHomeScreen> {
             ),
           ],
           bottom: TabBar(
+            isScrollable: true,
             tabs: [
               Tab(key: const Key('tabAnnouncements'), text: l.clsTabAnnouncements),
               Tab(key: const Key('tabMaterials'), text: l.clsTabMaterials),
+              Tab(key: const Key('tabAssignments'), text: l.clsTabAssignments),
+              Tab(key: const Key('tabExams'), text: l.clsTabExams),
               Tab(key: const Key('tabPeople'), text: l.clsTabPeople),
             ],
           ),
@@ -115,6 +126,8 @@ class _ClassHomeScreenState extends ConsumerState<ClassHomeScreen> {
                 children: [
                   _Announcements(classRoom: c, items: s.announcements, ctl: ctl, classId: widget.classId),
                   _Materials(classRoom: c, items: s.materials, classId: widget.classId, onChanged: ctl.load),
+                  AssignmentsTab(classRoom: c),
+                  ExamsTab(classRoom: c),
                   PeopleScreen(
                     people: s.people,
                     canRemove: c.isTeacher && !c.isArchived,

@@ -1230,5 +1230,193 @@
   "clsNoRequests": "No requests waiting.",
   "clsCancel": "Cancel",
   "clsYes": "Yes",
-  "clsClose": "Close"
+  "clsClose": "Close",
+  "clsTabAssignments": "Assignments",
+  "clsTabExams": "Exams",
+  "asgNew": "New assignment",
+  "asgEdit": "Edit assignment",
+  "asgEmpty": "No assignments yet.",
+  "asgDraftTag": "Draft",
+  "asgClosedTag": "Closed",
+  "asgDue": "Due {when}",
+  "@asgDue": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "asgPointsOf": "{n} points",
+  "@asgPointsOf": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "asgInstructions": "Instructions",
+  "asgRubric": "Rubric",
+  "asgAddRubric": "Add a rubric line",
+  "asgRubricLabel": "Line",
+  "asgRubricPoints": "Points",
+  "asgRubricTotal": "Rubric total {t} of {m}",
+  "@asgRubricTotal": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "asgFieldTitle": "Title",
+  "asgFieldInstr": "Instructions",
+  "asgFieldMax": "Maximum points",
+  "asgFieldDue": "Due date and time",
+  "asgPickDate": "Pick date and time",
+  "asgAllowLate": "Allow late work",
+  "asgPenalty": "Late penalty (percent)",
+  "asgResubmit": "Allow resubmitting",
+  "asgKindText": "Text answer",
+  "asgKindFile": "File upload",
+  "asgKindBoth": "Text or file",
+  "asgSave": "Save",
+  "asgPublish": "Publish",
+  "asgClose": "Close",
+  "asgDelete": "Delete",
+  "asgSubmit": "Submit",
+  "asgYourAnswer": "Your answer",
+  "asgAddFile": "Add a file",
+  "asgFilesHint": "Up to 5 files (PDF, DOCX, images, zip), 20 MB each",
+  "asgReceipt": "Submitted at {time}, version {v}",
+  "@asgReceipt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "v": {
+        "type": "int"
+      }
+    }
+  },
+  "asgReceiptLate": "Submitted late at {time}, version {v}",
+  "@asgReceiptLate": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "v": {
+        "type": "int"
+      }
+    }
+  },
+  "asgTimeLeft": "Time left: {t}",
+  "@asgTimeLeft": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "asgPastDue": "The deadline has passed",
+  "asgClosedMsg": "This assignment is closed.",
+  "asgGradeHidden": "Your grade appears here when your teacher publishes it.",
+  "asgGradeLine": "Grade: {points} of {max}",
+  "@asgGradeLine": {
+    "placeholders": {
+      "points": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "asgFeedback": "Feedback",
+  "asgReturned": "Your teacher asked you to redo this: {note}",
+  "@asgReturned": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "asgGradingTitle": "Grading",
+  "asgNoSubmission": "No submission",
+  "asgPointsField": "Points",
+  "asgSaveGrade": "Save grade",
+  "asgApplyPenalty": "Apply the late penalty",
+  "asgReturn": "Ask for a redo",
+  "asgPublishGrades": "Publish all grades",
+  "asgPublishedCount": "Grades published: {n}",
+  "@asgPublishedCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "asgPrev": "Previous",
+  "asgNext": "Next",
+  "asgSaved": "Saved",
+  "asgStatusMissing": "Missing",
+  "asgStatusSubmitted": "Submitted",
+  "asgStatusLate": "Late",
+  "asgStatusReturned": "Returned",
+  "asgGraded": "Graded",
+  "asgScanPending": "Waiting for the file scan",
+  "asgErrClosed": "This assignment is closed.",
+  "asgErrLate": "The deadline passed and late work is not allowed.",
+  "asgErrFile": "A file was rejected. Use PDF, DOCX, image or zip, up to 20 MB.",
+  "asgErrAlready": "You already submitted this.",
+  "asgErrSubmission": "Add your answer or file as the assignment asks.",
+  "asgErrPoints": "Points must be a number from 0 to the maximum.",
+  "asgErrRubric": "The rubric lines must add up to the maximum points.",
+  "asgErrDue": "Choose a due date in the future.",
+  "asgErrTitle": "Add a title.",
+  "asgErrMax": "Maximum points must be above 0.",
+  "asgErrDate": "Choose a date in the future.",
+  "asgErrDuration": "Duration must be 5 to 600 minutes.",
+  "asgErrGeneric": "Please check what you entered.",
+  "examNew": "New exam",
+  "examEdit": "Edit exam",
+  "examEmpty": "No exams yet.",
+  "examKindMidterm": "Midterm",
+  "examKindFinal": "Final",
+  "examKindQuiz": "Quiz",
+  "examKindViva": "Viva",
+  "examRoom": "Room",
+  "examDuration": "Duration (minutes)",
+  "examWhen": "Date and time",
+  "examScores": "Enter scores",
+  "examPublish": "Publish scores",
+  "examScoresPublished": "Scores published",
+  "examScoreOf": "Score (max {max})",
+  "@examScoreOf": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "gbTitle": "Gradebook",
+  "gbExport": "Export CSV",
+  "gbClassAverage": "Class average {avg}",
+  "@gbClassAverage": {
+    "placeholders": {
+      "avg": {
+        "type": "String"
+      }
+    }
+  },
+  "gbNoGrade": "Not published yet",
+  "gbStudent": "Student",
+  "upTitle": "Upcoming",
+  "upEmpty": "Nothing due in the next 30 days.",
+  "upDone": "Done",
+  "upExam": "Exam",
+  "upAssignment": "Assignment",
+  "hubUpcoming": "Upcoming",
+  "hubUpcomingSub": "Due dates and exams"
 }

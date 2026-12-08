@@ -36,6 +36,7 @@ Roles: **Owner** = the person the data is about. **Staff** = OCSAR staff. **Mod*
 | Error logs | Fix bugs | All | Developers | 30 days. No personal content logged | Sentry |
 | Audit log (staff actions) | Detect misuse | All | Named admin | 12 months | Supabase database |
 | Backups | Recovery | All | Admin only, encrypted | 30 days rolling | Supabase backups |
+| Classroom L2: assignments, submissions, submission files, grades, exam scores | Student education records: answers, files, points, teacher feedback | Class members only; a student sees only their own, and a grade only after it is published | Retention not decided (to confirm with a lawyer) |
 
 Notes:
 - Data sent to the language-model provider (F5, F8 AI help) leaves our database. ASSUMPTION: only with ai_processing consent, and only the minimum text needed. Provider retention terms to confirm.

@@ -1115,5 +1115,193 @@
   "clsNoRequests": "কোনো অনুরোধ অপেক্ষায় নেই।",
   "clsCancel": "বাতিল করুন",
   "clsYes": "হ্যাঁ",
-  "clsClose": "বন্ধ করুন"
+  "clsClose": "বন্ধ করুন",
+  "clsTabAssignments": "অ্যাসাইনমেন্ট",
+  "clsTabExams": "পরীক্ষা",
+  "asgNew": "নতুন অ্যাসাইনমেন্ট",
+  "asgEdit": "অ্যাসাইনমেন্ট সম্পাদনা",
+  "asgEmpty": "এখনো কোনো অ্যাসাইনমেন্ট নেই।",
+  "asgDraftTag": "খসড়া",
+  "asgClosedTag": "বন্ধ",
+  "asgDue": "জমার সময় {when}",
+  "@asgDue": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "asgPointsOf": "{n} পয়েন্ট",
+  "@asgPointsOf": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "asgInstructions": "নির্দেশনা",
+  "asgRubric": "রুব্রিক",
+  "asgAddRubric": "রুব্রিক লাইন যোগ করুন",
+  "asgRubricLabel": "লাইন",
+  "asgRubricPoints": "পয়েন্ট",
+  "asgRubricTotal": "রুব্রিকের যোগফল {t} / {m}",
+  "@asgRubricTotal": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "asgFieldTitle": "শিরোনাম",
+  "asgFieldInstr": "নির্দেশনা",
+  "asgFieldMax": "সর্বোচ্চ পয়েন্ট",
+  "asgFieldDue": "জমার তারিখ ও সময়",
+  "asgPickDate": "তারিখ ও সময় বাছুন",
+  "asgAllowLate": "দেরিতে জমা নিন",
+  "asgPenalty": "দেরির জরিমানা (শতাংশ)",
+  "asgResubmit": "আবার জমা দেওয়ার সুযোগ",
+  "asgKindText": "লেখা উত্তর",
+  "asgKindFile": "ফাইল আপলোড",
+  "asgKindBoth": "লেখা বা ফাইল",
+  "asgSave": "সংরক্ষণ",
+  "asgPublish": "প্রকাশ করুন",
+  "asgClose": "বন্ধ করুন",
+  "asgDelete": "মুছুন",
+  "asgSubmit": "জমা দিন",
+  "asgYourAnswer": "আপনার উত্তর",
+  "asgAddFile": "ফাইল যোগ করুন",
+  "asgFilesHint": "সর্বোচ্চ ৫টি ফাইল (PDF, DOCX, ছবি, zip), প্রতিটি ২০ এমবি",
+  "asgReceipt": "জমা হয়েছে {time}, সংস্করণ {v}",
+  "@asgReceipt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "v": {
+        "type": "int"
+      }
+    }
+  },
+  "asgReceiptLate": "দেরিতে জমা হয়েছে {time}, সংস্করণ {v}",
+  "@asgReceiptLate": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "v": {
+        "type": "int"
+      }
+    }
+  },
+  "asgTimeLeft": "বাকি সময়: {t}",
+  "@asgTimeLeft": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "asgPastDue": "সময় শেষ হয়ে গেছে",
+  "asgClosedMsg": "এই অ্যাসাইনমেন্ট বন্ধ।",
+  "asgGradeHidden": "শিক্ষক প্রকাশ করলে আপনার গ্রেড এখানে দেখা যাবে।",
+  "asgGradeLine": "গ্রেড: {points} / {max}",
+  "@asgGradeLine": {
+    "placeholders": {
+      "points": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "asgFeedback": "মন্তব্য",
+  "asgReturned": "শিক্ষক আবার জমা দিতে বলেছেন: {note}",
+  "@asgReturned": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "asgGradingTitle": "গ্রেডিং",
+  "asgNoSubmission": "জমা দেননি",
+  "asgPointsField": "পয়েন্ট",
+  "asgSaveGrade": "গ্রেড সংরক্ষণ",
+  "asgApplyPenalty": "দেরির জরিমানা প্রয়োগ করুন",
+  "asgReturn": "আবার জমা দিতে বলুন",
+  "asgPublishGrades": "সব গ্রেড প্রকাশ করুন",
+  "asgPublishedCount": "প্রকাশিত গ্রেড: {n}",
+  "@asgPublishedCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "asgPrev": "আগের",
+  "asgNext": "পরের",
+  "asgSaved": "সংরক্ষিত",
+  "asgStatusMissing": "জমা নেই",
+  "asgStatusSubmitted": "জমা হয়েছে",
+  "asgStatusLate": "দেরিতে",
+  "asgStatusReturned": "ফেরত",
+  "asgGraded": "গ্রেড দেওয়া হয়েছে",
+  "asgScanPending": "ফাইল স্ক্যানের অপেক্ষায়",
+  "asgErrClosed": "এই অ্যাসাইনমেন্ট বন্ধ।",
+  "asgErrLate": "সময় শেষ, দেরিতে জমা নেওয়া হচ্ছে না।",
+  "asgErrFile": "একটি ফাইল নেওয়া যায়নি। PDF, DOCX, ছবি বা zip, ২০ এমবির মধ্যে দিন।",
+  "asgErrAlready": "আপনি আগেই জমা দিয়েছেন।",
+  "asgErrSubmission": "অ্যাসাইনমেন্টের চাহিদা অনুযায়ী উত্তর বা ফাইল দিন।",
+  "asgErrPoints": "পয়েন্ট ০ থেকে সর্বোচ্চ সীমার মধ্যে একটি সংখ্যা হতে হবে।",
+  "asgErrRubric": "রুব্রিকের যোগফল সর্বোচ্চ পয়েন্টের সমান হতে হবে।",
+  "asgErrDue": "ভবিষ্যতের একটি জমার তারিখ দিন।",
+  "asgErrTitle": "একটি শিরোনাম দিন।",
+  "asgErrMax": "সর্বোচ্চ পয়েন্ট ০-এর বেশি হতে হবে।",
+  "asgErrDate": "ভবিষ্যতের একটি তারিখ দিন।",
+  "asgErrDuration": "সময়কাল ৫ থেকে ৬০০ মিনিট হতে হবে।",
+  "asgErrGeneric": "যা লিখেছেন তা আবার দেখুন।",
+  "examNew": "নতুন পরীক্ষা",
+  "examEdit": "পরীক্ষা সম্পাদনা",
+  "examEmpty": "এখনো কোনো পরীক্ষা নেই।",
+  "examKindMidterm": "মিডটার্ম",
+  "examKindFinal": "ফাইনাল",
+  "examKindQuiz": "কুইজ",
+  "examKindViva": "ভাইভা",
+  "examRoom": "কক্ষ",
+  "examDuration": "সময়কাল (মিনিট)",
+  "examWhen": "তারিখ ও সময়",
+  "examScores": "স্কোর দিন",
+  "examPublish": "স্কোর প্রকাশ করুন",
+  "examScoresPublished": "স্কোর প্রকাশিত",
+  "examScoreOf": "স্কোর (সর্বোচ্চ {max})",
+  "@examScoreOf": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "gbTitle": "গ্রেডবুক",
+  "gbExport": "CSV এক্সপোর্ট",
+  "gbClassAverage": "ক্লাসের গড় {avg}",
+  "@gbClassAverage": {
+    "placeholders": {
+      "avg": {
+        "type": "String"
+      }
+    }
+  },
+  "gbNoGrade": "এখনো প্রকাশিত হয়নি",
+  "gbStudent": "শিক্ষার্থী",
+  "upTitle": "আসন্ন",
+  "upEmpty": "আগামী ৩০ দিনে কিছু নেই।",
+  "upDone": "জমা হয়েছে",
+  "upExam": "পরীক্ষা",
+  "upAssignment": "অ্যাসাইনমেন্ট",
+  "hubUpcoming": "আসন্ন কাজ",
+  "hubUpcomingSub": "জমার সময় ও পরীক্ষা"
 }

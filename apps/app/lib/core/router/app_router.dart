@@ -64,6 +64,14 @@ import '../../features/classroom/views/material_add_screen.dart';
 import '../../features/classroom/views/my_classes_screen.dart';
 import '../../features/classroom/views/request_teacher_screen.dart';
 import '../../features/classroom/views/teacher_approval_queue_screen.dart';
+import '../../features/classroom/models/assignment_models.dart';
+import '../../features/classroom/views/assignment_detail_screen.dart';
+import '../../features/classroom/views/assignment_editor_screen.dart';
+import '../../features/classroom/views/exams_tab.dart';
+import '../../features/classroom/views/gradebook_screen.dart';
+import '../../features/classroom/views/grading_screen.dart';
+import '../../features/classroom/views/score_entry_screen.dart';
+import '../../features/classroom/views/upcoming_screen.dart';
 import 'app_shell.dart';
 
 /// Builds the router. Signed-out people are sent to /sign-in when they ask for /account,
@@ -270,6 +278,57 @@ GoRouter buildRouter(Ref ref) {
             path: '/classes/:id/material',
             builder: (context, state) =>
                 MaterialAddScreen(classId: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/classes/:id/assignment/new',
+            builder: (context, state) =>
+                AssignmentEditorScreen(classId: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/classes/:id/assignments/:aid',
+            builder: (context, state) => AssignmentDetailScreen(
+              classId: state.pathParameters['id']!,
+              assignmentId: state.pathParameters['aid']!,
+            ),
+          ),
+          GoRoute(
+            path: '/classes/:id/assignments/:aid/edit',
+            builder: (context, state) => AssignmentEditorScreen(
+              classId: state.pathParameters['id']!,
+              editing: state.extra as Assignment?,
+            ),
+          ),
+          GoRoute(
+            path: '/classes/:id/assignments/:aid/grade',
+            builder: (context, state) => GradingScreen(
+              classId: state.pathParameters['id']!,
+              assignmentId: state.pathParameters['aid']!,
+            ),
+          ),
+          GoRoute(
+            path: '/classes/:id/exam/new',
+            builder: (context, state) => ExamEditorScreen(
+              classId: state.pathParameters['id']!,
+              editing: state.extra as Exam?,
+            ),
+          ),
+          GoRoute(
+            path: '/classes/:id/exams/:eid/scores',
+            builder: (context, state) => ScoreEntryScreen(
+              classId: state.pathParameters['id']!,
+              exam: state.extra as Exam,
+            ),
+          ),
+          GoRoute(
+            path: '/classes/:id/gradebook',
+            builder: (context, state) => GradebookScreen(
+              classId: state.pathParameters['id']!,
+              asTeacher: (state.extra as bool?) ?? false,
+            ),
+          ),
+          GoRoute(
+            path: '/upcoming',
+            builder: (context, state) => const UpcomingScreen(),
           ),
           GoRoute(
             path: '/staff/teachers',
