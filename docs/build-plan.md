@@ -257,10 +257,10 @@ A second product inside the app. Migrations start at 0022. Code in `apps/app/lib
 
 | Phase | Goal | Status |
 |---|---|---|
-| L1 | Classes, join code, announcements, materials, teacher approval | `[~]` in progress |
-| L2 | Assignments, exams, grades, reminders, gradebook | `[ ]` not built |
-| L3 | Quizzes and lessons | `[ ]` not built |
-| L4 | AI drafts for grading and quiz questions (teacher accepts) | `[ ]` not built |
-| L5 | Reports, attendance, calendar, export, archive | `[ ]` not built |
+| L1 | Classes, join code, announcements, materials, teacher approval | `[x]` built, awaiting OCSAR approval |
+| L2 | Assignments, exams, grades, reminders, gradebook | `[x]` built, awaiting OCSAR approval |
+| L3 | Quizzes and lessons | `[x]` built, awaiting OCSAR approval |
+| L4 | AI drafts for grading and quiz questions (teacher accepts) | `[x]` built, awaiting OCSAR approval |
+| L5 | Reports, attendance, calendar, export, archive | `[x]` built, awaiting OCSAR approval |
 
 Name note: F10 already owns `public.announcements`; the class table is `class_announcements`.

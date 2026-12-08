@@ -1496,3 +1496,85 @@ TableGroup classroom_l3 {
   quiz_attempts
   quiz_answers
 }
+
+Table class_ai_settings {
+  class_id uuid [pk, ref: - classes.id]
+  grading_enabled boolean [not null, default: false]
+  quiz_enabled boolean [not null, default: false]
+  study_enabled boolean [not null, default: false]
+  updated_by uuid [ref: > users.id]
+  updated_at timestamptz [not null, default: `now()`]
+}
+
+Table ai_grade_drafts {
+  id uuid [pk]
+  submission_id uuid [not null, ref: > submissions.id]
+  requested_by uuid [not null, ref: > users.id]
+  status varchar(10) [not null, default: 'queued', note: 'queued, running, ready, failed, accepted, rejected']
+  points numeric(6,2)
+  feedback varchar(3000)
+  flags "text[]" [not null]
+  created_at timestamptz [not null, default: `now()`]
+}
+
+Table ai_quiz_drafts {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  requested_by uuid [not null, ref: > users.id]
+  topic varchar(300) [not null]
+  status varchar(10) [not null, default: 'queued']
+  questions jsonb
+  created_at timestamptz [not null, default: `now()`]
+}
+
+Table ai_study_asks {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  user_id uuid [not null, ref: > users.id]
+  question varchar(500) [not null]
+  status varchar(10) [not null, default: 'queued']
+  answer varchar(4000)
+  sources jsonb
+  created_at timestamptz [not null, default: `now()`]
+}
+
+Table ai_usage {
+  id uuid [pk]
+  user_id uuid [not null, ref: > users.id]
+  class_id uuid [not null, ref: > classes.id]
+  kind varchar(10) [not null, note: 'grade, quiz, study']
+  created_at timestamptz [not null, default: `now()`]
+}
+
+TableGroup classroom_l4 {
+  class_ai_settings
+  ai_grade_drafts
+  ai_quiz_drafts
+  ai_study_asks
+  ai_usage
+}
+
+Table attendance_sessions {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  opened_by uuid [not null, ref: > users.id]
+  title varchar(120) [not null]
+  code varchar(5) [not null, note: 'never granted to clients']
+  opened_at timestamptz [not null, default: `now()`]
+  closes_at timestamptz [not null]
+  closed_at timestamptz
+}
+
+Table attendance_marks {
+  session_id uuid [not null, ref: > attendance_sessions.id]
+  student_id uuid [not null, ref: > users.id]
+  status varchar(10) [not null, note: 'present, late, absent, excused']
+  marked_by uuid [ref: > users.id, note: 'null: the student marked themself']
+  marked_at timestamptz [not null, default: `now()`]
+  indexes { (session_id, student_id) [pk] }
+}
+
+TableGroup classroom_l5 {
+  attendance_sessions
+  attendance_marks
+}
