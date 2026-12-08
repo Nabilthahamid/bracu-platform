@@ -3881,4 +3881,142 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aiErrQuestion => 'Write a question of 3 to 500 characters.';
+
+  @override
+  String get attTitle => 'Attendance';
+
+  @override
+  String get attSessionTitle => 'Session title (for example \"Week 3\")';
+
+  @override
+  String get attMinutes => 'Minutes open (1 to 120)';
+
+  @override
+  String get attOpen => 'Open attendance';
+
+  @override
+  String get attClose => 'Close now';
+
+  @override
+  String get attCodeIs => 'Tell the class this code:';
+
+  @override
+  String attCounts(String n, String total) {
+    return '$n of $total marked';
+  }
+
+  @override
+  String attSummaryLine(String p, String l, String e, String a) {
+    return 'Present $p, late $l, excused $e, absent $a';
+  }
+
+  @override
+  String get attPresent => 'Present';
+
+  @override
+  String get attLate => 'Late';
+
+  @override
+  String get attExcused => 'Excused';
+
+  @override
+  String get attAbsent => 'Absent';
+
+  @override
+  String get attPending => 'Not yet';
+
+  @override
+  String get attEnterCode => 'Code from your teacher';
+
+  @override
+  String get attMarkMe => 'Mark me present';
+
+  @override
+  String get attMarkedDone => 'You are marked present.';
+
+  @override
+  String get attNone => 'No sessions yet.';
+
+  @override
+  String get attErrCode => 'That code is not right.';
+
+  @override
+  String get attErrOpen => 'A session is already open.';
+
+  @override
+  String get attErrMinutes => 'Choose 1 to 120 minutes.';
+
+  @override
+  String get progTitle => 'Progress';
+
+  @override
+  String get progNote =>
+      'Only published grades are counted. Attendance counts closed sessions.';
+
+  @override
+  String progAssignments(String n, String total) {
+    return 'Assignments handed in: $n of $total';
+  }
+
+  @override
+  String get progNoGrades => 'No published grades yet.';
+
+  @override
+  String progAverage(String pct) {
+    return 'Average of published grades: $pct%';
+  }
+
+  @override
+  String get progNoSessions => 'No attendance sessions yet.';
+
+  @override
+  String progAttendance(String n, String total, String pct) {
+    return 'Attendance: $n of $total ($pct%)';
+  }
+
+  @override
+  String progLessons(String n, String total) {
+    return 'Lessons done: $n of $total';
+  }
+
+  @override
+  String get eotTitle => 'End of term';
+
+  @override
+  String get eotBody =>
+      'This archives the class and stops its reminders. Nothing is deleted.';
+
+  @override
+  String get hubClassroomCounts => 'Classroom numbers';
+
+  @override
+  String get scTitle => 'Classroom numbers';
+
+  @override
+  String get scNote =>
+      'Counts only. No names and no grades. A number under 5 is hidden.';
+
+  @override
+  String get scFewer => 'fewer than 5';
+
+  @override
+  String get scClassesActive => 'Active classes';
+
+  @override
+  String get scClassesArchived => 'Archived classes';
+
+  @override
+  String get scStudents => 'Students in classes';
+
+  @override
+  String get scTeachers => 'Teachers';
+
+  @override
+  String get scAssignments => 'Published assignments';
+
+  @override
+  String get scQuizzes => 'Published quizzes';
+
+  @override
+  String get scSessions => 'Attendance sessions';
 }

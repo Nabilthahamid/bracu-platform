@@ -7,6 +7,7 @@ import '../../../l10n/app_localizations.dart';
 import '../../staff/controllers/staff_controller.dart';
 import '../../staff/models/staff_models.dart';
 import '../controllers/classroom_controllers.dart';
+import '../controllers/report_controllers.dart';
 import '../models/classroom_models.dart';
 import 'class_text.dart';
 import 'assignments_tab.dart';
@@ -91,6 +92,13 @@ class _ClassHomeScreenState extends ConsumerState<ClassHomeScreen> {
                 } else if (v == 'archive') {
                   final ok = await confirmDialog(context, title: l.clsArchive, body: l.clsArchiveBody);
                   if (ok) await ctl.archive();
+                } else if (v == 'attendance') {
+                  context.push('/classes/${c.id}/attendance', extra: c.canWrite);
+                } else if (v == 'progress') {
+                  context.push('/classes/${c.id}/progress', extra: c.canWrite);
+                } else if (v == 'endterm') {
+                  final ok = await confirmDialog(context, title: l.eotTitle, body: l.eotBody);
+                  if (ok && await ref.read(endOfTermControllerProvider(c.id).notifier).run()) await ctl.load();
                 } else if (v == 'ai') {
                   context.push('/classes/${c.id}/ai');
                 } else if (v == 'reset') {
@@ -100,6 +108,10 @@ class _ClassHomeScreenState extends ConsumerState<ClassHomeScreen> {
                 }
               },
               itemBuilder: (_) => [
+                PopupMenuItem(key: const Key('menuAttendance'), value: 'attendance', child: Text(l.attTitle)),
+                PopupMenuItem(key: const Key('menuProgress'), value: 'progress', child: Text(l.progTitle)),
+                if ((c.isTeacher || isStaff) && !c.isArchived)
+                  PopupMenuItem(key: const Key('menuEndTerm'), value: 'endterm', child: Text(l.eotTitle)),
                 if (c.isTeacher && !c.isArchived) ...[
                   PopupMenuItem(key: const Key('menuAi'), value: 'ai', child: Text(l.clsAiHelp)),
                   PopupMenuItem(value: 'reset', child: Text(l.clsResetCode)),

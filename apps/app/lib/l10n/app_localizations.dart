@@ -7354,6 +7354,252 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Write a question of 3 to 500 characters.'**
   String get aiErrQuestion;
+
+  /// No description provided for @attTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Attendance'**
+  String get attTitle;
+
+  /// No description provided for @attSessionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Session title (for example \"Week 3\")'**
+  String get attSessionTitle;
+
+  /// No description provided for @attMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'Minutes open (1 to 120)'**
+  String get attMinutes;
+
+  /// No description provided for @attOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open attendance'**
+  String get attOpen;
+
+  /// No description provided for @attClose.
+  ///
+  /// In en, this message translates to:
+  /// **'Close now'**
+  String get attClose;
+
+  /// No description provided for @attCodeIs.
+  ///
+  /// In en, this message translates to:
+  /// **'Tell the class this code:'**
+  String get attCodeIs;
+
+  /// No description provided for @attCounts.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} of {total} marked'**
+  String attCounts(String n, String total);
+
+  /// No description provided for @attSummaryLine.
+  ///
+  /// In en, this message translates to:
+  /// **'Present {p}, late {l}, excused {e}, absent {a}'**
+  String attSummaryLine(String p, String l, String e, String a);
+
+  /// No description provided for @attPresent.
+  ///
+  /// In en, this message translates to:
+  /// **'Present'**
+  String get attPresent;
+
+  /// No description provided for @attLate.
+  ///
+  /// In en, this message translates to:
+  /// **'Late'**
+  String get attLate;
+
+  /// No description provided for @attExcused.
+  ///
+  /// In en, this message translates to:
+  /// **'Excused'**
+  String get attExcused;
+
+  /// No description provided for @attAbsent.
+  ///
+  /// In en, this message translates to:
+  /// **'Absent'**
+  String get attAbsent;
+
+  /// No description provided for @attPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Not yet'**
+  String get attPending;
+
+  /// No description provided for @attEnterCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Code from your teacher'**
+  String get attEnterCode;
+
+  /// No description provided for @attMarkMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark me present'**
+  String get attMarkMe;
+
+  /// No description provided for @attMarkedDone.
+  ///
+  /// In en, this message translates to:
+  /// **'You are marked present.'**
+  String get attMarkedDone;
+
+  /// No description provided for @attNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No sessions yet.'**
+  String get attNone;
+
+  /// No description provided for @attErrCode.
+  ///
+  /// In en, this message translates to:
+  /// **'That code is not right.'**
+  String get attErrCode;
+
+  /// No description provided for @attErrOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'A session is already open.'**
+  String get attErrOpen;
+
+  /// No description provided for @attErrMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose 1 to 120 minutes.'**
+  String get attErrMinutes;
+
+  /// No description provided for @progTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Progress'**
+  String get progTitle;
+
+  /// No description provided for @progNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Only published grades are counted. Attendance counts closed sessions.'**
+  String get progNote;
+
+  /// No description provided for @progAssignments.
+  ///
+  /// In en, this message translates to:
+  /// **'Assignments handed in: {n} of {total}'**
+  String progAssignments(String n, String total);
+
+  /// No description provided for @progNoGrades.
+  ///
+  /// In en, this message translates to:
+  /// **'No published grades yet.'**
+  String get progNoGrades;
+
+  /// No description provided for @progAverage.
+  ///
+  /// In en, this message translates to:
+  /// **'Average of published grades: {pct}%'**
+  String progAverage(String pct);
+
+  /// No description provided for @progNoSessions.
+  ///
+  /// In en, this message translates to:
+  /// **'No attendance sessions yet.'**
+  String get progNoSessions;
+
+  /// No description provided for @progAttendance.
+  ///
+  /// In en, this message translates to:
+  /// **'Attendance: {n} of {total} ({pct}%)'**
+  String progAttendance(String n, String total, String pct);
+
+  /// No description provided for @progLessons.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons done: {n} of {total}'**
+  String progLessons(String n, String total);
+
+  /// No description provided for @eotTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'End of term'**
+  String get eotTitle;
+
+  /// No description provided for @eotBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This archives the class and stops its reminders. Nothing is deleted.'**
+  String get eotBody;
+
+  /// No description provided for @hubClassroomCounts.
+  ///
+  /// In en, this message translates to:
+  /// **'Classroom numbers'**
+  String get hubClassroomCounts;
+
+  /// No description provided for @scTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Classroom numbers'**
+  String get scTitle;
+
+  /// No description provided for @scNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Counts only. No names and no grades. A number under 5 is hidden.'**
+  String get scNote;
+
+  /// No description provided for @scFewer.
+  ///
+  /// In en, this message translates to:
+  /// **'fewer than 5'**
+  String get scFewer;
+
+  /// No description provided for @scClassesActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Active classes'**
+  String get scClassesActive;
+
+  /// No description provided for @scClassesArchived.
+  ///
+  /// In en, this message translates to:
+  /// **'Archived classes'**
+  String get scClassesArchived;
+
+  /// No description provided for @scStudents.
+  ///
+  /// In en, this message translates to:
+  /// **'Students in classes'**
+  String get scStudents;
+
+  /// No description provided for @scTeachers.
+  ///
+  /// In en, this message translates to:
+  /// **'Teachers'**
+  String get scTeachers;
+
+  /// No description provided for @scAssignments.
+  ///
+  /// In en, this message translates to:
+  /// **'Published assignments'**
+  String get scAssignments;
+
+  /// No description provided for @scQuizzes.
+  ///
+  /// In en, this message translates to:
+  /// **'Published quizzes'**
+  String get scQuizzes;
+
+  /// No description provided for @scSessions.
+  ///
+  /// In en, this message translates to:
+  /// **'Attendance sessions'**
+  String get scSessions;
 }
 
 class _AppLocalizationsDelegate

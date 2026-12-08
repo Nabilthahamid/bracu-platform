@@ -69,6 +69,16 @@ class AsgInUse extends AssignmentError {
   const AsgInUse();
 }
 
+/// The attendance code was wrong.
+class AsgWrongCode extends AssignmentError {
+  const AsgWrongCode();
+}
+
+/// A session is already open in this class.
+class AsgAlreadyOpen extends AssignmentError {
+  const AsgAlreadyOpen();
+}
+
 /// AI help is switched off for this class.
 class AsgAiDisabled extends AssignmentError {
   const AsgAiDisabled();

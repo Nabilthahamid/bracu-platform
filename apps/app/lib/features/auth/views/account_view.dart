@@ -183,6 +183,13 @@ class _AccountViewState extends ConsumerState<AccountView> {
         '/staff/opportunities',
       ),
       _Action(
+        'hubClassroomCounts',
+        Icons.bar_chart_outlined,
+        l.hubClassroomCounts,
+        null,
+        '/staff/classroom',
+      ),
+      _Action(
         'hubTeacherReview',
         Icons.how_to_reg_outlined,
         l.hubTeacherReview,

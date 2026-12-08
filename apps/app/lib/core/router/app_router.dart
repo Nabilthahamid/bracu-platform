@@ -68,7 +68,10 @@ import '../../features/classroom/models/assignment_models.dart';
 import '../../features/classroom/views/assignment_detail_screen.dart';
 import '../../features/classroom/views/assignment_editor_screen.dart';
 import '../../features/classroom/views/exams_tab.dart';
+import '../../features/classroom/views/attendance_screen.dart';
 import '../../features/classroom/views/gradebook_screen.dart';
+import '../../features/classroom/views/progress_screen.dart';
+import '../../features/classroom/views/staff_counts_screen.dart';
 import '../../features/classroom/views/grading_screen.dart';
 import '../../features/classroom/views/score_entry_screen.dart';
 import '../../features/classroom/views/upcoming_screen.dart';
@@ -385,6 +388,24 @@ GoRouter buildRouter(Ref ref) {
               classId: state.pathParameters['id']!,
               asTeacher: (state.extra as bool?) ?? false,
             ),
+          ),
+          GoRoute(
+            path: '/classes/:id/attendance',
+            builder: (context, state) => AttendanceScreen(
+              classId: state.pathParameters['id']!,
+              canWrite: (state.extra as bool?) ?? false,
+            ),
+          ),
+          GoRoute(
+            path: '/classes/:id/progress',
+            builder: (context, state) => ProgressScreen(
+              classId: state.pathParameters['id']!,
+              canWrite: (state.extra as bool?) ?? false,
+            ),
+          ),
+          GoRoute(
+            path: '/staff/classroom',
+            builder: (context, state) => const StaffCountsScreen(),
           ),
           GoRoute(
             path: '/upcoming',

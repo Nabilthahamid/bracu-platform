@@ -1655,5 +1655,112 @@
   "aiErrAlready": "There is already a draft waiting for this.",
   "aiErrTopic": "Write a topic of 3 to 300 characters.",
   "aiErrCount": "Choose 1 to 10 questions.",
-  "aiErrQuestion": "Write a question of 3 to 500 characters."
+  "aiErrQuestion": "Write a question of 3 to 500 characters.",
+  "attTitle": "Attendance",
+  "attSessionTitle": "Session title (for example \"Week 3\")",
+  "attMinutes": "Minutes open (1 to 120)",
+  "attOpen": "Open attendance",
+  "attClose": "Close now",
+  "attCodeIs": "Tell the class this code:",
+  "attCounts": "{n} of {total} marked",
+  "@attCounts": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "attSummaryLine": "Present {p}, late {l}, excused {e}, absent {a}",
+  "@attSummaryLine": {
+    "placeholders": {
+      "p": {
+        "type": "String"
+      },
+      "l": {
+        "type": "String"
+      },
+      "e": {
+        "type": "String"
+      },
+      "a": {
+        "type": "String"
+      }
+    }
+  },
+  "attPresent": "Present",
+  "attLate": "Late",
+  "attExcused": "Excused",
+  "attAbsent": "Absent",
+  "attPending": "Not yet",
+  "attEnterCode": "Code from your teacher",
+  "attMarkMe": "Mark me present",
+  "attMarkedDone": "You are marked present.",
+  "attNone": "No sessions yet.",
+  "attErrCode": "That code is not right.",
+  "attErrOpen": "A session is already open.",
+  "attErrMinutes": "Choose 1 to 120 minutes.",
+  "progTitle": "Progress",
+  "progNote": "Only published grades are counted. Attendance counts closed sessions.",
+  "progAssignments": "Assignments handed in: {n} of {total}",
+  "@progAssignments": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "progNoGrades": "No published grades yet.",
+  "progAverage": "Average of published grades: {pct}%",
+  "@progAverage": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "progNoSessions": "No attendance sessions yet.",
+  "progAttendance": "Attendance: {n} of {total} ({pct}%)",
+  "@progAttendance": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "progLessons": "Lessons done: {n} of {total}",
+  "@progLessons": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "eotTitle": "End of term",
+  "eotBody": "This archives the class and stops its reminders. Nothing is deleted.",
+  "hubClassroomCounts": "Classroom numbers",
+  "scTitle": "Classroom numbers",
+  "scNote": "Counts only. No names and no grades. A number under 5 is hidden.",
+  "scFewer": "fewer than 5",
+  "scClassesActive": "Active classes",
+  "scClassesArchived": "Archived classes",
+  "scStudents": "Students in classes",
+  "scTeachers": "Teachers",
+  "scAssignments": "Published assignments",
+  "scQuizzes": "Published quizzes",
+  "scSessions": "Attendance sessions"
 }

@@ -1540,5 +1540,112 @@
   "aiErrAlready": "এর জন্য ইতিমধ্যে একটি খসড়া অপেক্ষায় আছে।",
   "aiErrTopic": "৩ থেকে ৩০০ অক্ষরের একটি বিষয় লিখুন।",
   "aiErrCount": "১ থেকে ১০টি প্রশ্ন বেছে নিন।",
-  "aiErrQuestion": "৩ থেকে ৫০০ অক্ষরের একটি প্রশ্ন লিখুন।"
+  "aiErrQuestion": "৩ থেকে ৫০০ অক্ষরের একটি প্রশ্ন লিখুন।",
+  "attTitle": "উপস্থিতি",
+  "attSessionTitle": "সেশনের নাম (যেমন \"সপ্তাহ ৩\")",
+  "attMinutes": "কত মিনিট খোলা থাকবে (১ থেকে ১২০)",
+  "attOpen": "উপস্থিতি শুরু করুন",
+  "attClose": "এখনই বন্ধ করুন",
+  "attCodeIs": "ক্লাসকে এই কোডটি বলুন:",
+  "attCounts": "{total} জনের মধ্যে {n} জন দিয়েছে",
+  "@attCounts": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "attSummaryLine": "উপস্থিত {p}, দেরি {l}, ছুটি {e}, অনুপস্থিত {a}",
+  "@attSummaryLine": {
+    "placeholders": {
+      "p": {
+        "type": "String"
+      },
+      "l": {
+        "type": "String"
+      },
+      "e": {
+        "type": "String"
+      },
+      "a": {
+        "type": "String"
+      }
+    }
+  },
+  "attPresent": "উপস্থিত",
+  "attLate": "দেরি",
+  "attExcused": "ছুটি",
+  "attAbsent": "অনুপস্থিত",
+  "attPending": "এখনও না",
+  "attEnterCode": "শিক্ষকের দেওয়া কোড",
+  "attMarkMe": "আমাকে উপস্থিত দিন",
+  "attMarkedDone": "আপনাকে উপস্থিত দেখানো হয়েছে।",
+  "attNone": "এখনও কোনো সেশন নেই।",
+  "attErrCode": "কোডটি সঠিক নয়।",
+  "attErrOpen": "একটি সেশন ইতিমধ্যে খোলা আছে।",
+  "attErrMinutes": "১ থেকে ১২০ মিনিট বেছে নিন।",
+  "progTitle": "অগ্রগতি",
+  "progNote": "শুধু প্রকাশিত নম্বর গণনা হয়। উপস্থিতিতে বন্ধ হওয়া সেশন গণনা হয়।",
+  "progAssignments": "জমা দেওয়া অ্যাসাইনমেন্ট: {total}-এর মধ্যে {n}",
+  "@progAssignments": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "progNoGrades": "এখনও কোনো নম্বর প্রকাশ হয়নি।",
+  "progAverage": "প্রকাশিত নম্বরের গড়: {pct}%",
+  "@progAverage": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "progNoSessions": "এখনও কোনো উপস্থিতির সেশন নেই।",
+  "progAttendance": "উপস্থিতি: {total}-এর মধ্যে {n} ({pct}%)",
+  "@progAttendance": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "progLessons": "শেষ করা পাঠ: {total}-এর মধ্যে {n}",
+  "@progLessons": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "eotTitle": "টার্ম শেষ করুন",
+  "eotBody": "এতে ক্লাস আর্কাইভ হবে এবং রিমাইন্ডার বন্ধ হবে। কিছু মুছে যাবে না।",
+  "hubClassroomCounts": "ক্লাসরুমের সংখ্যা",
+  "scTitle": "ক্লাসরুমের সংখ্যা",
+  "scNote": "শুধু সংখ্যা। কোনো নাম বা নম্বর নেই। ৫-এর কম সংখ্যা লুকানো থাকে।",
+  "scFewer": "৫-এর কম",
+  "scClassesActive": "চলমান ক্লাস",
+  "scClassesArchived": "আর্কাইভ করা ক্লাস",
+  "scStudents": "ক্লাসে থাকা শিক্ষার্থী",
+  "scTeachers": "শিক্ষক",
+  "scAssignments": "প্রকাশিত অ্যাসাইনমেন্ট",
+  "scQuizzes": "প্রকাশিত কুইজ",
+  "scSessions": "উপস্থিতির সেশন"
 }

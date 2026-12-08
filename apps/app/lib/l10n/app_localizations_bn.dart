@@ -3878,4 +3878,142 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get aiErrQuestion => '৩ থেকে ৫০০ অক্ষরের একটি প্রশ্ন লিখুন।';
+
+  @override
+  String get attTitle => 'উপস্থিতি';
+
+  @override
+  String get attSessionTitle => 'সেশনের নাম (যেমন \"সপ্তাহ ৩\")';
+
+  @override
+  String get attMinutes => 'কত মিনিট খোলা থাকবে (১ থেকে ১২০)';
+
+  @override
+  String get attOpen => 'উপস্থিতি শুরু করুন';
+
+  @override
+  String get attClose => 'এখনই বন্ধ করুন';
+
+  @override
+  String get attCodeIs => 'ক্লাসকে এই কোডটি বলুন:';
+
+  @override
+  String attCounts(String n, String total) {
+    return '$total জনের মধ্যে $n জন দিয়েছে';
+  }
+
+  @override
+  String attSummaryLine(String p, String l, String e, String a) {
+    return 'উপস্থিত $p, দেরি $l, ছুটি $e, অনুপস্থিত $a';
+  }
+
+  @override
+  String get attPresent => 'উপস্থিত';
+
+  @override
+  String get attLate => 'দেরি';
+
+  @override
+  String get attExcused => 'ছুটি';
+
+  @override
+  String get attAbsent => 'অনুপস্থিত';
+
+  @override
+  String get attPending => 'এখনও না';
+
+  @override
+  String get attEnterCode => 'শিক্ষকের দেওয়া কোড';
+
+  @override
+  String get attMarkMe => 'আমাকে উপস্থিত দিন';
+
+  @override
+  String get attMarkedDone => 'আপনাকে উপস্থিত দেখানো হয়েছে।';
+
+  @override
+  String get attNone => 'এখনও কোনো সেশন নেই।';
+
+  @override
+  String get attErrCode => 'কোডটি সঠিক নয়।';
+
+  @override
+  String get attErrOpen => 'একটি সেশন ইতিমধ্যে খোলা আছে।';
+
+  @override
+  String get attErrMinutes => '১ থেকে ১২০ মিনিট বেছে নিন।';
+
+  @override
+  String get progTitle => 'অগ্রগতি';
+
+  @override
+  String get progNote =>
+      'শুধু প্রকাশিত নম্বর গণনা হয়। উপস্থিতিতে বন্ধ হওয়া সেশন গণনা হয়।';
+
+  @override
+  String progAssignments(String n, String total) {
+    return 'জমা দেওয়া অ্যাসাইনমেন্ট: $total-এর মধ্যে $n';
+  }
+
+  @override
+  String get progNoGrades => 'এখনও কোনো নম্বর প্রকাশ হয়নি।';
+
+  @override
+  String progAverage(String pct) {
+    return 'প্রকাশিত নম্বরের গড়: $pct%';
+  }
+
+  @override
+  String get progNoSessions => 'এখনও কোনো উপস্থিতির সেশন নেই।';
+
+  @override
+  String progAttendance(String n, String total, String pct) {
+    return 'উপস্থিতি: $total-এর মধ্যে $n ($pct%)';
+  }
+
+  @override
+  String progLessons(String n, String total) {
+    return 'শেষ করা পাঠ: $total-এর মধ্যে $n';
+  }
+
+  @override
+  String get eotTitle => 'টার্ম শেষ করুন';
+
+  @override
+  String get eotBody =>
+      'এতে ক্লাস আর্কাইভ হবে এবং রিমাইন্ডার বন্ধ হবে। কিছু মুছে যাবে না।';
+
+  @override
+  String get hubClassroomCounts => 'ক্লাসরুমের সংখ্যা';
+
+  @override
+  String get scTitle => 'ক্লাসরুমের সংখ্যা';
+
+  @override
+  String get scNote =>
+      'শুধু সংখ্যা। কোনো নাম বা নম্বর নেই। ৫-এর কম সংখ্যা লুকানো থাকে।';
+
+  @override
+  String get scFewer => '৫-এর কম';
+
+  @override
+  String get scClassesActive => 'চলমান ক্লাস';
+
+  @override
+  String get scClassesArchived => 'আর্কাইভ করা ক্লাস';
+
+  @override
+  String get scStudents => 'ক্লাসে থাকা শিক্ষার্থী';
+
+  @override
+  String get scTeachers => 'শিক্ষক';
+
+  @override
+  String get scAssignments => 'প্রকাশিত অ্যাসাইনমেন্ট';
+
+  @override
+  String get scQuizzes => 'প্রকাশিত কুইজ';
+
+  @override
+  String get scSessions => 'উপস্থিতির সেশন';
 }
