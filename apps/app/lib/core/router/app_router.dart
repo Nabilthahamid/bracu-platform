@@ -56,6 +56,14 @@ import '../../features/business/views/business_moderation_screen.dart';
 import '../../features/business/views/category_admin_screen.dart';
 import '../../features/business/views/my_businesses_screen.dart';
 import '../../features/business/views/post_business_screen.dart';
+import '../../features/classroom/views/announcement_compose_screen.dart';
+import '../../features/classroom/views/class_home_screen.dart';
+import '../../features/classroom/views/create_class_screen.dart';
+import '../../features/classroom/views/join_class_screen.dart';
+import '../../features/classroom/views/material_add_screen.dart';
+import '../../features/classroom/views/my_classes_screen.dart';
+import '../../features/classroom/views/request_teacher_screen.dart';
+import '../../features/classroom/views/teacher_approval_queue_screen.dart';
 import 'app_shell.dart';
 
 /// Builds the router. Signed-out people are sent to /sign-in when they ask for /account,
@@ -231,6 +239,41 @@ GoRouter buildRouter(Ref ref) {
             path: '/business/:id',
             builder: (context, state) =>
                 BusinessDetailScreen(id: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/classes',
+            builder: (context, state) => const MyClassesScreen(),
+          ),
+          GoRoute(
+            path: '/classes/join',
+            builder: (context, state) => const JoinClassScreen(),
+          ),
+          GoRoute(
+            path: '/classes/new',
+            builder: (context, state) => const CreateClassScreen(),
+          ),
+          GoRoute(
+            path: '/classes/teacher-request',
+            builder: (context, state) => const RequestTeacherScreen(),
+          ),
+          GoRoute(
+            path: '/classes/:id',
+            builder: (context, state) =>
+                ClassHomeScreen(classId: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/classes/:id/announce',
+            builder: (context, state) =>
+                AnnouncementComposeScreen(classId: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/classes/:id/material',
+            builder: (context, state) =>
+                MaterialAddScreen(classId: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/staff/teachers',
+            builder: (context, state) => const TeacherApprovalQueueScreen(),
           ),
           GoRoute(
             path: '/staff/business',

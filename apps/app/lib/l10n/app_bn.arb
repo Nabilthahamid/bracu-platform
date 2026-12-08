@@ -995,5 +995,125 @@
   "hubBizReview": "ব্যবসার তালিকা পর্যালোচনা",
   "hubBizCats": "ব্যবসার বিভাগ",
   "bizClose": "বন্ধ করুন",
-  "bizMore": "আরও দেখুন"
+  "bizMore": "আরও দেখুন",
+  "hubClasses": "ক্লাস",
+  "hubClassesSub": "ক্লাসে যোগ দিন বা ক্লাস পরিচালনা করুন",
+  "hubTeacherReview": "শিক্ষকের অনুরোধ দেখুন",
+  "clsTitle": "ক্লাস",
+  "clsJoin": "ক্লাসে যোগ দিন",
+  "clsTeaching": "যে ক্লাস পড়াচ্ছি",
+  "clsEnrolled": "যে ক্লাসে আছি",
+  "clsCreate": "ক্লাস তৈরি করুন",
+  "clsEmptyEnrolled": "আপনি এখনো কোনো ক্লাসে যোগ দেননি।",
+  "clsEmptyEnrolledMsg": "শিক্ষকের কাছ থেকে ৮ অক্ষরের কোডটি নিন।",
+  "clsEmptyTeaching": "আপনি কোনো ক্লাস পড়াচ্ছেন না।",
+  "clsCodeHint": "৮ অক্ষরের কোড",
+  "clsJoinBtn": "যোগ দিন",
+  "clsJoined": "আপনি ক্লাসে যোগ দিয়েছেন।",
+  "clsErrInvalidCode": "কোডটি কাজ করেনি। আবার দেখে চেষ্টা করুন।",
+  "clsErrTooMany": "অনেকবার ভুল কোড দিয়েছেন। এক ঘণ্টা পরে আবার চেষ্টা করুন।",
+  "clsErrNotAllowed": "আপনার এটি করার অনুমতি নেই।",
+  "clsErrNotFound": "ক্লাসটি পাওয়া যায়নি।",
+  "clsErrArchived": "ক্লাসটি আর্কাইভ করা, শুধু পড়া যাবে।",
+  "clsErrNetwork": "সংযোগ নেই। আবার চেষ্টা করুন।",
+  "clsErrUnknown": "কিছু একটা ভুল হয়েছে।",
+  "clsErrInvalid": "যা লিখেছেন তা আবার দেখুন।",
+  "clsErrLink": "https:// দিয়ে শুরু হওয়া লিংক দিন।",
+  "clsErrFile": "ফাইলটি এখনো ব্যবহার করা যাবে না। আগে স্ক্যান শেষ হতে হবে।",
+  "clsErrAlreadyRequested": "আপনার একটি অনুরোধ আগে থেকেই অপেক্ষায় আছে।",
+  "clsErrReason": "কমপক্ষে ৩ অক্ষরের একটি কারণ লিখুন।",
+  "clsCourseCode": "কোর্স কোড (যেমন CSE111)",
+  "clsCourseTitle": "কোর্সের নাম",
+  "clsSection": "সেকশন",
+  "clsTerm": "সেমিস্টার (যেমন Spring 2027)",
+  "clsTabAnnouncements": "ঘোষণা",
+  "clsTabMaterials": "উপকরণ",
+  "clsTabPeople": "সদস্য",
+  "clsNoAnnouncements": "এখনো কোনো ঘোষণা নেই।",
+  "clsNoMaterials": "এখনো কোনো উপকরণ নেই।",
+  "clsPost": "পোস্ট করুন",
+  "clsNewAnnouncement": "নতুন ঘোষণা",
+  "clsAnnTitle": "শিরোনাম",
+  "clsAnnBody": "বার্তা",
+  "clsPinned": "উপরে রাখুন",
+  "clsAddMaterial": "উপকরণ যোগ করুন",
+  "clsMatTitle": "শিরোনাম",
+  "clsMatKindFile": "ফাইল",
+  "clsMatKindLink": "লিংক",
+  "clsMatKindText": "লেখা",
+  "clsMatLink": "লিংক (https)",
+  "clsMatText": "লেখা",
+  "clsMatTopic": "বিষয় (ঐচ্ছিক)",
+  "clsMatPublish": "এখনই প্রকাশ করুন",
+  "clsPickFile": "ফাইল বাছুন",
+  "clsPublish": "প্রকাশ করুন",
+  "clsUnpublish": "লুকান",
+  "clsDraft": "খসড়া",
+  "clsOpen": "খুলুন",
+  "clsDelete": "মুছুন",
+  "clsJoinCodeLabel": "যোগ দেওয়ার কোড: {code}",
+  "@clsJoinCodeLabel": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "clsJoinOn": "কোড দিয়ে শিক্ষার্থীরা যোগ দিতে পারবে",
+  "clsResetCode": "নতুন কোড",
+  "clsArchive": "ক্লাস আর্কাইভ করুন",
+  "clsArchiveBody": "আর্কাইভ করা ক্লাস শুধু পড়া যাবে।",
+  "clsLeave": "ক্লাস ছাড়ুন",
+  "clsLeaveBody": "কোড দিয়ে আবার যোগ দিতে পারবেন।",
+  "clsRemove": "সরান",
+  "clsRemoveBody": "{name}-কে ক্লাস থেকে সরাবেন?",
+  "@clsRemoveBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "clsRoleTeacher": "শিক্ষক",
+  "clsRoleTa": "সহকারী",
+  "clsRoleStudent": "শিক্ষার্থী",
+  "clsArchivedBanner": "আর্কাইভ করা: শুধু পড়া যাবে",
+  "clsUnread": "{n}টি নতুন",
+  "@clsUnread": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "clsTeacherLine": "শিক্ষক: {name}",
+  "@clsTeacherLine": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "clsRequestTeacher": "শিক্ষক হওয়ার অনুরোধ",
+  "clsRequestBody": "প্রতিটি শিক্ষককে স্টাফ অনুমোদন দেন। নিজের সম্পর্কে একটু লিখুন।",
+  "clsRequestNote": "নোট (ঐচ্ছিক)",
+  "clsRequestSend": "অনুরোধ পাঠান",
+  "clsRequestPending": "আপনার অনুরোধ স্টাফের অপেক্ষায় আছে।",
+  "clsRequestApproved": "অনুমোদিত। আপনি ক্লাস তৈরি করতে পারবেন।",
+  "clsRequestRejected": "অনুমোদিত হয়নি: {reason}",
+  "@clsRequestRejected": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "clsStaffTitle": "শিক্ষকের অনুরোধ",
+  "clsApprove": "অনুমোদন",
+  "clsReject": "বাতিল",
+  "clsRejectReason": "কারণ",
+  "clsNoRequests": "কোনো অনুরোধ অপেক্ষায় নেই।",
+  "clsCancel": "বাতিল করুন",
+  "clsYes": "হ্যাঁ",
+  "clsClose": "বন্ধ করুন"
 }

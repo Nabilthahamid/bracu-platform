@@ -1110,5 +1110,125 @@
   "hubBizReview": "Review business listings",
   "hubBizCats": "Business categories",
   "bizClose": "Close",
-  "bizMore": "Show more"
+  "bizMore": "Show more",
+  "hubClasses": "Classes",
+  "hubClassesSub": "Join a class or teach one",
+  "hubTeacherReview": "Review teacher requests",
+  "clsTitle": "Classes",
+  "clsJoin": "Join a class",
+  "clsTeaching": "Teaching",
+  "clsEnrolled": "Enrolled",
+  "clsCreate": "Create class",
+  "clsEmptyEnrolled": "You have not joined a class yet.",
+  "clsEmptyEnrolledMsg": "Ask your teacher for the 8-character code.",
+  "clsEmptyTeaching": "You are not teaching a class.",
+  "clsCodeHint": "8-character code",
+  "clsJoinBtn": "Join",
+  "clsJoined": "You joined the class.",
+  "clsErrInvalidCode": "That code did not work. Check it and try again.",
+  "clsErrTooMany": "Too many wrong codes. Try again in an hour.",
+  "clsErrNotAllowed": "You are not allowed to do that.",
+  "clsErrNotFound": "This class was not found.",
+  "clsErrArchived": "This class is archived and read-only.",
+  "clsErrNetwork": "No connection. Try again.",
+  "clsErrUnknown": "Something went wrong.",
+  "clsErrInvalid": "Please check what you entered.",
+  "clsErrLink": "Use a link that starts with https://",
+  "clsErrFile": "This file cannot be used yet. Files must pass a virus scan first.",
+  "clsErrAlreadyRequested": "You already have a request waiting.",
+  "clsErrReason": "Give a reason of at least 3 characters.",
+  "clsCourseCode": "Course code (for example CSE111)",
+  "clsCourseTitle": "Course title",
+  "clsSection": "Section",
+  "clsTerm": "Term (for example Spring 2027)",
+  "clsTabAnnouncements": "Announcements",
+  "clsTabMaterials": "Materials",
+  "clsTabPeople": "People",
+  "clsNoAnnouncements": "No announcements yet.",
+  "clsNoMaterials": "No materials yet.",
+  "clsPost": "Post",
+  "clsNewAnnouncement": "New announcement",
+  "clsAnnTitle": "Title",
+  "clsAnnBody": "Message",
+  "clsPinned": "Pin to top",
+  "clsAddMaterial": "Add material",
+  "clsMatTitle": "Title",
+  "clsMatKindFile": "File",
+  "clsMatKindLink": "Link",
+  "clsMatKindText": "Text",
+  "clsMatLink": "Link (https)",
+  "clsMatText": "Text",
+  "clsMatTopic": "Topic (optional)",
+  "clsMatPublish": "Publish now",
+  "clsPickFile": "Choose a file",
+  "clsPublish": "Publish",
+  "clsUnpublish": "Hide",
+  "clsDraft": "Draft",
+  "clsOpen": "Open",
+  "clsDelete": "Delete",
+  "clsJoinCodeLabel": "Join code: {code}",
+  "@clsJoinCodeLabel": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "clsJoinOn": "Students can join with the code",
+  "clsResetCode": "New code",
+  "clsArchive": "Archive class",
+  "clsArchiveBody": "An archived class becomes read-only.",
+  "clsLeave": "Leave class",
+  "clsLeaveBody": "You can join again with the code.",
+  "clsRemove": "Remove",
+  "clsRemoveBody": "Remove {name} from the class?",
+  "@clsRemoveBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "clsRoleTeacher": "Teacher",
+  "clsRoleTa": "Teaching assistant",
+  "clsRoleStudent": "Student",
+  "clsArchivedBanner": "Archived: read-only",
+  "clsUnread": "{n} new",
+  "@clsUnread": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "clsTeacherLine": "Teacher: {name}",
+  "@clsTeacherLine": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "clsRequestTeacher": "Become a teacher",
+  "clsRequestBody": "Staff approve every teacher. Tell us a little about yourself.",
+  "clsRequestNote": "Note (optional)",
+  "clsRequestSend": "Send request",
+  "clsRequestPending": "Your request is waiting for staff.",
+  "clsRequestApproved": "Approved. You can create classes.",
+  "clsRequestRejected": "Not approved: {reason}",
+  "@clsRequestRejected": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "clsStaffTitle": "Teacher requests",
+  "clsApprove": "Approve",
+  "clsReject": "Reject",
+  "clsRejectReason": "Reason",
+  "clsNoRequests": "No requests waiting.",
+  "clsCancel": "Cancel",
+  "clsYes": "Yes",
+  "clsClose": "Close"
 }
