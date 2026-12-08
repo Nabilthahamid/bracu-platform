@@ -23,15 +23,6 @@ class AppLocalizationsEn extends AppLocalizations {
       'You are signed out. Sign-in is coming in the next phase.';
 
   @override
-  String get languageLabel => 'Language';
-
-  @override
-  String get languageEnglish => 'English';
-
-  @override
-  String get languageBangla => 'বাংলা';
-
-  @override
   String get signIn => 'Sign in';
 
   @override

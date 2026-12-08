@@ -5,7 +5,6 @@ import 'package:flutter/widgets.dart';
 import 'package:material_ui/material_ui.dart' show GlobalMaterialLocalizations;
 import 'package:intl/intl.dart' as intl;
 
-import 'app_localizations_bn.dart';
 import 'app_localizations_en.dart';
 
 // ignore_for_file: type=lint
@@ -90,10 +89,7 @@ abstract class AppLocalizations {
       ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[
-    Locale('bn'),
-    Locale('en'),
-  ];
+  static const List<Locale> supportedLocales = <Locale>[Locale('en')];
 
   /// No description provided for @appTitle.
   ///
@@ -118,24 +114,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'You are signed out. Sign-in is coming in the next phase.'**
   String get homeSignedOut;
-
-  /// No description provided for @languageLabel.
-  ///
-  /// In en, this message translates to:
-  /// **'Language'**
-  String get languageLabel;
-
-  /// No description provided for @languageEnglish.
-  ///
-  /// In en, this message translates to:
-  /// **'English'**
-  String get languageEnglish;
-
-  /// No description provided for @languageBangla.
-  ///
-  /// In en, this message translates to:
-  /// **'বাংলা'**
-  String get languageBangla;
 
   /// No description provided for @signIn.
   ///
@@ -7613,7 +7591,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['bn', 'en'].contains(locale.languageCode);
+      <String>['en'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -7622,8 +7600,6 @@ class _AppLocalizationsDelegate
 AppLocalizations lookupAppLocalizations(Locale locale) {
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
-    case 'bn':
-      return AppLocalizationsBn();
     case 'en':
       return AppLocalizationsEn();
   }

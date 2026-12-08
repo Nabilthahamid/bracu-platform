@@ -34,4 +34,4 @@ pgTAP `0017_l4_ai.test.sql`; pytest `services/ai/tests/test_classroom.py` (fakes
 
 ## Open
 - Student consent for AI on student work, and retention of drafts: to confirm with a lawyer.
-- Bangla strings need a native reader.
+- The app is English only now (Bangla UI removed), so no native reader is needed.

@@ -23,7 +23,7 @@ Legend: `[x]` done and checked · `[~]` partly done · `[ ]` not started · **BL
 
 **Numbers today:** 16 of 60 database tables built (the DBML has 60; the brief said 58). pgTAP 53 passing · AI service 55 unit + 5 integration tests · Flutter 52 tests. 11 git commits, pushed to https://github.com/Nabilthahamid/bracu-platform (private).
 
-**What works now:** run the app, create an account with a BRACU email, confirm by email, sign in and out, switch English/Bangla. The AI service answers questions from approved sources with citations, after a login check and a consent check (tested with a fake model; real Bedrock never called).
+**What works now:** run the app, create an account with a BRACU email, confirm by email, sign in and out (English only; the Bangla UI was removed). The AI service answers questions from approved sources with citations, after a login check and a consent check (tested with a fake model; real Bedrock never called).
 
 **Open items from P1:** GitHub workflows have not run yet; password reset not built; Android and iOS not tried (no Android SDK; iOS needs a Mac); gitleaks not run; Bangla text needs a native speaker; CI for the Supabase job untested on GitHub.
 
@@ -73,7 +73,7 @@ cd apps/app && flutter analyze && flutter test && cd ../.. && bash scripts/check
 **Goal:** a safe skeleton that later phases build on.
 
 - [x] `CLAUDE.md`, repo layout, `.gitignore`, `.env.example`, license placeholder.
-- [x] Flutter app: Riverpod, go_router, supabase_flutter, freezed, secure session storage, English + Bangla, fails loudly without `--dart-define` values.
+- [x] Flutter app: Riverpod, go_router, supabase_flutter, freezed, secure session storage, English only (Bangla UI removed), fails loudly without `--dart-define` values.
 - [x] Migration 0001: users, roles, user_roles, verifications, alumni_import_batches, alumni_records, schools, departments, devices, consents, data_subject_requests, profiles, files, audit_logs, with RLS, policies, helper functions, append-only audit log.
 - [x] Migration 0002: knowledge_sources, knowledge_chunks (pgvector, 1024 dims), staff-only approval function, `match_chunks()`.
 - [x] Migration 0003: only BRACU emails can sign up, `users` row created, email confirmation activates the account and records a verification.

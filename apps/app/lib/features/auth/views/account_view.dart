@@ -5,7 +5,6 @@ import 'package:material_ui/material_ui.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/brand_widgets.dart';
 import '../../../core/widgets/interactive_widgets.dart';
-import '../../../core/widgets/language_switch.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../notifications/views/notification_bell.dart';
 import '../../opportunities/controllers/opportunity_list_controller.dart';
@@ -419,8 +418,6 @@ class _AccountViewState extends ConsumerState<AccountView> {
                   label: Text(l.signOut),
                 ),
               ),
-              const SizedBox(height: 20),
-              const Center(child: LanguageSwitch()),
             ],
           ),
         ),

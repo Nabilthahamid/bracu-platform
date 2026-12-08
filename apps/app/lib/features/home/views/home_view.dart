@@ -5,7 +5,6 @@ import 'package:material_ui/material_ui.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/theme/theme_controller.dart';
 import '../../../core/widgets/brand_widgets.dart';
-import '../../../core/widgets/language_switch.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../auth/controllers/auth_controller.dart';
 import 'landing_features.dart';
@@ -258,8 +257,6 @@ class _HomeViewState extends ConsumerState<HomeView> {
                       ),
                     ),
                   ),
-                  const SizedBox(height: 8),
-                  const Center(child: LanguageSwitch()),
                   Padding(
                     padding: const EdgeInsets.symmetric(vertical: 20),
                     child: Text(

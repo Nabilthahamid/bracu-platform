@@ -3,7 +3,7 @@
 The mobile and web client for students, alumni and OCSAR staff. It talks to **Supabase** (login, data, files) and, later, to the **AI service** in `services/ai`. Project-wide rules are in `../../CLAUDE.md`; the phase plan is in `../../docs/build-plan.md`.
 
 ## What works today (phase P1)
-- Signed-out home screen with an English / Bangla language switch.
+- Signed-out home screen (English only).
 - Create account (BRACU email only), confirm by email, sign in, sign out.
 - Protected `/account` page; signed-out visitors are sent to `/sign-in`.
 - Login session kept in secure storage (Keychain / Keystore; on web the browser's storage).
@@ -43,7 +43,6 @@ lib/
   app.dart                   MaterialApp.router, theme, locale, localisation
   core/                      code shared by all features
     config/app_config.dart       reads and validates --dart-define values
-    locale/locale_controller.dart  current language (en | bn)
     router/app_router.dart       routes and the login redirect
     supabase/                    client provider, secure session storage
     theme/app_theme.dart
@@ -55,7 +54,7 @@ lib/
       controllers/               auth_controller, auth_validators
       models/                    SessionUser, AuthState, AuthFailure (freezed)
       repositories/              auth_repository (the only Supabase Auth caller)
-  l10n/                      app_en.arb, app_bn.arb (+ generated localisation code)
+  l10n/                      app_en.arb (+ generated localisation code)
 test/                        mirrors lib/; helpers/ holds fakes
 ```
 Each future feature gets its own folder with `views/`, `controllers/`, `models/`, `repositories/`.
@@ -78,9 +77,8 @@ Dependencies point one way: **View → Controller → Repository → Supabase / 
 6. In the database, a trigger creates the `users` row (status `pending`); confirming the email makes it `active` and records a verification.
 
 ## Languages
-- English and Bangla: `lib/l10n/app_en.arb` and `app_bn.arb`. Add every new string to **both**.
+- English only: `lib/l10n/app_en.arb`. Bangla was removed from the app on request.
 - After editing an `.arb` file run `flutter gen-l10n`.
-- The Bangla text is a draft and **needs review by a native speaker**.
 
 ## Generated code
 `freezed` writes `*.freezed.dart` files, and they are committed. After changing a `@freezed` class run:

@@ -54,8 +54,6 @@ ThemeData _build(Brightness b) {
     ),
     splashFactory: InkSparkle.splashFactory,
     scaffoldBackgroundColor: scheme.surface,
-    // Used for any character the main font lacks, so Bangla always shows.
-    fontFamilyFallback: const ['NotoSansBengali'],
     appBarTheme: AppBarTheme(
       backgroundColor: scheme.surface,
       foregroundColor: scheme.onSurface,
