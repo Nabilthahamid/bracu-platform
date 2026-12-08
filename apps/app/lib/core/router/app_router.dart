@@ -72,7 +72,10 @@ import '../../features/classroom/views/gradebook_screen.dart';
 import '../../features/classroom/views/grading_screen.dart';
 import '../../features/classroom/views/score_entry_screen.dart';
 import '../../features/classroom/views/upcoming_screen.dart';
+import '../../features/classroom/views/ai_quiz_draft_screen.dart';
+import '../../features/classroom/views/ai_settings_screen.dart';
 import '../../features/classroom/views/attempt_screen.dart';
+import '../../features/classroom/views/study_screen.dart';
 import '../../features/classroom/views/lessons_screen.dart';
 import '../../features/classroom/views/question_bank_screen.dart';
 import '../../features/classroom/views/quiz_detail_screen.dart';
@@ -290,6 +293,19 @@ GoRouter buildRouter(Ref ref) {
             path: '/classes/:id/assignment/new',
             builder: (context, state) =>
                 AssignmentEditorScreen(classId: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/classes/:id/ai',
+            builder: (context, state) => AiSettingsScreen(classId: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/classes/:id/ai/quiz/:did',
+            builder: (context, state) =>
+                AiQuizDraftScreen(classId: state.pathParameters['id']!, draftId: state.pathParameters['did']!),
+          ),
+          GoRoute(
+            path: '/classes/:id/study',
+            builder: (context, state) => StudyScreen(classId: state.pathParameters['id']!),
           ),
           GoRoute(
             path: '/classes/:id/lessons',

@@ -69,6 +69,26 @@ class AsgInUse extends AssignmentError {
   const AsgInUse();
 }
 
+/// AI help is switched off for this class.
+class AsgAiDisabled extends AssignmentError {
+  const AsgAiDisabled();
+}
+
+/// The person has not given the consent this AI feature needs.
+class AsgConsentRequired extends AssignmentError {
+  const AsgConsentRequired();
+}
+
+/// The daily limit for AI requests is used up.
+class AsgRateLimited extends AssignmentError {
+  const AsgRateLimited();
+}
+
+/// There is already an AI draft waiting for this item.
+class AsgAlreadyRequested extends AssignmentError {
+  const AsgAlreadyRequested();
+}
+
 /// A result that the teacher has not published yet.
 class AsgNotPublished extends AssignmentError {
   const AsgNotPublished();

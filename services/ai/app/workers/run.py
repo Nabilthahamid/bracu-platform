@@ -3,9 +3,15 @@
 import time
 
 from app.config import get_settings
-from app.providers.factory import build_resume_llm
+from app.providers.factory import build_chat_model, build_resume_llm
 from app.services.access import PgConsentStore
 from app.services.resume.ocr import build_ocr
+from app.workers.classroom_job import (
+    PgClassroomStore,
+    make_grade_handler,
+    make_quiz_handler,
+    make_study_handler,
+)
 from app.workers.jobs import PgJobQueue, SupabaseAdmin, make_handlers, run_once
 from app.workers.resume_job import PgResumeStore, make_resume_handler
 
@@ -24,6 +30,15 @@ def main() -> None:
         ocr=build_ocr(),
         llm=llm,
     )
+    classroom = {
+        "store": PgClassroomStore(s.database_url),
+        "consents": PgConsentStore(s.database_url),
+        "llm": build_chat_model(s),
+        "settings": s,
+    }
+    handlers["ai_grade_draft"] = make_grade_handler(**classroom)
+    handlers["ai_quiz_draft"] = make_quiz_handler(**classroom)
+    handlers["ai_study_ask"] = make_study_handler(**classroom)
     if s.resume_llm == "ollama":
         try:  # load the model now, so the first resume does not pay the start-up time
             llm.invoke("{}")

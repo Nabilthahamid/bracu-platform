@@ -3710,4 +3710,175 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get upQuiz => 'Quiz';
+
+  @override
+  String get clsAiHelp => 'AI help';
+
+  @override
+  String get clsStudy => 'Study helper';
+
+  @override
+  String get consentAiGradingTitle => 'AI drafts for teachers';
+
+  @override
+  String get consentAiGradingDesc =>
+      'Lets an AI model read students\' answers (without names) to suggest grades and quiz questions. You always decide.';
+
+  @override
+  String get aiTitle => 'AI help for this class';
+
+  @override
+  String get aiIntro =>
+      'All three are off until you turn them on. The AI only writes drafts. You accept or reject each one.';
+
+  @override
+  String get aiGrading => 'Grade drafts';
+
+  @override
+  String get aiGradingDesc =>
+      'Suggests points and feedback for a text answer. Names are never sent.';
+
+  @override
+  String get aiQuizOpt => 'Question drafts';
+
+  @override
+  String get aiQuizDesc =>
+      'Drafts quiz questions. Nothing is added until you approve it.';
+
+  @override
+  String get aiStudyOpt => 'Study helper for students';
+
+  @override
+  String get aiStudyDesc =>
+      'Students can ask about this class\'s published notes and lessons.';
+
+  @override
+  String get aiNeedConsent =>
+      'You need to give the \"AI drafts for teachers\" consent first.';
+
+  @override
+  String get aiOpenPrivacy => 'Open privacy settings';
+
+  @override
+  String aiUsageLine(String kind, String used, String limit) {
+    return '$kind: $used of $limit used today';
+  }
+
+  @override
+  String get aiKindGrade => 'Grade drafts';
+
+  @override
+  String get aiKindQuiz => 'Question drafts';
+
+  @override
+  String get aiKindStudy => 'Study questions';
+
+  @override
+  String get aiDraftBanner => 'AI draft. It is only a suggestion. You decide.';
+
+  @override
+  String get aiRequestDraft => 'Ask AI for a draft';
+
+  @override
+  String get aiWaiting => 'The AI is working. This can take a minute.';
+
+  @override
+  String get aiRefresh => 'Check again';
+
+  @override
+  String get aiAccept => 'Use this grade';
+
+  @override
+  String get aiReject => 'Discard draft';
+
+  @override
+  String get aiFailed =>
+      'The AI could not make a draft. Please grade it yourself.';
+
+  @override
+  String get aiFlagInjection =>
+      'This answer contains text that tries to give orders to the AI. Read it carefully.';
+
+  @override
+  String get aiFlagClamped =>
+      'The AI\'s points were out of range and were corrected.';
+
+  @override
+  String get aiAcceptedNote =>
+      'Saved as an unpublished grade. Students see it only after you publish.';
+
+  @override
+  String get aiDraftWithAi => 'Draft with AI';
+
+  @override
+  String get aiTopic => 'Topic';
+
+  @override
+  String get aiCount => 'How many questions (1 to 10)';
+
+  @override
+  String get aiKindMixed => 'Mixed';
+
+  @override
+  String get aiRequest => 'Ask';
+
+  @override
+  String get aiQuizDraftTitle => 'Question drafts';
+
+  @override
+  String get aiApprove => 'Add to question bank';
+
+  @override
+  String get aiApproved => 'Added';
+
+  @override
+  String get aiDiscardAll => 'Discard all';
+
+  @override
+  String get aiDraftsNote =>
+      'Nothing is added until you approve a question. Check each answer yourself.';
+
+  @override
+  String get aiStudyTitle => 'Study helper';
+
+  @override
+  String get aiStudyNote =>
+      'Answers come only from this class\'s notes and lessons. They can be wrong. Check with your teacher.';
+
+  @override
+  String get aiStudyOff => 'Your teacher has not turned this on for the class.';
+
+  @override
+  String get aiYourQuestion => 'Your question';
+
+  @override
+  String get aiAsk => 'Ask';
+
+  @override
+  String get aiSources => 'Sources';
+
+  @override
+  String get aiNoAsks => 'No questions yet.';
+
+  @override
+  String get aiErrDisabled => 'AI help is turned off for this class.';
+
+  @override
+  String get aiErrConsent =>
+      'This needs your consent in Privacy settings first.';
+
+  @override
+  String get aiErrLimit => 'You have used today\'s limit. Try again tomorrow.';
+
+  @override
+  String get aiErrAlready => 'There is already a draft waiting for this.';
+
+  @override
+  String get aiErrTopic => 'Write a topic of 3 to 300 characters.';
+
+  @override
+  String get aiErrCount => 'Choose 1 to 10 questions.';
+
+  @override
+  String get aiErrQuestion => 'Write a question of 3 to 500 characters.';
 }

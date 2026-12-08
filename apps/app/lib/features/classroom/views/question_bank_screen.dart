@@ -4,8 +4,10 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../core/widgets/interactive_widgets.dart';
 import '../../../l10n/app_localizations.dart';
+import '../controllers/ai_controllers.dart';
 import '../controllers/quiz_controllers.dart';
 import '../models/quiz_models.dart';
+import 'ai_quiz_draft_screen.dart';
 import 'asg_text.dart';
 
 String questionKindLabel(AppLocalizations l, QuestionKind k) => switch (k) {
@@ -27,7 +29,10 @@ class _State extends ConsumerState<QuestionBankScreen> {
   @override
   void initState() {
     super.initState();
-    Future.microtask(() => ref.read(questionBankControllerProvider(widget.classId).notifier).load());
+    Future.microtask(() {
+      ref.read(questionBankControllerProvider(widget.classId).notifier).load();
+      ref.read(aiSettingsControllerProvider(widget.classId).notifier).load();
+    });
   }
 
   Future<void> _add() async {
@@ -44,7 +49,20 @@ class _State extends ConsumerState<QuestionBankScreen> {
     final l = AppLocalizations.of(context);
     final s = ref.watch(questionBankControllerProvider(widget.classId));
     return Scaffold(
-      appBar: AppBar(leading: BackButton(onPressed: () => context.go('/classes/${widget.classId}/quizzes')), title: Text(l.clsQuestionBank)),
+      appBar: AppBar(leading: BackButton(onPressed: () => context.go('/classes/${widget.classId}/quizzes')), title: Text(l.clsQuestionBank),
+        actions: [
+          if (ref.watch(aiSettingsControllerProvider(widget.classId)).settings.quiz)
+            IconButton(
+              key: const Key('aiDraftQuestions'),
+              tooltip: l.aiDraftWithAi,
+              icon: const Icon(Icons.auto_awesome_outlined),
+              onPressed: () async {
+                final id = await showAiQuizRequest(context, ref, widget.classId);
+                if (id != null && context.mounted) context.push('/classes/${widget.classId}/ai/quiz/$id');
+              },
+            ),
+        ],
+      ),
       floatingActionButton: FloatingActionButton.extended(
         key: const Key('addQuestion'),
         onPressed: _add,

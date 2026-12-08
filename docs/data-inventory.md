@@ -38,6 +38,7 @@ Roles: **Owner** = the person the data is about. **Staff** = OCSAR staff. **Mod*
 | Backups | Recovery | All | Admin only, encrypted | 30 days rolling | Supabase backups |
 | Classroom L2: assignments, submissions, submission files, grades, exam scores | Student education records: answers, files, points, teacher feedback | Class members only; a student sees only their own, and a grade only after it is published | Retention not decided (to confirm with a lawyer) |
 | Classroom L3: lesson progress, quiz attempts and answers, quiz scores | Student education records: answers, points, teacher feedback, start and submit times | Class members only; a student sees only their own, and a score only after it is published; correct answers only to the teacher | Retention not decided (to confirm with a lawyer) |
+| Classroom L4: AI settings, grade drafts, quiz drafts, study questions and answers, daily usage counts | Help teachers and students; drafts only | Teacher or ta (drafts of their class); a student sees only their own study asks; no client reads usage | Retention not decided (to confirm with a lawyer). Text sent to the model has no names, emails or ids |
 
 Notes:
 - Data sent to the language-model provider (F5, F8 AI help) leaves our database. ASSUMPTION: only with ai_processing consent, and only the minimum text needed. Provider retention terms to confirm.

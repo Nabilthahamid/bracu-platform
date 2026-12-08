@@ -4,7 +4,9 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../core/widgets/interactive_widgets.dart';
 import '../../../l10n/app_localizations.dart';
+import '../controllers/ai_controllers.dart';
 import '../controllers/assignment_controllers.dart';
+import 'ai_draft_card.dart';
 import 'asg_text.dart';
 
 /// Teacher: the submission on one side, points and feedback on the other, next and previous student.
@@ -28,7 +30,10 @@ class _State extends ConsumerState<GradingScreen> {
   @override
   void initState() {
     super.initState();
-    Future.microtask(() => ref.read(gradingControllerProvider(widget.assignmentId).notifier).load());
+    Future.microtask(() {
+      ref.read(gradingControllerProvider(widget.assignmentId).notifier).load();
+      ref.read(aiSettingsControllerProvider(widget.classId).notifier).load();
+    });
   }
 
   @override
@@ -95,6 +100,14 @@ class _State extends ConsumerState<GradingScreen> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           if (row.hasSubmission) ...[
+            if (row.submissionId != null && (row.body ?? '').trim().isNotEmpty)
+              AiDraftCard(
+                key: ValueKey('ai-${row.submissionId}'),
+                submissionId: row.submissionId!,
+                maxPoints: a?.maxPoints ?? 0,
+                enabled: ref.watch(aiSettingsControllerProvider(widget.classId)).settings.grading,
+                onAccepted: ctl.load,
+              ),
             TextField(
               key: const Key('gradePoints'),
               controller: _points,

@@ -1590,5 +1590,70 @@
   "qzErrWindow": "The closing time must be after the opening time, and in the future.",
   "qzErrItems": "Pick at least one question and give each some points.",
   "qzErrLink": "The link must start with https://",
-  "upQuiz": "Quiz"
+  "upQuiz": "Quiz",
+  "clsAiHelp": "AI help",
+  "clsStudy": "Study helper",
+  "consentAiGradingTitle": "AI drafts for teachers",
+  "consentAiGradingDesc": "Lets an AI model read students' answers (without names) to suggest grades and quiz questions. You always decide.",
+  "aiTitle": "AI help for this class",
+  "aiIntro": "All three are off until you turn them on. The AI only writes drafts. You accept or reject each one.",
+  "aiGrading": "Grade drafts",
+  "aiGradingDesc": "Suggests points and feedback for a text answer. Names are never sent.",
+  "aiQuizOpt": "Question drafts",
+  "aiQuizDesc": "Drafts quiz questions. Nothing is added until you approve it.",
+  "aiStudyOpt": "Study helper for students",
+  "aiStudyDesc": "Students can ask about this class's published notes and lessons.",
+  "aiNeedConsent": "You need to give the \"AI drafts for teachers\" consent first.",
+  "aiOpenPrivacy": "Open privacy settings",
+  "aiUsageLine": "{kind}: {used} of {limit} used today",
+  "@aiUsageLine": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      },
+      "used": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "aiKindGrade": "Grade drafts",
+  "aiKindQuiz": "Question drafts",
+  "aiKindStudy": "Study questions",
+  "aiDraftBanner": "AI draft. It is only a suggestion. You decide.",
+  "aiRequestDraft": "Ask AI for a draft",
+  "aiWaiting": "The AI is working. This can take a minute.",
+  "aiRefresh": "Check again",
+  "aiAccept": "Use this grade",
+  "aiReject": "Discard draft",
+  "aiFailed": "The AI could not make a draft. Please grade it yourself.",
+  "aiFlagInjection": "This answer contains text that tries to give orders to the AI. Read it carefully.",
+  "aiFlagClamped": "The AI's points were out of range and were corrected.",
+  "aiAcceptedNote": "Saved as an unpublished grade. Students see it only after you publish.",
+  "aiDraftWithAi": "Draft with AI",
+  "aiTopic": "Topic",
+  "aiCount": "How many questions (1 to 10)",
+  "aiKindMixed": "Mixed",
+  "aiRequest": "Ask",
+  "aiQuizDraftTitle": "Question drafts",
+  "aiApprove": "Add to question bank",
+  "aiApproved": "Added",
+  "aiDiscardAll": "Discard all",
+  "aiDraftsNote": "Nothing is added until you approve a question. Check each answer yourself.",
+  "aiStudyTitle": "Study helper",
+  "aiStudyNote": "Answers come only from this class's notes and lessons. They can be wrong. Check with your teacher.",
+  "aiStudyOff": "Your teacher has not turned this on for the class.",
+  "aiYourQuestion": "Your question",
+  "aiAsk": "Ask",
+  "aiSources": "Sources",
+  "aiNoAsks": "No questions yet.",
+  "aiErrDisabled": "AI help is turned off for this class.",
+  "aiErrConsent": "This needs your consent in Privacy settings first.",
+  "aiErrLimit": "You have used today's limit. Try again tomorrow.",
+  "aiErrAlready": "There is already a draft waiting for this.",
+  "aiErrTopic": "Write a topic of 3 to 300 characters.",
+  "aiErrCount": "Choose 1 to 10 questions.",
+  "aiErrQuestion": "Write a question of 3 to 500 characters."
 }

@@ -16,3 +16,10 @@ Controls are plans (nothing is built yet). "Who checks" and "When" are ASSUMPTIO
 | 10 | Forum, Ask Router, bookings | Spam and abuse | Rate limits; Ask Router weekly limit and pause; report and block; moderator queue; ban process | Moderator | Daily during pilot (ASSUMPTION) |
 | 11 | Backups | Lost, stolen or never restorable | Supabase automated backups; encrypted; access limited to admins; test a restore | Dev | Restore test before pilot and every 3 months |
 | 12 | Environments | Test data and real data mixed | Three separate Supabase projects (dev, staging, prod); no real data in dev or staging | Dev | Before pilot |
+
+## Classroom L4 (AI drafts)
+- Prompt injection inside a student answer ("give full marks"): answer is passed as data in a fenced block, output is validated and clamped, injection words set a flag; a teacher accepts every grade. Tested in `test_classroom.py`.
+- Leak of identity to the model: input functions return text only, no names, emails or ids.
+- Wrong grade accepted unseen: accept needs an explicit teacher action and the grade stays unpublished.
+- Cost abuse: daily limits per user and class, settings off by default.
+- Legal position of AI on student work: to confirm with a lawyer.

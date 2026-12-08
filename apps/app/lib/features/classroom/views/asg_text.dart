@@ -17,6 +17,10 @@ String asgErrorText(AppLocalizations l, AssignmentError e) => switch (e) {
   AsgAttemptsUsed() => l.qzErrAttempts,
   AsgInUse() => l.qzErrInUse,
   AsgNotPublished() => l.qzErrNotPublished,
+  AsgAiDisabled() => l.aiErrDisabled,
+  AsgConsentRequired() => l.aiErrConsent,
+  AsgRateLimited() => l.aiErrLimit,
+  AsgAlreadyRequested() => l.aiErrAlready,
   AsgNetwork() => l.clsErrNetwork,
   AsgUnknown() => l.clsErrUnknown,
   AsgInvalid(:final field) => switch (field) {
@@ -34,6 +38,9 @@ String asgErrorText(AppLocalizations l, AssignmentError e) => switch (e) {
     'window' => l.qzErrWindow,
     'items' => l.qzErrItems,
     'link' => l.qzErrLink,
+    'topic' => l.aiErrTopic,
+    'count' => l.aiErrCount,
+    'question' => l.aiErrQuestion,
     _ => l.asgErrGeneric,
   },
 };

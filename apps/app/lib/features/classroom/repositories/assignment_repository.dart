@@ -23,6 +23,10 @@ AssignmentError mapAssignmentError(Object error) {
     if (m == 'attempts_used') return const AsgAttemptsUsed();
     if (m == 'in_use' || m == 'has_attempts') return const AsgInUse();
     if (m == 'not_published') return const AsgNotPublished();
+    if (m == 'ai_disabled') return const AsgAiDisabled();
+    if (m == 'consent_required') return const AsgConsentRequired();
+    if (m == 'rate_limited' || error.code == 'P0001') return const AsgRateLimited();
+    if (m == 'already_requested') return const AsgAlreadyRequested();
     if (m == 'invalid_file') return const AsgFileRejected();
     if (m.startsWith('invalid_')) return AsgInvalid(m.substring(8));
     if (error.code == '22023' || error.code == '23514') return const AsgInvalid();

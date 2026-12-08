@@ -3710,4 +3710,172 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get upQuiz => 'কুইজ';
+
+  @override
+  String get clsAiHelp => 'এআই সহায়তা';
+
+  @override
+  String get clsStudy => 'পড়ার সহায়ক';
+
+  @override
+  String get consentAiGradingTitle => 'শিক্ষকদের জন্য এআই খসড়া';
+
+  @override
+  String get consentAiGradingDesc =>
+      'এআই মডেল শিক্ষার্থীদের উত্তর (নাম ছাড়া) পড়ে নম্বর ও কুইজ প্রশ্নের খসড়া দেবে। সিদ্ধান্ত সবসময় আপনার।';
+
+  @override
+  String get aiTitle => 'এই ক্লাসের এআই সহায়তা';
+
+  @override
+  String get aiIntro =>
+      'তিনটিই বন্ধ থাকে, আপনি চালু না করা পর্যন্ত। এআই শুধু খসড়া লেখে। প্রতিটি আপনি নেবেন বা বাদ দেবেন।';
+
+  @override
+  String get aiGrading => 'নম্বরের খসড়া';
+
+  @override
+  String get aiGradingDesc =>
+      'লেখা উত্তরের জন্য নম্বর ও মন্তব্য সুপারিশ করে। নাম কখনো পাঠানো হয় না।';
+
+  @override
+  String get aiQuizOpt => 'প্রশ্নের খসড়া';
+
+  @override
+  String get aiQuizDesc =>
+      'কুইজের প্রশ্ন খসড়া করে। আপনি অনুমোদন না দিলে কিছু যোগ হয় না।';
+
+  @override
+  String get aiStudyOpt => 'শিক্ষার্থীদের পড়ার সহায়ক';
+
+  @override
+  String get aiStudyDesc =>
+      'শিক্ষার্থীরা এই ক্লাসের প্রকাশিত নোট ও পাঠ নিয়ে প্রশ্ন করতে পারবে।';
+
+  @override
+  String get aiNeedConsent =>
+      'আগে \"শিক্ষকদের জন্য এআই খসড়া\" সম্মতি দিতে হবে।';
+
+  @override
+  String get aiOpenPrivacy => 'গোপনীয়তা সেটিংস খুলুন';
+
+  @override
+  String aiUsageLine(String kind, String used, String limit) {
+    return '$kind: আজ $limit-এর মধ্যে $used ব্যবহার হয়েছে';
+  }
+
+  @override
+  String get aiKindGrade => 'নম্বরের খসড়া';
+
+  @override
+  String get aiKindQuiz => 'প্রশ্নের খসড়া';
+
+  @override
+  String get aiKindStudy => 'পড়ার প্রশ্ন';
+
+  @override
+  String get aiDraftBanner => 'এআই খসড়া। এটি শুধু সুপারিশ। সিদ্ধান্ত আপনার।';
+
+  @override
+  String get aiRequestDraft => 'এআইয়ের কাছে খসড়া চান';
+
+  @override
+  String get aiWaiting => 'এআই কাজ করছে। এক মিনিট লাগতে পারে।';
+
+  @override
+  String get aiRefresh => 'আবার দেখুন';
+
+  @override
+  String get aiAccept => 'এই নম্বর নিন';
+
+  @override
+  String get aiReject => 'খসড়া বাদ দিন';
+
+  @override
+  String get aiFailed => 'এআই খসড়া করতে পারেনি। নিজে নম্বর দিন।';
+
+  @override
+  String get aiFlagInjection =>
+      'এই উত্তরে এআইকে নির্দেশ দেওয়ার চেষ্টা আছে। মনোযোগ দিয়ে পড়ুন।';
+
+  @override
+  String get aiFlagClamped => 'এআইয়ের নম্বর সীমার বাইরে ছিল, ঠিক করা হয়েছে।';
+
+  @override
+  String get aiAcceptedNote =>
+      'প্রকাশিত নয় এমন নম্বর হিসেবে রাখা হয়েছে। আপনি প্রকাশ করলেই শিক্ষার্থীরা দেখবে।';
+
+  @override
+  String get aiDraftWithAi => 'এআই দিয়ে খসড়া করুন';
+
+  @override
+  String get aiTopic => 'বিষয়';
+
+  @override
+  String get aiCount => 'কয়টি প্রশ্ন (১ থেকে ১০)';
+
+  @override
+  String get aiKindMixed => 'মিশ্র';
+
+  @override
+  String get aiRequest => 'চান';
+
+  @override
+  String get aiQuizDraftTitle => 'প্রশ্নের খসড়া';
+
+  @override
+  String get aiApprove => 'প্রশ্নভান্ডারে যোগ করুন';
+
+  @override
+  String get aiApproved => 'যোগ হয়েছে';
+
+  @override
+  String get aiDiscardAll => 'সব বাদ দিন';
+
+  @override
+  String get aiDraftsNote =>
+      'আপনি অনুমোদন না দিলে কিছু যোগ হয় না। প্রতিটি উত্তর নিজে যাচাই করুন।';
+
+  @override
+  String get aiStudyTitle => 'পড়ার সহায়ক';
+
+  @override
+  String get aiStudyNote =>
+      'উত্তর শুধু এই ক্লাসের নোট ও পাঠ থেকে আসে। ভুল হতে পারে। শিক্ষকের সাথে যাচাই করুন।';
+
+  @override
+  String get aiStudyOff => 'শিক্ষক এই ক্লাসে এটি চালু করেননি।';
+
+  @override
+  String get aiYourQuestion => 'আপনার প্রশ্ন';
+
+  @override
+  String get aiAsk => 'প্রশ্ন করুন';
+
+  @override
+  String get aiSources => 'উৎস';
+
+  @override
+  String get aiNoAsks => 'এখনও কোনো প্রশ্ন নেই।';
+
+  @override
+  String get aiErrDisabled => 'এই ক্লাসে এআই সহায়তা বন্ধ আছে।';
+
+  @override
+  String get aiErrConsent => 'আগে গোপনীয়তা সেটিংসে আপনার সম্মতি দিতে হবে।';
+
+  @override
+  String get aiErrLimit => 'আজকের সীমা শেষ। আগামীকাল চেষ্টা করুন।';
+
+  @override
+  String get aiErrAlready => 'এর জন্য ইতিমধ্যে একটি খসড়া অপেক্ষায় আছে।';
+
+  @override
+  String get aiErrTopic => '৩ থেকে ৩০০ অক্ষরের একটি বিষয় লিখুন।';
+
+  @override
+  String get aiErrCount => '১ থেকে ১০টি প্রশ্ন বেছে নিন।';
+
+  @override
+  String get aiErrQuestion => '৩ থেকে ৫০০ অক্ষরের একটি প্রশ্ন লিখুন।';
 }

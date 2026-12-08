@@ -57,6 +57,13 @@ class _ClassHomeScreenState extends ConsumerState<ClassHomeScreen> {
           leading: BackButton(onPressed: () => context.go('/classes')),
           title: Text(c.title),
           actions: [
+            if (!c.canWrite)
+              IconButton(
+                key: const Key('openStudy'),
+                tooltip: l.clsStudy,
+                icon: const Icon(Icons.auto_awesome_outlined),
+                onPressed: () => context.push('/classes/${c.id}/study'),
+              ),
             IconButton(
               key: const Key('openLessons'),
               tooltip: l.clsLessons,
@@ -84,6 +91,8 @@ class _ClassHomeScreenState extends ConsumerState<ClassHomeScreen> {
                 } else if (v == 'archive') {
                   final ok = await confirmDialog(context, title: l.clsArchive, body: l.clsArchiveBody);
                   if (ok) await ctl.archive();
+                } else if (v == 'ai') {
+                  context.push('/classes/${c.id}/ai');
                 } else if (v == 'reset') {
                   await ctl.resetJoinCode();
                 } else if (v == 'toggle') {
@@ -92,6 +101,7 @@ class _ClassHomeScreenState extends ConsumerState<ClassHomeScreen> {
               },
               itemBuilder: (_) => [
                 if (c.isTeacher && !c.isArchived) ...[
+                  PopupMenuItem(key: const Key('menuAi'), value: 'ai', child: Text(l.clsAiHelp)),
                   PopupMenuItem(value: 'reset', child: Text(l.clsResetCode)),
                   PopupMenuItem(value: 'toggle', child: Text(l.clsJoinOn)),
                 ],

@@ -7042,6 +7042,318 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Quiz'**
   String get upQuiz;
+
+  /// No description provided for @clsAiHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'AI help'**
+  String get clsAiHelp;
+
+  /// No description provided for @clsStudy.
+  ///
+  /// In en, this message translates to:
+  /// **'Study helper'**
+  String get clsStudy;
+
+  /// No description provided for @consentAiGradingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'AI drafts for teachers'**
+  String get consentAiGradingTitle;
+
+  /// No description provided for @consentAiGradingDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Lets an AI model read students\' answers (without names) to suggest grades and quiz questions. You always decide.'**
+  String get consentAiGradingDesc;
+
+  /// No description provided for @aiTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'AI help for this class'**
+  String get aiTitle;
+
+  /// No description provided for @aiIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'All three are off until you turn them on. The AI only writes drafts. You accept or reject each one.'**
+  String get aiIntro;
+
+  /// No description provided for @aiGrading.
+  ///
+  /// In en, this message translates to:
+  /// **'Grade drafts'**
+  String get aiGrading;
+
+  /// No description provided for @aiGradingDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Suggests points and feedback for a text answer. Names are never sent.'**
+  String get aiGradingDesc;
+
+  /// No description provided for @aiQuizOpt.
+  ///
+  /// In en, this message translates to:
+  /// **'Question drafts'**
+  String get aiQuizOpt;
+
+  /// No description provided for @aiQuizDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Drafts quiz questions. Nothing is added until you approve it.'**
+  String get aiQuizDesc;
+
+  /// No description provided for @aiStudyOpt.
+  ///
+  /// In en, this message translates to:
+  /// **'Study helper for students'**
+  String get aiStudyOpt;
+
+  /// No description provided for @aiStudyDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Students can ask about this class\'s published notes and lessons.'**
+  String get aiStudyDesc;
+
+  /// No description provided for @aiNeedConsent.
+  ///
+  /// In en, this message translates to:
+  /// **'You need to give the \"AI drafts for teachers\" consent first.'**
+  String get aiNeedConsent;
+
+  /// No description provided for @aiOpenPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Open privacy settings'**
+  String get aiOpenPrivacy;
+
+  /// No description provided for @aiUsageLine.
+  ///
+  /// In en, this message translates to:
+  /// **'{kind}: {used} of {limit} used today'**
+  String aiUsageLine(String kind, String used, String limit);
+
+  /// No description provided for @aiKindGrade.
+  ///
+  /// In en, this message translates to:
+  /// **'Grade drafts'**
+  String get aiKindGrade;
+
+  /// No description provided for @aiKindQuiz.
+  ///
+  /// In en, this message translates to:
+  /// **'Question drafts'**
+  String get aiKindQuiz;
+
+  /// No description provided for @aiKindStudy.
+  ///
+  /// In en, this message translates to:
+  /// **'Study questions'**
+  String get aiKindStudy;
+
+  /// No description provided for @aiDraftBanner.
+  ///
+  /// In en, this message translates to:
+  /// **'AI draft. It is only a suggestion. You decide.'**
+  String get aiDraftBanner;
+
+  /// No description provided for @aiRequestDraft.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask AI for a draft'**
+  String get aiRequestDraft;
+
+  /// No description provided for @aiWaiting.
+  ///
+  /// In en, this message translates to:
+  /// **'The AI is working. This can take a minute.'**
+  String get aiWaiting;
+
+  /// No description provided for @aiRefresh.
+  ///
+  /// In en, this message translates to:
+  /// **'Check again'**
+  String get aiRefresh;
+
+  /// No description provided for @aiAccept.
+  ///
+  /// In en, this message translates to:
+  /// **'Use this grade'**
+  String get aiAccept;
+
+  /// No description provided for @aiReject.
+  ///
+  /// In en, this message translates to:
+  /// **'Discard draft'**
+  String get aiReject;
+
+  /// No description provided for @aiFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The AI could not make a draft. Please grade it yourself.'**
+  String get aiFailed;
+
+  /// No description provided for @aiFlagInjection.
+  ///
+  /// In en, this message translates to:
+  /// **'This answer contains text that tries to give orders to the AI. Read it carefully.'**
+  String get aiFlagInjection;
+
+  /// No description provided for @aiFlagClamped.
+  ///
+  /// In en, this message translates to:
+  /// **'The AI\'s points were out of range and were corrected.'**
+  String get aiFlagClamped;
+
+  /// No description provided for @aiAcceptedNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved as an unpublished grade. Students see it only after you publish.'**
+  String get aiAcceptedNote;
+
+  /// No description provided for @aiDraftWithAi.
+  ///
+  /// In en, this message translates to:
+  /// **'Draft with AI'**
+  String get aiDraftWithAi;
+
+  /// No description provided for @aiTopic.
+  ///
+  /// In en, this message translates to:
+  /// **'Topic'**
+  String get aiTopic;
+
+  /// No description provided for @aiCount.
+  ///
+  /// In en, this message translates to:
+  /// **'How many questions (1 to 10)'**
+  String get aiCount;
+
+  /// No description provided for @aiKindMixed.
+  ///
+  /// In en, this message translates to:
+  /// **'Mixed'**
+  String get aiKindMixed;
+
+  /// No description provided for @aiRequest.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask'**
+  String get aiRequest;
+
+  /// No description provided for @aiQuizDraftTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Question drafts'**
+  String get aiQuizDraftTitle;
+
+  /// No description provided for @aiApprove.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to question bank'**
+  String get aiApprove;
+
+  /// No description provided for @aiApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Added'**
+  String get aiApproved;
+
+  /// No description provided for @aiDiscardAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Discard all'**
+  String get aiDiscardAll;
+
+  /// No description provided for @aiDraftsNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is added until you approve a question. Check each answer yourself.'**
+  String get aiDraftsNote;
+
+  /// No description provided for @aiStudyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Study helper'**
+  String get aiStudyTitle;
+
+  /// No description provided for @aiStudyNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Answers come only from this class\'s notes and lessons. They can be wrong. Check with your teacher.'**
+  String get aiStudyNote;
+
+  /// No description provided for @aiStudyOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Your teacher has not turned this on for the class.'**
+  String get aiStudyOff;
+
+  /// No description provided for @aiYourQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Your question'**
+  String get aiYourQuestion;
+
+  /// No description provided for @aiAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask'**
+  String get aiAsk;
+
+  /// No description provided for @aiSources.
+  ///
+  /// In en, this message translates to:
+  /// **'Sources'**
+  String get aiSources;
+
+  /// No description provided for @aiNoAsks.
+  ///
+  /// In en, this message translates to:
+  /// **'No questions yet.'**
+  String get aiNoAsks;
+
+  /// No description provided for @aiErrDisabled.
+  ///
+  /// In en, this message translates to:
+  /// **'AI help is turned off for this class.'**
+  String get aiErrDisabled;
+
+  /// No description provided for @aiErrConsent.
+  ///
+  /// In en, this message translates to:
+  /// **'This needs your consent in Privacy settings first.'**
+  String get aiErrConsent;
+
+  /// No description provided for @aiErrLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'You have used today\'s limit. Try again tomorrow.'**
+  String get aiErrLimit;
+
+  /// No description provided for @aiErrAlready.
+  ///
+  /// In en, this message translates to:
+  /// **'There is already a draft waiting for this.'**
+  String get aiErrAlready;
+
+  /// No description provided for @aiErrTopic.
+  ///
+  /// In en, this message translates to:
+  /// **'Write a topic of 3 to 300 characters.'**
+  String get aiErrTopic;
+
+  /// No description provided for @aiErrCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose 1 to 10 questions.'**
+  String get aiErrCount;
+
+  /// No description provided for @aiErrQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Write a question of 3 to 500 characters.'**
+  String get aiErrQuestion;
 }
 
 class _AppLocalizationsDelegate
