@@ -94,6 +94,8 @@ select throws_ok($$ select public.post_announcement(pg_temp.id('class')::uuid, '
 reset role;
 select is((select count(*)::int from public.notifications where user_id = 'a0000000-0000-0000-0000-000000000001' and type = 'announcement'), 1, 'the student was notified');
 select is((select count(*)::int from public.notifications where user_id = 'a0000000-0000-0000-0000-000000000002' and type = 'announcement'), 0, 'a non-member was not');
+-- one transaction means now() never moves, so backdate the last visit to stand for 'before the post'
+update public.class_members set last_seen_at = now() - interval '1 minute' where class_id = pg_temp.id('class')::uuid;
 select pg_temp.as_user('a0000000-0000-0000-0000-000000000001');
 select is((select count(*)::int from public.class_announcements), 1, 'a member reads announcements');
 select is((select unread_count from public.my_classes()), 1, 'one unread');
