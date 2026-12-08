@@ -497,3 +497,47 @@ grant execute on function
   public.add_material(uuid, text, text, uuid, text, text, text, boolean), public.publish_material(uuid, boolean),
   public.delete_material(uuid), public.my_classes(), public.mark_class_seen(uuid), public.class_people(uuid)
   to authenticated;
+
+-- ------------------------------------------------------------------ files
+-- After the app uploads to class-files/<own id>/..., it registers the object here. scan_status
+-- starts as 'pending'; a material can only use the file once something sets it to 'clean'.
+create function public.register_class_file(p_key text)
+returns uuid
+language plpgsql security definer set search_path = ''
+as $$
+declare me uuid := public.forum_member(); meta jsonb; mime text; size bigint; fid uuid;
+begin
+  if not public.has_role('teacher') and not exists (
+       select 1 from public.class_members m where m.user_id = me and m.status = 'active' and m.role = 'ta') then
+    perform public.forum_fail('not_allowed');
+  end if;
+  if p_key is null or split_part(p_key, '/', 1) <> me::text then perform public.forum_fail('invalid_file'); end if;
+  select o.metadata into meta from storage.objects o where o.bucket_id = 'class-files' and o.name = p_key;
+  if not found then perform public.forum_fail('invalid_file'); end if;
+  mime := meta ->> 'mimetype'; size := (meta ->> 'size')::bigint;
+  if size is null or size > 20971520 then perform public.forum_fail('invalid_file'); end if;
+  insert into public.files (owner_id, bucket, storage_key, mime_type, size_bytes, scan_status)
+    values (me, 'class-files', p_key, mime, size, 'pending') returning id into fid;
+  return fid;
+end;
+$$;
+
+-- The storage path of a material's file, only for someone who may see that material and only
+-- when the file is clean. The app turns it into a short-lived signed link.
+create function public.class_material_file_key(p_material uuid)
+returns text
+language plpgsql stable security definer set search_path = ''
+as $$
+declare k text;
+begin
+  perform public.forum_member();
+  select f.storage_key into k
+    from public.class_materials m join public.files f on f.id = m.file_id
+   where m.id = p_material and m.deleted_at is null and f.scan_status = 'clean' and f.bucket = 'class-files'
+     and (public.is_class_writer(m.class_id) or (m.is_published and public.is_class_member(m.class_id)));
+  if k is null then perform public.forum_fail('not_found'); end if;
+  return k;
+end;
+$$;
+revoke all on function public.register_class_file(text), public.class_material_file_key(uuid) from public, anon;
+grant execute on function public.register_class_file(text), public.class_material_file_key(uuid) to authenticated;
