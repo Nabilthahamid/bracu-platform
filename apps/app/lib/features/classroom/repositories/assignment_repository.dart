@@ -19,6 +19,10 @@ AssignmentError mapAssignmentError(Object error) {
     if (m == 'late_not_allowed') return const AsgLateNotAllowed();
     if (m == 'already_submitted' || m == 'already_graded') return const AsgAlreadySubmitted();
     if (m == 'class_archived') return const AsgArchived();
+    if (m == 'not_open') return const AsgNotOpen();
+    if (m == 'attempts_used') return const AsgAttemptsUsed();
+    if (m == 'in_use' || m == 'has_attempts') return const AsgInUse();
+    if (m == 'not_published') return const AsgNotPublished();
     if (m == 'invalid_file') return const AsgFileRejected();
     if (m.startsWith('invalid_')) return AsgInvalid(m.substring(8));
     if (error.code == '22023' || error.code == '23514') return const AsgInvalid();

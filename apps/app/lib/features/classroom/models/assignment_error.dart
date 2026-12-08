@@ -53,3 +53,23 @@ class AsgUnknown extends AssignmentError {
   const AsgUnknown([this.detail]);
   final String? detail;
 }
+
+/// A quiz that is not open yet.
+class AsgNotOpen extends AssignmentError {
+  const AsgNotOpen();
+}
+
+/// Every attempt of a quiz has been used.
+class AsgAttemptsUsed extends AssignmentError {
+  const AsgAttemptsUsed();
+}
+
+/// A question or quiz cannot change because answers already exist.
+class AsgInUse extends AssignmentError {
+  const AsgInUse();
+}
+
+/// A result that the teacher has not published yet.
+class AsgNotPublished extends AssignmentError {
+  const AsgNotPublished();
+}

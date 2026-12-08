@@ -41,13 +41,15 @@ class _State extends ConsumerState<UpcomingScreen> {
                           Card(
                             child: ListTile(
                               key: Key('up-${i.id}'),
-                              leading: Icon(i.kind == 'exam' ? Icons.event_note_outlined : Icons.assignment_outlined),
+                              leading: Icon(switch (i.kind) { 'exam' => Icons.event_note_outlined, 'quiz' => Icons.quiz_outlined, _ => Icons.assignment_outlined }),
                               title: Text(i.title),
                               subtitle: Text('${i.courseCode} · ${formatWhen(context, i.whenAt)}'),
-                              trailing: i.done ? Chip(label: Text(l.upDone)) : Text(i.kind == 'exam' ? l.upExam : l.upAssignment),
-                              onTap: () => context.push(i.kind == 'exam'
-                                  ? '/classes/${i.classId}'
-                                  : '/classes/${i.classId}/assignments/${i.id}'),
+                              trailing: i.done ? Chip(label: Text(l.upDone)) : Text(switch (i.kind) { 'exam' => l.upExam, 'quiz' => l.upQuiz, _ => l.upAssignment }),
+                              onTap: () => context.push(switch (i.kind) {
+                                'exam' => '/classes/${i.classId}',
+                                'quiz' => '/classes/${i.classId}/quizzes/${i.id}',
+                                _ => '/classes/${i.classId}/assignments/${i.id}',
+                              }),
                             ),
                           ),
                       ],

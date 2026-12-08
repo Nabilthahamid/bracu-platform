@@ -85,7 +85,7 @@ class _State extends ConsumerState<GradebookScreen> {
           Card(
             child: ListTile(
               key: Key('gb-${i.id}'),
-              leading: Icon(i.kind == 'exam' ? Icons.event_note_outlined : Icons.assignment_outlined),
+              leading: Icon(switch (i.kind) { 'exam' => Icons.event_note_outlined, 'quiz' => Icons.quiz_outlined, _ => Icons.assignment_outlined }),
               title: Text(i.title),
               subtitle: Text([
                 formatWhen(context, i.whenAt),

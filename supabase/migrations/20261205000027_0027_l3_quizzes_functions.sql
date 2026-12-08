@@ -156,7 +156,7 @@ $$;
 -- ------------------------------------------------------------------ question bank
 create function public.l3_check_question(p_kind text, p_prompt text, p_options jsonb, p_correct text, p_expl text)
 returns void
-language plpgsql immutable set search_path = ''
+language plpgsql stable set search_path = ''
 as $$
 declare n int;
 begin
@@ -241,7 +241,7 @@ $$;
 -- ------------------------------------------------------------------ quizzes
 create function public.l3_check_quiz(p_title text, p_instr text, p_minutes int, p_opens timestamptz, p_closes timestamptz, p_attempts int)
 returns void
-language plpgsql immutable set search_path = ''
+language plpgsql stable set search_path = ''
 as $$
 begin
   if char_length(btrim(coalesce(p_title, ''))) not between 1 and 200 then perform public.forum_fail('invalid_title'); end if;

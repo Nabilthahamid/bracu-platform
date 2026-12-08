@@ -13,6 +13,10 @@ String asgErrorText(AppLocalizations l, AssignmentError e) => switch (e) {
   AsgNotAllowed() => l.clsErrNotAllowed,
   AsgNotFound() => l.clsErrNotFound,
   AsgArchived() => l.clsErrArchived,
+  AsgNotOpen() => l.qzErrNotOpen,
+  AsgAttemptsUsed() => l.qzErrAttempts,
+  AsgInUse() => l.qzErrInUse,
+  AsgNotPublished() => l.qzErrNotPublished,
   AsgNetwork() => l.clsErrNetwork,
   AsgUnknown() => l.clsErrUnknown,
   AsgInvalid(:final field) => switch (field) {
@@ -24,6 +28,12 @@ String asgErrorText(AppLocalizations l, AssignmentError e) => switch (e) {
     'max_points' => l.asgErrMax,
     'date' => l.asgErrDate,
     'duration' => l.asgErrDuration,
+    'options' => l.qzErrOptions,
+    'correct' => l.qzErrCorrect,
+    'prompt' => l.qzErrPrompt,
+    'window' => l.qzErrWindow,
+    'items' => l.qzErrItems,
+    'link' => l.qzErrLink,
     _ => l.asgErrGeneric,
   },
 };

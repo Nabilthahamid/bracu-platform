@@ -6484,6 +6484,564 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Due dates and exams'**
   String get hubUpcomingSub;
+
+  /// No description provided for @clsLessons.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons'**
+  String get clsLessons;
+
+  /// No description provided for @clsQuizzes.
+  ///
+  /// In en, this message translates to:
+  /// **'Quizzes'**
+  String get clsQuizzes;
+
+  /// No description provided for @clsQuestionBank.
+  ///
+  /// In en, this message translates to:
+  /// **'Question bank'**
+  String get clsQuestionBank;
+
+  /// No description provided for @lzTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons'**
+  String get lzTitle;
+
+  /// No description provided for @lzEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No lessons yet.'**
+  String get lzEmpty;
+
+  /// No description provided for @lzAddModule.
+  ///
+  /// In en, this message translates to:
+  /// **'Add module'**
+  String get lzAddModule;
+
+  /// No description provided for @lzModuleName.
+  ///
+  /// In en, this message translates to:
+  /// **'Module name'**
+  String get lzModuleName;
+
+  /// No description provided for @lzAddLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Add lesson'**
+  String get lzAddLesson;
+
+  /// No description provided for @lzLessonTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Lesson title'**
+  String get lzLessonTitle;
+
+  /// No description provided for @lzKindText.
+  ///
+  /// In en, this message translates to:
+  /// **'Text'**
+  String get lzKindText;
+
+  /// No description provided for @lzKindLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Link'**
+  String get lzKindLink;
+
+  /// No description provided for @lzBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Lesson text'**
+  String get lzBody;
+
+  /// No description provided for @lzUrl.
+  ///
+  /// In en, this message translates to:
+  /// **'Link (https://...)'**
+  String get lzUrl;
+
+  /// No description provided for @lzPublish.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish'**
+  String get lzPublish;
+
+  /// No description provided for @lzUnpublish.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide'**
+  String get lzUnpublish;
+
+  /// No description provided for @lzDraft.
+  ///
+  /// In en, this message translates to:
+  /// **'Draft'**
+  String get lzDraft;
+
+  /// No description provided for @lzMarkDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark as done'**
+  String get lzMarkDone;
+
+  /// No description provided for @lzOpenLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Open link'**
+  String get lzOpenLink;
+
+  /// No description provided for @lzDeleteModule.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete module'**
+  String get lzDeleteModule;
+
+  /// No description provided for @lzProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {total} lessons done'**
+  String lzProgress(String done, String total);
+
+  /// No description provided for @qzProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {total} quizzes done'**
+  String qzProgress(String done, String total);
+
+  /// No description provided for @qzTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Quizzes'**
+  String get qzTitle;
+
+  /// No description provided for @qzEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No quizzes yet.'**
+  String get qzEmpty;
+
+  /// No description provided for @qzNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New quiz'**
+  String get qzNew;
+
+  /// No description provided for @qzFieldTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Title'**
+  String get qzFieldTitle;
+
+  /// No description provided for @qzFieldInstr.
+  ///
+  /// In en, this message translates to:
+  /// **'Instructions'**
+  String get qzFieldInstr;
+
+  /// No description provided for @qzDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'Minutes allowed'**
+  String get qzDuration;
+
+  /// No description provided for @qzOpens.
+  ///
+  /// In en, this message translates to:
+  /// **'Opens'**
+  String get qzOpens;
+
+  /// No description provided for @qzCloses.
+  ///
+  /// In en, this message translates to:
+  /// **'Closes'**
+  String get qzCloses;
+
+  /// No description provided for @qzAttemptsField.
+  ///
+  /// In en, this message translates to:
+  /// **'Attempts allowed'**
+  String get qzAttemptsField;
+
+  /// No description provided for @qzShowAnswers.
+  ///
+  /// In en, this message translates to:
+  /// **'Show correct answers after the quiz closes'**
+  String get qzShowAnswers;
+
+  /// No description provided for @qzPick.
+  ///
+  /// In en, this message translates to:
+  /// **'Questions in this quiz'**
+  String get qzPick;
+
+  /// No description provided for @qzPointsEach.
+  ///
+  /// In en, this message translates to:
+  /// **'Points'**
+  String get qzPointsEach;
+
+  /// No description provided for @qzSaveDraft.
+  ///
+  /// In en, this message translates to:
+  /// **'Save as draft'**
+  String get qzSaveDraft;
+
+  /// No description provided for @qzSavePublish.
+  ///
+  /// In en, this message translates to:
+  /// **'Save and publish'**
+  String get qzSavePublish;
+
+  /// No description provided for @qzPublish.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish quiz'**
+  String get qzPublish;
+
+  /// No description provided for @qzClose.
+  ///
+  /// In en, this message translates to:
+  /// **'Close quiz'**
+  String get qzClose;
+
+  /// No description provided for @qzDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete quiz'**
+  String get qzDelete;
+
+  /// No description provided for @qzStatusDraft.
+  ///
+  /// In en, this message translates to:
+  /// **'Draft'**
+  String get qzStatusDraft;
+
+  /// No description provided for @qzStatusPublished.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get qzStatusPublished;
+
+  /// No description provided for @qzStatusClosed.
+  ///
+  /// In en, this message translates to:
+  /// **'Closed'**
+  String get qzStatusClosed;
+
+  /// No description provided for @qzStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start quiz'**
+  String get qzStart;
+
+  /// No description provided for @qzResume.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue attempt'**
+  String get qzResume;
+
+  /// No description provided for @qzNotOpenYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Not open now'**
+  String get qzNotOpenYet;
+
+  /// No description provided for @qzOpensAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Opens {when}'**
+  String qzOpensAt(String when);
+
+  /// No description provided for @qzClosesAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Closes {when}'**
+  String qzClosesAt(String when);
+
+  /// No description provided for @qzMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} minutes'**
+  String qzMinutes(String n);
+
+  /// No description provided for @qzAttemptLine.
+  ///
+  /// In en, this message translates to:
+  /// **'Attempt {n}'**
+  String qzAttemptLine(String n);
+
+  /// No description provided for @qzScore.
+  ///
+  /// In en, this message translates to:
+  /// **'{a} / {b}'**
+  String qzScore(String a, String b);
+
+  /// No description provided for @qzPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for your teacher'**
+  String get qzPending;
+
+  /// No description provided for @qzInProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'In progress'**
+  String get qzInProgress;
+
+  /// No description provided for @qzReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Review'**
+  String get qzReview;
+
+  /// No description provided for @qzTimeLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'Time left: {t}'**
+  String qzTimeLeft(String t);
+
+  /// No description provided for @qzSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit quiz'**
+  String get qzSubmit;
+
+  /// No description provided for @qzSubmitConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit now? You cannot change your answers afterwards.'**
+  String get qzSubmitConfirm;
+
+  /// No description provided for @qzSubmitted.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted'**
+  String get qzSubmitted;
+
+  /// No description provided for @qzSaveFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The last answer could not be saved. Check your connection.'**
+  String get qzSaveFailed;
+
+  /// No description provided for @qzTimeUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Time is up. Your saved answers were submitted.'**
+  String get qzTimeUp;
+
+  /// No description provided for @qzResultHidden.
+  ///
+  /// In en, this message translates to:
+  /// **'Your result will show when your teacher publishes it.'**
+  String get qzResultHidden;
+
+  /// No description provided for @qzTrue.
+  ///
+  /// In en, this message translates to:
+  /// **'True'**
+  String get qzTrue;
+
+  /// No description provided for @qzFalse.
+  ///
+  /// In en, this message translates to:
+  /// **'False'**
+  String get qzFalse;
+
+  /// No description provided for @qzYourAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Your answer'**
+  String get qzYourAnswer;
+
+  /// No description provided for @qzCorrectAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct answer'**
+  String get qzCorrectAnswer;
+
+  /// No description provided for @qzNeedsGrading.
+  ///
+  /// In en, this message translates to:
+  /// **'Needs grading'**
+  String get qzNeedsGrading;
+
+  /// No description provided for @qzSavePoints.
+  ///
+  /// In en, this message translates to:
+  /// **'Save points'**
+  String get qzSavePoints;
+
+  /// No description provided for @qzPoints.
+  ///
+  /// In en, this message translates to:
+  /// **'Points'**
+  String get qzPoints;
+
+  /// No description provided for @qzFeedback.
+  ///
+  /// In en, this message translates to:
+  /// **'Feedback'**
+  String get qzFeedback;
+
+  /// No description provided for @qzPublishResults.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish results'**
+  String get qzPublishResults;
+
+  /// No description provided for @qzPublishedN.
+  ///
+  /// In en, this message translates to:
+  /// **'Results published to {n} students'**
+  String qzPublishedN(String n);
+
+  /// No description provided for @qzAttemptsList.
+  ///
+  /// In en, this message translates to:
+  /// **'Attempts'**
+  String get qzAttemptsList;
+
+  /// No description provided for @qzNoAttempts.
+  ///
+  /// In en, this message translates to:
+  /// **'No attempts yet.'**
+  String get qzNoAttempts;
+
+  /// No description provided for @qzBankEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No questions yet.'**
+  String get qzBankEmpty;
+
+  /// No description provided for @qzAddQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Add question'**
+  String get qzAddQuestion;
+
+  /// No description provided for @qzQKind.
+  ///
+  /// In en, this message translates to:
+  /// **'Type'**
+  String get qzQKind;
+
+  /// No description provided for @qzKindMcq.
+  ///
+  /// In en, this message translates to:
+  /// **'Multiple choice'**
+  String get qzKindMcq;
+
+  /// No description provided for @qzKindTf.
+  ///
+  /// In en, this message translates to:
+  /// **'True or false'**
+  String get qzKindTf;
+
+  /// No description provided for @qzKindShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Short answer'**
+  String get qzKindShort;
+
+  /// No description provided for @qzPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Question'**
+  String get qzPrompt;
+
+  /// No description provided for @qzOption.
+  ///
+  /// In en, this message translates to:
+  /// **'Option {n}'**
+  String qzOption(String n);
+
+  /// No description provided for @qzAddOption.
+  ///
+  /// In en, this message translates to:
+  /// **'Add option'**
+  String get qzAddOption;
+
+  /// No description provided for @qzModelAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Model answer (only you see it)'**
+  String get qzModelAnswer;
+
+  /// No description provided for @qzExplanation.
+  ///
+  /// In en, this message translates to:
+  /// **'Explanation (shown after the quiz, if allowed)'**
+  String get qzExplanation;
+
+  /// No description provided for @qzErrNotOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'This quiz is not open right now.'**
+  String get qzErrNotOpen;
+
+  /// No description provided for @qzErrAttempts.
+  ///
+  /// In en, this message translates to:
+  /// **'You have used all your attempts.'**
+  String get qzErrAttempts;
+
+  /// No description provided for @qzErrInUse.
+  ///
+  /// In en, this message translates to:
+  /// **'This cannot change because students already answered.'**
+  String get qzErrInUse;
+
+  /// No description provided for @qzErrNotPublished.
+  ///
+  /// In en, this message translates to:
+  /// **'The result is not published yet.'**
+  String get qzErrNotPublished;
+
+  /// No description provided for @qzErrOptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Give 2 to 6 options, none empty.'**
+  String get qzErrOptions;
+
+  /// No description provided for @qzErrCorrect.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose the correct answer.'**
+  String get qzErrCorrect;
+
+  /// No description provided for @qzErrPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the question.'**
+  String get qzErrPrompt;
+
+  /// No description provided for @qzErrWindow.
+  ///
+  /// In en, this message translates to:
+  /// **'The closing time must be after the opening time, and in the future.'**
+  String get qzErrWindow;
+
+  /// No description provided for @qzErrItems.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick at least one question and give each some points.'**
+  String get qzErrItems;
+
+  /// No description provided for @qzErrLink.
+  ///
+  /// In en, this message translates to:
+  /// **'The link must start with https://'**
+  String get qzErrLink;
+
+  /// No description provided for @upQuiz.
+  ///
+  /// In en, this message translates to:
+  /// **'Quiz'**
+  String get upQuiz;
 }
 
 class _AppLocalizationsDelegate

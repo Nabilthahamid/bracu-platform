@@ -58,6 +58,18 @@ class _ClassHomeScreenState extends ConsumerState<ClassHomeScreen> {
           title: Text(c.title),
           actions: [
             IconButton(
+              key: const Key('openLessons'),
+              tooltip: l.clsLessons,
+              icon: const Icon(Icons.menu_book_outlined),
+              onPressed: () => context.push('/classes/${c.id}/lessons'),
+            ),
+            IconButton(
+              key: const Key('openQuizzes'),
+              tooltip: l.clsQuizzes,
+              icon: const Icon(Icons.quiz_outlined),
+              onPressed: () => context.push('/classes/${c.id}/quizzes'),
+            ),
+            IconButton(
               key: const Key('openGradebook'),
               tooltip: l.gbTitle,
               icon: const Icon(Icons.grading_outlined),

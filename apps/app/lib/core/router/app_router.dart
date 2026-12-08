@@ -72,6 +72,13 @@ import '../../features/classroom/views/gradebook_screen.dart';
 import '../../features/classroom/views/grading_screen.dart';
 import '../../features/classroom/views/score_entry_screen.dart';
 import '../../features/classroom/views/upcoming_screen.dart';
+import '../../features/classroom/views/attempt_screen.dart';
+import '../../features/classroom/views/lessons_screen.dart';
+import '../../features/classroom/views/question_bank_screen.dart';
+import '../../features/classroom/views/quiz_detail_screen.dart';
+import '../../features/classroom/views/quiz_editor_screen.dart';
+import '../../features/classroom/views/quizzes_screen.dart';
+import '../../features/classroom/views/review_screen.dart';
 import 'app_shell.dart';
 
 /// Builds the router. Signed-out people are sent to /sign-in when they ask for /account,
@@ -283,6 +290,43 @@ GoRouter buildRouter(Ref ref) {
             path: '/classes/:id/assignment/new',
             builder: (context, state) =>
                 AssignmentEditorScreen(classId: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/classes/:id/lessons',
+            builder: (context, state) => LessonsScreen(classId: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/classes/:id/questions',
+            builder: (context, state) => QuestionBankScreen(classId: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/classes/:id/quizzes',
+            builder: (context, state) => QuizzesScreen(classId: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/classes/:id/quiz/new',
+            builder: (context, state) => QuizEditorScreen(classId: state.pathParameters['id']!),
+          ),
+          GoRoute(
+            path: '/classes/:id/quizzes/:qid',
+            builder: (context, state) =>
+                QuizDetailScreen(classId: state.pathParameters['id']!, quizId: state.pathParameters['qid']!),
+          ),
+          GoRoute(
+            path: '/classes/:id/quizzes/:qid/attempt/:aid',
+            builder: (context, state) => AttemptScreen(
+              classId: state.pathParameters['id']!,
+              quizId: state.pathParameters['qid']!,
+              attemptId: state.pathParameters['aid']!,
+            ),
+          ),
+          GoRoute(
+            path: '/classes/:id/quizzes/:qid/review/:aid',
+            builder: (context, state) => ReviewScreen(
+              classId: state.pathParameters['id']!,
+              quizId: state.pathParameters['qid']!,
+              attemptId: state.pathParameters['aid']!,
+            ),
           ),
           GoRoute(
             path: '/classes/:id/assignments/:aid',

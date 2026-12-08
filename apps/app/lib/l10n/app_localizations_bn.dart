@@ -3410,4 +3410,304 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get hubUpcomingSub => 'জমার সময় ও পরীক্ষা';
+
+  @override
+  String get clsLessons => 'পাঠ';
+
+  @override
+  String get clsQuizzes => 'কুইজ';
+
+  @override
+  String get clsQuestionBank => 'প্রশ্নভান্ডার';
+
+  @override
+  String get lzTitle => 'পাঠ';
+
+  @override
+  String get lzEmpty => 'এখনও কোনো পাঠ নেই।';
+
+  @override
+  String get lzAddModule => 'মডিউল যোগ করুন';
+
+  @override
+  String get lzModuleName => 'মডিউলের নাম';
+
+  @override
+  String get lzAddLesson => 'পাঠ যোগ করুন';
+
+  @override
+  String get lzLessonTitle => 'পাঠের শিরোনাম';
+
+  @override
+  String get lzKindText => 'লেখা';
+
+  @override
+  String get lzKindLink => 'লিংক';
+
+  @override
+  String get lzBody => 'পাঠের লেখা';
+
+  @override
+  String get lzUrl => 'লিংক (https://...)';
+
+  @override
+  String get lzPublish => 'প্রকাশ করুন';
+
+  @override
+  String get lzUnpublish => 'লুকান';
+
+  @override
+  String get lzDraft => 'খসড়া';
+
+  @override
+  String get lzMarkDone => 'শেষ হয়েছে চিহ্নিত করুন';
+
+  @override
+  String get lzOpenLink => 'লিংক খুলুন';
+
+  @override
+  String get lzDeleteModule => 'মডিউল মুছুন';
+
+  @override
+  String lzProgress(String done, String total) {
+    return '$totalটির মধ্যে $doneটি পাঠ শেষ';
+  }
+
+  @override
+  String qzProgress(String done, String total) {
+    return '$totalটির মধ্যে $doneটি কুইজ শেষ';
+  }
+
+  @override
+  String get qzTitle => 'কুইজ';
+
+  @override
+  String get qzEmpty => 'এখনও কোনো কুইজ নেই।';
+
+  @override
+  String get qzNew => 'নতুন কুইজ';
+
+  @override
+  String get qzFieldTitle => 'শিরোনাম';
+
+  @override
+  String get qzFieldInstr => 'নির্দেশনা';
+
+  @override
+  String get qzDuration => 'কত মিনিট সময়';
+
+  @override
+  String get qzOpens => 'শুরু';
+
+  @override
+  String get qzCloses => 'শেষ';
+
+  @override
+  String get qzAttemptsField => 'কতবার দেওয়া যাবে';
+
+  @override
+  String get qzShowAnswers => 'কুইজ শেষ হলে সঠিক উত্তর দেখান';
+
+  @override
+  String get qzPick => 'এই কুইজের প্রশ্ন';
+
+  @override
+  String get qzPointsEach => 'নম্বর';
+
+  @override
+  String get qzSaveDraft => 'খসড়া হিসেবে রাখুন';
+
+  @override
+  String get qzSavePublish => 'রেখে প্রকাশ করুন';
+
+  @override
+  String get qzPublish => 'কুইজ প্রকাশ করুন';
+
+  @override
+  String get qzClose => 'কুইজ বন্ধ করুন';
+
+  @override
+  String get qzDelete => 'কুইজ মুছুন';
+
+  @override
+  String get qzStatusDraft => 'খসড়া';
+
+  @override
+  String get qzStatusPublished => 'চালু';
+
+  @override
+  String get qzStatusClosed => 'বন্ধ';
+
+  @override
+  String get qzStart => 'কুইজ শুরু করুন';
+
+  @override
+  String get qzResume => 'চলমান চেষ্টা চালিয়ে যান';
+
+  @override
+  String get qzNotOpenYet => 'এখন চালু নেই';
+
+  @override
+  String qzOpensAt(String when) {
+    return 'শুরু $when';
+  }
+
+  @override
+  String qzClosesAt(String when) {
+    return 'শেষ $when';
+  }
+
+  @override
+  String qzMinutes(String n) {
+    return '$n মিনিট';
+  }
+
+  @override
+  String qzAttemptLine(String n) {
+    return 'চেষ্টা $n';
+  }
+
+  @override
+  String qzScore(String a, String b) {
+    return '$a / $b';
+  }
+
+  @override
+  String get qzPending => 'শিক্ষকের জন্য অপেক্ষা';
+
+  @override
+  String get qzInProgress => 'চলছে';
+
+  @override
+  String get qzReview => 'দেখুন';
+
+  @override
+  String qzTimeLeft(String t) {
+    return 'সময় বাকি: $t';
+  }
+
+  @override
+  String get qzSubmit => 'কুইজ জমা দিন';
+
+  @override
+  String get qzSubmitConfirm => 'এখন জমা দেবেন? পরে উত্তর বদলানো যাবে না।';
+
+  @override
+  String get qzSubmitted => 'জমা হয়েছে';
+
+  @override
+  String get qzSaveFailed => 'শেষ উত্তরটি সংরক্ষণ করা যায়নি। সংযোগ দেখুন।';
+
+  @override
+  String get qzTimeUp => 'সময় শেষ। সংরক্ষিত উত্তর জমা হয়েছে।';
+
+  @override
+  String get qzResultHidden => 'শিক্ষক প্রকাশ করলে আপনার ফল দেখা যাবে।';
+
+  @override
+  String get qzTrue => 'সত্য';
+
+  @override
+  String get qzFalse => 'মিথ্যা';
+
+  @override
+  String get qzYourAnswer => 'আপনার উত্তর';
+
+  @override
+  String get qzCorrectAnswer => 'সঠিক উত্তর';
+
+  @override
+  String get qzNeedsGrading => 'নম্বর দিতে হবে';
+
+  @override
+  String get qzSavePoints => 'নম্বর রাখুন';
+
+  @override
+  String get qzPoints => 'নম্বর';
+
+  @override
+  String get qzFeedback => 'মন্তব্য';
+
+  @override
+  String get qzPublishResults => 'ফল প্রকাশ করুন';
+
+  @override
+  String qzPublishedN(String n) {
+    return '$n জন শিক্ষার্থীর ফল প্রকাশ হয়েছে';
+  }
+
+  @override
+  String get qzAttemptsList => 'চেষ্টাসমূহ';
+
+  @override
+  String get qzNoAttempts => 'এখনও কেউ চেষ্টা করেনি।';
+
+  @override
+  String get qzBankEmpty => 'এখনও কোনো প্রশ্ন নেই।';
+
+  @override
+  String get qzAddQuestion => 'প্রশ্ন যোগ করুন';
+
+  @override
+  String get qzQKind => 'ধরন';
+
+  @override
+  String get qzKindMcq => 'বহুনির্বাচনী';
+
+  @override
+  String get qzKindTf => 'সত্য বা মিথ্যা';
+
+  @override
+  String get qzKindShort => 'সংক্ষিপ্ত উত্তর';
+
+  @override
+  String get qzPrompt => 'প্রশ্ন';
+
+  @override
+  String qzOption(String n) {
+    return 'বিকল্প $n';
+  }
+
+  @override
+  String get qzAddOption => 'বিকল্প যোগ করুন';
+
+  @override
+  String get qzModelAnswer => 'আদর্শ উত্তর (শুধু আপনি দেখবেন)';
+
+  @override
+  String get qzExplanation => 'ব্যাখ্যা (অনুমতি থাকলে কুইজের পরে দেখাবে)';
+
+  @override
+  String get qzErrNotOpen => 'এই কুইজ এখন চালু নেই।';
+
+  @override
+  String get qzErrAttempts => 'আপনার সব চেষ্টা শেষ।';
+
+  @override
+  String get qzErrInUse =>
+      'শিক্ষার্থীরা উত্তর দিয়ে ফেলেছে, তাই বদলানো যাবে না।';
+
+  @override
+  String get qzErrNotPublished => 'ফল এখনও প্রকাশ হয়নি।';
+
+  @override
+  String get qzErrOptions => '২ থেকে ৬টি বিকল্প দিন, কোনোটি ফাঁকা নয়।';
+
+  @override
+  String get qzErrCorrect => 'সঠিক উত্তর বেছে নিন।';
+
+  @override
+  String get qzErrPrompt => 'প্রশ্নটি লিখুন।';
+
+  @override
+  String get qzErrWindow => 'শেষের সময় শুরুর পরে এবং ভবিষ্যতে হতে হবে।';
+
+  @override
+  String get qzErrItems => 'অন্তত একটি প্রশ্ন বেছে প্রতিটির নম্বর দিন।';
+
+  @override
+  String get qzErrLink => 'লিংক https:// দিয়ে শুরু হতে হবে।';
+
+  @override
+  String get upQuiz => 'কুইজ';
 }

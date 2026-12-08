@@ -1418,5 +1418,177 @@
   "upExam": "Exam",
   "upAssignment": "Assignment",
   "hubUpcoming": "Upcoming",
-  "hubUpcomingSub": "Due dates and exams"
+  "hubUpcomingSub": "Due dates and exams",
+  "clsLessons": "Lessons",
+  "clsQuizzes": "Quizzes",
+  "clsQuestionBank": "Question bank",
+  "lzTitle": "Lessons",
+  "lzEmpty": "No lessons yet.",
+  "lzAddModule": "Add module",
+  "lzModuleName": "Module name",
+  "lzAddLesson": "Add lesson",
+  "lzLessonTitle": "Lesson title",
+  "lzKindText": "Text",
+  "lzKindLink": "Link",
+  "lzBody": "Lesson text",
+  "lzUrl": "Link (https://...)",
+  "lzPublish": "Publish",
+  "lzUnpublish": "Hide",
+  "lzDraft": "Draft",
+  "lzMarkDone": "Mark as done",
+  "lzOpenLink": "Open link",
+  "lzDeleteModule": "Delete module",
+  "lzProgress": "{done} of {total} lessons done",
+  "@lzProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "qzProgress": "{done} of {total} quizzes done",
+  "@qzProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "qzTitle": "Quizzes",
+  "qzEmpty": "No quizzes yet.",
+  "qzNew": "New quiz",
+  "qzFieldTitle": "Title",
+  "qzFieldInstr": "Instructions",
+  "qzDuration": "Minutes allowed",
+  "qzOpens": "Opens",
+  "qzCloses": "Closes",
+  "qzAttemptsField": "Attempts allowed",
+  "qzShowAnswers": "Show correct answers after the quiz closes",
+  "qzPick": "Questions in this quiz",
+  "qzPointsEach": "Points",
+  "qzSaveDraft": "Save as draft",
+  "qzSavePublish": "Save and publish",
+  "qzPublish": "Publish quiz",
+  "qzClose": "Close quiz",
+  "qzDelete": "Delete quiz",
+  "qzStatusDraft": "Draft",
+  "qzStatusPublished": "Open",
+  "qzStatusClosed": "Closed",
+  "qzStart": "Start quiz",
+  "qzResume": "Continue attempt",
+  "qzNotOpenYet": "Not open now",
+  "qzOpensAt": "Opens {when}",
+  "@qzOpensAt": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "qzClosesAt": "Closes {when}",
+  "@qzClosesAt": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "qzMinutes": "{n} minutes",
+  "@qzMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "qzAttemptLine": "Attempt {n}",
+  "@qzAttemptLine": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "qzScore": "{a} / {b}",
+  "@qzScore": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "qzPending": "Waiting for your teacher",
+  "qzInProgress": "In progress",
+  "qzReview": "Review",
+  "qzTimeLeft": "Time left: {t}",
+  "@qzTimeLeft": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "qzSubmit": "Submit quiz",
+  "qzSubmitConfirm": "Submit now? You cannot change your answers afterwards.",
+  "qzSubmitted": "Submitted",
+  "qzSaveFailed": "The last answer could not be saved. Check your connection.",
+  "qzTimeUp": "Time is up. Your saved answers were submitted.",
+  "qzResultHidden": "Your result will show when your teacher publishes it.",
+  "qzTrue": "True",
+  "qzFalse": "False",
+  "qzYourAnswer": "Your answer",
+  "qzCorrectAnswer": "Correct answer",
+  "qzNeedsGrading": "Needs grading",
+  "qzSavePoints": "Save points",
+  "qzPoints": "Points",
+  "qzFeedback": "Feedback",
+  "qzPublishResults": "Publish results",
+  "qzPublishedN": "Results published to {n} students",
+  "@qzPublishedN": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "qzAttemptsList": "Attempts",
+  "qzNoAttempts": "No attempts yet.",
+  "qzBankEmpty": "No questions yet.",
+  "qzAddQuestion": "Add question",
+  "qzQKind": "Type",
+  "qzKindMcq": "Multiple choice",
+  "qzKindTf": "True or false",
+  "qzKindShort": "Short answer",
+  "qzPrompt": "Question",
+  "qzOption": "Option {n}",
+  "@qzOption": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "qzAddOption": "Add option",
+  "qzModelAnswer": "Model answer (only you see it)",
+  "qzExplanation": "Explanation (shown after the quiz, if allowed)",
+  "qzErrNotOpen": "This quiz is not open right now.",
+  "qzErrAttempts": "You have used all your attempts.",
+  "qzErrInUse": "This cannot change because students already answered.",
+  "qzErrNotPublished": "The result is not published yet.",
+  "qzErrOptions": "Give 2 to 6 options, none empty.",
+  "qzErrCorrect": "Choose the correct answer.",
+  "qzErrPrompt": "Write the question.",
+  "qzErrWindow": "The closing time must be after the opening time, and in the future.",
+  "qzErrItems": "Pick at least one question and give each some points.",
+  "qzErrLink": "The link must start with https://",
+  "upQuiz": "Quiz"
 }

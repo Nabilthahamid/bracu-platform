@@ -3405,4 +3405,309 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get hubUpcomingSub => 'Due dates and exams';
+
+  @override
+  String get clsLessons => 'Lessons';
+
+  @override
+  String get clsQuizzes => 'Quizzes';
+
+  @override
+  String get clsQuestionBank => 'Question bank';
+
+  @override
+  String get lzTitle => 'Lessons';
+
+  @override
+  String get lzEmpty => 'No lessons yet.';
+
+  @override
+  String get lzAddModule => 'Add module';
+
+  @override
+  String get lzModuleName => 'Module name';
+
+  @override
+  String get lzAddLesson => 'Add lesson';
+
+  @override
+  String get lzLessonTitle => 'Lesson title';
+
+  @override
+  String get lzKindText => 'Text';
+
+  @override
+  String get lzKindLink => 'Link';
+
+  @override
+  String get lzBody => 'Lesson text';
+
+  @override
+  String get lzUrl => 'Link (https://...)';
+
+  @override
+  String get lzPublish => 'Publish';
+
+  @override
+  String get lzUnpublish => 'Hide';
+
+  @override
+  String get lzDraft => 'Draft';
+
+  @override
+  String get lzMarkDone => 'Mark as done';
+
+  @override
+  String get lzOpenLink => 'Open link';
+
+  @override
+  String get lzDeleteModule => 'Delete module';
+
+  @override
+  String lzProgress(String done, String total) {
+    return '$done of $total lessons done';
+  }
+
+  @override
+  String qzProgress(String done, String total) {
+    return '$done of $total quizzes done';
+  }
+
+  @override
+  String get qzTitle => 'Quizzes';
+
+  @override
+  String get qzEmpty => 'No quizzes yet.';
+
+  @override
+  String get qzNew => 'New quiz';
+
+  @override
+  String get qzFieldTitle => 'Title';
+
+  @override
+  String get qzFieldInstr => 'Instructions';
+
+  @override
+  String get qzDuration => 'Minutes allowed';
+
+  @override
+  String get qzOpens => 'Opens';
+
+  @override
+  String get qzCloses => 'Closes';
+
+  @override
+  String get qzAttemptsField => 'Attempts allowed';
+
+  @override
+  String get qzShowAnswers => 'Show correct answers after the quiz closes';
+
+  @override
+  String get qzPick => 'Questions in this quiz';
+
+  @override
+  String get qzPointsEach => 'Points';
+
+  @override
+  String get qzSaveDraft => 'Save as draft';
+
+  @override
+  String get qzSavePublish => 'Save and publish';
+
+  @override
+  String get qzPublish => 'Publish quiz';
+
+  @override
+  String get qzClose => 'Close quiz';
+
+  @override
+  String get qzDelete => 'Delete quiz';
+
+  @override
+  String get qzStatusDraft => 'Draft';
+
+  @override
+  String get qzStatusPublished => 'Open';
+
+  @override
+  String get qzStatusClosed => 'Closed';
+
+  @override
+  String get qzStart => 'Start quiz';
+
+  @override
+  String get qzResume => 'Continue attempt';
+
+  @override
+  String get qzNotOpenYet => 'Not open now';
+
+  @override
+  String qzOpensAt(String when) {
+    return 'Opens $when';
+  }
+
+  @override
+  String qzClosesAt(String when) {
+    return 'Closes $when';
+  }
+
+  @override
+  String qzMinutes(String n) {
+    return '$n minutes';
+  }
+
+  @override
+  String qzAttemptLine(String n) {
+    return 'Attempt $n';
+  }
+
+  @override
+  String qzScore(String a, String b) {
+    return '$a / $b';
+  }
+
+  @override
+  String get qzPending => 'Waiting for your teacher';
+
+  @override
+  String get qzInProgress => 'In progress';
+
+  @override
+  String get qzReview => 'Review';
+
+  @override
+  String qzTimeLeft(String t) {
+    return 'Time left: $t';
+  }
+
+  @override
+  String get qzSubmit => 'Submit quiz';
+
+  @override
+  String get qzSubmitConfirm =>
+      'Submit now? You cannot change your answers afterwards.';
+
+  @override
+  String get qzSubmitted => 'Submitted';
+
+  @override
+  String get qzSaveFailed =>
+      'The last answer could not be saved. Check your connection.';
+
+  @override
+  String get qzTimeUp => 'Time is up. Your saved answers were submitted.';
+
+  @override
+  String get qzResultHidden =>
+      'Your result will show when your teacher publishes it.';
+
+  @override
+  String get qzTrue => 'True';
+
+  @override
+  String get qzFalse => 'False';
+
+  @override
+  String get qzYourAnswer => 'Your answer';
+
+  @override
+  String get qzCorrectAnswer => 'Correct answer';
+
+  @override
+  String get qzNeedsGrading => 'Needs grading';
+
+  @override
+  String get qzSavePoints => 'Save points';
+
+  @override
+  String get qzPoints => 'Points';
+
+  @override
+  String get qzFeedback => 'Feedback';
+
+  @override
+  String get qzPublishResults => 'Publish results';
+
+  @override
+  String qzPublishedN(String n) {
+    return 'Results published to $n students';
+  }
+
+  @override
+  String get qzAttemptsList => 'Attempts';
+
+  @override
+  String get qzNoAttempts => 'No attempts yet.';
+
+  @override
+  String get qzBankEmpty => 'No questions yet.';
+
+  @override
+  String get qzAddQuestion => 'Add question';
+
+  @override
+  String get qzQKind => 'Type';
+
+  @override
+  String get qzKindMcq => 'Multiple choice';
+
+  @override
+  String get qzKindTf => 'True or false';
+
+  @override
+  String get qzKindShort => 'Short answer';
+
+  @override
+  String get qzPrompt => 'Question';
+
+  @override
+  String qzOption(String n) {
+    return 'Option $n';
+  }
+
+  @override
+  String get qzAddOption => 'Add option';
+
+  @override
+  String get qzModelAnswer => 'Model answer (only you see it)';
+
+  @override
+  String get qzExplanation => 'Explanation (shown after the quiz, if allowed)';
+
+  @override
+  String get qzErrNotOpen => 'This quiz is not open right now.';
+
+  @override
+  String get qzErrAttempts => 'You have used all your attempts.';
+
+  @override
+  String get qzErrInUse =>
+      'This cannot change because students already answered.';
+
+  @override
+  String get qzErrNotPublished => 'The result is not published yet.';
+
+  @override
+  String get qzErrOptions => 'Give 2 to 6 options, none empty.';
+
+  @override
+  String get qzErrCorrect => 'Choose the correct answer.';
+
+  @override
+  String get qzErrPrompt => 'Write the question.';
+
+  @override
+  String get qzErrWindow =>
+      'The closing time must be after the opening time, and in the future.';
+
+  @override
+  String get qzErrItems =>
+      'Pick at least one question and give each some points.';
+
+  @override
+  String get qzErrLink => 'The link must start with https://';
+
+  @override
+  String get upQuiz => 'Quiz';
 }

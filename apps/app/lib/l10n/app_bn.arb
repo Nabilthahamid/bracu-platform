@@ -1303,5 +1303,177 @@
   "upExam": "পরীক্ষা",
   "upAssignment": "অ্যাসাইনমেন্ট",
   "hubUpcoming": "আসন্ন কাজ",
-  "hubUpcomingSub": "জমার সময় ও পরীক্ষা"
+  "hubUpcomingSub": "জমার সময় ও পরীক্ষা",
+  "clsLessons": "পাঠ",
+  "clsQuizzes": "কুইজ",
+  "clsQuestionBank": "প্রশ্নভান্ডার",
+  "lzTitle": "পাঠ",
+  "lzEmpty": "এখনও কোনো পাঠ নেই।",
+  "lzAddModule": "মডিউল যোগ করুন",
+  "lzModuleName": "মডিউলের নাম",
+  "lzAddLesson": "পাঠ যোগ করুন",
+  "lzLessonTitle": "পাঠের শিরোনাম",
+  "lzKindText": "লেখা",
+  "lzKindLink": "লিংক",
+  "lzBody": "পাঠের লেখা",
+  "lzUrl": "লিংক (https://...)",
+  "lzPublish": "প্রকাশ করুন",
+  "lzUnpublish": "লুকান",
+  "lzDraft": "খসড়া",
+  "lzMarkDone": "শেষ হয়েছে চিহ্নিত করুন",
+  "lzOpenLink": "লিংক খুলুন",
+  "lzDeleteModule": "মডিউল মুছুন",
+  "lzProgress": "{total}টির মধ্যে {done}টি পাঠ শেষ",
+  "@lzProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "qzProgress": "{total}টির মধ্যে {done}টি কুইজ শেষ",
+  "@qzProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "qzTitle": "কুইজ",
+  "qzEmpty": "এখনও কোনো কুইজ নেই।",
+  "qzNew": "নতুন কুইজ",
+  "qzFieldTitle": "শিরোনাম",
+  "qzFieldInstr": "নির্দেশনা",
+  "qzDuration": "কত মিনিট সময়",
+  "qzOpens": "শুরু",
+  "qzCloses": "শেষ",
+  "qzAttemptsField": "কতবার দেওয়া যাবে",
+  "qzShowAnswers": "কুইজ শেষ হলে সঠিক উত্তর দেখান",
+  "qzPick": "এই কুইজের প্রশ্ন",
+  "qzPointsEach": "নম্বর",
+  "qzSaveDraft": "খসড়া হিসেবে রাখুন",
+  "qzSavePublish": "রেখে প্রকাশ করুন",
+  "qzPublish": "কুইজ প্রকাশ করুন",
+  "qzClose": "কুইজ বন্ধ করুন",
+  "qzDelete": "কুইজ মুছুন",
+  "qzStatusDraft": "খসড়া",
+  "qzStatusPublished": "চালু",
+  "qzStatusClosed": "বন্ধ",
+  "qzStart": "কুইজ শুরু করুন",
+  "qzResume": "চলমান চেষ্টা চালিয়ে যান",
+  "qzNotOpenYet": "এখন চালু নেই",
+  "qzOpensAt": "শুরু {when}",
+  "@qzOpensAt": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "qzClosesAt": "শেষ {when}",
+  "@qzClosesAt": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "qzMinutes": "{n} মিনিট",
+  "@qzMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "qzAttemptLine": "চেষ্টা {n}",
+  "@qzAttemptLine": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "qzScore": "{a} / {b}",
+  "@qzScore": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "qzPending": "শিক্ষকের জন্য অপেক্ষা",
+  "qzInProgress": "চলছে",
+  "qzReview": "দেখুন",
+  "qzTimeLeft": "সময় বাকি: {t}",
+  "@qzTimeLeft": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "qzSubmit": "কুইজ জমা দিন",
+  "qzSubmitConfirm": "এখন জমা দেবেন? পরে উত্তর বদলানো যাবে না।",
+  "qzSubmitted": "জমা হয়েছে",
+  "qzSaveFailed": "শেষ উত্তরটি সংরক্ষণ করা যায়নি। সংযোগ দেখুন।",
+  "qzTimeUp": "সময় শেষ। সংরক্ষিত উত্তর জমা হয়েছে।",
+  "qzResultHidden": "শিক্ষক প্রকাশ করলে আপনার ফল দেখা যাবে।",
+  "qzTrue": "সত্য",
+  "qzFalse": "মিথ্যা",
+  "qzYourAnswer": "আপনার উত্তর",
+  "qzCorrectAnswer": "সঠিক উত্তর",
+  "qzNeedsGrading": "নম্বর দিতে হবে",
+  "qzSavePoints": "নম্বর রাখুন",
+  "qzPoints": "নম্বর",
+  "qzFeedback": "মন্তব্য",
+  "qzPublishResults": "ফল প্রকাশ করুন",
+  "qzPublishedN": "{n} জন শিক্ষার্থীর ফল প্রকাশ হয়েছে",
+  "@qzPublishedN": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "qzAttemptsList": "চেষ্টাসমূহ",
+  "qzNoAttempts": "এখনও কেউ চেষ্টা করেনি।",
+  "qzBankEmpty": "এখনও কোনো প্রশ্ন নেই।",
+  "qzAddQuestion": "প্রশ্ন যোগ করুন",
+  "qzQKind": "ধরন",
+  "qzKindMcq": "বহুনির্বাচনী",
+  "qzKindTf": "সত্য বা মিথ্যা",
+  "qzKindShort": "সংক্ষিপ্ত উত্তর",
+  "qzPrompt": "প্রশ্ন",
+  "qzOption": "বিকল্প {n}",
+  "@qzOption": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "qzAddOption": "বিকল্প যোগ করুন",
+  "qzModelAnswer": "আদর্শ উত্তর (শুধু আপনি দেখবেন)",
+  "qzExplanation": "ব্যাখ্যা (অনুমতি থাকলে কুইজের পরে দেখাবে)",
+  "qzErrNotOpen": "এই কুইজ এখন চালু নেই।",
+  "qzErrAttempts": "আপনার সব চেষ্টা শেষ।",
+  "qzErrInUse": "শিক্ষার্থীরা উত্তর দিয়ে ফেলেছে, তাই বদলানো যাবে না।",
+  "qzErrNotPublished": "ফল এখনও প্রকাশ হয়নি।",
+  "qzErrOptions": "২ থেকে ৬টি বিকল্প দিন, কোনোটি ফাঁকা নয়।",
+  "qzErrCorrect": "সঠিক উত্তর বেছে নিন।",
+  "qzErrPrompt": "প্রশ্নটি লিখুন।",
+  "qzErrWindow": "শেষের সময় শুরুর পরে এবং ভবিষ্যতে হতে হবে।",
+  "qzErrItems": "অন্তত একটি প্রশ্ন বেছে প্রতিটির নম্বর দিন।",
+  "qzErrLink": "লিংক https:// দিয়ে শুরু হতে হবে।",
+  "upQuiz": "কুইজ"
 }

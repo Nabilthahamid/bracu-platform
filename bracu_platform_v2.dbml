@@ -1391,3 +1391,108 @@ TableGroup classroom_l2 {
   exams
   exam_scores
 }
+
+// ---------------------------------------------------------------- Classroom L3 (migrations 0026, 0027)
+// Planned, not yet approved by OCSAR (to confirm with OCSAR). Quiz answers and scores are student education records (to confirm with a lawyer).
+Table lesson_modules {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  title varchar(200) [not null]
+  sort_order smallint [not null, default: 0]
+  created_at timestamptz [not null, default: `now()`]
+  deleted_at timestamptz
+}
+
+Table lessons {
+  id uuid [pk]
+  module_id uuid [not null, ref: > lesson_modules.id]
+  class_id uuid [not null, ref: > classes.id]
+  title varchar(200) [not null]
+  kind varchar(5) [not null, note: 'text | link (https only)']
+  body varchar(20000)
+  url varchar(500)
+  is_published boolean [not null, default: false]
+  sort_order smallint [not null, default: 0]
+  created_at timestamptz [not null, default: `now()`]
+  deleted_at timestamptz
+}
+
+Table lesson_progress {
+  lesson_id uuid [not null, ref: > lessons.id]
+  student_id uuid [not null, ref: > users.id]
+  done_at timestamptz [not null, default: `now()`]
+  indexes { (lesson_id, student_id) [pk] }
+}
+
+Table quiz_questions {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  author_id uuid [not null, ref: > users.id]
+  kind varchar(10) [not null, note: 'mcq | true_false | short']
+  prompt varchar(2000) [not null]
+  options jsonb
+  correct varchar(2000) [note: 'Holds the right answer. Only the class teacher or ta can read this table.']
+  explanation varchar(1000)
+  created_at timestamptz [not null, default: `now()`]
+  deleted_at timestamptz
+}
+
+Table quizzes {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  title varchar(200) [not null]
+  instructions varchar(3000) [not null, default: '']
+  duration_minutes int [not null]
+  opens_at timestamptz [not null]
+  closes_at timestamptz [not null]
+  max_attempts smallint [not null, default: 1]
+  show_answers boolean [not null, default: false]
+  status varchar(10) [not null, default: 'draft', note: 'draft | published | closed. Changed only by SQL functions.']
+  created_by uuid [not null, ref: > users.id]
+  created_at timestamptz [not null, default: `now()`]
+  deleted_at timestamptz
+}
+
+Table quiz_items {
+  quiz_id uuid [not null, ref: > quizzes.id]
+  question_id uuid [not null, ref: > quiz_questions.id]
+  points numeric(6,2) [not null]
+  sort_order smallint [not null, default: 0]
+  indexes { (quiz_id, question_id) [pk] }
+}
+
+Table quiz_attempts {
+  id uuid [pk]
+  quiz_id uuid [not null, ref: > quizzes.id]
+  student_id uuid [not null, ref: > users.id]
+  attempt_no smallint [not null]
+  started_at timestamptz [not null, default: `now()`]
+  due_at timestamptz [not null, note: 'Set by the server: start + duration, never later than closes_at.']
+  submitted_at timestamptz
+  status varchar(12) [not null, default: 'in_progress', note: 'in_progress | submitted | graded']
+  auto_points numeric(6,2) [note: 'Not readable by clients; scores come from functions.']
+  manual_points numeric(6,2)
+  is_published boolean [not null, default: false]
+  indexes { (quiz_id, student_id, attempt_no) [unique] }
+}
+
+Table quiz_answers {
+  attempt_id uuid [not null, ref: > quiz_attempts.id]
+  question_id uuid [not null, ref: > quiz_questions.id]
+  answer varchar(4000)
+  points numeric(6,2)
+  feedback varchar(1000)
+  saved_at timestamptz [not null, default: `now()`]
+  indexes { (attempt_id, question_id) [pk] }
+}
+
+TableGroup classroom_l3 {
+  lesson_modules
+  lessons
+  lesson_progress
+  quiz_questions
+  quizzes
+  quiz_items
+  quiz_attempts
+  quiz_answers
+}
