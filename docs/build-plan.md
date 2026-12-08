@@ -247,3 +247,20 @@ cd apps/app && flutter analyze && flutter test && cd ../.. && bash scripts/check
 - Run the standard checks (section 2) any time; the numbers should only go up.
 - Unanswered questions: `docs/open-questions.md`. Run instructions: `README.md`. Rules for Claude sessions: `CLAUDE.md`.
 - Start every new session by telling Claude: "Read CLAUDE.md and docs/build-plan.md, then continue with the next unchecked step of the current phase, and show a short plan first."
+
+
+---
+
+## Classroom & E-Learning module (L1 to L5), needs OCSAR approval (to confirm with OCSAR)
+
+A second product inside the app. Migrations start at 0022. Code in `apps/app/lib/features/classroom/`. One branch per phase; each phase ends with the standard checks and a report.
+
+| Phase | Goal | Status |
+|---|---|---|
+| L1 | Classes, join code, announcements, materials, teacher approval | `[~]` in progress |
+| L2 | Assignments, exams, grades, reminders, gradebook | `[ ]` not built |
+| L3 | Quizzes and lessons | `[ ]` not built |
+| L4 | AI drafts for grading and quiz questions (teacher accepts) | `[ ]` not built |
+| L5 | Reports, attendance, calendar, export, archive | `[ ]` not built |
+
+Name note: F10 already owns `public.announcements`; the class table is `class_announcements`.

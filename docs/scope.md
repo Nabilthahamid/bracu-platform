@@ -24,6 +24,18 @@ Planned, built on request, **not yet approved by OCSAR (to confirm with OCSAR)**
 |---|---|---|
 | F11 | Business showcase | A directory of member businesses. A member lists one with a link; staff approve it; a card opens the owner's own site outside the app. No payments, orders, prices, reviews or chat. "Listed by a member, not verified by OCSAR." |
 
+Planned, a second product inside the app, **not yet approved by OCSAR (to confirm with OCSAR)**. Grades and submissions are student education records (to confirm with a lawyer):
+
+| # | Phase | In plain words | Status |
+|---|---|---|---|
+| L1 | Classes | Staff approve teachers; a teacher creates a class with a join code; students join; announcements and materials. | being built |
+| L2 | Assignments, exams, grades | Assignments with due dates, submissions, grading, hidden until published, exams, reminders. | not built |
+| L3 | Quizzes and e-learning | Auto-graded timed quizzes, lesson modules with progress. | not built |
+| L4 | AI assignment support | AI drafts a grade or quiz questions; a teacher accepts, edits or rejects. Needs student consent (`ai_grading`). Off by default. | not built |
+| L5 | Reports and polish | Attendance, class summary, calendar, grade export, term archive, staff counts without names. | not built |
+
+Not in the classroom module: payments, chat, parent access, proctoring, face or location attendance, ranking students, group work, peer review, cheating or plagiarism detection.
+
 ## Not in version 1
 
 - Payments
