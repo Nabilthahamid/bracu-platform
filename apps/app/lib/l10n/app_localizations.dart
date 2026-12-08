@@ -5380,6 +5380,1110 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Show more'**
   String get bizMore;
+
+  /// No description provided for @hubClasses.
+  ///
+  /// In en, this message translates to:
+  /// **'Classes'**
+  String get hubClasses;
+
+  /// No description provided for @hubClassesSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Join a class or teach one'**
+  String get hubClassesSub;
+
+  /// No description provided for @hubTeacherReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Review teacher requests'**
+  String get hubTeacherReview;
+
+  /// No description provided for @clsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Classes'**
+  String get clsTitle;
+
+  /// No description provided for @clsJoin.
+  ///
+  /// In en, this message translates to:
+  /// **'Join a class'**
+  String get clsJoin;
+
+  /// No description provided for @clsTeaching.
+  ///
+  /// In en, this message translates to:
+  /// **'Teaching'**
+  String get clsTeaching;
+
+  /// No description provided for @clsEnrolled.
+  ///
+  /// In en, this message translates to:
+  /// **'Enrolled'**
+  String get clsEnrolled;
+
+  /// No description provided for @clsCreate.
+  ///
+  /// In en, this message translates to:
+  /// **'Create class'**
+  String get clsCreate;
+
+  /// No description provided for @clsEmptyEnrolled.
+  ///
+  /// In en, this message translates to:
+  /// **'You have not joined a class yet.'**
+  String get clsEmptyEnrolled;
+
+  /// No description provided for @clsEmptyEnrolledMsg.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask your teacher for the 8-character code.'**
+  String get clsEmptyEnrolledMsg;
+
+  /// No description provided for @clsEmptyTeaching.
+  ///
+  /// In en, this message translates to:
+  /// **'You are not teaching a class.'**
+  String get clsEmptyTeaching;
+
+  /// No description provided for @clsCodeHint.
+  ///
+  /// In en, this message translates to:
+  /// **'8-character code'**
+  String get clsCodeHint;
+
+  /// No description provided for @clsJoinBtn.
+  ///
+  /// In en, this message translates to:
+  /// **'Join'**
+  String get clsJoinBtn;
+
+  /// No description provided for @clsJoined.
+  ///
+  /// In en, this message translates to:
+  /// **'You joined the class.'**
+  String get clsJoined;
+
+  /// No description provided for @clsErrInvalidCode.
+  ///
+  /// In en, this message translates to:
+  /// **'That code did not work. Check it and try again.'**
+  String get clsErrInvalidCode;
+
+  /// No description provided for @clsErrTooMany.
+  ///
+  /// In en, this message translates to:
+  /// **'Too many wrong codes. Try again in an hour.'**
+  String get clsErrTooMany;
+
+  /// No description provided for @clsErrNotAllowed.
+  ///
+  /// In en, this message translates to:
+  /// **'You are not allowed to do that.'**
+  String get clsErrNotAllowed;
+
+  /// No description provided for @clsErrNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This class was not found.'**
+  String get clsErrNotFound;
+
+  /// No description provided for @clsErrArchived.
+  ///
+  /// In en, this message translates to:
+  /// **'This class is archived and read-only.'**
+  String get clsErrArchived;
+
+  /// No description provided for @clsErrNetwork.
+  ///
+  /// In en, this message translates to:
+  /// **'No connection. Try again.'**
+  String get clsErrNetwork;
+
+  /// No description provided for @clsErrUnknown.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong.'**
+  String get clsErrUnknown;
+
+  /// No description provided for @clsErrInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Please check what you entered.'**
+  String get clsErrInvalid;
+
+  /// No description provided for @clsErrLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Use a link that starts with https://'**
+  String get clsErrLink;
+
+  /// No description provided for @clsErrFile.
+  ///
+  /// In en, this message translates to:
+  /// **'This file cannot be used yet. Files must pass a virus scan first.'**
+  String get clsErrFile;
+
+  /// No description provided for @clsErrAlreadyRequested.
+  ///
+  /// In en, this message translates to:
+  /// **'You already have a request waiting.'**
+  String get clsErrAlreadyRequested;
+
+  /// No description provided for @clsErrReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Give a reason of at least 3 characters.'**
+  String get clsErrReason;
+
+  /// No description provided for @clsCourseCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Course code (for example CSE111)'**
+  String get clsCourseCode;
+
+  /// No description provided for @clsCourseTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Course title'**
+  String get clsCourseTitle;
+
+  /// No description provided for @clsSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Section'**
+  String get clsSection;
+
+  /// No description provided for @clsTerm.
+  ///
+  /// In en, this message translates to:
+  /// **'Term (for example Spring 2027)'**
+  String get clsTerm;
+
+  /// No description provided for @clsTabAnnouncements.
+  ///
+  /// In en, this message translates to:
+  /// **'Announcements'**
+  String get clsTabAnnouncements;
+
+  /// No description provided for @clsTabMaterials.
+  ///
+  /// In en, this message translates to:
+  /// **'Materials'**
+  String get clsTabMaterials;
+
+  /// No description provided for @clsTabPeople.
+  ///
+  /// In en, this message translates to:
+  /// **'People'**
+  String get clsTabPeople;
+
+  /// No description provided for @clsNoAnnouncements.
+  ///
+  /// In en, this message translates to:
+  /// **'No announcements yet.'**
+  String get clsNoAnnouncements;
+
+  /// No description provided for @clsNoMaterials.
+  ///
+  /// In en, this message translates to:
+  /// **'No materials yet.'**
+  String get clsNoMaterials;
+
+  /// No description provided for @clsPost.
+  ///
+  /// In en, this message translates to:
+  /// **'Post'**
+  String get clsPost;
+
+  /// No description provided for @clsNewAnnouncement.
+  ///
+  /// In en, this message translates to:
+  /// **'New announcement'**
+  String get clsNewAnnouncement;
+
+  /// No description provided for @clsAnnTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Title'**
+  String get clsAnnTitle;
+
+  /// No description provided for @clsAnnBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Message'**
+  String get clsAnnBody;
+
+  /// No description provided for @clsPinned.
+  ///
+  /// In en, this message translates to:
+  /// **'Pin to top'**
+  String get clsPinned;
+
+  /// No description provided for @clsAddMaterial.
+  ///
+  /// In en, this message translates to:
+  /// **'Add material'**
+  String get clsAddMaterial;
+
+  /// No description provided for @clsMatTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Title'**
+  String get clsMatTitle;
+
+  /// No description provided for @clsMatKindFile.
+  ///
+  /// In en, this message translates to:
+  /// **'File'**
+  String get clsMatKindFile;
+
+  /// No description provided for @clsMatKindLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Link'**
+  String get clsMatKindLink;
+
+  /// No description provided for @clsMatKindText.
+  ///
+  /// In en, this message translates to:
+  /// **'Text'**
+  String get clsMatKindText;
+
+  /// No description provided for @clsMatLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Link (https)'**
+  String get clsMatLink;
+
+  /// No description provided for @clsMatText.
+  ///
+  /// In en, this message translates to:
+  /// **'Text'**
+  String get clsMatText;
+
+  /// No description provided for @clsMatTopic.
+  ///
+  /// In en, this message translates to:
+  /// **'Topic (optional)'**
+  String get clsMatTopic;
+
+  /// No description provided for @clsMatPublish.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish now'**
+  String get clsMatPublish;
+
+  /// No description provided for @clsPickFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a file'**
+  String get clsPickFile;
+
+  /// No description provided for @clsPublish.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish'**
+  String get clsPublish;
+
+  /// No description provided for @clsUnpublish.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide'**
+  String get clsUnpublish;
+
+  /// No description provided for @clsDraft.
+  ///
+  /// In en, this message translates to:
+  /// **'Draft'**
+  String get clsDraft;
+
+  /// No description provided for @clsOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get clsOpen;
+
+  /// No description provided for @clsDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get clsDelete;
+
+  /// No description provided for @clsJoinCodeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Join code: {code}'**
+  String clsJoinCodeLabel(String code);
+
+  /// No description provided for @clsJoinOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Students can join with the code'**
+  String get clsJoinOn;
+
+  /// No description provided for @clsResetCode.
+  ///
+  /// In en, this message translates to:
+  /// **'New code'**
+  String get clsResetCode;
+
+  /// No description provided for @clsArchive.
+  ///
+  /// In en, this message translates to:
+  /// **'Archive class'**
+  String get clsArchive;
+
+  /// No description provided for @clsArchiveBody.
+  ///
+  /// In en, this message translates to:
+  /// **'An archived class becomes read-only.'**
+  String get clsArchiveBody;
+
+  /// No description provided for @clsLeave.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave class'**
+  String get clsLeave;
+
+  /// No description provided for @clsLeaveBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You can join again with the code.'**
+  String get clsLeaveBody;
+
+  /// No description provided for @clsRemove.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove'**
+  String get clsRemove;
+
+  /// No description provided for @clsRemoveBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove {name} from the class?'**
+  String clsRemoveBody(String name);
+
+  /// No description provided for @clsRoleTeacher.
+  ///
+  /// In en, this message translates to:
+  /// **'Teacher'**
+  String get clsRoleTeacher;
+
+  /// No description provided for @clsRoleTa.
+  ///
+  /// In en, this message translates to:
+  /// **'Teaching assistant'**
+  String get clsRoleTa;
+
+  /// No description provided for @clsRoleStudent.
+  ///
+  /// In en, this message translates to:
+  /// **'Student'**
+  String get clsRoleStudent;
+
+  /// No description provided for @clsArchivedBanner.
+  ///
+  /// In en, this message translates to:
+  /// **'Archived: read-only'**
+  String get clsArchivedBanner;
+
+  /// No description provided for @clsUnread.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} new'**
+  String clsUnread(int n);
+
+  /// No description provided for @clsTeacherLine.
+  ///
+  /// In en, this message translates to:
+  /// **'Teacher: {name}'**
+  String clsTeacherLine(String name);
+
+  /// No description provided for @clsRequestTeacher.
+  ///
+  /// In en, this message translates to:
+  /// **'Become a teacher'**
+  String get clsRequestTeacher;
+
+  /// No description provided for @clsRequestBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff approve every teacher. Tell us a little about yourself.'**
+  String get clsRequestBody;
+
+  /// No description provided for @clsRequestNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Note (optional)'**
+  String get clsRequestNote;
+
+  /// No description provided for @clsRequestSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send request'**
+  String get clsRequestSend;
+
+  /// No description provided for @clsRequestPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Your request is waiting for staff.'**
+  String get clsRequestPending;
+
+  /// No description provided for @clsRequestApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved. You can create classes.'**
+  String get clsRequestApproved;
+
+  /// No description provided for @clsRequestRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Not approved: {reason}'**
+  String clsRequestRejected(String reason);
+
+  /// No description provided for @clsStaffTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Teacher requests'**
+  String get clsStaffTitle;
+
+  /// No description provided for @clsApprove.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve'**
+  String get clsApprove;
+
+  /// No description provided for @clsReject.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject'**
+  String get clsReject;
+
+  /// No description provided for @clsRejectReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason'**
+  String get clsRejectReason;
+
+  /// No description provided for @clsNoRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'No requests waiting.'**
+  String get clsNoRequests;
+
+  /// No description provided for @clsCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get clsCancel;
+
+  /// No description provided for @clsYes.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes'**
+  String get clsYes;
+
+  /// No description provided for @clsClose.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get clsClose;
+
+  /// No description provided for @clsTabAssignments.
+  ///
+  /// In en, this message translates to:
+  /// **'Assignments'**
+  String get clsTabAssignments;
+
+  /// No description provided for @clsTabExams.
+  ///
+  /// In en, this message translates to:
+  /// **'Exams'**
+  String get clsTabExams;
+
+  /// No description provided for @asgNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New assignment'**
+  String get asgNew;
+
+  /// No description provided for @asgEdit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit assignment'**
+  String get asgEdit;
+
+  /// No description provided for @asgEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No assignments yet.'**
+  String get asgEmpty;
+
+  /// No description provided for @asgDraftTag.
+  ///
+  /// In en, this message translates to:
+  /// **'Draft'**
+  String get asgDraftTag;
+
+  /// No description provided for @asgClosedTag.
+  ///
+  /// In en, this message translates to:
+  /// **'Closed'**
+  String get asgClosedTag;
+
+  /// No description provided for @asgDue.
+  ///
+  /// In en, this message translates to:
+  /// **'Due {when}'**
+  String asgDue(String when);
+
+  /// No description provided for @asgPointsOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{n} points'**
+  String asgPointsOf(String n);
+
+  /// No description provided for @asgInstructions.
+  ///
+  /// In en, this message translates to:
+  /// **'Instructions'**
+  String get asgInstructions;
+
+  /// No description provided for @asgRubric.
+  ///
+  /// In en, this message translates to:
+  /// **'Rubric'**
+  String get asgRubric;
+
+  /// No description provided for @asgAddRubric.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a rubric line'**
+  String get asgAddRubric;
+
+  /// No description provided for @asgRubricLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Line'**
+  String get asgRubricLabel;
+
+  /// No description provided for @asgRubricPoints.
+  ///
+  /// In en, this message translates to:
+  /// **'Points'**
+  String get asgRubricPoints;
+
+  /// No description provided for @asgRubricTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Rubric total {t} of {m}'**
+  String asgRubricTotal(String t, String m);
+
+  /// No description provided for @asgFieldTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Title'**
+  String get asgFieldTitle;
+
+  /// No description provided for @asgFieldInstr.
+  ///
+  /// In en, this message translates to:
+  /// **'Instructions'**
+  String get asgFieldInstr;
+
+  /// No description provided for @asgFieldMax.
+  ///
+  /// In en, this message translates to:
+  /// **'Maximum points'**
+  String get asgFieldMax;
+
+  /// No description provided for @asgFieldDue.
+  ///
+  /// In en, this message translates to:
+  /// **'Due date and time'**
+  String get asgFieldDue;
+
+  /// No description provided for @asgPickDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick date and time'**
+  String get asgPickDate;
+
+  /// No description provided for @asgAllowLate.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow late work'**
+  String get asgAllowLate;
+
+  /// No description provided for @asgPenalty.
+  ///
+  /// In en, this message translates to:
+  /// **'Late penalty (percent)'**
+  String get asgPenalty;
+
+  /// No description provided for @asgResubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow resubmitting'**
+  String get asgResubmit;
+
+  /// No description provided for @asgKindText.
+  ///
+  /// In en, this message translates to:
+  /// **'Text answer'**
+  String get asgKindText;
+
+  /// No description provided for @asgKindFile.
+  ///
+  /// In en, this message translates to:
+  /// **'File upload'**
+  String get asgKindFile;
+
+  /// No description provided for @asgKindBoth.
+  ///
+  /// In en, this message translates to:
+  /// **'Text or file'**
+  String get asgKindBoth;
+
+  /// No description provided for @asgSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get asgSave;
+
+  /// No description provided for @asgPublish.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish'**
+  String get asgPublish;
+
+  /// No description provided for @asgClose.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get asgClose;
+
+  /// No description provided for @asgDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get asgDelete;
+
+  /// No description provided for @asgSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit'**
+  String get asgSubmit;
+
+  /// No description provided for @asgYourAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Your answer'**
+  String get asgYourAnswer;
+
+  /// No description provided for @asgAddFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a file'**
+  String get asgAddFile;
+
+  /// No description provided for @asgFilesHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to 5 files (PDF, DOCX, images, zip), 20 MB each'**
+  String get asgFilesHint;
+
+  /// No description provided for @asgReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted at {time}, version {v}'**
+  String asgReceipt(String time, int v);
+
+  /// No description provided for @asgReceiptLate.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted late at {time}, version {v}'**
+  String asgReceiptLate(String time, int v);
+
+  /// No description provided for @asgTimeLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'Time left: {t}'**
+  String asgTimeLeft(String t);
+
+  /// No description provided for @asgPastDue.
+  ///
+  /// In en, this message translates to:
+  /// **'The deadline has passed'**
+  String get asgPastDue;
+
+  /// No description provided for @asgClosedMsg.
+  ///
+  /// In en, this message translates to:
+  /// **'This assignment is closed.'**
+  String get asgClosedMsg;
+
+  /// No description provided for @asgGradeHidden.
+  ///
+  /// In en, this message translates to:
+  /// **'Your grade appears here when your teacher publishes it.'**
+  String get asgGradeHidden;
+
+  /// No description provided for @asgGradeLine.
+  ///
+  /// In en, this message translates to:
+  /// **'Grade: {points} of {max}'**
+  String asgGradeLine(String points, String max);
+
+  /// No description provided for @asgFeedback.
+  ///
+  /// In en, this message translates to:
+  /// **'Feedback'**
+  String get asgFeedback;
+
+  /// No description provided for @asgReturned.
+  ///
+  /// In en, this message translates to:
+  /// **'Your teacher asked you to redo this: {note}'**
+  String asgReturned(String note);
+
+  /// No description provided for @asgGradingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Grading'**
+  String get asgGradingTitle;
+
+  /// No description provided for @asgNoSubmission.
+  ///
+  /// In en, this message translates to:
+  /// **'No submission'**
+  String get asgNoSubmission;
+
+  /// No description provided for @asgPointsField.
+  ///
+  /// In en, this message translates to:
+  /// **'Points'**
+  String get asgPointsField;
+
+  /// No description provided for @asgSaveGrade.
+  ///
+  /// In en, this message translates to:
+  /// **'Save grade'**
+  String get asgSaveGrade;
+
+  /// No description provided for @asgApplyPenalty.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply the late penalty'**
+  String get asgApplyPenalty;
+
+  /// No description provided for @asgReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for a redo'**
+  String get asgReturn;
+
+  /// No description provided for @asgPublishGrades.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish all grades'**
+  String get asgPublishGrades;
+
+  /// No description provided for @asgPublishedCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Grades published: {n}'**
+  String asgPublishedCount(int n);
+
+  /// No description provided for @asgPrev.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous'**
+  String get asgPrev;
+
+  /// No description provided for @asgNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get asgNext;
+
+  /// No description provided for @asgSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved'**
+  String get asgSaved;
+
+  /// No description provided for @asgStatusMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'Missing'**
+  String get asgStatusMissing;
+
+  /// No description provided for @asgStatusSubmitted.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted'**
+  String get asgStatusSubmitted;
+
+  /// No description provided for @asgStatusLate.
+  ///
+  /// In en, this message translates to:
+  /// **'Late'**
+  String get asgStatusLate;
+
+  /// No description provided for @asgStatusReturned.
+  ///
+  /// In en, this message translates to:
+  /// **'Returned'**
+  String get asgStatusReturned;
+
+  /// No description provided for @asgGraded.
+  ///
+  /// In en, this message translates to:
+  /// **'Graded'**
+  String get asgGraded;
+
+  /// No description provided for @asgScanPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for the file scan'**
+  String get asgScanPending;
+
+  /// No description provided for @asgErrClosed.
+  ///
+  /// In en, this message translates to:
+  /// **'This assignment is closed.'**
+  String get asgErrClosed;
+
+  /// No description provided for @asgErrLate.
+  ///
+  /// In en, this message translates to:
+  /// **'The deadline passed and late work is not allowed.'**
+  String get asgErrLate;
+
+  /// No description provided for @asgErrFile.
+  ///
+  /// In en, this message translates to:
+  /// **'A file was rejected. Use PDF, DOCX, image or zip, up to 20 MB.'**
+  String get asgErrFile;
+
+  /// No description provided for @asgErrAlready.
+  ///
+  /// In en, this message translates to:
+  /// **'You already submitted this.'**
+  String get asgErrAlready;
+
+  /// No description provided for @asgErrSubmission.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your answer or file as the assignment asks.'**
+  String get asgErrSubmission;
+
+  /// No description provided for @asgErrPoints.
+  ///
+  /// In en, this message translates to:
+  /// **'Points must be a number from 0 to the maximum.'**
+  String get asgErrPoints;
+
+  /// No description provided for @asgErrRubric.
+  ///
+  /// In en, this message translates to:
+  /// **'The rubric lines must add up to the maximum points.'**
+  String get asgErrRubric;
+
+  /// No description provided for @asgErrDue.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a due date in the future.'**
+  String get asgErrDue;
+
+  /// No description provided for @asgErrTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a title.'**
+  String get asgErrTitle;
+
+  /// No description provided for @asgErrMax.
+  ///
+  /// In en, this message translates to:
+  /// **'Maximum points must be above 0.'**
+  String get asgErrMax;
+
+  /// No description provided for @asgErrDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a date in the future.'**
+  String get asgErrDate;
+
+  /// No description provided for @asgErrDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'Duration must be 5 to 600 minutes.'**
+  String get asgErrDuration;
+
+  /// No description provided for @asgErrGeneric.
+  ///
+  /// In en, this message translates to:
+  /// **'Please check what you entered.'**
+  String get asgErrGeneric;
+
+  /// No description provided for @examNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New exam'**
+  String get examNew;
+
+  /// No description provided for @examEdit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit exam'**
+  String get examEdit;
+
+  /// No description provided for @examEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No exams yet.'**
+  String get examEmpty;
+
+  /// No description provided for @examKindMidterm.
+  ///
+  /// In en, this message translates to:
+  /// **'Midterm'**
+  String get examKindMidterm;
+
+  /// No description provided for @examKindFinal.
+  ///
+  /// In en, this message translates to:
+  /// **'Final'**
+  String get examKindFinal;
+
+  /// No description provided for @examKindQuiz.
+  ///
+  /// In en, this message translates to:
+  /// **'Quiz'**
+  String get examKindQuiz;
+
+  /// No description provided for @examKindViva.
+  ///
+  /// In en, this message translates to:
+  /// **'Viva'**
+  String get examKindViva;
+
+  /// No description provided for @examRoom.
+  ///
+  /// In en, this message translates to:
+  /// **'Room'**
+  String get examRoom;
+
+  /// No description provided for @examDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'Duration (minutes)'**
+  String get examDuration;
+
+  /// No description provided for @examWhen.
+  ///
+  /// In en, this message translates to:
+  /// **'Date and time'**
+  String get examWhen;
+
+  /// No description provided for @examScores.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter scores'**
+  String get examScores;
+
+  /// No description provided for @examPublish.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish scores'**
+  String get examPublish;
+
+  /// No description provided for @examScoresPublished.
+  ///
+  /// In en, this message translates to:
+  /// **'Scores published'**
+  String get examScoresPublished;
+
+  /// No description provided for @examScoreOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Score (max {max})'**
+  String examScoreOf(String max);
+
+  /// No description provided for @gbTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Gradebook'**
+  String get gbTitle;
+
+  /// No description provided for @gbExport.
+  ///
+  /// In en, this message translates to:
+  /// **'Export CSV'**
+  String get gbExport;
+
+  /// No description provided for @gbClassAverage.
+  ///
+  /// In en, this message translates to:
+  /// **'Class average {avg}'**
+  String gbClassAverage(String avg);
+
+  /// No description provided for @gbNoGrade.
+  ///
+  /// In en, this message translates to:
+  /// **'Not published yet'**
+  String get gbNoGrade;
+
+  /// No description provided for @gbStudent.
+  ///
+  /// In en, this message translates to:
+  /// **'Student'**
+  String get gbStudent;
+
+  /// No description provided for @upTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Upcoming'**
+  String get upTitle;
+
+  /// No description provided for @upEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing due in the next 30 days.'**
+  String get upEmpty;
+
+  /// No description provided for @upDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get upDone;
+
+  /// No description provided for @upExam.
+  ///
+  /// In en, this message translates to:
+  /// **'Exam'**
+  String get upExam;
+
+  /// No description provided for @upAssignment.
+  ///
+  /// In en, this message translates to:
+  /// **'Assignment'**
+  String get upAssignment;
+
+  /// No description provided for @hubUpcoming.
+  ///
+  /// In en, this message translates to:
+  /// **'Upcoming'**
+  String get hubUpcoming;
+
+  /// No description provided for @hubUpcomingSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Due dates and exams'**
+  String get hubUpcomingSub;
 }
 
 class _AppLocalizationsDelegate

@@ -2812,4 +2812,597 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get bizMore => 'Show more';
+
+  @override
+  String get hubClasses => 'Classes';
+
+  @override
+  String get hubClassesSub => 'Join a class or teach one';
+
+  @override
+  String get hubTeacherReview => 'Review teacher requests';
+
+  @override
+  String get clsTitle => 'Classes';
+
+  @override
+  String get clsJoin => 'Join a class';
+
+  @override
+  String get clsTeaching => 'Teaching';
+
+  @override
+  String get clsEnrolled => 'Enrolled';
+
+  @override
+  String get clsCreate => 'Create class';
+
+  @override
+  String get clsEmptyEnrolled => 'You have not joined a class yet.';
+
+  @override
+  String get clsEmptyEnrolledMsg =>
+      'Ask your teacher for the 8-character code.';
+
+  @override
+  String get clsEmptyTeaching => 'You are not teaching a class.';
+
+  @override
+  String get clsCodeHint => '8-character code';
+
+  @override
+  String get clsJoinBtn => 'Join';
+
+  @override
+  String get clsJoined => 'You joined the class.';
+
+  @override
+  String get clsErrInvalidCode =>
+      'That code did not work. Check it and try again.';
+
+  @override
+  String get clsErrTooMany => 'Too many wrong codes. Try again in an hour.';
+
+  @override
+  String get clsErrNotAllowed => 'You are not allowed to do that.';
+
+  @override
+  String get clsErrNotFound => 'This class was not found.';
+
+  @override
+  String get clsErrArchived => 'This class is archived and read-only.';
+
+  @override
+  String get clsErrNetwork => 'No connection. Try again.';
+
+  @override
+  String get clsErrUnknown => 'Something went wrong.';
+
+  @override
+  String get clsErrInvalid => 'Please check what you entered.';
+
+  @override
+  String get clsErrLink => 'Use a link that starts with https://';
+
+  @override
+  String get clsErrFile =>
+      'This file cannot be used yet. Files must pass a virus scan first.';
+
+  @override
+  String get clsErrAlreadyRequested => 'You already have a request waiting.';
+
+  @override
+  String get clsErrReason => 'Give a reason of at least 3 characters.';
+
+  @override
+  String get clsCourseCode => 'Course code (for example CSE111)';
+
+  @override
+  String get clsCourseTitle => 'Course title';
+
+  @override
+  String get clsSection => 'Section';
+
+  @override
+  String get clsTerm => 'Term (for example Spring 2027)';
+
+  @override
+  String get clsTabAnnouncements => 'Announcements';
+
+  @override
+  String get clsTabMaterials => 'Materials';
+
+  @override
+  String get clsTabPeople => 'People';
+
+  @override
+  String get clsNoAnnouncements => 'No announcements yet.';
+
+  @override
+  String get clsNoMaterials => 'No materials yet.';
+
+  @override
+  String get clsPost => 'Post';
+
+  @override
+  String get clsNewAnnouncement => 'New announcement';
+
+  @override
+  String get clsAnnTitle => 'Title';
+
+  @override
+  String get clsAnnBody => 'Message';
+
+  @override
+  String get clsPinned => 'Pin to top';
+
+  @override
+  String get clsAddMaterial => 'Add material';
+
+  @override
+  String get clsMatTitle => 'Title';
+
+  @override
+  String get clsMatKindFile => 'File';
+
+  @override
+  String get clsMatKindLink => 'Link';
+
+  @override
+  String get clsMatKindText => 'Text';
+
+  @override
+  String get clsMatLink => 'Link (https)';
+
+  @override
+  String get clsMatText => 'Text';
+
+  @override
+  String get clsMatTopic => 'Topic (optional)';
+
+  @override
+  String get clsMatPublish => 'Publish now';
+
+  @override
+  String get clsPickFile => 'Choose a file';
+
+  @override
+  String get clsPublish => 'Publish';
+
+  @override
+  String get clsUnpublish => 'Hide';
+
+  @override
+  String get clsDraft => 'Draft';
+
+  @override
+  String get clsOpen => 'Open';
+
+  @override
+  String get clsDelete => 'Delete';
+
+  @override
+  String clsJoinCodeLabel(String code) {
+    return 'Join code: $code';
+  }
+
+  @override
+  String get clsJoinOn => 'Students can join with the code';
+
+  @override
+  String get clsResetCode => 'New code';
+
+  @override
+  String get clsArchive => 'Archive class';
+
+  @override
+  String get clsArchiveBody => 'An archived class becomes read-only.';
+
+  @override
+  String get clsLeave => 'Leave class';
+
+  @override
+  String get clsLeaveBody => 'You can join again with the code.';
+
+  @override
+  String get clsRemove => 'Remove';
+
+  @override
+  String clsRemoveBody(String name) {
+    return 'Remove $name from the class?';
+  }
+
+  @override
+  String get clsRoleTeacher => 'Teacher';
+
+  @override
+  String get clsRoleTa => 'Teaching assistant';
+
+  @override
+  String get clsRoleStudent => 'Student';
+
+  @override
+  String get clsArchivedBanner => 'Archived: read-only';
+
+  @override
+  String clsUnread(int n) {
+    return '$n new';
+  }
+
+  @override
+  String clsTeacherLine(String name) {
+    return 'Teacher: $name';
+  }
+
+  @override
+  String get clsRequestTeacher => 'Become a teacher';
+
+  @override
+  String get clsRequestBody =>
+      'Staff approve every teacher. Tell us a little about yourself.';
+
+  @override
+  String get clsRequestNote => 'Note (optional)';
+
+  @override
+  String get clsRequestSend => 'Send request';
+
+  @override
+  String get clsRequestPending => 'Your request is waiting for staff.';
+
+  @override
+  String get clsRequestApproved => 'Approved. You can create classes.';
+
+  @override
+  String clsRequestRejected(String reason) {
+    return 'Not approved: $reason';
+  }
+
+  @override
+  String get clsStaffTitle => 'Teacher requests';
+
+  @override
+  String get clsApprove => 'Approve';
+
+  @override
+  String get clsReject => 'Reject';
+
+  @override
+  String get clsRejectReason => 'Reason';
+
+  @override
+  String get clsNoRequests => 'No requests waiting.';
+
+  @override
+  String get clsCancel => 'Cancel';
+
+  @override
+  String get clsYes => 'Yes';
+
+  @override
+  String get clsClose => 'Close';
+
+  @override
+  String get clsTabAssignments => 'Assignments';
+
+  @override
+  String get clsTabExams => 'Exams';
+
+  @override
+  String get asgNew => 'New assignment';
+
+  @override
+  String get asgEdit => 'Edit assignment';
+
+  @override
+  String get asgEmpty => 'No assignments yet.';
+
+  @override
+  String get asgDraftTag => 'Draft';
+
+  @override
+  String get asgClosedTag => 'Closed';
+
+  @override
+  String asgDue(String when) {
+    return 'Due $when';
+  }
+
+  @override
+  String asgPointsOf(String n) {
+    return '$n points';
+  }
+
+  @override
+  String get asgInstructions => 'Instructions';
+
+  @override
+  String get asgRubric => 'Rubric';
+
+  @override
+  String get asgAddRubric => 'Add a rubric line';
+
+  @override
+  String get asgRubricLabel => 'Line';
+
+  @override
+  String get asgRubricPoints => 'Points';
+
+  @override
+  String asgRubricTotal(String t, String m) {
+    return 'Rubric total $t of $m';
+  }
+
+  @override
+  String get asgFieldTitle => 'Title';
+
+  @override
+  String get asgFieldInstr => 'Instructions';
+
+  @override
+  String get asgFieldMax => 'Maximum points';
+
+  @override
+  String get asgFieldDue => 'Due date and time';
+
+  @override
+  String get asgPickDate => 'Pick date and time';
+
+  @override
+  String get asgAllowLate => 'Allow late work';
+
+  @override
+  String get asgPenalty => 'Late penalty (percent)';
+
+  @override
+  String get asgResubmit => 'Allow resubmitting';
+
+  @override
+  String get asgKindText => 'Text answer';
+
+  @override
+  String get asgKindFile => 'File upload';
+
+  @override
+  String get asgKindBoth => 'Text or file';
+
+  @override
+  String get asgSave => 'Save';
+
+  @override
+  String get asgPublish => 'Publish';
+
+  @override
+  String get asgClose => 'Close';
+
+  @override
+  String get asgDelete => 'Delete';
+
+  @override
+  String get asgSubmit => 'Submit';
+
+  @override
+  String get asgYourAnswer => 'Your answer';
+
+  @override
+  String get asgAddFile => 'Add a file';
+
+  @override
+  String get asgFilesHint =>
+      'Up to 5 files (PDF, DOCX, images, zip), 20 MB each';
+
+  @override
+  String asgReceipt(String time, int v) {
+    return 'Submitted at $time, version $v';
+  }
+
+  @override
+  String asgReceiptLate(String time, int v) {
+    return 'Submitted late at $time, version $v';
+  }
+
+  @override
+  String asgTimeLeft(String t) {
+    return 'Time left: $t';
+  }
+
+  @override
+  String get asgPastDue => 'The deadline has passed';
+
+  @override
+  String get asgClosedMsg => 'This assignment is closed.';
+
+  @override
+  String get asgGradeHidden =>
+      'Your grade appears here when your teacher publishes it.';
+
+  @override
+  String asgGradeLine(String points, String max) {
+    return 'Grade: $points of $max';
+  }
+
+  @override
+  String get asgFeedback => 'Feedback';
+
+  @override
+  String asgReturned(String note) {
+    return 'Your teacher asked you to redo this: $note';
+  }
+
+  @override
+  String get asgGradingTitle => 'Grading';
+
+  @override
+  String get asgNoSubmission => 'No submission';
+
+  @override
+  String get asgPointsField => 'Points';
+
+  @override
+  String get asgSaveGrade => 'Save grade';
+
+  @override
+  String get asgApplyPenalty => 'Apply the late penalty';
+
+  @override
+  String get asgReturn => 'Ask for a redo';
+
+  @override
+  String get asgPublishGrades => 'Publish all grades';
+
+  @override
+  String asgPublishedCount(int n) {
+    return 'Grades published: $n';
+  }
+
+  @override
+  String get asgPrev => 'Previous';
+
+  @override
+  String get asgNext => 'Next';
+
+  @override
+  String get asgSaved => 'Saved';
+
+  @override
+  String get asgStatusMissing => 'Missing';
+
+  @override
+  String get asgStatusSubmitted => 'Submitted';
+
+  @override
+  String get asgStatusLate => 'Late';
+
+  @override
+  String get asgStatusReturned => 'Returned';
+
+  @override
+  String get asgGraded => 'Graded';
+
+  @override
+  String get asgScanPending => 'Waiting for the file scan';
+
+  @override
+  String get asgErrClosed => 'This assignment is closed.';
+
+  @override
+  String get asgErrLate => 'The deadline passed and late work is not allowed.';
+
+  @override
+  String get asgErrFile =>
+      'A file was rejected. Use PDF, DOCX, image or zip, up to 20 MB.';
+
+  @override
+  String get asgErrAlready => 'You already submitted this.';
+
+  @override
+  String get asgErrSubmission =>
+      'Add your answer or file as the assignment asks.';
+
+  @override
+  String get asgErrPoints => 'Points must be a number from 0 to the maximum.';
+
+  @override
+  String get asgErrRubric =>
+      'The rubric lines must add up to the maximum points.';
+
+  @override
+  String get asgErrDue => 'Choose a due date in the future.';
+
+  @override
+  String get asgErrTitle => 'Add a title.';
+
+  @override
+  String get asgErrMax => 'Maximum points must be above 0.';
+
+  @override
+  String get asgErrDate => 'Choose a date in the future.';
+
+  @override
+  String get asgErrDuration => 'Duration must be 5 to 600 minutes.';
+
+  @override
+  String get asgErrGeneric => 'Please check what you entered.';
+
+  @override
+  String get examNew => 'New exam';
+
+  @override
+  String get examEdit => 'Edit exam';
+
+  @override
+  String get examEmpty => 'No exams yet.';
+
+  @override
+  String get examKindMidterm => 'Midterm';
+
+  @override
+  String get examKindFinal => 'Final';
+
+  @override
+  String get examKindQuiz => 'Quiz';
+
+  @override
+  String get examKindViva => 'Viva';
+
+  @override
+  String get examRoom => 'Room';
+
+  @override
+  String get examDuration => 'Duration (minutes)';
+
+  @override
+  String get examWhen => 'Date and time';
+
+  @override
+  String get examScores => 'Enter scores';
+
+  @override
+  String get examPublish => 'Publish scores';
+
+  @override
+  String get examScoresPublished => 'Scores published';
+
+  @override
+  String examScoreOf(String max) {
+    return 'Score (max $max)';
+  }
+
+  @override
+  String get gbTitle => 'Gradebook';
+
+  @override
+  String get gbExport => 'Export CSV';
+
+  @override
+  String gbClassAverage(String avg) {
+    return 'Class average $avg';
+  }
+
+  @override
+  String get gbNoGrade => 'Not published yet';
+
+  @override
+  String get gbStudent => 'Student';
+
+  @override
+  String get upTitle => 'Upcoming';
+
+  @override
+  String get upEmpty => 'Nothing due in the next 30 days.';
+
+  @override
+  String get upDone => 'Done';
+
+  @override
+  String get upExam => 'Exam';
+
+  @override
+  String get upAssignment => 'Assignment';
+
+  @override
+  String get hubUpcoming => 'Upcoming';
+
+  @override
+  String get hubUpcomingSub => 'Due dates and exams';
 }

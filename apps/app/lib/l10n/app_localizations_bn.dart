@@ -2817,4 +2817,597 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get bizMore => 'আরও দেখুন';
+
+  @override
+  String get hubClasses => 'ক্লাস';
+
+  @override
+  String get hubClassesSub => 'ক্লাসে যোগ দিন বা ক্লাস পরিচালনা করুন';
+
+  @override
+  String get hubTeacherReview => 'শিক্ষকের অনুরোধ দেখুন';
+
+  @override
+  String get clsTitle => 'ক্লাস';
+
+  @override
+  String get clsJoin => 'ক্লাসে যোগ দিন';
+
+  @override
+  String get clsTeaching => 'যে ক্লাস পড়াচ্ছি';
+
+  @override
+  String get clsEnrolled => 'যে ক্লাসে আছি';
+
+  @override
+  String get clsCreate => 'ক্লাস তৈরি করুন';
+
+  @override
+  String get clsEmptyEnrolled => 'আপনি এখনো কোনো ক্লাসে যোগ দেননি।';
+
+  @override
+  String get clsEmptyEnrolledMsg => 'শিক্ষকের কাছ থেকে ৮ অক্ষরের কোডটি নিন।';
+
+  @override
+  String get clsEmptyTeaching => 'আপনি কোনো ক্লাস পড়াচ্ছেন না।';
+
+  @override
+  String get clsCodeHint => '৮ অক্ষরের কোড';
+
+  @override
+  String get clsJoinBtn => 'যোগ দিন';
+
+  @override
+  String get clsJoined => 'আপনি ক্লাসে যোগ দিয়েছেন।';
+
+  @override
+  String get clsErrInvalidCode => 'কোডটি কাজ করেনি। আবার দেখে চেষ্টা করুন।';
+
+  @override
+  String get clsErrTooMany =>
+      'অনেকবার ভুল কোড দিয়েছেন। এক ঘণ্টা পরে আবার চেষ্টা করুন।';
+
+  @override
+  String get clsErrNotAllowed => 'আপনার এটি করার অনুমতি নেই।';
+
+  @override
+  String get clsErrNotFound => 'ক্লাসটি পাওয়া যায়নি।';
+
+  @override
+  String get clsErrArchived => 'ক্লাসটি আর্কাইভ করা, শুধু পড়া যাবে।';
+
+  @override
+  String get clsErrNetwork => 'সংযোগ নেই। আবার চেষ্টা করুন।';
+
+  @override
+  String get clsErrUnknown => 'কিছু একটা ভুল হয়েছে।';
+
+  @override
+  String get clsErrInvalid => 'যা লিখেছেন তা আবার দেখুন।';
+
+  @override
+  String get clsErrLink => 'https:// দিয়ে শুরু হওয়া লিংক দিন।';
+
+  @override
+  String get clsErrFile =>
+      'ফাইলটি এখনো ব্যবহার করা যাবে না। আগে স্ক্যান শেষ হতে হবে।';
+
+  @override
+  String get clsErrAlreadyRequested =>
+      'আপনার একটি অনুরোধ আগে থেকেই অপেক্ষায় আছে।';
+
+  @override
+  String get clsErrReason => 'কমপক্ষে ৩ অক্ষরের একটি কারণ লিখুন।';
+
+  @override
+  String get clsCourseCode => 'কোর্স কোড (যেমন CSE111)';
+
+  @override
+  String get clsCourseTitle => 'কোর্সের নাম';
+
+  @override
+  String get clsSection => 'সেকশন';
+
+  @override
+  String get clsTerm => 'সেমিস্টার (যেমন Spring 2027)';
+
+  @override
+  String get clsTabAnnouncements => 'ঘোষণা';
+
+  @override
+  String get clsTabMaterials => 'উপকরণ';
+
+  @override
+  String get clsTabPeople => 'সদস্য';
+
+  @override
+  String get clsNoAnnouncements => 'এখনো কোনো ঘোষণা নেই।';
+
+  @override
+  String get clsNoMaterials => 'এখনো কোনো উপকরণ নেই।';
+
+  @override
+  String get clsPost => 'পোস্ট করুন';
+
+  @override
+  String get clsNewAnnouncement => 'নতুন ঘোষণা';
+
+  @override
+  String get clsAnnTitle => 'শিরোনাম';
+
+  @override
+  String get clsAnnBody => 'বার্তা';
+
+  @override
+  String get clsPinned => 'উপরে রাখুন';
+
+  @override
+  String get clsAddMaterial => 'উপকরণ যোগ করুন';
+
+  @override
+  String get clsMatTitle => 'শিরোনাম';
+
+  @override
+  String get clsMatKindFile => 'ফাইল';
+
+  @override
+  String get clsMatKindLink => 'লিংক';
+
+  @override
+  String get clsMatKindText => 'লেখা';
+
+  @override
+  String get clsMatLink => 'লিংক (https)';
+
+  @override
+  String get clsMatText => 'লেখা';
+
+  @override
+  String get clsMatTopic => 'বিষয় (ঐচ্ছিক)';
+
+  @override
+  String get clsMatPublish => 'এখনই প্রকাশ করুন';
+
+  @override
+  String get clsPickFile => 'ফাইল বাছুন';
+
+  @override
+  String get clsPublish => 'প্রকাশ করুন';
+
+  @override
+  String get clsUnpublish => 'লুকান';
+
+  @override
+  String get clsDraft => 'খসড়া';
+
+  @override
+  String get clsOpen => 'খুলুন';
+
+  @override
+  String get clsDelete => 'মুছুন';
+
+  @override
+  String clsJoinCodeLabel(String code) {
+    return 'যোগ দেওয়ার কোড: $code';
+  }
+
+  @override
+  String get clsJoinOn => 'কোড দিয়ে শিক্ষার্থীরা যোগ দিতে পারবে';
+
+  @override
+  String get clsResetCode => 'নতুন কোড';
+
+  @override
+  String get clsArchive => 'ক্লাস আর্কাইভ করুন';
+
+  @override
+  String get clsArchiveBody => 'আর্কাইভ করা ক্লাস শুধু পড়া যাবে।';
+
+  @override
+  String get clsLeave => 'ক্লাস ছাড়ুন';
+
+  @override
+  String get clsLeaveBody => 'কোড দিয়ে আবার যোগ দিতে পারবেন।';
+
+  @override
+  String get clsRemove => 'সরান';
+
+  @override
+  String clsRemoveBody(String name) {
+    return '$name-কে ক্লাস থেকে সরাবেন?';
+  }
+
+  @override
+  String get clsRoleTeacher => 'শিক্ষক';
+
+  @override
+  String get clsRoleTa => 'সহকারী';
+
+  @override
+  String get clsRoleStudent => 'শিক্ষার্থী';
+
+  @override
+  String get clsArchivedBanner => 'আর্কাইভ করা: শুধু পড়া যাবে';
+
+  @override
+  String clsUnread(int n) {
+    return '$nটি নতুন';
+  }
+
+  @override
+  String clsTeacherLine(String name) {
+    return 'শিক্ষক: $name';
+  }
+
+  @override
+  String get clsRequestTeacher => 'শিক্ষক হওয়ার অনুরোধ';
+
+  @override
+  String get clsRequestBody =>
+      'প্রতিটি শিক্ষককে স্টাফ অনুমোদন দেন। নিজের সম্পর্কে একটু লিখুন।';
+
+  @override
+  String get clsRequestNote => 'নোট (ঐচ্ছিক)';
+
+  @override
+  String get clsRequestSend => 'অনুরোধ পাঠান';
+
+  @override
+  String get clsRequestPending => 'আপনার অনুরোধ স্টাফের অপেক্ষায় আছে।';
+
+  @override
+  String get clsRequestApproved => 'অনুমোদিত। আপনি ক্লাস তৈরি করতে পারবেন।';
+
+  @override
+  String clsRequestRejected(String reason) {
+    return 'অনুমোদিত হয়নি: $reason';
+  }
+
+  @override
+  String get clsStaffTitle => 'শিক্ষকের অনুরোধ';
+
+  @override
+  String get clsApprove => 'অনুমোদন';
+
+  @override
+  String get clsReject => 'বাতিল';
+
+  @override
+  String get clsRejectReason => 'কারণ';
+
+  @override
+  String get clsNoRequests => 'কোনো অনুরোধ অপেক্ষায় নেই।';
+
+  @override
+  String get clsCancel => 'বাতিল করুন';
+
+  @override
+  String get clsYes => 'হ্যাঁ';
+
+  @override
+  String get clsClose => 'বন্ধ করুন';
+
+  @override
+  String get clsTabAssignments => 'অ্যাসাইনমেন্ট';
+
+  @override
+  String get clsTabExams => 'পরীক্ষা';
+
+  @override
+  String get asgNew => 'নতুন অ্যাসাইনমেন্ট';
+
+  @override
+  String get asgEdit => 'অ্যাসাইনমেন্ট সম্পাদনা';
+
+  @override
+  String get asgEmpty => 'এখনো কোনো অ্যাসাইনমেন্ট নেই।';
+
+  @override
+  String get asgDraftTag => 'খসড়া';
+
+  @override
+  String get asgClosedTag => 'বন্ধ';
+
+  @override
+  String asgDue(String when) {
+    return 'জমার সময় $when';
+  }
+
+  @override
+  String asgPointsOf(String n) {
+    return '$n পয়েন্ট';
+  }
+
+  @override
+  String get asgInstructions => 'নির্দেশনা';
+
+  @override
+  String get asgRubric => 'রুব্রিক';
+
+  @override
+  String get asgAddRubric => 'রুব্রিক লাইন যোগ করুন';
+
+  @override
+  String get asgRubricLabel => 'লাইন';
+
+  @override
+  String get asgRubricPoints => 'পয়েন্ট';
+
+  @override
+  String asgRubricTotal(String t, String m) {
+    return 'রুব্রিকের যোগফল $t / $m';
+  }
+
+  @override
+  String get asgFieldTitle => 'শিরোনাম';
+
+  @override
+  String get asgFieldInstr => 'নির্দেশনা';
+
+  @override
+  String get asgFieldMax => 'সর্বোচ্চ পয়েন্ট';
+
+  @override
+  String get asgFieldDue => 'জমার তারিখ ও সময়';
+
+  @override
+  String get asgPickDate => 'তারিখ ও সময় বাছুন';
+
+  @override
+  String get asgAllowLate => 'দেরিতে জমা নিন';
+
+  @override
+  String get asgPenalty => 'দেরির জরিমানা (শতাংশ)';
+
+  @override
+  String get asgResubmit => 'আবার জমা দেওয়ার সুযোগ';
+
+  @override
+  String get asgKindText => 'লেখা উত্তর';
+
+  @override
+  String get asgKindFile => 'ফাইল আপলোড';
+
+  @override
+  String get asgKindBoth => 'লেখা বা ফাইল';
+
+  @override
+  String get asgSave => 'সংরক্ষণ';
+
+  @override
+  String get asgPublish => 'প্রকাশ করুন';
+
+  @override
+  String get asgClose => 'বন্ধ করুন';
+
+  @override
+  String get asgDelete => 'মুছুন';
+
+  @override
+  String get asgSubmit => 'জমা দিন';
+
+  @override
+  String get asgYourAnswer => 'আপনার উত্তর';
+
+  @override
+  String get asgAddFile => 'ফাইল যোগ করুন';
+
+  @override
+  String get asgFilesHint =>
+      'সর্বোচ্চ ৫টি ফাইল (PDF, DOCX, ছবি, zip), প্রতিটি ২০ এমবি';
+
+  @override
+  String asgReceipt(String time, int v) {
+    return 'জমা হয়েছে $time, সংস্করণ $v';
+  }
+
+  @override
+  String asgReceiptLate(String time, int v) {
+    return 'দেরিতে জমা হয়েছে $time, সংস্করণ $v';
+  }
+
+  @override
+  String asgTimeLeft(String t) {
+    return 'বাকি সময়: $t';
+  }
+
+  @override
+  String get asgPastDue => 'সময় শেষ হয়ে গেছে';
+
+  @override
+  String get asgClosedMsg => 'এই অ্যাসাইনমেন্ট বন্ধ।';
+
+  @override
+  String get asgGradeHidden =>
+      'শিক্ষক প্রকাশ করলে আপনার গ্রেড এখানে দেখা যাবে।';
+
+  @override
+  String asgGradeLine(String points, String max) {
+    return 'গ্রেড: $points / $max';
+  }
+
+  @override
+  String get asgFeedback => 'মন্তব্য';
+
+  @override
+  String asgReturned(String note) {
+    return 'শিক্ষক আবার জমা দিতে বলেছেন: $note';
+  }
+
+  @override
+  String get asgGradingTitle => 'গ্রেডিং';
+
+  @override
+  String get asgNoSubmission => 'জমা দেননি';
+
+  @override
+  String get asgPointsField => 'পয়েন্ট';
+
+  @override
+  String get asgSaveGrade => 'গ্রেড সংরক্ষণ';
+
+  @override
+  String get asgApplyPenalty => 'দেরির জরিমানা প্রয়োগ করুন';
+
+  @override
+  String get asgReturn => 'আবার জমা দিতে বলুন';
+
+  @override
+  String get asgPublishGrades => 'সব গ্রেড প্রকাশ করুন';
+
+  @override
+  String asgPublishedCount(int n) {
+    return 'প্রকাশিত গ্রেড: $n';
+  }
+
+  @override
+  String get asgPrev => 'আগের';
+
+  @override
+  String get asgNext => 'পরের';
+
+  @override
+  String get asgSaved => 'সংরক্ষিত';
+
+  @override
+  String get asgStatusMissing => 'জমা নেই';
+
+  @override
+  String get asgStatusSubmitted => 'জমা হয়েছে';
+
+  @override
+  String get asgStatusLate => 'দেরিতে';
+
+  @override
+  String get asgStatusReturned => 'ফেরত';
+
+  @override
+  String get asgGraded => 'গ্রেড দেওয়া হয়েছে';
+
+  @override
+  String get asgScanPending => 'ফাইল স্ক্যানের অপেক্ষায়';
+
+  @override
+  String get asgErrClosed => 'এই অ্যাসাইনমেন্ট বন্ধ।';
+
+  @override
+  String get asgErrLate => 'সময় শেষ, দেরিতে জমা নেওয়া হচ্ছে না।';
+
+  @override
+  String get asgErrFile =>
+      'একটি ফাইল নেওয়া যায়নি। PDF, DOCX, ছবি বা zip, ২০ এমবির মধ্যে দিন।';
+
+  @override
+  String get asgErrAlready => 'আপনি আগেই জমা দিয়েছেন।';
+
+  @override
+  String get asgErrSubmission =>
+      'অ্যাসাইনমেন্টের চাহিদা অনুযায়ী উত্তর বা ফাইল দিন।';
+
+  @override
+  String get asgErrPoints =>
+      'পয়েন্ট ০ থেকে সর্বোচ্চ সীমার মধ্যে একটি সংখ্যা হতে হবে।';
+
+  @override
+  String get asgErrRubric => 'রুব্রিকের যোগফল সর্বোচ্চ পয়েন্টের সমান হতে হবে।';
+
+  @override
+  String get asgErrDue => 'ভবিষ্যতের একটি জমার তারিখ দিন।';
+
+  @override
+  String get asgErrTitle => 'একটি শিরোনাম দিন।';
+
+  @override
+  String get asgErrMax => 'সর্বোচ্চ পয়েন্ট ০-এর বেশি হতে হবে।';
+
+  @override
+  String get asgErrDate => 'ভবিষ্যতের একটি তারিখ দিন।';
+
+  @override
+  String get asgErrDuration => 'সময়কাল ৫ থেকে ৬০০ মিনিট হতে হবে।';
+
+  @override
+  String get asgErrGeneric => 'যা লিখেছেন তা আবার দেখুন।';
+
+  @override
+  String get examNew => 'নতুন পরীক্ষা';
+
+  @override
+  String get examEdit => 'পরীক্ষা সম্পাদনা';
+
+  @override
+  String get examEmpty => 'এখনো কোনো পরীক্ষা নেই।';
+
+  @override
+  String get examKindMidterm => 'মিডটার্ম';
+
+  @override
+  String get examKindFinal => 'ফাইনাল';
+
+  @override
+  String get examKindQuiz => 'কুইজ';
+
+  @override
+  String get examKindViva => 'ভাইভা';
+
+  @override
+  String get examRoom => 'কক্ষ';
+
+  @override
+  String get examDuration => 'সময়কাল (মিনিট)';
+
+  @override
+  String get examWhen => 'তারিখ ও সময়';
+
+  @override
+  String get examScores => 'স্কোর দিন';
+
+  @override
+  String get examPublish => 'স্কোর প্রকাশ করুন';
+
+  @override
+  String get examScoresPublished => 'স্কোর প্রকাশিত';
+
+  @override
+  String examScoreOf(String max) {
+    return 'স্কোর (সর্বোচ্চ $max)';
+  }
+
+  @override
+  String get gbTitle => 'গ্রেডবুক';
+
+  @override
+  String get gbExport => 'CSV এক্সপোর্ট';
+
+  @override
+  String gbClassAverage(String avg) {
+    return 'ক্লাসের গড় $avg';
+  }
+
+  @override
+  String get gbNoGrade => 'এখনো প্রকাশিত হয়নি';
+
+  @override
+  String get gbStudent => 'শিক্ষার্থী';
+
+  @override
+  String get upTitle => 'আসন্ন';
+
+  @override
+  String get upEmpty => 'আগামী ৩০ দিনে কিছু নেই।';
+
+  @override
+  String get upDone => 'জমা হয়েছে';
+
+  @override
+  String get upExam => 'পরীক্ষা';
+
+  @override
+  String get upAssignment => 'অ্যাসাইনমেন্ট';
+
+  @override
+  String get hubUpcoming => 'আসন্ন কাজ';
+
+  @override
+  String get hubUpcomingSub => 'জমার সময় ও পরীক্ষা';
 }

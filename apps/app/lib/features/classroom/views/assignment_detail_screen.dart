@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -137,7 +136,7 @@ class _State extends ConsumerState<AssignmentDetailScreen> {
           TextButton(
             key: const Key('deleteAssignment'),
             onPressed: () async {
-              if (await confirmDialog(context, title: l.asgDelete) && await list.delete(a.id) && mounted) {
+              if (await confirmDialog(context, title: l.asgDelete) && await list.delete(a.id) && context.mounted) {
                 context.go('/classes/${widget.classId}');
               }
             },
@@ -208,7 +207,7 @@ class _State extends ConsumerState<AssignmentDetailScreen> {
         onPressed: canSubmit
             ? () async {
                 final ok = await ctl.submit(_body.text);
-                if (ok && mounted) showFeedback(context, l.asgSaved);
+                if (ok && context.mounted) showFeedback(context, l.asgSaved);
               }
             : null,
       ),
