@@ -7308,6 +7308,204 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Office of Career Services & Alumni Relations, BRAC University. Pilot version.'**
   String get homeFooter;
+
+  /// No description provided for @routerTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask alumni directly'**
+  String get routerTitle;
+
+  /// No description provided for @routerIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'The app picks up to 3 alumni whose skills fit your question and asks them to answer. Your name is not shown if you posted anonymously.'**
+  String get routerIntro;
+
+  /// No description provided for @routerSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send to alumni'**
+  String get routerSend;
+
+  /// No description provided for @routerLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'Questions you can still send this week: {n}'**
+  String routerLeft(String n);
+
+  /// No description provided for @routerQueued.
+  ///
+  /// In en, this message translates to:
+  /// **'Looking for the right people. This can take a minute.'**
+  String get routerQueued;
+
+  /// No description provided for @routerWaiting.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent. Alumni still to reply: {n}'**
+  String routerWaiting(String n);
+
+  /// No description provided for @routerAccepted.
+  ///
+  /// In en, this message translates to:
+  /// **'Alumni who agreed to answer: {n}'**
+  String routerAccepted(String n);
+
+  /// No description provided for @routerNoMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'No one is free right now. Your question stays in the forum.'**
+  String get routerNoMatch;
+
+  /// No description provided for @routerFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong while looking. Your question stays in the forum.'**
+  String get routerFailed;
+
+  /// No description provided for @routerRefresh.
+  ///
+  /// In en, this message translates to:
+  /// **'Check again'**
+  String get routerRefresh;
+
+  /// No description provided for @routerOpenPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Open privacy settings'**
+  String get routerOpenPrivacy;
+
+  /// No description provided for @routerInboxTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Questions for you'**
+  String get routerInboxTitle;
+
+  /// No description provided for @routerInboxSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Students who need your advice'**
+  String get routerInboxSub;
+
+  /// No description provided for @routerMentoring.
+  ///
+  /// In en, this message translates to:
+  /// **'Send me student questions'**
+  String get routerMentoring;
+
+  /// No description provided for @routerMentoringSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Matched to your skills and work. AI is used to match.'**
+  String get routerMentoringSub;
+
+  /// No description provided for @routerPause.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause for now'**
+  String get routerPause;
+
+  /// No description provided for @routerWeekly.
+  ///
+  /// In en, this message translates to:
+  /// **'At most {n} questions a week'**
+  String routerWeekly(String n);
+
+  /// No description provided for @routerNeedConsent.
+  ///
+  /// In en, this message translates to:
+  /// **'Give the AI processing consent to receive questions.'**
+  String get routerNeedConsent;
+
+  /// No description provided for @routerEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No questions yet.'**
+  String get routerEmpty;
+
+  /// No description provided for @routerHoursLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'Hours left to reply: {n}'**
+  String routerHoursLeft(String n);
+
+  /// No description provided for @routerYouAccepted.
+  ///
+  /// In en, this message translates to:
+  /// **'You agreed to answer.'**
+  String get routerYouAccepted;
+
+  /// No description provided for @routerYouDeclined.
+  ///
+  /// In en, this message translates to:
+  /// **'You said no.'**
+  String get routerYouDeclined;
+
+  /// No description provided for @routerExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'This offer has expired.'**
+  String get routerExpired;
+
+  /// No description provided for @routerAccept.
+  ///
+  /// In en, this message translates to:
+  /// **'I will answer'**
+  String get routerAccept;
+
+  /// No description provided for @routerDecline.
+  ///
+  /// In en, this message translates to:
+  /// **'Not me'**
+  String get routerDecline;
+
+  /// No description provided for @routerRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Open question'**
+  String get routerRead;
+
+  /// No description provided for @routerErrNotAllowed.
+  ///
+  /// In en, this message translates to:
+  /// **'You are not allowed to do that.'**
+  String get routerErrNotAllowed;
+
+  /// No description provided for @routerErrConsent.
+  ///
+  /// In en, this message translates to:
+  /// **'This needs your AI processing consent in Privacy settings.'**
+  String get routerErrConsent;
+
+  /// No description provided for @routerErrLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'You have used this week\'s limit. Try again later.'**
+  String get routerErrLimit;
+
+  /// No description provided for @routerErrAlready.
+  ///
+  /// In en, this message translates to:
+  /// **'This question was already sent.'**
+  String get routerErrAlready;
+
+  /// No description provided for @routerErrNotOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'This offer is no longer open.'**
+  String get routerErrNotOpen;
+
+  /// No description provided for @routerErrNetwork.
+  ///
+  /// In en, this message translates to:
+  /// **'No connection. Check your internet.'**
+  String get routerErrNetwork;
+
+  /// No description provided for @routerErrUnknown.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong. Try again.'**
+  String get routerErrUnknown;
 }
 
 class _AppLocalizationsDelegate

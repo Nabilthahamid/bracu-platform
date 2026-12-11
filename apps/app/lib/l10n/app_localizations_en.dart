@@ -3864,4 +3864,121 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get homeFooter =>
       'Office of Career Services & Alumni Relations, BRAC University. Pilot version.';
+
+  @override
+  String get routerTitle => 'Ask alumni directly';
+
+  @override
+  String get routerIntro =>
+      'The app picks up to 3 alumni whose skills fit your question and asks them to answer. Your name is not shown if you posted anonymously.';
+
+  @override
+  String get routerSend => 'Send to alumni';
+
+  @override
+  String routerLeft(String n) {
+    return 'Questions you can still send this week: $n';
+  }
+
+  @override
+  String get routerQueued =>
+      'Looking for the right people. This can take a minute.';
+
+  @override
+  String routerWaiting(String n) {
+    return 'Sent. Alumni still to reply: $n';
+  }
+
+  @override
+  String routerAccepted(String n) {
+    return 'Alumni who agreed to answer: $n';
+  }
+
+  @override
+  String get routerNoMatch =>
+      'No one is free right now. Your question stays in the forum.';
+
+  @override
+  String get routerFailed =>
+      'Something went wrong while looking. Your question stays in the forum.';
+
+  @override
+  String get routerRefresh => 'Check again';
+
+  @override
+  String get routerOpenPrivacy => 'Open privacy settings';
+
+  @override
+  String get routerInboxTitle => 'Questions for you';
+
+  @override
+  String get routerInboxSub => 'Students who need your advice';
+
+  @override
+  String get routerMentoring => 'Send me student questions';
+
+  @override
+  String get routerMentoringSub =>
+      'Matched to your skills and work. AI is used to match.';
+
+  @override
+  String get routerPause => 'Pause for now';
+
+  @override
+  String routerWeekly(String n) {
+    return 'At most $n questions a week';
+  }
+
+  @override
+  String get routerNeedConsent =>
+      'Give the AI processing consent to receive questions.';
+
+  @override
+  String get routerEmpty => 'No questions yet.';
+
+  @override
+  String routerHoursLeft(String n) {
+    return 'Hours left to reply: $n';
+  }
+
+  @override
+  String get routerYouAccepted => 'You agreed to answer.';
+
+  @override
+  String get routerYouDeclined => 'You said no.';
+
+  @override
+  String get routerExpired => 'This offer has expired.';
+
+  @override
+  String get routerAccept => 'I will answer';
+
+  @override
+  String get routerDecline => 'Not me';
+
+  @override
+  String get routerRead => 'Open question';
+
+  @override
+  String get routerErrNotAllowed => 'You are not allowed to do that.';
+
+  @override
+  String get routerErrConsent =>
+      'This needs your AI processing consent in Privacy settings.';
+
+  @override
+  String get routerErrLimit =>
+      'You have used this week\'s limit. Try again later.';
+
+  @override
+  String get routerErrAlready => 'This question was already sent.';
+
+  @override
+  String get routerErrNotOpen => 'This offer is no longer open.';
+
+  @override
+  String get routerErrNetwork => 'No connection. Check your internet.';
+
+  @override
+  String get routerErrUnknown => 'Something went wrong. Try again.';
 }

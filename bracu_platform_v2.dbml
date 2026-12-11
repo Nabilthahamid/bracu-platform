@@ -1578,3 +1578,13 @@ TableGroup classroom_l5 {
   attendance_sessions
   attendance_marks
 }
+
+Table ask_requests {
+  question_id uuid [pk, ref: - questions.id]
+  asker_id uuid [not null, ref: > users.id]
+  status varchar(10) [not null, default: 'queued', note: 'queued, matched, no_match, failed']
+  round_no smallint [not null, default: 1]
+  error_code varchar(60)
+  created_at timestamptz [not null, default: `now()`]
+  Note: 'F3: one row per question sent to alumni; 3 per asker per 7 days.'
+}

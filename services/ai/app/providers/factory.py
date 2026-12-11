@@ -51,3 +51,14 @@ def build_resume_llm(settings: Settings) -> BaseChatModel:
     if settings.resume_llm == "bedrock":
         return build_chat_model(settings.model_copy(update={"ai_provider": "bedrock"}))
     return FakeListChatModel(responses=["{}"])
+
+
+def build_ask_embeddings(settings: Settings) -> Embeddings:
+    """Embeddings for the Ask Router."""
+    if settings.ask_embeddings == "ollama":
+        from langchain_ollama import OllamaEmbeddings
+
+        return OllamaEmbeddings(model=settings.ollama_embedding_model, base_url=settings.ollama_base_url)
+    if settings.ask_embeddings == "bedrock":
+        return build_embeddings(settings.model_copy(update={"ai_provider": "bedrock"}))
+    return DeterministicFakeEmbedding(size=settings.embedding_dimensions)

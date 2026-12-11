@@ -55,6 +55,10 @@ class _AccountViewState extends ConsumerState<AccountView> {
       AsyncData(:final value) => hasStaffRole(value),
       _ => false,
     };
+    final isAlumni = switch (ref.watch(myRolesProvider)) {
+      AsyncData(:final value) => value.contains('alumni'),
+      _ => false,
+    };
     final profile = ref.watch(profileControllerProvider);
     final score = ref.watch(completenessControllerProvider);
     final opps = ref.watch(opportunityListControllerProvider);
@@ -151,6 +155,14 @@ class _AccountViewState extends ConsumerState<AccountView> {
         l.hubAnnouncementsSub,
         '/announcements',
       ),
+      if (isAlumni)
+        _Action(
+          'hubAskInbox',
+          Icons.mark_chat_unread_outlined,
+          l.routerInboxTitle,
+          l.routerInboxSub,
+          '/ask/inbox',
+        ),
       _Action(
         'hubOffers',
         Icons.volunteer_activism_outlined,

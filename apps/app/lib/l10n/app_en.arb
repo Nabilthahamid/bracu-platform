@@ -1721,5 +1721,73 @@
         "type": "String"
       }
     }
-  }
+  },
+  "routerTitle": "Ask alumni directly",
+  "routerIntro": "The app picks up to 3 alumni whose skills fit your question and asks them to answer. Your name is not shown if you posted anonymously.",
+  "routerSend": "Send to alumni",
+  "routerLeft": "Questions you can still send this week: {n}",
+  "@routerLeft": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "routerQueued": "Looking for the right people. This can take a minute.",
+  "routerWaiting": "Sent. Alumni still to reply: {n}",
+  "@routerWaiting": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "routerAccepted": "Alumni who agreed to answer: {n}",
+  "@routerAccepted": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "routerNoMatch": "No one is free right now. Your question stays in the forum.",
+  "routerFailed": "Something went wrong while looking. Your question stays in the forum.",
+  "routerRefresh": "Check again",
+  "routerOpenPrivacy": "Open privacy settings",
+  "routerInboxTitle": "Questions for you",
+  "routerInboxSub": "Students who need your advice",
+  "routerMentoring": "Send me student questions",
+  "routerMentoringSub": "Matched to your skills and work. AI is used to match.",
+  "routerPause": "Pause for now",
+  "routerWeekly": "At most {n} questions a week",
+  "@routerWeekly": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "routerNeedConsent": "Give the AI processing consent to receive questions.",
+  "routerEmpty": "No questions yet.",
+  "routerHoursLeft": "Hours left to reply: {n}",
+  "@routerHoursLeft": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "routerYouAccepted": "You agreed to answer.",
+  "routerYouDeclined": "You said no.",
+  "routerExpired": "This offer has expired.",
+  "routerAccept": "I will answer",
+  "routerDecline": "Not me",
+  "routerRead": "Open question",
+  "routerErrNotAllowed": "You are not allowed to do that.",
+  "routerErrConsent": "This needs your AI processing consent in Privacy settings.",
+  "routerErrLimit": "You have used this week's limit. Try again later.",
+  "routerErrAlready": "This question was already sent.",
+  "routerErrNotOpen": "This offer is no longer open.",
+  "routerErrNetwork": "No connection. Check your internet.",
+  "routerErrUnknown": "Something went wrong. Try again."
 }

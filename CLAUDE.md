@@ -17,7 +17,7 @@ Mobile and web app (Flutter + Supabase + a FastAPI AI service) for BRAC Universi
 - F9 Admission results database
 - F10 Impact dashboard, events and announcements
 
-Built, awaiting OCSAR approval (to confirm with OCSAR): F11 business showcase (docs/features/09-business.md).
+Built, awaiting OCSAR approval (to confirm with OCSAR): F11 business showcase (docs/features/09-business.md) and F3 Ask Router (docs/features/14-ask-router.md, migration 0030).
 Planned, not yet approved by OCSAR (to confirm with OCSAR): the Classroom & E-Learning module, a second product inside the app, built in five phases L1 to L5 (migrations 0022 and up, code in `apps/app/lib/features/classroom/`). L1 classes, L2 assignments/exams/grades, L3 quizzes/lessons, L4 AI assignment support and L5 reports/attendance are all built (migrations 0022 to 0029), awaiting OCSAR approval; L4 grade drafts stay off until the owner approves real-model eval numbers. Grades and submissions are student education records (to confirm with a lawyer). AI in L4 writes drafts only; a teacher accepts each one.
 Planned later, not yet approved by OCSAR: alumni search (P4). Pilot after P4 decides whether P5 to P8 (AI) are built.
 Not in v1: payments, in-app chat, wellbeing, SMS, full calendar sync, job crawlers, fundraising.

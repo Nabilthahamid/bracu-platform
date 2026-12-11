@@ -21,6 +21,7 @@ import '../../features/referrals/views/referral_request_screen.dart';
 import '../../features/forum/views/forum_home_screen.dart';
 import '../../features/forum/views/moderation_queue_screen.dart';
 import '../../features/forum/views/question_detail_screen.dart';
+import '../../features/ask_router/views/ask_inbox_screen.dart';
 import '../../features/home/views/home_view.dart';
 import '../../features/privacy/views/privacy_view.dart';
 import '../../features/profile/views/contact_edit_screen.dart';
@@ -133,6 +134,7 @@ GoRouter buildRouter(Ref ref) {
           path.startsWith('/announcements') ||
           path.startsWith('/opportunities') ||
           path.startsWith('/referrals') ||
+          path.startsWith('/ask/') ||
           path.startsWith('/staff/');
       // A shared link such as /opportunities/<id> shows only the sign-in screen to a signed-out
       // person; after signing in they land on it (only on a path inside this app).
@@ -499,6 +501,10 @@ GoRouter buildRouter(Ref ref) {
           GoRoute(
             path: '/forum/ask',
             builder: (context, state) => const AskQuestionScreen(),
+          ),
+          GoRoute(
+            path: '/ask/inbox',
+            builder: (context, state) => const AskInboxScreen(),
           ),
           GoRoute(
             path: '/forum/:id',
