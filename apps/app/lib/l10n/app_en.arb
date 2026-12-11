@@ -669,14 +669,6 @@
   "navReferrals": "Referrals",
   "navProfile": "Profile",
   "navDarkMode": "Dark mode",
-  "dashGreeting": "Welcome back, {name}",
-  "@dashGreeting": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
   "dashSubtitle": "Here is what is happening on your network.",
   "dashStrength": "Profile strength",
   "dashComplete": "Complete your profile",
@@ -1789,5 +1781,50 @@
   "routerErrAlready": "This question was already sent.",
   "routerErrNotOpen": "This offer is no longer open.",
   "routerErrNetwork": "No connection. Check your internet.",
-  "routerErrUnknown": "Something went wrong. Try again."
+  "routerErrUnknown": "Something went wrong. Try again.",
+  "hubxMorning": "Good morning, {name}",
+  "@hubxMorning": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hubxAfternoon": "Good afternoon, {name}",
+  "@hubxAfternoon": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hubxEvening": "Good evening, {name}",
+  "@hubxEvening": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hubxAll": "All",
+  "hubxCareer": "Career",
+  "hubxLearning": "Learning",
+  "hubxCommunity": "Community",
+  "hubxAccount": "My account",
+  "hubxStaff": "Staff",
+  "hubxSearch": "Search, for example \"class\" or \"job\"",
+  "hubxNothing": "Nothing matches. Try another word.",
+  "hubxPin": "Pin to the top",
+  "hubxUnpin": "Unpin",
+  "hubxSteps": "Next steps: {done} of 2 done",
+  "@hubxSteps": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      }
+    }
+  },
+  "hubxStepProfile": "Complete your profile",
+  "hubxStepVerify": "Get verified",
+  "hubxStepAsk": "Ask the community a question"
 }

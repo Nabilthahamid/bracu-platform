@@ -1686,11 +1686,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get navDarkMode => 'Dark mode';
 
   @override
-  String dashGreeting(String name) {
-    return 'Welcome back, $name';
-  }
-
-  @override
   String get dashSubtitle => 'Here is what is happening on your network.';
 
   @override
@@ -3981,4 +3976,63 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get routerErrUnknown => 'Something went wrong. Try again.';
+
+  @override
+  String hubxMorning(String name) {
+    return 'Good morning, $name';
+  }
+
+  @override
+  String hubxAfternoon(String name) {
+    return 'Good afternoon, $name';
+  }
+
+  @override
+  String hubxEvening(String name) {
+    return 'Good evening, $name';
+  }
+
+  @override
+  String get hubxAll => 'All';
+
+  @override
+  String get hubxCareer => 'Career';
+
+  @override
+  String get hubxLearning => 'Learning';
+
+  @override
+  String get hubxCommunity => 'Community';
+
+  @override
+  String get hubxAccount => 'My account';
+
+  @override
+  String get hubxStaff => 'Staff';
+
+  @override
+  String get hubxSearch => 'Search, for example \"class\" or \"job\"';
+
+  @override
+  String get hubxNothing => 'Nothing matches. Try another word.';
+
+  @override
+  String get hubxPin => 'Pin to the top';
+
+  @override
+  String get hubxUnpin => 'Unpin';
+
+  @override
+  String hubxSteps(String done) {
+    return 'Next steps: $done of 2 done';
+  }
+
+  @override
+  String get hubxStepProfile => 'Complete your profile';
+
+  @override
+  String get hubxStepVerify => 'Get verified';
+
+  @override
+  String get hubxStepAsk => 'Ask the community a question';
 }

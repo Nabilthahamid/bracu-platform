@@ -14,7 +14,11 @@ import '../../profile/controllers/profile_controller.dart';
 import '../../referrals/controllers/my_referrals_controller.dart';
 import '../../staff/controllers/staff_controller.dart';
 import '../../staff/models/staff_models.dart';
+import '../../verification/controllers/verification_controller.dart';
 import '../controllers/auth_controller.dart';
+import '../controllers/hub_controller.dart';
+import '../models/hub_state.dart';
+import 'hub_widgets.dart';
 
 /// Signed-in home: a dashboard with a greeting, profile strength, a few live numbers, the
 /// newest opportunities and a tile for each feature. The numbers are decoration: if one
@@ -35,6 +39,7 @@ class _AccountViewState extends ConsumerState<AccountView> {
         () => ref.read(profileControllerProvider.notifier).load(silent: true),
         () => ref.read(opportunityListControllerProvider.notifier).load(),
         () => ref.read(myReferralsControllerProvider.notifier).load(),
+        () => ref.read(verificationControllerProvider.notifier).load(),
       ]) {
         try {
           await load();
@@ -63,6 +68,8 @@ class _AccountViewState extends ConsumerState<AccountView> {
     final score = ref.watch(completenessControllerProvider);
     final opps = ref.watch(opportunityListControllerProvider);
     final refs = ref.watch(myReferralsControllerProvider);
+    final hub = ref.watch(hubControllerProvider);
+    final verified = ref.watch(verificationControllerProvider).records.any((r) => r.status == 'approved');
 
     final fullName = profile.bundle?.profile?.fullName ?? '';
     final name = fullName.isNotEmpty
@@ -70,200 +77,236 @@ class _AccountViewState extends ConsumerState<AccountView> {
         : (user?.email.split('@').first ?? '');
     final openReferrals = refs.items.where((r) => r.status.isOpen).length;
 
-    final actions = <_Action>[
-      _Action(
+    final actions = <HubAction>[
+      HubAction(
         'hubProfile',
         Icons.person_outline,
         l.hubProfile,
         l.hubProfileSub,
         '/profile',
+        HubCategory.account,
       ),
-      _Action(
+      HubAction(
         'hubOpportunities',
         Icons.work_outline,
         l.hubOpportunities,
         null,
         '/opportunities',
+        HubCategory.career,
       ),
-      _Action(
+      HubAction(
         'hubForum',
         Icons.forum_outlined,
         l.hubForum,
         l.hubForumSub,
         '/forum',
+        HubCategory.community,
       ),
-      _Action(
+      HubAction(
         'hubMyReferrals',
         Icons.handshake_outlined,
         l.hubMyReferrals,
         null,
         '/referrals/mine',
+        HubCategory.career,
       ),
-      _Action(
+      HubAction(
         'hubReferralInbox',
         Icons.inbox_outlined,
         l.hubReferralInbox,
         null,
         '/referrals/inbox',
+        HubCategory.career,
       ),
-      _Action(
+      HubAction(
         'hubMeetings',
         Icons.event_available_outlined,
         l.hubMeetings,
         l.hubMeetingsSub,
         '/meetings',
+        HubCategory.career,
       ),
-      _Action(
+      HubAction(
         'hubClasses',
         Icons.school_outlined,
         l.hubClasses,
         l.hubClassesSub,
         '/classes',
+        HubCategory.learning,
       ),
-      _Action(
+      HubAction(
         'hubUpcoming',
         Icons.event_available_outlined,
         l.hubUpcoming,
         l.hubUpcomingSub,
         '/upcoming',
+        HubCategory.learning,
       ),
-      _Action(
+      HubAction(
         'hubJoinClass',
         Icons.login,
         l.clsJoin,
         null,
         '/classes/join',
+        HubCategory.learning,
       ),
-      _Action(
+      HubAction(
         'hubBusiness',
         Icons.storefront_outlined,
         l.hubBusiness,
         l.hubBusinessSub,
         '/business',
+        HubCategory.community,
       ),
-      _Action(
+      HubAction(
         'hubEvents',
         Icons.event_outlined,
         l.hubEvents,
         l.hubEventsSub,
         '/events',
+        HubCategory.community,
       ),
-      _Action(
+      HubAction(
         'hubAnnouncements',
         Icons.campaign_outlined,
         l.hubAnnouncements,
         l.hubAnnouncementsSub,
         '/announcements',
+        HubCategory.community,
       ),
       if (isAlumni)
-        _Action(
+        HubAction(
           'hubAskInbox',
           Icons.mark_chat_unread_outlined,
           l.routerInboxTitle,
           l.routerInboxSub,
           '/ask/inbox',
+          HubCategory.community,
         ),
-      _Action(
+      HubAction(
         'hubOffers',
         Icons.volunteer_activism_outlined,
         l.hubOffers,
         l.hubOffersSub,
         '/profile/offers',
+        HubCategory.community,
       ),
-      _Action(
+      HubAction(
         'hubVerify',
         Icons.verified_user_outlined,
         l.hubVerify,
         l.hubVerifySub,
         '/verify',
+        HubCategory.account,
       ),
-      _Action(
+      HubAction(
         'hubPrivacy',
         Icons.privacy_tip_outlined,
         l.hubPrivacy,
         l.hubPrivacySub,
         '/privacy',
+        HubCategory.account,
       ),
     ];
-    final staffActions = <_Action>[
-      _Action(
+    final staffActions = <HubAction>[
+      HubAction(
         'hubOppModeration',
         Icons.rule,
         l.hubOppModeration,
         null,
         '/staff/opportunities',
+        HubCategory.staff,
       ),
-      _Action(
+      HubAction(
         'hubClassroomCounts',
         Icons.bar_chart_outlined,
         l.hubClassroomCounts,
         null,
         '/staff/classroom',
+        HubCategory.staff,
       ),
-      _Action(
+      HubAction(
         'hubTeacherReview',
         Icons.how_to_reg_outlined,
         l.hubTeacherReview,
         null,
         '/staff/teachers',
+        HubCategory.staff,
       ),
-      _Action(
+      HubAction(
         'hubBizReview',
         Icons.fact_check_outlined,
         l.hubBizReview,
         null,
         '/staff/business',
+        HubCategory.staff,
       ),
-      _Action(
+      HubAction(
         'hubBizCats',
         Icons.category_outlined,
         l.hubBizCats,
         null,
         '/staff/business/categories',
+        HubCategory.staff,
       ),
-      _Action(
+      HubAction(
         'hubPlacements',
         Icons.badge_outlined,
         l.hubPlacements,
         null,
         '/staff/placements',
+        HubCategory.staff,
       ),
-      _Action(
+      HubAction(
         'hubImpact',
         Icons.insights_outlined,
         l.hubImpact,
         l.hubImpactSub,
         '/staff/impact',
+        HubCategory.staff,
       ),
-      _Action(
+      HubAction(
         'hubScam',
         Icons.report_gmailerrorred_outlined,
         l.hubScam,
         null,
         '/staff/scam-keywords',
+        HubCategory.staff,
       ),
-      _Action(
+      HubAction(
         'hubOppSettings',
         Icons.settings_outlined,
         l.hubOppSettings,
         null,
         '/staff/settings',
+        HubCategory.staff,
       ),
-      _Action(
+      HubAction(
         'hubModeration',
         Icons.shield_outlined,
         l.hubModeration,
         l.hubModerationSub,
         '/staff/moderation',
+        HubCategory.staff,
       ),
-      _Action(
+      HubAction(
         'hubStaffQueue',
         Icons.fact_check_outlined,
         l.hubStaffQueue,
         l.hubStaffQueueSub,
         '/staff/verifications',
+        HubCategory.staff,
       ),
     ];
+
+    bool shown(HubAction a) => hub.shows(tile: a.category, title: a.title, subtitle: a.subtitle);
+    final visible = actions.where(shown).toList();
+    final visibleStaff = isStaff ? staffActions.where(shown).toList() : <HubAction>[];
+    final greeting = switch (dayPartOf(DateTime.now().hour)) {
+      DayPart.morning => l.hubxMorning(name),
+      DayPart.afternoon => l.hubxAfternoon(name),
+      DayPart.evening => l.hubxEvening(name),
+    };
 
     return Scaffold(
       appBar: AppBar(
@@ -294,7 +337,7 @@ class _AccountViewState extends ConsumerState<AccountView> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
-                              l.dashGreeting(name),
+                              greeting,
                               key: const Key('dashGreeting'),
                               style: theme.textTheme.headlineSmall?.copyWith(
                                 color: Colors.white,
@@ -387,6 +430,26 @@ class _AccountViewState extends ConsumerState<AccountView> {
                   ),
                 ],
               ),
+              const SizedBox(height: 16),
+              NextSteps(profileDone: score.score >= 80, verified: verified),
+              const SizedBox(height: 20),
+              Text(l.dashQuick, style: theme.textTheme.titleLarge),
+              const SizedBox(height: 8),
+              HubFilterBar(showStaff: isStaff),
+              const SizedBox(height: 12),
+              if (visible.isEmpty && visibleStaff.isEmpty)
+                Padding(
+                  key: const Key('hubNothing'),
+                  padding: const EdgeInsets.symmetric(vertical: 16),
+                  child: Text(l.hubxNothing),
+                ),
+              if (visible.isNotEmpty) HubGrid(actions: visible),
+              if (visibleStaff.isNotEmpty) ...[
+                const SizedBox(height: 20),
+                Text(l.dashStaff, style: theme.textTheme.titleLarge),
+                const SizedBox(height: 8),
+                HubGrid(actions: visibleStaff),
+              ],
               const SizedBox(height: 20),
               Row(
                 children: [
@@ -410,16 +473,6 @@ class _AccountViewState extends ConsumerState<AccountView> {
                 )
               else
                 for (final o in opps.items.take(3)) OpportunityTile(item: o),
-              const SizedBox(height: 20),
-              Text(l.dashQuick, style: theme.textTheme.titleLarge),
-              const SizedBox(height: 8),
-              _ActionGrid(actions: actions),
-              if (isStaff) ...[
-                const SizedBox(height: 20),
-                Text(l.dashStaff, style: theme.textTheme.titleLarge),
-                const SizedBox(height: 8),
-                _ActionGrid(actions: staffActions),
-              ],
               const SizedBox(height: 24),
               Center(
                 child: OutlinedButton.icon(
@@ -436,15 +489,6 @@ class _AccountViewState extends ConsumerState<AccountView> {
       ),
     );
   }
-}
-
-class _Action {
-  const _Action(this.key, this.icon, this.title, this.subtitle, this.path);
-  final String key;
-  final IconData icon;
-  final String title;
-  final String? subtitle;
-  final String path;
 }
 
 class _Stat extends StatelessWidget {
@@ -481,10 +525,12 @@ class _Stat extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
-                          value,
-                          style: t.headlineSmall?.copyWith(
-                            fontWeight: FontWeight.w800,
+                        TweenAnimationBuilder<int>(
+                          tween: IntTween(begin: 0, end: int.tryParse(value) ?? 0),
+                          duration: const Duration(milliseconds: 700),
+                          builder: (_, n, _) => Text(
+                            int.tryParse(value) == null ? value : '$n',
+                            style: t.headlineSmall?.copyWith(fontWeight: FontWeight.w800),
                           ),
                         ),
                         Text(
@@ -502,80 +548,6 @@ class _Stat extends StatelessWidget {
           ),
         ),
       ),
-    );
-  }
-}
-
-class _ActionGrid extends StatelessWidget {
-  const _ActionGrid({required this.actions});
-  final List<_Action> actions;
-
-  @override
-  Widget build(BuildContext context) {
-    return LayoutBuilder(
-      builder: (context, box) {
-        final cols = box.maxWidth >= 900 ? 3 : (box.maxWidth >= 560 ? 2 : 1);
-        const gap = 12.0;
-        final w = (box.maxWidth - gap * (cols - 1)) / cols;
-        return Wrap(
-          spacing: gap,
-          runSpacing: gap,
-          children: [
-            for (final (i, a) in actions.indexed)
-              SizedBox(
-                width: w,
-                child: StaggerIn(
-                  index: i,
-                  child: HoverLift(
-                    child: Pressable(
-                      child: Card(
-                        margin: EdgeInsets.zero,
-                        clipBehavior: Clip.antiAlias,
-                        child: InkWell(
-                          key: Key(a.key),
-                          onTap: () => context.go(a.path),
-                          child: Padding(
-                            padding: const EdgeInsets.all(14),
-                            child: Row(
-                              children: [
-                                IconBadge(a.icon),
-                                const SizedBox(width: 12),
-                                Expanded(
-                                  child: Column(
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.start,
-                                    children: [
-                                      Text(
-                                        a.title,
-                                        style: Theme.of(context)
-                                            .textTheme
-                                            .titleSmall,
-                                      ),
-                                      if (a.subtitle != null)
-                                        Text(
-                                          a.subtitle!,
-                                          style: Theme.of(context)
-                                              .textTheme
-                                              .bodySmall,
-                                          maxLines: 2,
-                                          overflow: TextOverflow.ellipsis,
-                                        ),
-                                    ],
-                                  ),
-                                ),
-                                const Icon(Icons.chevron_right),
-                              ],
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
-                  ),
-                ),
-              ),
-          ],
-        );
-      },
     );
   }
 }

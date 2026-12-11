@@ -3247,12 +3247,6 @@ abstract class AppLocalizations {
   /// **'Dark mode'**
   String get navDarkMode;
 
-  /// No description provided for @dashGreeting.
-  ///
-  /// In en, this message translates to:
-  /// **'Welcome back, {name}'**
-  String dashGreeting(String name);
-
   /// No description provided for @dashSubtitle.
   ///
   /// In en, this message translates to:
@@ -7506,6 +7500,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Something went wrong. Try again.'**
   String get routerErrUnknown;
+
+  /// No description provided for @hubxMorning.
+  ///
+  /// In en, this message translates to:
+  /// **'Good morning, {name}'**
+  String hubxMorning(String name);
+
+  /// No description provided for @hubxAfternoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Good afternoon, {name}'**
+  String hubxAfternoon(String name);
+
+  /// No description provided for @hubxEvening.
+  ///
+  /// In en, this message translates to:
+  /// **'Good evening, {name}'**
+  String hubxEvening(String name);
+
+  /// No description provided for @hubxAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get hubxAll;
+
+  /// No description provided for @hubxCareer.
+  ///
+  /// In en, this message translates to:
+  /// **'Career'**
+  String get hubxCareer;
+
+  /// No description provided for @hubxLearning.
+  ///
+  /// In en, this message translates to:
+  /// **'Learning'**
+  String get hubxLearning;
+
+  /// No description provided for @hubxCommunity.
+  ///
+  /// In en, this message translates to:
+  /// **'Community'**
+  String get hubxCommunity;
+
+  /// No description provided for @hubxAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'My account'**
+  String get hubxAccount;
+
+  /// No description provided for @hubxStaff.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff'**
+  String get hubxStaff;
+
+  /// No description provided for @hubxSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search, for example \"class\" or \"job\"'**
+  String get hubxSearch;
+
+  /// No description provided for @hubxNothing.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing matches. Try another word.'**
+  String get hubxNothing;
+
+  /// No description provided for @hubxPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Pin to the top'**
+  String get hubxPin;
+
+  /// No description provided for @hubxUnpin.
+  ///
+  /// In en, this message translates to:
+  /// **'Unpin'**
+  String get hubxUnpin;
+
+  /// No description provided for @hubxSteps.
+  ///
+  /// In en, this message translates to:
+  /// **'Next steps: {done} of 2 done'**
+  String hubxSteps(String done);
+
+  /// No description provided for @hubxStepProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete your profile'**
+  String get hubxStepProfile;
+
+  /// No description provided for @hubxStepVerify.
+  ///
+  /// In en, this message translates to:
+  /// **'Get verified'**
+  String get hubxStepVerify;
+
+  /// No description provided for @hubxStepAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask the community a question'**
+  String get hubxStepAsk;
 }
 
 class _AppLocalizationsDelegate

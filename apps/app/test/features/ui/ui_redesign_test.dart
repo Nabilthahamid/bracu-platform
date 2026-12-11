@@ -94,7 +94,10 @@ void main() {
       (t) async {
         await open(t, signedIn: true);
         expect(find.byKey(const Key('dashGreeting')), findsOneWidget);
-        expect(find.text('Welcome back, fake.student'), findsOneWidget);
+        expect(
+          find.textContaining(RegExp(r'^Good (morning|afternoon|evening), fake\.student$')),
+          findsOneWidget,
+        );
         for (final k in [
           'hubProfile',
           'hubOpportunities',
