@@ -41,22 +41,6 @@ Future<void> open(
 
 void main() {
   group('landing page', () {
-    testWidgets('the app preview switches when a tab is tapped', (t) async {
-      await open(t);
-      expect(find.byKey(const Key('appShowcase')), findsOneWidget);
-      expect(find.text('Junior backend developer'), findsOneWidget);
-      await t.tap(find.byKey(const Key('showTab-1')));
-      await t.pumpAndSettle(const Duration(seconds: 1));
-      expect(find.text('Your referral request'), findsOneWidget);
-      await t.tap(find.byKey(const Key('showTab-2')));
-      await t.pumpAndSettle(const Duration(seconds: 1));
-      expect(
-        find.text('How do I prepare for a software internship interview?'),
-        findsOneWidget,
-      );
-      expect(find.text('Sample data, not real people'), findsOneWidget);
-    });
-
     testWidgets('the dark mode button switches the theme and back', (t) async {
       await open(t);
       Brightness now() =>

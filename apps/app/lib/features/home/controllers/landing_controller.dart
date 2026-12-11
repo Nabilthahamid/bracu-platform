@@ -2,26 +2,20 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../models/landing_models.dart';
 
-/// State of the landing page: which role is picked and which feature card is open.
+/// State of the landing page: who is visiting, which journey step is open, event details.
 class LandingController extends Notifier<LandingState> {
   @override
   LandingState build() => const LandingState();
 
-  /// Picking a role changes the list, so a card that is no longer shown is closed.
-  void pickAudience(Audience a) {
-    final open = state.openFeature;
-    final stillShown =
-        open == null || featuresFor(a).any((f) => f.number == open);
-    state = LandingState(audience: a, openFeature: stillShown ? open : null);
+  void pickAudience(Audience a) => state = state.copyWith(audience: a);
+
+  /// Steps outside the list are ignored.
+  void openStep(int i) {
+    if (i < 0 || i >= journeySteps) return;
+    state = state.copyWith(openStep: i);
   }
 
-  /// Tapping an open card closes it; tapping another opens that one.
-  void toggleFeature(int number) {
-    state = LandingState(
-      audience: state.audience,
-      openFeature: state.openFeature == number ? null : number,
-    );
-  }
+  void toggleEvent() => state = state.copyWith(eventOpen: !state.eventOpen);
 }
 
 final landingControllerProvider =

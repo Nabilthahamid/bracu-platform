@@ -895,354 +895,6 @@ abstract class AppLocalizations {
   /// **'Password updated.'**
   String get passwordUpdated;
 
-  /// No description provided for @landingHeroTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Your BRAC University network, in one place'**
-  String get landingHeroTitle;
-
-  /// No description provided for @landingHeroSub.
-  ///
-  /// In en, this message translates to:
-  /// **'Students, alumni and OCSAR staff: verified profiles, mentoring, a Q&A forum and real opportunities. Pilot version.'**
-  String get landingHeroSub;
-
-  /// No description provided for @landingCtaCreate.
-  ///
-  /// In en, this message translates to:
-  /// **'Create account'**
-  String get landingCtaCreate;
-
-  /// No description provided for @landingCtaExplore.
-  ///
-  /// In en, this message translates to:
-  /// **'Explore features'**
-  String get landingCtaExplore;
-
-  /// No description provided for @landingBrand.
-  ///
-  /// In en, this message translates to:
-  /// **'BRACU Alumni & Student Platform'**
-  String get landingBrand;
-
-  /// No description provided for @audienceTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Pick your role to see what is in it for you'**
-  String get audienceTitle;
-
-  /// No description provided for @audAll.
-  ///
-  /// In en, this message translates to:
-  /// **'Everyone'**
-  String get audAll;
-
-  /// No description provided for @audStudent.
-  ///
-  /// In en, this message translates to:
-  /// **'Student'**
-  String get audStudent;
-
-  /// No description provided for @audAlumni.
-  ///
-  /// In en, this message translates to:
-  /// **'Alumni'**
-  String get audAlumni;
-
-  /// No description provided for @audStaff.
-  ///
-  /// In en, this message translates to:
-  /// **'OCSAR staff'**
-  String get audStaff;
-
-  /// No description provided for @audAllDesc.
-  ///
-  /// In en, this message translates to:
-  /// **'One verified community: students find guidance, alumni give back, OCSAR sees what works.'**
-  String get audAllDesc;
-
-  /// No description provided for @audStudentDesc.
-  ///
-  /// In en, this message translates to:
-  /// **'Find a mentor, ask alumni for a meeting, get your CV reviewed and learn from real admission results.'**
-  String get audStudentDesc;
-
-  /// No description provided for @audAlumniDesc.
-  ///
-  /// In en, this message translates to:
-  /// **'Share your experience on your terms: meet students, answer questions, post opportunities and give referrals. Pause any time.'**
-  String get audAlumniDesc;
-
-  /// No description provided for @audStaffDesc.
-  ///
-  /// In en, this message translates to:
-  /// **'Verify alumni, moderate the community, post events and announcements, and see the impact in one dashboard.'**
-  String get audStaffDesc;
-
-  /// No description provided for @featuresTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'What you can do'**
-  String get featuresTitle;
-
-  /// No description provided for @statusLive.
-  ///
-  /// In en, this message translates to:
-  /// **'Available now'**
-  String get statusLive;
-
-  /// No description provided for @statusSoon.
-  ///
-  /// In en, this message translates to:
-  /// **'Coming soon'**
-  String get statusSoon;
-
-  /// No description provided for @featureAudiences.
-  ///
-  /// In en, this message translates to:
-  /// **'Best for'**
-  String get featureAudiences;
-
-  /// No description provided for @feature1Title.
-  ///
-  /// In en, this message translates to:
-  /// **'Verified identity and profiles'**
-  String get feature1Title;
-
-  /// No description provided for @feature1Desc.
-  ///
-  /// In en, this message translates to:
-  /// **'Sign up with your BRACU email or claim your alumni record. Keep your profile, education, work and skills in one place and choose who sees it.'**
-  String get feature1Desc;
-
-  /// No description provided for @feature2Title.
-  ///
-  /// In en, this message translates to:
-  /// **'Mentor matching'**
-  String get feature2Title;
-
-  /// No description provided for @feature2Desc.
-  ///
-  /// In en, this message translates to:
-  /// **'Tell us your goal, such as MS abroad or a software job, and meet alumni who have done it. Mentors can set a limit and pause.'**
-  String get feature2Desc;
-
-  /// No description provided for @feature3Title.
-  ///
-  /// In en, this message translates to:
-  /// **'Ask Router'**
-  String get feature3Title;
-
-  /// No description provided for @feature3Desc.
-  ///
-  /// In en, this message translates to:
-  /// **'Send one question and it goes to the right alumni for you. Fair weekly limits keep alumni from being overloaded.'**
-  String get feature3Desc;
-
-  /// No description provided for @feature4Title.
-  ///
-  /// In en, this message translates to:
-  /// **'Opportunities and referrals'**
-  String get feature4Title;
-
-  /// No description provided for @feature4Desc.
-  ///
-  /// In en, this message translates to:
-  /// **'Jobs, internships and scholarships posted by verified alumni, with referral tracking. Every post is checked for scams.'**
-  String get feature4Desc;
-
-  /// No description provided for @feature5Title.
-  ///
-  /// In en, this message translates to:
-  /// **'Career assistant'**
-  String get feature5Title;
-
-  /// No description provided for @feature5Desc.
-  ///
-  /// In en, this message translates to:
-  /// **'An AI helper that answers career questions using only OCSAR-approved sources, and shows you where each answer came from.'**
-  String get feature5Desc;
-
-  /// No description provided for @feature6Title.
-  ///
-  /// In en, this message translates to:
-  /// **'Q&A forum'**
-  String get feature6Title;
-
-  /// No description provided for @feature6Desc.
-  ///
-  /// In en, this message translates to:
-  /// **'Ask in public or privately, even anonymously. Moderators keep it respectful.'**
-  String get feature6Desc;
-
-  /// No description provided for @feature7Title.
-  ///
-  /// In en, this message translates to:
-  /// **'Meetings with alumni'**
-  String get feature7Title;
-
-  /// No description provided for @feature7Desc.
-  ///
-  /// In en, this message translates to:
-  /// **'Ask an alumnus for a meeting, agree a time together and get a notification an hour before.'**
-  String get feature7Desc;
-
-  /// No description provided for @feature8Title.
-  ///
-  /// In en, this message translates to:
-  /// **'Resume, SOP and CV review'**
-  String get feature8Title;
-
-  /// No description provided for @feature8Desc.
-  ///
-  /// In en, this message translates to:
-  /// **'Upload a document and get human feedback from an alumnus. Your files stay private.'**
-  String get feature8Desc;
-
-  /// No description provided for @feature9Title.
-  ///
-  /// In en, this message translates to:
-  /// **'Admission results'**
-  String get feature9Title;
-
-  /// No description provided for @feature9Desc.
-  ///
-  /// In en, this message translates to:
-  /// **'See where people were admitted and what worked, with proof checked by staff. Shared only with consent.'**
-  String get feature9Desc;
-
-  /// No description provided for @feature10Title.
-  ///
-  /// In en, this message translates to:
-  /// **'Events, announcements and impact'**
-  String get feature10Title;
-
-  /// No description provided for @feature10Desc.
-  ///
-  /// In en, this message translates to:
-  /// **'Stay informed, join events and let OCSAR see what is helping people.'**
-  String get feature10Desc;
-
-  /// No description provided for @stepsTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'How it works'**
-  String get stepsTitle;
-
-  /// No description provided for @step1Title.
-  ///
-  /// In en, this message translates to:
-  /// **'1. Sign up'**
-  String get step1Title;
-
-  /// No description provided for @step1Desc.
-  ///
-  /// In en, this message translates to:
-  /// **'Use your BRACU email, or the claim code OCSAR sent to alumni.'**
-  String get step1Desc;
-
-  /// No description provided for @step2Title.
-  ///
-  /// In en, this message translates to:
-  /// **'2. Get verified'**
-  String get step2Title;
-
-  /// No description provided for @step2Desc.
-  ///
-  /// In en, this message translates to:
-  /// **'Add your details and you are in at once. Staff check the rest by hand when needed.'**
-  String get step2Desc;
-
-  /// No description provided for @step3Title.
-  ///
-  /// In en, this message translates to:
-  /// **'3. Connect and grow'**
-  String get step3Title;
-
-  /// No description provided for @step3Desc.
-  ///
-  /// In en, this message translates to:
-  /// **'Fill in your profile and start using the features as they open.'**
-  String get step3Desc;
-
-  /// No description provided for @trustTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Your data, your choice'**
-  String get trustTitle;
-
-  /// No description provided for @trustBody.
-  ///
-  /// In en, this message translates to:
-  /// **'We ask for four separate permissions. You can change any of them at any time, and you can ask for a copy of your data or for it to be deleted.'**
-  String get trustBody;
-
-  /// No description provided for @faqTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Questions'**
-  String get faqTitle;
-
-  /// No description provided for @faq1Q.
-  ///
-  /// In en, this message translates to:
-  /// **'Who can join?'**
-  String get faq1Q;
-
-  /// No description provided for @faq1A.
-  ///
-  /// In en, this message translates to:
-  /// **'Current students and alumni of BRAC University. Students sign up with a BRACU email. Alumni use the claim code from OCSAR.'**
-  String get faq1A;
-
-  /// No description provided for @faq2Q.
-  ///
-  /// In en, this message translates to:
-  /// **'Is it free?'**
-  String get faq2Q;
-
-  /// No description provided for @faq2A.
-  ///
-  /// In en, this message translates to:
-  /// **'Yes. There are no payments in this version.'**
-  String get faq2A;
-
-  /// No description provided for @faq3Q.
-  ///
-  /// In en, this message translates to:
-  /// **'Who can see my profile?'**
-  String get faq3Q;
-
-  /// No description provided for @faq3A.
-  ///
-  /// In en, this message translates to:
-  /// **'Only you, unless you allow it. You choose between everyone signed in, verified BRACU members, or only you.'**
-  String get faq3A;
-
-  /// No description provided for @faq4Q.
-  ///
-  /// In en, this message translates to:
-  /// **'What happens to my data?'**
-  String get faq4Q;
-
-  /// No description provided for @faq4A.
-  ///
-  /// In en, this message translates to:
-  /// **'It is stored securely and used only for the purposes you agree to. Read the privacy notice or ask OCSAR to delete it.'**
-  String get faq4A;
-
-  /// No description provided for @landingFooter.
-  ///
-  /// In en, this message translates to:
-  /// **'Pilot version for OCSAR, BRAC University. Features open step by step.'**
-  String get landingFooter;
-
-  /// No description provided for @landingCtaBottom.
-  ///
-  /// In en, this message translates to:
-  /// **'Ready to join?'**
-  String get landingCtaBottom;
-
   /// No description provided for @importResumeButton.
   ///
   /// In en, this message translates to:
@@ -3558,186 +3210,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Who can post'**
   String get hubOppSettings;
-
-  /// No description provided for @lpNavFeatures.
-  ///
-  /// In en, this message translates to:
-  /// **'Features'**
-  String get lpNavFeatures;
-
-  /// No description provided for @lpNavHow.
-  ///
-  /// In en, this message translates to:
-  /// **'How it works'**
-  String get lpNavHow;
-
-  /// No description provided for @lpNavFaq.
-  ///
-  /// In en, this message translates to:
-  /// **'FAQ'**
-  String get lpNavFaq;
-
-  /// No description provided for @lpHeroBadge.
-  ///
-  /// In en, this message translates to:
-  /// **'Pilot · BRAC University'**
-  String get lpHeroBadge;
-
-  /// No description provided for @lpTabOpps.
-  ///
-  /// In en, this message translates to:
-  /// **'Opportunities'**
-  String get lpTabOpps;
-
-  /// No description provided for @lpTabReferral.
-  ///
-  /// In en, this message translates to:
-  /// **'Referrals'**
-  String get lpTabReferral;
-
-  /// No description provided for @lpTabForum.
-  ///
-  /// In en, this message translates to:
-  /// **'Q&A forum'**
-  String get lpTabForum;
-
-  /// No description provided for @lpTabProfile.
-  ///
-  /// In en, this message translates to:
-  /// **'Profile'**
-  String get lpTabProfile;
-
-  /// No description provided for @lpSample.
-  ///
-  /// In en, this message translates to:
-  /// **'Sample data, not real people'**
-  String get lpSample;
-
-  /// No description provided for @lpTryIt.
-  ///
-  /// In en, this message translates to:
-  /// **'Tap a tab to preview the app'**
-  String get lpTryIt;
-
-  /// No description provided for @lpFit.
-  ///
-  /// In en, this message translates to:
-  /// **'Fit score'**
-  String get lpFit;
-
-  /// No description provided for @lpMockJob.
-  ///
-  /// In en, this message translates to:
-  /// **'Junior backend developer'**
-  String get lpMockJob;
-
-  /// No description provided for @lpMockOrg.
-  ///
-  /// In en, this message translates to:
-  /// **'Sample Company Ltd · Dhaka'**
-  String get lpMockOrg;
-
-  /// No description provided for @lpMockMatch.
-  ///
-  /// In en, this message translates to:
-  /// **'Matches your skills: Python, SQL'**
-  String get lpMockMatch;
-
-  /// No description provided for @lpMockApply.
-  ///
-  /// In en, this message translates to:
-  /// **'Apply'**
-  String get lpMockApply;
-
-  /// No description provided for @lpMockAsk.
-  ///
-  /// In en, this message translates to:
-  /// **'Ask for a referral'**
-  String get lpMockAsk;
-
-  /// No description provided for @lpStep1.
-  ///
-  /// In en, this message translates to:
-  /// **'Requested'**
-  String get lpStep1;
-
-  /// No description provided for @lpStep2.
-  ///
-  /// In en, this message translates to:
-  /// **'Referred'**
-  String get lpStep2;
-
-  /// No description provided for @lpStep3.
-  ///
-  /// In en, this message translates to:
-  /// **'Interview'**
-  String get lpStep3;
-
-  /// No description provided for @lpStep4.
-  ///
-  /// In en, this message translates to:
-  /// **'Offer'**
-  String get lpStep4;
-
-  /// No description provided for @lpMockRefTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Your referral request'**
-  String get lpMockRefTitle;
-
-  /// No description provided for @lpMockRefNote.
-  ///
-  /// In en, this message translates to:
-  /// **'An alumna passed your CV to her team.'**
-  String get lpMockRefNote;
-
-  /// No description provided for @lpMockQuestion.
-  ///
-  /// In en, this message translates to:
-  /// **'How do I prepare for a software internship interview?'**
-  String get lpMockQuestion;
-
-  /// No description provided for @lpMockAnswers.
-  ///
-  /// In en, this message translates to:
-  /// **'3 answers · 1 from an alumna'**
-  String get lpMockAnswers;
-
-  /// No description provided for @lpMockName.
-  ///
-  /// In en, this message translates to:
-  /// **'Fake Student'**
-  String get lpMockName;
-
-  /// No description provided for @lpMockHeadline.
-  ///
-  /// In en, this message translates to:
-  /// **'CSE student · Python, Flutter'**
-  String get lpMockHeadline;
-
-  /// No description provided for @lpMockStrength.
-  ///
-  /// In en, this message translates to:
-  /// **'Profile strength'**
-  String get lpMockStrength;
-
-  /// No description provided for @lpPill1.
-  ///
-  /// In en, this message translates to:
-  /// **'Verified members only'**
-  String get lpPill1;
-
-  /// No description provided for @lpPill2.
-  ///
-  /// In en, this message translates to:
-  /// **'Staff-approved posts'**
-  String get lpPill2;
-
-  /// No description provided for @lpPill3.
-  ///
-  /// In en, this message translates to:
-  /// **'You choose who sees your data'**
-  String get lpPill3;
 
   /// No description provided for @navHome.
   ///
@@ -7578,6 +7050,264 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Attendance sessions'**
   String get scSessions;
+
+  /// No description provided for @homeBrand.
+  ///
+  /// In en, this message translates to:
+  /// **'OCSAR · BRAC University'**
+  String get homeBrand;
+
+  /// No description provided for @homeNavAbout.
+  ///
+  /// In en, this message translates to:
+  /// **'About us'**
+  String get homeNavAbout;
+
+  /// No description provided for @homeNavFaq.
+  ///
+  /// In en, this message translates to:
+  /// **'Questions'**
+  String get homeNavFaq;
+
+  /// No description provided for @homeNotices.
+  ///
+  /// In en, this message translates to:
+  /// **'Notice'**
+  String get homeNotices;
+
+  /// No description provided for @homeNews.
+  ///
+  /// In en, this message translates to:
+  /// **'News'**
+  String get homeNews;
+
+  /// No description provided for @homeKicker.
+  ///
+  /// In en, this message translates to:
+  /// **'OCSAR · BRAC UNIVERSITY'**
+  String get homeKicker;
+
+  /// No description provided for @homeTitleStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep your '**
+  String get homeTitleStart;
+
+  /// No description provided for @homeTitleStrong.
+  ///
+  /// In en, this message translates to:
+  /// **'BRACU connection'**
+  String get homeTitleStrong;
+
+  /// No description provided for @homeTitleEnd.
+  ///
+  /// In en, this message translates to:
+  /// **' alive.'**
+  String get homeTitleEnd;
+
+  /// No description provided for @homeIAmAlumni.
+  ///
+  /// In en, this message translates to:
+  /// **'I am an alumnus'**
+  String get homeIAmAlumni;
+
+  /// No description provided for @homeIAmStudent.
+  ///
+  /// In en, this message translates to:
+  /// **'I am a student'**
+  String get homeIAmStudent;
+
+  /// No description provided for @homeIntroAlumni.
+  ///
+  /// In en, this message translates to:
+  /// **'We welcome all BRAC University alumni to reconnect with the university. Log in and complete your alumni profile to keep your information updated and stay connected with the BRACU alumni community.'**
+  String get homeIntroAlumni;
+
+  /// No description provided for @homeIntroStudent.
+  ///
+  /// In en, this message translates to:
+  /// **'Get ready for the world of work you are about to enter. Create your account and stay connected with the BRACU community from your student days onward.'**
+  String get homeIntroStudent;
+
+  /// No description provided for @homeCtaAlumni.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete your alumni profile'**
+  String get homeCtaAlumni;
+
+  /// No description provided for @homeCtaStudent.
+  ///
+  /// In en, this message translates to:
+  /// **'Create your student account'**
+  String get homeCtaStudent;
+
+  /// No description provided for @homePosterTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'ACTIVATE YOUR BRACU PROFILE TODAY!'**
+  String get homePosterTitle;
+
+  /// No description provided for @homePosterSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Stay connected with your university.'**
+  String get homePosterSub;
+
+  /// No description provided for @homeEventKicker.
+  ///
+  /// In en, this message translates to:
+  /// **'READY FOR SILVER JUBILEE'**
+  String get homeEventKicker;
+
+  /// No description provided for @homeEventTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'RS Alumni Picnic 2027'**
+  String get homeEventTitle;
+
+  /// No description provided for @homeEventSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Let\'s relive the memories once again'**
+  String get homeEventSub;
+
+  /// No description provided for @homeEventToday.
+  ///
+  /// In en, this message translates to:
+  /// **'It is today!'**
+  String get homeEventToday;
+
+  /// No description provided for @homeEventDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Days to go: {days}'**
+  String homeEventDays(String days);
+
+  /// No description provided for @homeEventDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Event details'**
+  String get homeEventDetails;
+
+  /// No description provided for @homeEventBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Friday, 8 January 2027, 8:30 AM to 5:30 PM\nResidential Campus, Savar\nOpen to all departments, 1st to 18th Convocation attendees'**
+  String get homeEventBody;
+
+  /// No description provided for @homeAboutTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'OCSAR helps students move into their professional life'**
+  String get homeAboutTitle;
+
+  /// No description provided for @homeAboutBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Our objective is to prepare graduates well for the world of work they are about to enter. We are there to help whether you need to write a CV, structure a cover letter, win an internship, improve your interview technique, or gain the confidence to show your strengths to recruiters.'**
+  String get homeAboutBody;
+
+  /// No description provided for @homeJourneyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your journey with us'**
+  String get homeJourneyTitle;
+
+  /// No description provided for @homeStep1.
+  ///
+  /// In en, this message translates to:
+  /// **'Join'**
+  String get homeStep1;
+
+  /// No description provided for @homeStep1Body.
+  ///
+  /// In en, this message translates to:
+  /// **'Create an account with your BRAC University email.'**
+  String get homeStep1Body;
+
+  /// No description provided for @homeStep2.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify'**
+  String get homeStep2;
+
+  /// No description provided for @homeStep2Body.
+  ///
+  /// In en, this message translates to:
+  /// **'We check that you belong to the BRACU family, so everyone knows the community is real.'**
+  String get homeStep2Body;
+
+  /// No description provided for @homeStep3.
+  ///
+  /// In en, this message translates to:
+  /// **'Connect'**
+  String get homeStep3;
+
+  /// No description provided for @homeStep3Body.
+  ///
+  /// In en, this message translates to:
+  /// **'Get back in touch with your university and the people who studied here.'**
+  String get homeStep3Body;
+
+  /// No description provided for @homeStep4.
+  ///
+  /// In en, this message translates to:
+  /// **'Give back'**
+  String get homeStep4;
+
+  /// No description provided for @homeStep4Body.
+  ///
+  /// In en, this message translates to:
+  /// **'Share your time and experience with the students coming after you.'**
+  String get homeStep4Body;
+
+  /// No description provided for @homeFaqTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Common questions'**
+  String get homeFaqTitle;
+
+  /// No description provided for @homeFaq1Q.
+  ///
+  /// In en, this message translates to:
+  /// **'Who can join?'**
+  String get homeFaq1Q;
+
+  /// No description provided for @homeFaq1A.
+  ///
+  /// In en, this message translates to:
+  /// **'BRAC University students, alumni and OCSAR staff.'**
+  String get homeFaq1A;
+
+  /// No description provided for @homeFaq2Q.
+  ///
+  /// In en, this message translates to:
+  /// **'Does it cost anything?'**
+  String get homeFaq2Q;
+
+  /// No description provided for @homeFaq2A.
+  ///
+  /// In en, this message translates to:
+  /// **'No. There are no payments in this app.'**
+  String get homeFaq2A;
+
+  /// No description provided for @homeFaq3Q.
+  ///
+  /// In en, this message translates to:
+  /// **'Who can see my information?'**
+  String get homeFaq3Q;
+
+  /// No description provided for @homeFaq3A.
+  ///
+  /// In en, this message translates to:
+  /// **'You choose what other members can see, and you can change it at any time in your privacy settings.'**
+  String get homeFaq3A;
+
+  /// No description provided for @homeFooter.
+  ///
+  /// In en, this message translates to:
+  /// **'Office of Career Services & Alumni Relations, BRAC University. Pilot version.'**
+  String get homeFooter;
 }
 
 class _AppLocalizationsDelegate

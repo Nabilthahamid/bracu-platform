@@ -30,25 +30,10 @@ Future<void> openHome(
 
 void main() {
   group('landing model', () {
-    test('there are ten features and F1, F4 and F6 are live', () {
-      expect(features, hasLength(10));
-      expect(features.where((f) => f.live).map((f) => f.code), ['F1', 'F4', 'F6']);
-      expect(features.map((f) => f.number), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
-    });
-
-    test('everyone sees all ten; each role sees a subset', () {
-      expect(featuresFor(Audience.all), hasLength(10));
-      for (final a in [Audience.student, Audience.alumni, Audience.staff]) {
-        final list = featuresFor(a);
-        expect(list, isNotEmpty);
-        expect(list.length, lessThan(10));
-        expect(list.every((f) => f.audiences.contains(a)), isTrue);
-      }
-      expect(featuresFor(Audience.staff).map((f) => f.number), contains(10));
-      expect(
-        featuresFor(Audience.student).map((f) => f.number),
-        isNot(contains(10)),
-      );
+    test('the picnic day count goes down to zero and then disappears', () {
+      expect(daysToPicnic(DateTime(2027, 1, 1)), 7);
+      expect(daysToPicnic(DateTime(2027, 1, 8, 23)), 0);
+      expect(daysToPicnic(DateTime(2027, 1, 9)), isNull);
     });
   });
 
@@ -60,85 +45,69 @@ void main() {
       return c;
     }
 
-    test('starts on Everyone with nothing open', () {
+    test('starts on alumni, first step, event closed', () {
       final s = make().read(landingControllerProvider);
-      expect(s.audience, Audience.all);
-      expect(s.openFeature, isNull);
+      expect(s.audience, Audience.alumni);
+      expect(s.openStep, 0);
+      expect(s.eventOpen, false);
     });
 
-    test('a card opens, switches and closes', () {
+    test('steps outside the list are ignored', () {
       final c = make();
       final n = c.read(landingControllerProvider.notifier);
-      n.toggleFeature(2);
-      expect(c.read(landingControllerProvider).openFeature, 2);
-      n.toggleFeature(3);
-      expect(c.read(landingControllerProvider).openFeature, 3);
-      n.toggleFeature(3);
-      expect(c.read(landingControllerProvider).openFeature, isNull);
-    });
-
-    test('changing role closes a card that is no longer shown', () {
-      final c = make();
-      final n = c.read(landingControllerProvider.notifier);
-      n.toggleFeature(2); // F2 is not for staff
-      n.pickAudience(Audience.staff);
-      expect(c.read(landingControllerProvider).openFeature, isNull);
-      n.toggleFeature(10);
-      n.pickAudience(Audience.all);
-      expect(c.read(landingControllerProvider).openFeature, 10); // still shown
+      n.openStep(2);
+      n.openStep(9);
+      n.openStep(-1);
+      expect(c.read(landingControllerProvider).openStep, 2);
     });
   });
 
   group('landing page', () {
-    testWidgets('shows ten cards with the right status chips', (t) async {
+    testWidgets('shows the headline, notices and news', (t) async {
       await openHome(t);
-      for (var n = 1; n <= 10; n++) {
-        expect(find.byKey(Key('feature-F$n')), findsOneWidget, reason: 'F$n');
+      expect(find.textContaining('connection', findRichText: true), findsWidgets);
+      for (var i = 0; i < notices.length; i++) {
+        expect(find.byKey(Key('notice-$i')), findsOneWidget);
       }
-      expect(
-        find.descendant(
-          of: find.byKey(const Key('status-F1')),
-          matching: find.text('Available now'),
-        ),
-        findsOneWidget,
-      );
-      expect(
-        find.descendant(
-          of: find.byKey(const Key('status-F2')),
-          matching: find.text('Coming soon'),
-        ),
-        findsOneWidget,
-      );
+      for (var i = 0; i < news.length; i++) {
+        expect(find.byKey(Key('news-$i')), findsOneWidget);
+      }
+      expect(find.byKey(const Key('landingFooter')), findsOneWidget);
     });
 
-    testWidgets(
-      'tapping a card opens its description, tapping again closes it',
-      (t) async {
-        await openHome(t);
-        expect(find.byKey(const Key('detail-F3')), findsNothing);
-        await t.tap(find.byKey(const Key('feature-F3')));
-        await t.pumpAndSettle();
-        expect(find.byKey(const Key('detail-F3')), findsOneWidget);
-        expect(find.textContaining('right alumni'), findsOneWidget);
-        await t.tap(find.byKey(const Key('feature-F3')));
-        await t.pumpAndSettle();
-        expect(find.byKey(const Key('detail-F3')), findsNothing);
-      },
-    );
-
-    testWidgets('picking Staff shows its description and only its cards', (
-      t,
-    ) async {
+    testWidgets('shows no feature list, sample preview or testimonials', (t) async {
       await openHome(t);
-      await t.tap(find.byKey(const Key('aud-staff')));
-      await t.pumpAndSettle();
-      expect(find.textContaining('Verify alumni'), findsOneWidget);
-      expect(find.byKey(const Key('feature-F10')), findsOneWidget);
-      expect(find.byKey(const Key('feature-F2')), findsNothing);
+      expect(find.byKey(const Key('feature-F1')), findsNothing);
+      expect(find.byKey(const Key('appShowcase')), findsNothing);
+      expect(find.text('Fake Student'), findsNothing);
+      expect(find.textContaining('Testimonial'), findsNothing);
+    });
 
-      await t.tap(find.byKey(const Key('aud-all')));
+    testWidgets('the student switch changes the words and the button', (t) async {
+      await openHome(t);
+      expect(find.text('Complete your alumni profile'), findsOneWidget);
+      await t.tap(find.byKey(const Key('aud-student')));
       await t.pumpAndSettle();
-      expect(find.byKey(const Key('feature-F2')), findsOneWidget);
+      expect(find.text('Create your student account'), findsOneWidget);
+      expect(find.text('Complete your alumni profile'), findsNothing);
+    });
+
+    testWidgets('event details open and close', (t) async {
+      await openHome(t);
+      expect(find.byKey(const Key('eventBody')), findsNothing);
+      await t.tap(find.byKey(const Key('eventToggle')));
+      await t.pumpAndSettle();
+      expect(find.textContaining('Savar'), findsOneWidget);
+      await t.tap(find.byKey(const Key('eventToggle')));
+      await t.pumpAndSettle();
+      expect(find.byKey(const Key('eventBody')), findsNothing);
+    });
+
+    testWidgets('tapping a journey step shows its text', (t) async {
+      await openHome(t);
+      await t.tap(find.byKey(const Key('step-3')));
+      await t.pumpAndSettle();
+      expect(find.textContaining('students coming after you'), findsOneWidget);
     });
 
     testWidgets('FAQ answers open on tap', (t) async {
@@ -149,7 +118,14 @@ void main() {
       expect(find.textContaining('There are no payments'), findsOneWidget);
     });
 
-    testWidgets('Create account opens the form in create mode', (t) async {
+    testWidgets('the menu links scroll without error', (t) async {
+      await openHome(t);
+      await t.tap(find.byKey(const Key('navNews')));
+      await t.pumpAndSettle();
+      expect(t.takeException(), isNull);
+    });
+
+    testWidgets('the main button opens the form in create mode', (t) async {
       await openHome(t);
       await t.tap(find.byKey(const Key('landingCreate')));
       await t.pumpAndSettle();
@@ -164,42 +140,21 @@ void main() {
       expect(find.byKey(const Key('nameField')), findsNothing);
     });
 
-    testWidgets('Explore features scrolls without error', (t) async {
-      await openHome(t);
-      await t.tap(find.byKey(const Key('landingExplore')));
-      await t.pumpAndSettle();
-      expect(find.byKey(const Key('feature-F1')), findsOneWidget);
-    });
-
-    testWidgets('signed-in visitors see My account and no Create button', (
-      t,
-    ) async {
+    testWidgets('signed-in visitors see My account and no Create button', (t) async {
       await openHome(
         t,
         auth: FakeAuthRepository(
-          user: const SessionUser(
-            id: 'u1',
-            email: 'a@g.bracu.ac.bd',
-            emailConfirmed: true,
-          ),
+          user: const SessionUser(id: 'u1', email: 'a@g.bracu.ac.bd', emailConfirmed: true),
         ),
       );
       expect(find.text('My account'), findsWidgets);
       expect(find.byKey(const Key('landingCreate')), findsNothing);
     });
 
-    testWidgets('a phone-width screen shows one column without overflow', (
-      t,
-    ) async {
+    testWidgets('a phone-width screen shows one column without overflow', (t) async {
       await openHome(t, width: 360);
       expect(t.takeException(), isNull);
-      expect(find.byKey(const Key('feature-F1')), findsOneWidget);
-    });
-
-    testWidgets('the footer and trust note are there', (t) async {
-      await openHome(t);
-      expect(find.byKey(const Key('landingFooter')), findsOneWidget);
-      expect(find.text('Your data, your choice'), findsOneWidget);
+      expect(find.byKey(const Key('landingHero')), findsOneWidget);
     });
   });
 }

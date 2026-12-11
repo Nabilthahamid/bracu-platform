@@ -24,10 +24,7 @@ Future<void> openHome(WidgetTester t, {double width = 1000}) async {
 void main() {
   testWidgets('signed-out landing page shows the hero in English', (t) async {
     await openHome(t);
-    expect(
-      find.text('Your BRAC University network, in one place'),
-      findsOneWidget,
-    );
+    expect(find.textContaining('connection', findRichText: true), findsWidgets);
     expect(find.byKey(const Key('landingCreate')), findsOneWidget);
     expect(find.text('Sign in'), findsOneWidget);
   });

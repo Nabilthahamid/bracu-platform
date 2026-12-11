@@ -432,203 +432,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get passwordUpdated => 'Password updated.';
 
   @override
-  String get landingHeroTitle => 'Your BRAC University network, in one place';
-
-  @override
-  String get landingHeroSub =>
-      'Students, alumni and OCSAR staff: verified profiles, mentoring, a Q&A forum and real opportunities. Pilot version.';
-
-  @override
-  String get landingCtaCreate => 'Create account';
-
-  @override
-  String get landingCtaExplore => 'Explore features';
-
-  @override
-  String get landingBrand => 'BRACU Alumni & Student Platform';
-
-  @override
-  String get audienceTitle => 'Pick your role to see what is in it for you';
-
-  @override
-  String get audAll => 'Everyone';
-
-  @override
-  String get audStudent => 'Student';
-
-  @override
-  String get audAlumni => 'Alumni';
-
-  @override
-  String get audStaff => 'OCSAR staff';
-
-  @override
-  String get audAllDesc =>
-      'One verified community: students find guidance, alumni give back, OCSAR sees what works.';
-
-  @override
-  String get audStudentDesc =>
-      'Find a mentor, ask alumni for a meeting, get your CV reviewed and learn from real admission results.';
-
-  @override
-  String get audAlumniDesc =>
-      'Share your experience on your terms: meet students, answer questions, post opportunities and give referrals. Pause any time.';
-
-  @override
-  String get audStaffDesc =>
-      'Verify alumni, moderate the community, post events and announcements, and see the impact in one dashboard.';
-
-  @override
-  String get featuresTitle => 'What you can do';
-
-  @override
-  String get statusLive => 'Available now';
-
-  @override
-  String get statusSoon => 'Coming soon';
-
-  @override
-  String get featureAudiences => 'Best for';
-
-  @override
-  String get feature1Title => 'Verified identity and profiles';
-
-  @override
-  String get feature1Desc =>
-      'Sign up with your BRACU email or claim your alumni record. Keep your profile, education, work and skills in one place and choose who sees it.';
-
-  @override
-  String get feature2Title => 'Mentor matching';
-
-  @override
-  String get feature2Desc =>
-      'Tell us your goal, such as MS abroad or a software job, and meet alumni who have done it. Mentors can set a limit and pause.';
-
-  @override
-  String get feature3Title => 'Ask Router';
-
-  @override
-  String get feature3Desc =>
-      'Send one question and it goes to the right alumni for you. Fair weekly limits keep alumni from being overloaded.';
-
-  @override
-  String get feature4Title => 'Opportunities and referrals';
-
-  @override
-  String get feature4Desc =>
-      'Jobs, internships and scholarships posted by verified alumni, with referral tracking. Every post is checked for scams.';
-
-  @override
-  String get feature5Title => 'Career assistant';
-
-  @override
-  String get feature5Desc =>
-      'An AI helper that answers career questions using only OCSAR-approved sources, and shows you where each answer came from.';
-
-  @override
-  String get feature6Title => 'Q&A forum';
-
-  @override
-  String get feature6Desc =>
-      'Ask in public or privately, even anonymously. Moderators keep it respectful.';
-
-  @override
-  String get feature7Title => 'Meetings with alumni';
-
-  @override
-  String get feature7Desc =>
-      'Ask an alumnus for a meeting, agree a time together and get a notification an hour before.';
-
-  @override
-  String get feature8Title => 'Resume, SOP and CV review';
-
-  @override
-  String get feature8Desc =>
-      'Upload a document and get human feedback from an alumnus. Your files stay private.';
-
-  @override
-  String get feature9Title => 'Admission results';
-
-  @override
-  String get feature9Desc =>
-      'See where people were admitted and what worked, with proof checked by staff. Shared only with consent.';
-
-  @override
-  String get feature10Title => 'Events, announcements and impact';
-
-  @override
-  String get feature10Desc =>
-      'Stay informed, join events and let OCSAR see what is helping people.';
-
-  @override
-  String get stepsTitle => 'How it works';
-
-  @override
-  String get step1Title => '1. Sign up';
-
-  @override
-  String get step1Desc =>
-      'Use your BRACU email, or the claim code OCSAR sent to alumni.';
-
-  @override
-  String get step2Title => '2. Get verified';
-
-  @override
-  String get step2Desc =>
-      'Add your details and you are in at once. Staff check the rest by hand when needed.';
-
-  @override
-  String get step3Title => '3. Connect and grow';
-
-  @override
-  String get step3Desc =>
-      'Fill in your profile and start using the features as they open.';
-
-  @override
-  String get trustTitle => 'Your data, your choice';
-
-  @override
-  String get trustBody =>
-      'We ask for four separate permissions. You can change any of them at any time, and you can ask for a copy of your data or for it to be deleted.';
-
-  @override
-  String get faqTitle => 'Questions';
-
-  @override
-  String get faq1Q => 'Who can join?';
-
-  @override
-  String get faq1A =>
-      'Current students and alumni of BRAC University. Students sign up with a BRACU email. Alumni use the claim code from OCSAR.';
-
-  @override
-  String get faq2Q => 'Is it free?';
-
-  @override
-  String get faq2A => 'Yes. There are no payments in this version.';
-
-  @override
-  String get faq3Q => 'Who can see my profile?';
-
-  @override
-  String get faq3A =>
-      'Only you, unless you allow it. You choose between everyone signed in, verified BRACU members, or only you.';
-
-  @override
-  String get faq4Q => 'What happens to my data?';
-
-  @override
-  String get faq4A =>
-      'It is stored securely and used only for the purposes you agree to. Read the privacy notice or ask OCSAR to delete it.';
-
-  @override
-  String get landingFooter =>
-      'Pilot version for OCSAR, BRAC University. Features open step by step.';
-
-  @override
-  String get landingCtaBottom => 'Ready to join?';
-
-  @override
   String get importResumeButton => 'Import from resume';
 
   @override
@@ -1863,97 +1666,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get hubOppSettings => 'Who can post';
-
-  @override
-  String get lpNavFeatures => 'Features';
-
-  @override
-  String get lpNavHow => 'How it works';
-
-  @override
-  String get lpNavFaq => 'FAQ';
-
-  @override
-  String get lpHeroBadge => 'Pilot · BRAC University';
-
-  @override
-  String get lpTabOpps => 'Opportunities';
-
-  @override
-  String get lpTabReferral => 'Referrals';
-
-  @override
-  String get lpTabForum => 'Q&A forum';
-
-  @override
-  String get lpTabProfile => 'Profile';
-
-  @override
-  String get lpSample => 'Sample data, not real people';
-
-  @override
-  String get lpTryIt => 'Tap a tab to preview the app';
-
-  @override
-  String get lpFit => 'Fit score';
-
-  @override
-  String get lpMockJob => 'Junior backend developer';
-
-  @override
-  String get lpMockOrg => 'Sample Company Ltd · Dhaka';
-
-  @override
-  String get lpMockMatch => 'Matches your skills: Python, SQL';
-
-  @override
-  String get lpMockApply => 'Apply';
-
-  @override
-  String get lpMockAsk => 'Ask for a referral';
-
-  @override
-  String get lpStep1 => 'Requested';
-
-  @override
-  String get lpStep2 => 'Referred';
-
-  @override
-  String get lpStep3 => 'Interview';
-
-  @override
-  String get lpStep4 => 'Offer';
-
-  @override
-  String get lpMockRefTitle => 'Your referral request';
-
-  @override
-  String get lpMockRefNote => 'An alumna passed your CV to her team.';
-
-  @override
-  String get lpMockQuestion =>
-      'How do I prepare for a software internship interview?';
-
-  @override
-  String get lpMockAnswers => '3 answers · 1 from an alumna';
-
-  @override
-  String get lpMockName => 'Fake Student';
-
-  @override
-  String get lpMockHeadline => 'CSE student · Python, Flutter';
-
-  @override
-  String get lpMockStrength => 'Profile strength';
-
-  @override
-  String get lpPill1 => 'Verified members only';
-
-  @override
-  String get lpPill2 => 'Staff-approved posts';
-
-  @override
-  String get lpPill3 => 'You choose who sees your data';
 
   @override
   String get navHome => 'Home';
@@ -4010,4 +3722,146 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get scSessions => 'Attendance sessions';
+
+  @override
+  String get homeBrand => 'OCSAR · BRAC University';
+
+  @override
+  String get homeNavAbout => 'About us';
+
+  @override
+  String get homeNavFaq => 'Questions';
+
+  @override
+  String get homeNotices => 'Notice';
+
+  @override
+  String get homeNews => 'News';
+
+  @override
+  String get homeKicker => 'OCSAR · BRAC UNIVERSITY';
+
+  @override
+  String get homeTitleStart => 'Keep your ';
+
+  @override
+  String get homeTitleStrong => 'BRACU connection';
+
+  @override
+  String get homeTitleEnd => ' alive.';
+
+  @override
+  String get homeIAmAlumni => 'I am an alumnus';
+
+  @override
+  String get homeIAmStudent => 'I am a student';
+
+  @override
+  String get homeIntroAlumni =>
+      'We welcome all BRAC University alumni to reconnect with the university. Log in and complete your alumni profile to keep your information updated and stay connected with the BRACU alumni community.';
+
+  @override
+  String get homeIntroStudent =>
+      'Get ready for the world of work you are about to enter. Create your account and stay connected with the BRACU community from your student days onward.';
+
+  @override
+  String get homeCtaAlumni => 'Complete your alumni profile';
+
+  @override
+  String get homeCtaStudent => 'Create your student account';
+
+  @override
+  String get homePosterTitle => 'ACTIVATE YOUR BRACU PROFILE TODAY!';
+
+  @override
+  String get homePosterSub => 'Stay connected with your university.';
+
+  @override
+  String get homeEventKicker => 'READY FOR SILVER JUBILEE';
+
+  @override
+  String get homeEventTitle => 'RS Alumni Picnic 2027';
+
+  @override
+  String get homeEventSub => 'Let\'s relive the memories once again';
+
+  @override
+  String get homeEventToday => 'It is today!';
+
+  @override
+  String homeEventDays(String days) {
+    return 'Days to go: $days';
+  }
+
+  @override
+  String get homeEventDetails => 'Event details';
+
+  @override
+  String get homeEventBody =>
+      'Friday, 8 January 2027, 8:30 AM to 5:30 PM\nResidential Campus, Savar\nOpen to all departments, 1st to 18th Convocation attendees';
+
+  @override
+  String get homeAboutTitle =>
+      'OCSAR helps students move into their professional life';
+
+  @override
+  String get homeAboutBody =>
+      'Our objective is to prepare graduates well for the world of work they are about to enter. We are there to help whether you need to write a CV, structure a cover letter, win an internship, improve your interview technique, or gain the confidence to show your strengths to recruiters.';
+
+  @override
+  String get homeJourneyTitle => 'Your journey with us';
+
+  @override
+  String get homeStep1 => 'Join';
+
+  @override
+  String get homeStep1Body =>
+      'Create an account with your BRAC University email.';
+
+  @override
+  String get homeStep2 => 'Verify';
+
+  @override
+  String get homeStep2Body =>
+      'We check that you belong to the BRACU family, so everyone knows the community is real.';
+
+  @override
+  String get homeStep3 => 'Connect';
+
+  @override
+  String get homeStep3Body =>
+      'Get back in touch with your university and the people who studied here.';
+
+  @override
+  String get homeStep4 => 'Give back';
+
+  @override
+  String get homeStep4Body =>
+      'Share your time and experience with the students coming after you.';
+
+  @override
+  String get homeFaqTitle => 'Common questions';
+
+  @override
+  String get homeFaq1Q => 'Who can join?';
+
+  @override
+  String get homeFaq1A => 'BRAC University students, alumni and OCSAR staff.';
+
+  @override
+  String get homeFaq2Q => 'Does it cost anything?';
+
+  @override
+  String get homeFaq2A => 'No. There are no payments in this app.';
+
+  @override
+  String get homeFaq3Q => 'Who can see my information?';
+
+  @override
+  String get homeFaq3A =>
+      'You choose what other members can see, and you can change it at any time in your privacy settings.';
+
+  @override
+  String get homeFooter =>
+      'Office of Career Services & Alumni Relations, BRAC University. Pilot version.';
 }
