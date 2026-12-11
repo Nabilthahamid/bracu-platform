@@ -4966,7 +4966,7 @@ abstract class AppLocalizations {
   /// No description provided for @clsErrFile.
   ///
   /// In en, this message translates to:
-  /// **'This file cannot be used yet. Files must pass a virus scan first.'**
+  /// **'This file cannot be used. Please choose another file.'**
   String get clsErrFile;
 
   /// No description provided for @clsErrAlreadyRequested.

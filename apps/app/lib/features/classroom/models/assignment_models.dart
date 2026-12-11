@@ -197,14 +197,12 @@ class SubmissionRow {
 
 @immutable
 class SubmissionFile {
-  const SubmissionFile({required this.id, required this.name, required this.scanStatus});
+  const SubmissionFile({required this.id, required this.name});
   final String id;
   final String name;
-  final String scanStatus;
   factory SubmissionFile.fromRow(Map<String, dynamic> r) => SubmissionFile(
     id: r['file_id'] as String,
     name: r['file_name'] as String,
-    scanStatus: r['scan_status'] as String,
   );
 }
 

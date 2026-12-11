@@ -342,11 +342,10 @@ insert into public.opportunities (id, type, title, organization, company_id, pos
    'a0000000-0000-0000-0000-000000000002', 'A field officer role at a company nobody here works at.', 'https://example.test/f', 'approved');
 update public.opportunities set company_id = 'c1000000-0000-0000-0000-000000000001' where id in (pg_temp.id('o1'), pg_temp.id('o7'), pg_temp.id('o8'));
 update public.opportunities set moderation = 'approved', closed_at = null where id in (pg_temp.id('o1'), pg_temp.id('o7'), pg_temp.id('o8'));
-insert into public.files (id, owner_id, bucket, storage_key, mime_type, size_bytes, scan_status) values
-  ('f1000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000001', 'user-files', 'a0000000-0000-0000-0000-000000000001/cv-clean.pdf', 'application/pdf', 1000, 'clean'),
-  ('f1000000-0000-0000-0000-000000000002', 'a0000000-0000-0000-0000-000000000001', 'user-files', 'a0000000-0000-0000-0000-000000000001/cv-pending.pdf', 'application/pdf', 1000, 'pending'),
-  ('f1000000-0000-0000-0000-000000000003', 'a0000000-0000-0000-0000-000000000001', 'user-files', 'a0000000-0000-0000-0000-000000000001/cv-bad.pdf', 'application/pdf', 1000, 'infected'),
-  ('f1000000-0000-0000-0000-000000000004', 'a0000000-0000-0000-0000-000000000002', 'user-files', 'a0000000-0000-0000-0000-000000000002/cv.pdf', 'application/pdf', 1000, 'clean');
+insert into public.files (id, owner_id, bucket, storage_key, mime_type, size_bytes) values
+  ('f1000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000001', 'user-files', 'a0000000-0000-0000-0000-000000000001/cv-clean.pdf', 'application/pdf', 1000),
+  ('f1000000-0000-0000-0000-000000000002', 'a0000000-0000-0000-0000-000000000001', 'user-files', 'a0000000-0000-0000-0000-000000000001/cv-pending.pdf', 'application/pdf', 1000),
+  ('f1000000-0000-0000-0000-000000000004', 'a0000000-0000-0000-0000-000000000002', 'user-files', 'a0000000-0000-0000-0000-000000000002/cv.pdf', 'application/pdf', 1000);
 insert into storage.objects (bucket_id, name) values
   ('user-files', 'a0000000-0000-0000-0000-000000000001/cv-clean.pdf'),
   ('user-files', 'a0000000-0000-0000-0000-000000000001/cv-pending.pdf');
@@ -365,8 +364,6 @@ reset role;
 update public.alumni_open_to set referrals = true where user_id = 'a0000000-0000-0000-0000-000000000003';
 
 select pg_temp.as_user('a0000000-0000-0000-0000-000000000001');
-select throws_ok($$ select public.request_referral(pg_temp.id('o1'), 'a0000000-0000-0000-0000-000000000003', 'f1000000-0000-0000-0000-000000000003') $$,
-  '22023', 'invalid_resume', 'an infected resume is refused');
 select throws_ok($$ select public.request_referral(pg_temp.id('o1'), 'a0000000-0000-0000-0000-000000000003', 'f1000000-0000-0000-0000-000000000004') $$,
   '22023', 'invalid_resume', 'someone else''s file is refused');
 select throws_ok($$ select public.request_referral(pg_temp.id('o1'), 'a0000000-0000-0000-0000-000000000003', null) $$,
@@ -376,7 +373,7 @@ select throws_ok($$ select public.request_referral(pg_temp.id('o1'), 'a0000000-0
 select throws_ok($$ select public.request_referral(pg_temp.id('o1'), 'a0000000-0000-0000-0000-000000000003', 'f1000000-0000-0000-0000-000000000001', repeat('x', 501)) $$,
   '22023', 'invalid_message', 'a message over 500 characters is refused');
 insert into ids select 'r1', public.request_referral(pg_temp.id('o1'), 'a0000000-0000-0000-0000-000000000003', 'f1000000-0000-0000-0000-000000000002', 'Hello, I would like to apply.');
-select is((select status from public.referral_requests where id = pg_temp.id('r1')), 'requested'::public.referral_status, 'a pending (not yet scanned) resume is accepted');
+select is((select status from public.referral_requests where id = pg_temp.id('r1')), 'requested'::public.referral_status, 'an own PDF resume is accepted');
 select throws_ok($$ select public.request_referral(pg_temp.id('o1'), 'a0000000-0000-0000-0000-000000000003', 'f1000000-0000-0000-0000-000000000001') $$,
   '22023', 'invalid_duplicate', 'a duplicate for the same post and alumna is refused');
 insert into ids select 'r2', public.request_referral('0e000000-0000-0000-0000-000000000031', 'a0000000-0000-0000-0000-000000000003', 'f1000000-0000-0000-0000-000000000001');

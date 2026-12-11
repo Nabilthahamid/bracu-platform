@@ -193,10 +193,10 @@ cd apps/app && flutter analyze && flutter test && cd ../.. && bash scripts/check
 
 **Tables (3):** document_reviews, admission_results, admission_proofs.
 
-- [ ] F8: upload resume/CV/SOP (private file, scanned), human reviewer assigned, feedback returned. AI pre-check optional and consent-gated. Review status via functions.
+- [ ] F8: upload resume/CV/SOP (private file), human reviewer assigned, feedback returned. AI pre-check optional and consent-gated. Review status via functions.
 - [ ] F9: student submits result + proof; staff verify; proof deleted after verification (ASSUMPTION 30 days); results shown only if `admissions_sharing` consent is on.
 - [ ] Proofs in a private bucket, signed links only, every staff view logged.
-- [ ] File scanning (`scan_status`) before anything is served.
+- Removed: virus scanning of uploads (owner's decision, 2026-12-11).
 
 **Done when:** pgTAP proves proofs and documents are readable only by the owner and the assigned person.
 

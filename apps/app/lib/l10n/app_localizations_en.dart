@@ -2584,7 +2584,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get clsErrFile =>
-      'This file cannot be used yet. Files must pass a virus scan first.';
+      'This file cannot be used. Please choose another file.';
 
   @override
   String get clsErrAlreadyRequested => 'You already have a request waiting.';

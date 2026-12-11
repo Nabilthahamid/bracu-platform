@@ -30,7 +30,7 @@ Rules in SQL, not in the app: `is_class_member`, `is_class_teacher`, `is_class_w
 | `join_class` | any active user who is not a teacher; 10 wrong codes per hour |
 | `leave_class` | a non-teacher member (may join again; someone the teacher removed may not) |
 | `post_announcement`, `edit_announcement`, `delete_announcement` | teacher or ta; notifies active students (type `announcement`, link `/classes/:id`) |
-| `add_material`, `publish_material`, `delete_material` | teacher or ta; link must be https; a file must be the caller's own, in `class-files`, `scan_status = 'clean'`; publishing notifies students (type `class_material`) |
+| `add_material`, `publish_material`, `delete_material` | teacher or ta; link must be https; a file must be the caller's own, in `class-files`; publishing notifies students (type `class_material`) |
 | `register_class_file`, `class_material_file_key` | teacher or ta (register); members who may see the material (key, then a 60-second signed link) |
 | `archive_class` | the teacher or staff; read-only afterwards; logged |
 | `my_classes`, `class_people`, `mark_class_seen` | members |

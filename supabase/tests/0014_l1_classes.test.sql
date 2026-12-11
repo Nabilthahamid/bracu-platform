@@ -107,14 +107,14 @@ select is((select count(*)::int from public.class_announcements), 0, 'a non-memb
 reset role;
 
 -- ================================================================ materials
-insert into public.files (id, owner_id, bucket, storage_key, mime_type, size_bytes, scan_status) values
-  ('f0000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000003', 'class-files', 'a0000000-0000-0000-0000-000000000003/a.pdf', 'application/pdf', 1000, 'pending'),
-  ('f0000000-0000-0000-0000-000000000002', 'a0000000-0000-0000-0000-000000000003', 'class-files', 'a0000000-0000-0000-0000-000000000003/b.pdf', 'application/pdf', 1000, 'clean');
+insert into public.files (id, owner_id, bucket, storage_key, mime_type, size_bytes) values
+  ('f0000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000003', 'class-files', 'a0000000-0000-0000-0000-000000000003/a.pdf', 'application/pdf', 1000),
+  ('f0000000-0000-0000-0000-000000000002', 'a0000000-0000-0000-0000-000000000003', 'class-files', 'a0000000-0000-0000-0000-000000000003/b.pdf', 'application/pdf', 1000);
 select pg_temp.as_user('a0000000-0000-0000-0000-000000000003');
 select throws_ok($$ select public.add_material(pg_temp.id('class')::uuid, 'Slides', 'link', null, 'http://example.test/x') $$, '22023', 'invalid_link', 'a link must be https');
 select throws_ok($$ select public.add_material(pg_temp.id('class')::uuid, 'Slides', 'link', null, 'javascript:alert(1)') $$, '22023', 'invalid_link', 'javascript: refused');
-select throws_ok($$ select public.add_material(pg_temp.id('class')::uuid, 'Notes', 'file', 'f0000000-0000-0000-0000-000000000001') $$, '22023', 'invalid_file', 'an unscanned file is refused');
-select lives_ok($$ select public.add_material(pg_temp.id('class')::uuid, 'Notes', 'file', 'f0000000-0000-0000-0000-000000000002', null, null, 'Week 1', true) $$, 'a clean file is accepted and published');
+select throws_ok($$ select public.add_material(pg_temp.id('class')::uuid, 'Notes', 'file', 'f0000000-0000-0000-0000-000000000099') $$, '22023', 'invalid_file', 'a file that does not exist is refused');
+select lives_ok($$ select public.add_material(pg_temp.id('class')::uuid, 'Notes', 'file', 'f0000000-0000-0000-0000-000000000002', null, null, 'Week 1', true) $$, 'an own file is accepted and published');
 insert into ids select 'draft', public.add_material(pg_temp.id('class')::uuid, 'Draft', 'text', null, null, 'Some text');
 select lives_ok($$ select public.add_material(pg_temp.id('class')::uuid, 'Slides', 'link', null, 'https://example.test/slides') $$, 'an https link is accepted');
 select is((select count(*)::int from public.class_materials), 3, 'the teacher sees all three');

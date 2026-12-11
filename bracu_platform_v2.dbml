@@ -1009,9 +1009,8 @@ Table files {
   mime_type varchar(100)
   size_bytes bigint
   checksum varchar(64)
-  scan_status varchar(20) [default: 'pending', note: 'pending | clean | infected. Files are not served until clean.']
   created_at timestamptz [default: `now()`]
-  Note: 'All buckets are private. Files are opened only through short-lived signed links. Allowed types: pdf, docx, png, jpg. Size limit enforced on upload.'
+  Note: 'All buckets are private. Files are opened only through short-lived signed links. Allowed types: pdf, docx, png, jpg. Size limit enforced on upload. No virus scan.'
 }
 
 Table notifications {
@@ -1251,7 +1250,7 @@ Table class_materials {
   author_id uuid [not null, ref: > users.id]
   title varchar(200) [not null]
   kind varchar(10) [not null, note: 'file | link | text']
-  file_id uuid [ref: > files.id, note: 'must be scan_status clean']
+  file_id uuid [ref: > files.id]
   url varchar(500) [note: 'https only']
   body varchar(10000)
   topic varchar(80)

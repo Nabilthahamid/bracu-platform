@@ -102,7 +102,7 @@ The first time in a session a member taps a link (from a card or the detail shee
 
 ## Decisions I made (to confirm)
 
-1. Logo files accept `pending` or `clean` and refuse `infected`, as for resumes in F4 (your decision), because nothing sets `clean` yet.
+1. Logo files are not scanned for viruses (owner's decision, 2026-12-11, migration 0032). Type and size are still checked.
 2. Editing the details text also sends the listing back to review (you listed name, description, link, logo).
 3. A flagged listing that the owner edits goes back to `pending`.
 4. Reports made before staff last decided do not count again, so one approval is not undone by old reports.
@@ -114,7 +114,7 @@ The first time in a session a member taps a link (from a card or the detail shee
 ## Not done, or to review
 
 - No browser or emulator click-through. No image was ever shown from the private bucket in a real browser.
-- Nothing sets a logo to `clean` (no scanner yet).
+- No virus scan on logos.
 - Bangla strings are drafts.
 - Share links use `APP_BASE_URL` and the app's hash routing: a shared `/business/<id>` link may need the web server to be set up for deep links (ASSUMPTION, same as F4).
 - No push notifications or email; the owner learns about a decision from the in-app bell.

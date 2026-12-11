@@ -127,9 +127,9 @@ select is((select count(*)::int from public.submission_history where submission_
 select is((select is_published from public.grades where submission_id = pg_temp.id('s1')::uuid), false, 'the old grade is unpublished after a resubmission');
 
 -- ================================================================ files
-insert into public.files (id, owner_id, bucket, storage_key, mime_type, size_bytes, scan_status)
-  values ('f1000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000002', 'class-files', 'a0000000-0000-0000-0000-000000000002/x.exe', 'application/x-msdownload', 100, 'pending'),
-         ('f1000000-0000-0000-0000-000000000002', 'a0000000-0000-0000-0000-000000000002', 'class-files', 'a0000000-0000-0000-0000-000000000002/ok.pdf', 'application/pdf', 100, 'pending');
+insert into public.files (id, owner_id, bucket, storage_key, mime_type, size_bytes)
+  values ('f1000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000002', 'class-files', 'a0000000-0000-0000-0000-000000000002/x.exe', 'application/x-msdownload', 100),
+         ('f1000000-0000-0000-0000-000000000002', 'a0000000-0000-0000-0000-000000000002', 'class-files', 'a0000000-0000-0000-0000-000000000002/ok.pdf', 'application/pdf', 100);
 select pg_temp.as_user('a0000000-0000-0000-0000-000000000003');
 insert into ids select 'a2', public.create_assignment(pg_temp.id('class')::uuid, 'Report', 'Upload a PDF', now() + interval '3 days', 20, 'file');
 select public.publish_assignment(pg_temp.id('a2')::uuid);
@@ -139,11 +139,7 @@ select throws_ok($$ select * from public.submit_assignment(pg_temp.id('a2')::uui
 select lives_ok($$ select * from public.submit_assignment(pg_temp.id('a2')::uuid, null, array['f1000000-0000-0000-0000-000000000002']::uuid[]) $$, 'a pdf is accepted');
 reset role;
 select pg_temp.as_user('a0000000-0000-0000-0000-000000000003');
-select is((select count(*)::int from public.submission_files_of((select id from public.submissions where assignment_id = pg_temp.id('a2')::uuid))), 0, 'the teacher sees no file until it is scanned clean');
-reset role;
-update public.files set scan_status = 'clean' where id = 'f1000000-0000-0000-0000-000000000002';
-select pg_temp.as_user('a0000000-0000-0000-0000-000000000003');
-select is((select count(*)::int from public.submission_files_of((select id from public.submissions where assignment_id = pg_temp.id('a2')::uuid))), 1, 'and sees it once clean');
+select is((select count(*)::int from public.submission_files_of((select id from public.submissions where assignment_id = pg_temp.id('a2')::uuid))), 1, 'the teacher sees the submitted file');
 reset role;
 
 -- ================================================================ close and delete cancel the reminders

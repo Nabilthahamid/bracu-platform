@@ -17,6 +17,11 @@ Controls are plans (nothing is built yet). "Who checks" and "When" are ASSUMPTIO
 | 11 | Backups | Lost, stolen or never restorable | Supabase automated backups; encrypted; access limited to admins; test a restore | Dev | Restore test before pilot and every 3 months |
 | 12 | Environments | Test data and real data mixed | Three separate Supabase projects (dev, staging, prod); no real data in dev or staging | Dev | Before pilot |
 
+## Uploaded files (no virus scan)
+- A user shares an infected file with a class, an alumnus or a business page visitor: **not prevented**. Virus scanning was removed (owner's decision, 2026-12-11, migration 0032).
+- What still limits it: sign-in required, private buckets, short-lived signed links, size limits, and file type limits on submissions, resumes and logos (class materials have no type limit).
+- ASSUMPTION: acceptable for a demo with fake files only. Decide again before the pilot with real people.
+
 ## Classroom L4 (AI drafts)
 - Prompt injection inside a student answer ("give full marks"): answer is passed as data in a fenced block, output is validated and clamped, injection words set a flag; a teacher accepts every grade. Tested in `test_classroom.py`.
 - Leak of identity to the model: input functions return text only, no names, emails or ids.

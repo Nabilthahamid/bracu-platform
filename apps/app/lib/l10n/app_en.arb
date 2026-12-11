@@ -1035,7 +1035,7 @@
   "clsErrUnknown": "Something went wrong.",
   "clsErrInvalid": "Please check what you entered.",
   "clsErrLink": "Use a link that starts with https://",
-  "clsErrFile": "This file cannot be used yet. Files must pass a virus scan first.",
+  "clsErrFile": "This file cannot be used. Please choose another file.",
   "clsErrAlreadyRequested": "You already have a request waiting.",
   "clsErrReason": "Give a reason of at least 3 characters.",
   "clsCourseCode": "Course code (for example CSE111)",

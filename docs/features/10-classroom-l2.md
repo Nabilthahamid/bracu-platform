@@ -9,7 +9,7 @@ A teacher or TA posts an assignment with a due date, optional rubric and late ru
 - `grades` has one writer: `grade_submission`. It checks 0 <= points <= max, applies the late penalty only when the teacher asks for it, and writes `log_audit` with the old and new points.
 - RLS: a student reads only their own submission, only their own published grade, only their own published exam score. A draft assignment is hidden from students. Teacher and TA of the class read all of that class.
 - A class average is shown only when at least 3 grades are published.
-- A submission file is served only when `files.scan_status = 'clean'`, by a signed link that lasts 60 seconds.
+- A submission file is served to the student and the class teacher or ta by a signed link that lasts 60 seconds. It is not scanned for viruses (removed in migration 0032).
 
 ## Functions and who may call them (SECURITY DEFINER, empty search_path)
 | Function | Caller |
@@ -34,5 +34,5 @@ Model `assignment_models.dart`, `assignment_error.dart`; repository `assignment_
 
 ## Not done / open
 - No notification-preferences screen exists in the app, so the new types cannot be switched off there yet (the table and `notify_pref` support it).
-- Someone must set `files.scan_status = 'clean'`; until then submitted files cannot be opened by the teacher.
+- Uploaded files are not scanned for viruses (owner's decision, 2026-12-11).
 - Retention of grades and submissions is undecided (to confirm with a lawyer).
