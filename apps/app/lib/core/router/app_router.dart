@@ -88,6 +88,9 @@ import '../../features/classroom/views/quizzes_screen.dart';
 import '../../features/classroom/views/review_screen.dart';
 import 'app_shell.dart';
 
+/// Where a router built after an account change starts. Null on a normal app start.
+final startLocationProvider = Provider<String?>((ref) => null);
+
 /// Builds the router. Signed-out people are sent to /sign-in when they ask for /account,
 /// and signed-in people are sent to /account when they open /sign-in.
 GoRouter buildRouter(Ref ref) {
@@ -102,7 +105,11 @@ GoRouter buildRouter(Ref ref) {
   );
   ref.onDispose(refresh.dispose);
 
+  final start = ref.read(startLocationProvider);
+
   return GoRouter(
+    initialLocation: start,
+    overridePlatformDefaultLocation: start != null,
     refreshListenable: refresh,
     redirect: (context, state) {
       final signedIn = ref.read(authControllerProvider).user != null;

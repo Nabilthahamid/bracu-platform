@@ -90,6 +90,8 @@ class AuthController extends Notifier<AuthState> {
 
   Future<void> signOut() async {
     await _repo.signOut();
+    // signing out replaces every provider, possibly before this line runs
+    if (!ref.mounted) return;
     state = state.copyWith(
       user: null,
       recovery: false,

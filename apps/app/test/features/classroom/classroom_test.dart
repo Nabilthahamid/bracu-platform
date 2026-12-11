@@ -1,6 +1,8 @@
 import 'dart:typed_data';
 
+import 'package:bracu_platform/account_scope.dart';
 import 'package:bracu_platform/app.dart';
+import 'package:bracu_platform/features/auth/controllers/auth_controller.dart';
 import 'package:bracu_platform/core/files/file_picker_service.dart';
 import 'package:bracu_platform/core/links/link_opener.dart';
 import 'package:bracu_platform/features/auth/models/auth_models.dart';
@@ -267,10 +269,50 @@ void main() {
       expect(find.byKey(const Key('class-a')), findsOneWidget);
     });
 
-    testWidgets('a teacher sees the Create button and the Teaching tab', (t) async {
+    testWidgets('a teacher sees the Create button and the Teaching tab, and no Join button', (t) async {
       await open(t, '/classes', {'teacher'}, FakeClassroomRepository(classes: [fakeClass('a', role: 'teacher')]));
       expect(find.byKey(const Key('createClass')), findsOneWidget);
       expect(find.byKey(const Key('tabTeaching')), findsOneWidget);
+      expect(find.byKey(const Key('joinClass')), findsNothing);
+    });
+
+    testWidgets('after a teacher signs out, a student does not inherit the teacher screen', (t) async {
+      final auth = FakeAuthRepository(user: const SessionUser(id: 't1', email: 't@g.bracu.ac.bd', emailConfirmed: true));
+      final staff = FakeStaffRepository(roles: {'teacher'});
+      final classes = FakeClassroomRepository();
+      await t.pumpWidget(
+        AccountScope(
+          overrides: [
+            authRepositoryProvider.overrideWithValue(auth),
+            staffRepositoryProvider.overrideWithValue(staff),
+            classroomRepositoryProvider.overrideWithValue(classes),
+          ],
+        ),
+      );
+      await t.pumpAndSettle();
+      Future<void> go(String path) async {
+        GoRouter.of(t.element(find.byType(Scaffold).first)).go(path);
+        await t.pumpAndSettle();
+      }
+
+      AuthController authController() => ProviderScope.containerOf(
+        t.element(find.byType(App)),
+      ).read(authControllerProvider.notifier);
+
+      await go('/classes');
+      expect(find.byKey(const Key('createClass')), findsOneWidget);
+
+      await authController().signOut();
+      await t.pumpAndSettle();
+      expect(t.takeException(), isNull);
+
+      staff.roles = {'student'};
+      await authController().signIn('s@g.bracu.ac.bd', 'password-123');
+      await t.pumpAndSettle();
+      await go('/classes');
+      expect(find.byKey(const Key('createClass')), findsNothing);
+      expect(find.byKey(const Key('tabTeaching')), findsNothing);
+      expect(find.byKey(const Key('joinClass')), findsOneWidget);
     });
 
     testWidgets('a student cannot open the staff queue', (t) async {

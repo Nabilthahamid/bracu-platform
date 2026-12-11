@@ -113,13 +113,15 @@ class _MyClassesScreenState extends ConsumerState<MyClassesScreen> {
                 label: Text(l.clsCreate),
               ),
             ),
-          FloatingActionButton.extended(
-            key: const Key('joinClass'),
-            heroTag: 'joinClass',
-            onPressed: () => context.push('/classes/join'),
-            icon: const Icon(Icons.login),
-            label: Text(l.clsJoin),
-          ),
+          // the server refuses join_class for teachers
+          if (!teacher)
+            FloatingActionButton.extended(
+              key: const Key('joinClass'),
+              heroTag: 'joinClass',
+              onPressed: () => context.push('/classes/join'),
+              icon: const Icon(Icons.login),
+              label: Text(l.clsJoin),
+            ),
         ],
       ),
     );

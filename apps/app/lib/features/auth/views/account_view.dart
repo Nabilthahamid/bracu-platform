@@ -64,6 +64,10 @@ class _AccountViewState extends ConsumerState<AccountView> {
       AsyncData(:final value) => value.contains('alumni'),
       _ => false,
     };
+    final isTeacher = switch (ref.watch(myRolesProvider)) {
+      AsyncData(:final value) => value.contains('teacher'),
+      _ => false,
+    };
     final profile = ref.watch(profileControllerProvider);
     final score = ref.watch(completenessControllerProvider);
     final opps = ref.watch(opportunityListControllerProvider);
@@ -142,14 +146,15 @@ class _AccountViewState extends ConsumerState<AccountView> {
         '/upcoming',
         HubCategory.learning,
       ),
-      HubAction(
-        'hubJoinClass',
-        Icons.login,
-        l.clsJoin,
-        null,
-        '/classes/join',
-        HubCategory.learning,
-      ),
+      if (!isTeacher)
+        HubAction(
+          'hubJoinClass',
+          Icons.login,
+          l.clsJoin,
+          null,
+          '/classes/join',
+          HubCategory.learning,
+        ),
       HubAction(
         'hubBusiness',
         Icons.storefront_outlined,
