@@ -3,7 +3,12 @@
 import time
 
 from app.config import get_settings
-from app.providers.factory import build_ask_embeddings, build_chat_model, build_resume_llm
+from app.providers.factory import (
+    build_ask_embeddings,
+    build_chat_model,
+    build_resume_llm,
+    build_study_llm,
+)
 from app.services.access import PgConsentStore
 from app.services.resume.ocr import build_ocr
 from app.workers.ask_job import PgAskStore, make_ask_handler
@@ -39,7 +44,7 @@ def main() -> None:
     }
     handlers["ai_grade_draft"] = make_grade_handler(**classroom)
     handlers["ai_quiz_draft"] = make_quiz_handler(**classroom)
-    handlers["ai_study_ask"] = make_study_handler(**classroom)
+    handlers["ai_study_ask"] = make_study_handler(**{**classroom, "llm": build_study_llm(s)})
     handlers["ask_route"] = make_ask_handler(
         store=PgAskStore(s.database_url),
         consents=PgConsentStore(s.database_url),
