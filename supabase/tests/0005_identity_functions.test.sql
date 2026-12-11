@@ -1,5 +1,5 @@
 begin;
-select plan(41);
+select plan(42);
 -- seed users: a..01 student, a..02 student (private profile), a..03 alumna, a..04 staff (ocsar_staff)
 
 create or replace function pg_temp.as_user(uid text) returns void language plpgsql as $f$
@@ -95,7 +95,9 @@ select throws_ok($$ select public.grant_role('a0000000-0000-0000-0000-0000000000
 reset role;
 insert into public.user_roles (user_id, role_id, scope_type) select 'a0000000-0000-0000-0000-000000000004', id, 'global' from public.roles where code = 'admin';
 select pg_temp.as_user('a0000000-0000-0000-0000-000000000004');
-select lives_ok($$ select public.grant_role('a0000000-0000-0000-0000-000000000002', 'club_admin') $$, 'an admin can grant a role');
+select is((select count(*)::int from public.roles where code = 'club_admin'), 0, 'the club_admin role is gone');
+select pg_temp.as_user('a0000000-0000-0000-0000-000000000004');
+select lives_ok($$ select public.grant_role('a0000000-0000-0000-0000-000000000002', 'alumni') $$, 'an admin can grant a role');
 reset role;
 select is((select count(*)::int from public.audit_logs where action = 'role_granted'), 1, 'and it is audit-logged');
 

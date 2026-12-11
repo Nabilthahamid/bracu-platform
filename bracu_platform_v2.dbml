@@ -182,15 +182,15 @@ Table users {
 
 Table roles {
   id smallint [pk, increment]
-  code varchar(30) [unique, not null, note: 'student | alumni | club_admin | ocsar_staff | admin']
+  code varchar(30) [unique, not null, note: 'student | alumni | teacher | ocsar_staff | admin']
   description varchar(255)
 }
 
 Table user_roles {
   user_id uuid [ref: > users.id]
   role_id smallint [ref: > roles.id]
-  scope_type varchar(30) [note: 'club | department | global']
-  scope_id uuid [note: 'e.g. club id for club_admin']
+  scope_type varchar(30) [note: 'department | global']
+  scope_id uuid [note: 'e.g. department id']
   granted_by uuid [ref: > users.id]
   granted_at timestamptz [default: `now()`]
   indexes {
@@ -963,7 +963,7 @@ Table announcements {
   channels notification_channel[]
   scheduled_at timestamptz
   sent_at timestamptz
-  Note: 'Only ocsar_staff and club_admin (within their scope) can create. SMS is sent only to users with the sms_announcements consent.'
+  Note: 'Only ocsar_staff can create. SMS is sent only to users with the sms_announcements consent.'
 }
 
 Table metrics_snapshots {
