@@ -33,6 +33,8 @@ class Settings(BaseSettings):
     # Study helper only. "ollama" is local, so no question or lesson text leaves the machine.
     # "default" follows ai_provider. Grade and quiz drafts always follow ai_provider.
     study_llm: Literal["default", "ollama"] = "default"
+    # Grade and quiz drafts. "ollama" runs them on the local model (JSON output); "default" follows ai_provider.
+    drafts_llm: Literal["default", "ollama"] = "default"
     supabase_jwt_secret: str = ""
     supabase_jwks_url: str = ""
     database_url: str = ""

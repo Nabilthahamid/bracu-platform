@@ -13,6 +13,9 @@ $vars = @{}
 if (-not $vars["SERVICE_ROLE_KEY"]) { throw "Local Supabase is not running. Run: supabase start" }
 
 $env:RESUME_LLM = "ollama"
+$env:STUDY_LLM = "ollama"
+$env:DRAFTS_LLM = "ollama"
+$env:ASK_EMBEDDINGS = "ollama"
 $env:OLLAMA_MODEL = $Model
 $env:DATABASE_URL = "postgresql://postgres:postgres@127.0.0.1:54322/postgres"
 $env:SUPABASE_URL = $vars["API_URL"]

@@ -5,7 +5,7 @@ import time
 from app.config import get_settings
 from app.providers.factory import (
     build_ask_embeddings,
-    build_chat_model,
+    build_drafts_llm,
     build_resume_llm,
     build_study_llm,
 )
@@ -39,7 +39,7 @@ def main() -> None:
     classroom = {
         "store": PgClassroomStore(s.database_url),
         "consents": PgConsentStore(s.database_url),
-        "llm": build_chat_model(s),
+        "llm": build_drafts_llm(s),
         "settings": s,
     }
     handlers["ai_grade_draft"] = make_grade_handler(**classroom)
