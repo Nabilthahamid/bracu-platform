@@ -66,7 +66,7 @@ class PgClassroomStore:
 
     def grade_done(self, draft_id: str, d: dict[str, Any], model: str) -> None:
         self._run(
-            "select public.complete_ai_grade(%s, %s, %s, %s, %s, %s)",
+            "select public.complete_ai_grade(%s::uuid, %s::numeric, %s::text, %s::jsonb, %s::text[], %s::text)",
             (draft_id, d["points"], d["feedback"], Jsonb(d["rubric_scores"]), d["flags"], model),
         )
 
