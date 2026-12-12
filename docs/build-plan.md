@@ -16,9 +16,9 @@ Legend: `[x]` done and checked · `[~]` partly done · `[ ]` not started · **BL
 | P3 | Mentoring, booking, business showcase (F2 basic, F7, F11) | `[ ]` |
 | P4 | Community and opportunities (F6, F4, alumni search, events) | `[ ]` |
 | — | **PILOT GATE: decide what people really use** | `[ ]` |
-| P5 | AI plumbing and career assistant (F5) | `[ ]` AI core exists, not connected to real data |
+| P5 | AI plumbing and career assistant (F5) | CUT 2026-12-12 (AI core stays in `services/ai`, unused) |
 | P6 | AI matching and routing (F2 smart, F3) | `[ ]` |
-| P7 | Document review and admissions (F8, F9) | `[ ]` |
+| P7 | Document review and admissions (F8, F9) | CUT 2026-12-12 |
 | P8 | Impact dashboard, hardening, release (F10, launch) | `[ ]` |
 
 **Numbers today:** 16 of 60 database tables built (the DBML has 60; the brief said 58). pgTAP 53 passing · AI service 55 unit + 5 integration tests · Flutter 52 tests. 11 git commits, pushed to https://github.com/Nabilthahamid/bracu-platform (private).

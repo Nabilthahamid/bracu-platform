@@ -3,7 +3,7 @@
 A mobile and web app for BRACU students, alumni and OCSAR staff. Pilot: 50 to 100 people.
 OCSAR contact: [NAME AND ROLE — not yet provided, see open-questions.md Q1]
 
-## In scope: 10 features
+## In scope: 7 features (F1, F2, F3, F4, F6, F7, F10)
 
 | # | Feature | In plain words |
 |---|---|---|
@@ -11,11 +11,8 @@ OCSAR contact: [NAME AND ROLE — not yet provided, see open-questions.md Q1]
 | F2 | Goal-based mentor matching | Tell us your goal; we suggest alumni who can help. |
 | F3 | Ask Router | Send one question to suitable alumni. Weekly limit per student; alumni can pause. |
 | F4 | Opportunities and referral tracking | Alumni post jobs and referrals; students track what they applied for. |
-| F5 | Career assistant with citations | An AI assistant that answers career questions and shows its sources. |
 | F6 | Q&A forum | Public questions and answers, with moderation. |
 | F7 | Meeting requests | A student asks an alumnus for a meeting; both sides offer times until one accepts; both get an in-app notification 1 hour before. Changed from slot booking (to confirm with OCSAR). |
-| F8 | Resume, SOP and CV review | Upload a document; an alumnus gives feedback. |
-| F9 | Admission results database | Students share where they were admitted, with proof, for others to learn from. |
 | F10 | Impact dashboard, events, announcements | OCSAR sees usage and outcomes; users see events and news. |
 
 Planned, built on request, **not yet approved by OCSAR (to confirm with OCSAR)**:
@@ -38,6 +35,7 @@ Not in the classroom module: payments, chat, parent access, proctoring, face or 
 
 ## Not in version 1
 
+- F5 career assistant, F8 resume/SOP/CV review and F9 admission results database (Cut by the owner on 2026-12-12; numbers kept so old documents still match)
 - Payments
 - In-app chat
 - Wellbeing features
