@@ -21,7 +21,7 @@ Built, **approved by OCSAR** (owner confirmed on 2026-12-12; approval not record
 |---|---|---|
 | F11 | Business showcase | A directory of member businesses. A member lists one with a link; staff approve it; a card opens the owner's own site outside the app. No payments, orders, prices, reviews or chat. "Listed by a member, not verified by OCSAR." |
 
-Planned, a second product inside the app, **not yet approved by OCSAR (to confirm with OCSAR)**. Grades and submissions are student education records (to confirm with a lawyer):
+Built, a second product inside the app, **approved by OCSAR** (owner confirmed on 2026-12-12; approval not recorded in the repo). Grades and submissions are student education records (to confirm with a lawyer):
 
 | # | Phase | In plain words | Status |
 |---|---|---|---|

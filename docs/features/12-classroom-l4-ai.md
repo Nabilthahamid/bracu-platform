@@ -1,6 +1,6 @@
 # Classroom L4: AI support (drafts only)
 
-Status: built on branch `feature-l4-ai`, not approved by OCSAR (to confirm with OCSAR). Migration 0028.
+Status: built on branch `feature-l4-ai`, approved by OCSAR (owner confirmed on 2026-12-12). Migration 0028.
 
 ## Rules
 - AI writes **drafts**. A teacher or ta accepts each one. Nothing is auto-published; an accepted grade goes through `grade_submission` and stays unpublished.

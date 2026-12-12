@@ -1,6 +1,6 @@
 # Classroom L3: lessons and quizzes
 
-**Planned addition, not yet approved by OCSAR (to confirm with OCSAR).** Branch `feature-l3-quizzes`, migrations 0026 and 0027.
+**Approved by OCSAR (owner confirmed on 2026-12-12).** Branch `feature-l3-quizzes`, migrations 0026 and 0027.
 
 A teacher organises lessons into modules (text or an https link; files stay under Materials). A teacher builds a question bank (multiple choice, true/false, short answer), then makes a timed quiz from it. A student starts an attempt, answers within the time, and submits. Multiple choice and true/false are marked exactly by the database; short answers wait for the teacher. Status: written, committed and **checked**: `flutter analyze` clean, `flutter test` 465 pass, `supabase db reset` applies, `supabase test db` 920 pass (16 files), RLS check returns 0 rows.
 

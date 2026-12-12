@@ -1,6 +1,6 @@
 # Classroom L2: assignments, exams, grades, reminders, gradebook
 
-**Planned addition, not yet approved by OCSAR (to confirm with OCSAR).** L3 to L5 are not part of this document. Branch `feature-l2-assignments`, migrations 0024 and 0025.
+**Approved by OCSAR (owner confirmed on 2026-12-12).** L3 to L5 are not part of this document. Branch `feature-l2-assignments`, migrations 0024 and 0025.
 
 A teacher or TA posts an assignment with a due date, optional rubric and late rules. Students submit text or files. The teacher grades, then publishes. A student sees a grade only after it is published. Exams are scheduled by the teacher; scores are entered by hand and published the same way. Status: written and committed; **not yet run** (the Supabase CLI, Docker and Flutter were not available, so only `scripts/check_layers.sh` has been executed).
 

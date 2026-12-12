@@ -1,6 +1,6 @@
 # Classroom L1: classes, join code, announcements, materials
 
-**Planned addition, not yet approved by OCSAR (to confirm with OCSAR).** L2 to L5 (assignments, quizzes, AI, reports) are not built. Branch `feature-l1-classes`, migrations 0022 and 0023.
+**Approved by OCSAR (owner confirmed on 2026-12-12).** L2 to L5 (assignments, quizzes, AI, reports) are not built. Branch `feature-l1-classes`, migrations 0022 and 0023.
 
 Staff approve each teacher. A teacher creates a class and gets an 8-character join code. Students join with the code, read announcements and published materials, and are notified of new posts. A person who has not joined sees nothing. Status: written and committed; **not yet run** (the Supabase CLI, Docker and Flutter were not available when this was written, so no check has been executed).
 

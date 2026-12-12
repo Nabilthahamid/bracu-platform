@@ -1,6 +1,6 @@
 # Classroom L5: attendance, progress, staff counts, end of term
 
-Status: built on branch `feature-l5-reports`, not approved by OCSAR (to confirm with OCSAR). Migration 0029.
+Status: built on branch `feature-l5-reports`, approved by OCSAR (owner confirmed on 2026-12-12). Migration 0029.
 Attendance and progress are student education records (retention and access: to confirm with a lawyer).
 
 ## What it does
