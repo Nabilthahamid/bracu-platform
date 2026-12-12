@@ -58,6 +58,7 @@ class _State extends ConsumerState<LessonsScreen> {
                 selected: {kind},
                 onSelectionChanged: (v) => set(() => kind = v.first),
               ),
+              const SizedBox(height: 12),
               if (kind == 'text')
                 TextField(key: const Key('lessonBody'), controller: body, maxLines: 6, decoration: InputDecoration(labelText: l.lzBody))
               else
