@@ -115,6 +115,7 @@ class _State extends ConsumerState<AssignmentEditorScreen> {
           ),
           const SizedBox(height: 12),
           SwitchListTile(value: _late, onChanged: (v) => setState(() => _late = v), title: Text(l.asgAllowLate)),
+          const SizedBox(height: 12),
           if (_late)
             TextField(
               key: const Key('asgPenalty'),
@@ -122,6 +123,7 @@ class _State extends ConsumerState<AssignmentEditorScreen> {
               keyboardType: TextInputType.number,
               decoration: InputDecoration(labelText: l.asgPenalty),
             ),
+          const SizedBox(height: 12),
           SwitchListTile(value: _resubmit, onChanged: (v) => setState(() => _resubmit = v), title: Text(l.asgResubmit)),
           const Divider(),
           Text(l.asgRubric, style: Theme.of(context).textTheme.titleSmall),

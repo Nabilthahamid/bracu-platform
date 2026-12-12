@@ -122,7 +122,7 @@ class _Body extends StatelessWidget {
               const Divider(),
               Text(l.pfSecSkills, style: Theme.of(context).textTheme.titleSmall),
               Wrap(
-                spacing: 6,
+                spacing: 6, runSpacing: 6,
                 children: [
                   for (final u in bundle.skills)
                     Chip(

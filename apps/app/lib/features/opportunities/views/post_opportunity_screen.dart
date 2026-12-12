@@ -132,7 +132,7 @@ class _PostOpportunityScreenState extends ConsumerState<PostOpportunityScreen> {
                     Text(l.opReviewNotice, key: const Key('pNotice')),
                     const SizedBox(height: 12),
                     Wrap(
-                      spacing: 6,
+                      spacing: 6, runSpacing: 6,
                       children: [
                         for (final t in OpportunityType.values)
                           ChoiceChip(
@@ -200,6 +200,7 @@ class _PostOpportunityScreenState extends ConsumerState<PostOpportunityScreen> {
                       keyboardType: TextInputType.emailAddress,
                       decoration: InputDecoration(labelText: l.opFieldEmail),
                     ),
+                    const SizedBox(height: 12),
                     if (state.isAlumni)
                       SwitchListTile(
                         key: const Key('pHasReferral'),

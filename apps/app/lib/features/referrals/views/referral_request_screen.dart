@@ -102,6 +102,7 @@ class _ReferralRequestScreenState extends ConsumerState<ReferralRequestScreen> {
                         trailing: state.fileId == f.id ? const Icon(Icons.check_circle) : null,
                         onTap: () => ctrl.pickFile(f.id),
                       ),
+                    const SizedBox(height: 12),
                     TextField(
                       key: const Key('rfMessage'),
                       controller: _message,
@@ -109,6 +110,7 @@ class _ReferralRequestScreenState extends ConsumerState<ReferralRequestScreen> {
                       onChanged: ctrl.setMessage,
                       decoration: InputDecoration(labelText: l.rfMessage, helperText: l.rfMessageHelp),
                     ),
+                    const SizedBox(height: 12),
                     for (final i in state.issues)
                       Text(
                         switch (i) {

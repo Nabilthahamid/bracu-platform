@@ -69,6 +69,7 @@ class _ObjectiveEditScreenState extends ConsumerState<ObjectiveEditScreen> {
             fieldError: state.fieldError,
             failure: state.failure,
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('objective'),
             controller: _text,
@@ -80,7 +81,7 @@ class _ObjectiveEditScreenState extends ConsumerState<ObjectiveEditScreen> {
           const SizedBox(height: 8),
           Text(l.pfOpenTo, style: Theme.of(context).textTheme.titleSmall),
           Wrap(
-            spacing: 8,
+            spacing: 8, runSpacing: 8,
             children: [
               for (final v in openToOptions)
                 FilterChip(

@@ -107,7 +107,7 @@ class _OpportunityDetailScreenState extends ConsumerState<OpportunityDetailScree
                     if ((o.organization ?? '').isNotEmpty) Text(o.organization!),
                     const SizedBox(height: 8),
                     Wrap(
-                      spacing: 6,
+                      spacing: 6, runSpacing: 6,
                       children: [
                         Chip(label: Text(opportunityTypeText(l, o.type))),
                         if (o.isRemote == true) Chip(label: Text(l.opRemote)),
@@ -123,7 +123,7 @@ class _OpportunityDetailScreenState extends ConsumerState<OpportunityDetailScree
                     if (o.skills.isNotEmpty) ...[
                       const SizedBox(height: 12),
                       Text(l.opSkillsRequired, style: Theme.of(context).textTheme.titleSmall),
-                      Wrap(spacing: 6, children: [for (final s in o.skills) Chip(label: Text(s))]),
+                      Wrap(spacing: 6, runSpacing: 6, children: [for (final s in o.skills) Chip(label: Text(s))]),
                     ],
                     if (o.minCgpa != null) Text(l.opMinCgpaIs(o.minCgpa!.toStringAsFixed(2))),
                     if ((o.degree ?? '').isNotEmpty) Text(l.opDegreeIs(o.degree!)),

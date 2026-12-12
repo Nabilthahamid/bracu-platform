@@ -183,7 +183,15 @@ Demo data: `supabase db reset` loads the seed users. Run `scripts/demo_teacher.s
 | AI service `ruff check` | clean |
 | `check_layers.sh` | layers ok |
 
-## 5. Other checks
+## 5. Layout checks (optional)
+```bash
+cd apps/app
+PHONE_WIDTH=1 flutter test    # every widget test on a 360 x 740 phone screen; an overflow fails the test
+LAYOUT_CHECK=1 flutter test   # prints a line when two fields or buttons are stacked with less than 6 px between them
+```
+Both are off by default, so a plain `flutter test` is unchanged. The setup is in `apps/app/test/flutter_test_config.dart`.
+
+## 6. Other checks
 ```bash
 bash scripts/check_layers.sh     # Views must not import repositories or supabase_flutter
 gitleaks detect                  # secret scan

@@ -53,7 +53,7 @@ class _CvUploadScreenState extends ConsumerState<CvUploadScreen> {
         ),
         const SizedBox(height: 12),
         Wrap(
-          spacing: 12,
+          spacing: 12, runSpacing: 12,
           children: [
             FilledButton.icon(
               key: const Key('cvUpload'),

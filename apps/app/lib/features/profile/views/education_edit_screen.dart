@@ -158,6 +158,7 @@ class _EducationFormState extends ConsumerState<_EducationForm> {
               controller: _class,
               decoration: InputDecoration(labelText: l.pfEduClass),
             ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('eduYear'),
             controller: _year,

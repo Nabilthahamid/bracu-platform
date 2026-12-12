@@ -66,12 +66,14 @@ class _State extends ConsumerState<AttendanceScreen> {
     return [
       if (open == null) ...[
         TextField(key: const Key('attTitle'), controller: _title, maxLength: 120, decoration: InputDecoration(labelText: l.attSessionTitle)),
+        const SizedBox(height: 12),
         TextField(
           key: const Key('attMinutes'),
           controller: _minutes,
           keyboardType: TextInputType.number,
           decoration: InputDecoration(labelText: l.attMinutes),
         ),
+        const SizedBox(height: 12),
         AsgErrorLine(s.error),
         BusyButton(
           key: const Key('attOpen'),
@@ -91,7 +93,7 @@ class _State extends ConsumerState<AttendanceScreen> {
               SelectableText(open.code ?? '', key: const Key('attCode'), style: Theme.of(context).textTheme.displaySmall),
               Text(l.attCounts('${open.present + open.late + open.excused}', '${open.total}')),
               AsgErrorLine(s.error),
-              Row(children: [
+              Wrap(children: [
                 TextButton(key: const Key('attRefresh'), onPressed: ctl.load, child: Text(l.aiRefresh)),
                 TextButton(key: const Key('attClose'), onPressed: () => ctl.close(open.id), child: Text(l.attClose)),
               ]),
@@ -135,6 +137,7 @@ class _State extends ConsumerState<AttendanceScreen> {
     return [
       if (open != null && open.status == 'pending') ...[
         Text(open.title, style: Theme.of(context).textTheme.titleMedium),
+        const SizedBox(height: 12),
         TextField(
           key: const Key('attCodeInput'),
           controller: _code,
@@ -142,6 +145,7 @@ class _State extends ConsumerState<AttendanceScreen> {
           maxLength: 5,
           decoration: InputDecoration(labelText: l.attEnterCode),
         ),
+        const SizedBox(height: 12),
         AsgErrorLine(s.error),
         BusyButton(key: const Key('attMark'), label: l.attMarkMe, busy: s.busy, onPressed: () => ctl.mark(open.sessionId, _code.text)),
       ] else if (open != null)

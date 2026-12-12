@@ -66,7 +66,7 @@ class _State extends ConsumerState<QuizDetailScreen> {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          Wrap(spacing: 8, children: [
+          Wrap(spacing: 8, runSpacing: 8, children: [
             Chip(label: Text(quizStatusLabel(l, q.status)), key: const Key('quizStatus')),
             Chip(label: Text(l.qzMinutes('${q.durationMinutes}'))),
             Chip(label: Text('${l.qzAttemptsField}: ${q.maxAttempts}')),
@@ -122,7 +122,7 @@ class _State extends ConsumerState<QuizDetailScreen> {
     }
 
     return [
-      Wrap(spacing: 8, children: [
+      Wrap(spacing: 8, runSpacing: 8, children: [
         if (q.status == 'draft') FilledButton(key: const Key('publishQuiz'), onPressed: () => act(() => list.publish(q.id)), child: Text(l.qzPublish)),
         if (q.status == 'published') OutlinedButton(key: const Key('closeQuiz'), onPressed: () => act(() => list.close(q.id)), child: Text(l.qzClose)),
         TextButton(

@@ -104,7 +104,7 @@ class _AskQuestionScreenState extends ConsumerState<AskQuestionScreen> {
               ),
               const SizedBox(height: 4),
               Wrap(
-                spacing: 8,
+                spacing: 8, runSpacing: 8,
                 children: [
                   for (final t in state.tags)
                     FilterChip(

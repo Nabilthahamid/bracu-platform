@@ -61,6 +61,7 @@ class _State extends ConsumerState<StudyScreen> {
             Text(l.aiStudyOff, key: const Key('studyOff'))
           else ...[
             TextField(key: const Key('studyQuestion'), controller: _q, maxLength: 500, minLines: 1, maxLines: 4, decoration: InputDecoration(labelText: l.aiYourQuestion)),
+            const SizedBox(height: 12),
             AsgErrorLine(s.error),
             BusyButton(
               key: const Key('studyAsk'),

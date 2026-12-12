@@ -130,7 +130,7 @@ class _QueueRowState extends ConsumerState<_QueueRow> {
             ),
             const SizedBox(height: 8),
             Wrap(
-              spacing: 8,
+              spacing: 8, runSpacing: 8,
               children: [
                 FilledButton(
                   key: Key('approve-${p.id}'),

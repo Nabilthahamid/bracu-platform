@@ -145,17 +145,20 @@ class _PersonalEditScreenState extends ConsumerState<PersonalEditScreen> {
               label: Text(l.pfChangePhoto),
             ),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('fullName'),
             controller: _name,
             decoration: InputDecoration(labelText: l.pfFullName),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('headline'),
             controller: _headline,
             maxLength: 120,
             decoration: InputDecoration(labelText: l.headlineLabel),
           ),
+          const SizedBox(height: 12),
           _row(
             'date_of_birth',
             OutlinedButton(
@@ -176,6 +179,7 @@ class _PersonalEditScreenState extends ConsumerState<PersonalEditScreen> {
               ),
             ),
           ),
+          const SizedBox(height: 12),
           _row(
             'gender',
             DropdownButton<String?>(
@@ -197,6 +201,7 @@ class _PersonalEditScreenState extends ConsumerState<PersonalEditScreen> {
               onChanged: (v) => setState(() => _gender = v),
             ),
           ),
+          const SizedBox(height: 12),
           _row(
             'nationality',
             TextField(
@@ -205,6 +210,7 @@ class _PersonalEditScreenState extends ConsumerState<PersonalEditScreen> {
               decoration: InputDecoration(labelText: l.pfNationality),
             ),
           ),
+          const SizedBox(height: 12),
           _row(
             'religion',
             TextField(
@@ -213,6 +219,7 @@ class _PersonalEditScreenState extends ConsumerState<PersonalEditScreen> {
               decoration: InputDecoration(labelText: l.pfReligion),
             ),
           ),
+          const SizedBox(height: 12),
           _row(
             'blood_group',
             DropdownButton<String?>(

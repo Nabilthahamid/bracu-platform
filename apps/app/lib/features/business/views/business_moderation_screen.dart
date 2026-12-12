@@ -135,7 +135,7 @@ class _Queue extends ConsumerWidget {
                       const SizedBox(height: 8),
                       Wrap(
                         spacing: 8,
-                        runSpacing: 4,
+                        runSpacing: 8,
                         children: [
                           OutlinedButton.icon(
                             key: Key('bizCheck-${i.id}'),

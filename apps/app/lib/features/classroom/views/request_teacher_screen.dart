@@ -49,6 +49,7 @@ class _State extends ConsumerState<RequestTeacherScreen> {
                 if (!pending && r?.status != 'approved') ...[
                   const SizedBox(height: 12),
                   Text(l.clsRequestBody),
+                  const SizedBox(height: 12),
                   TextField(
                     key: const Key('requestNote'),
                     controller: _note,
@@ -57,6 +58,7 @@ class _State extends ConsumerState<RequestTeacherScreen> {
                     maxLines: 6,
                     decoration: InputDecoration(labelText: l.clsRequestNote),
                   ),
+                  const SizedBox(height: 12),
                   ClassErrorLine(s.error),
                   BusyButton(
                     key: const Key('requestSend'),
