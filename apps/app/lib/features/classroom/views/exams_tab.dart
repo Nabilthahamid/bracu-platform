@@ -150,7 +150,9 @@ class _EditorState extends ConsumerState<ExamEditorScreen> {
             label: Text(_at == null ? l.asgPickDate : formatWhen(context, _at!)),
           ),
           TextField(key: const Key('examDuration'), controller: _duration, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: l.examDuration)),
+          const SizedBox(height: 12),
           TextField(key: const Key('examRoom'), controller: _room, maxLength: 100, decoration: InputDecoration(labelText: l.examRoom)),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('examMax'),
             controller: _max,

@@ -76,6 +76,7 @@ class _State extends ConsumerState<AssignmentEditorScreen> {
         padding: const EdgeInsets.all(16),
         children: [
           TextField(key: const Key('asgTitle'), controller: _title, maxLength: 200, decoration: InputDecoration(labelText: l.asgFieldTitle)),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('asgInstr'),
             controller: _instr,
@@ -84,6 +85,7 @@ class _State extends ConsumerState<AssignmentEditorScreen> {
             maxLines: 8,
             decoration: InputDecoration(labelText: l.asgFieldInstr),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('asgMax'),
             controller: _max,

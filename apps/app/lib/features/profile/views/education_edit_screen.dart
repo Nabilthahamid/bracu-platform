@@ -106,11 +106,13 @@ class _EducationFormState extends ConsumerState<_EducationForm> {
             controller: _degree,
             decoration: InputDecoration(labelText: l.pfEduDegree),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('eduProgram'),
             controller: _program,
             decoration: InputDecoration(labelText: l.pfEduProgram),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('eduInstitution'),
             controller: _institution,

@@ -133,6 +133,7 @@ class _GoalDialogState extends ConsumerState<_GoalDialog> {
                     : null,
               ),
             ),
+            const SizedBox(height: 12),
             OutlinedButton.icon(
               key: const Key('mnGoalDate'),
               icon: const Icon(Icons.event),

@@ -95,11 +95,13 @@ class _TrainingFormState extends ConsumerState<_TrainingForm> {
             controller: _title,
             decoration: InputDecoration(labelText: l.pfTrTitle),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('trProvider'),
             controller: _provider,
             decoration: InputDecoration(labelText: l.pfTrProvider),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('trYear'),
             controller: _year,

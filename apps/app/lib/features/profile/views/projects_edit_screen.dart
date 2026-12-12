@@ -83,12 +83,14 @@ class _ProjectFormState extends ConsumerState<_ProjectForm> {
             controller: _title,
             decoration: InputDecoration(labelText: l.pfPrTitle),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('prLink'),
             controller: _link,
             keyboardType: TextInputType.url,
             decoration: InputDecoration(labelText: l.pfLink),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('prDesc'),
             controller: _desc,
@@ -97,6 +99,7 @@ class _ProjectFormState extends ConsumerState<_ProjectForm> {
             maxLength: 1000,
             decoration: InputDecoration(labelText: l.pfDescription),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('prYear'),
             controller: _year,

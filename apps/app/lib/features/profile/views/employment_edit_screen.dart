@@ -100,11 +100,13 @@ class _EmploymentFormState extends ConsumerState<_EmploymentForm> {
             controller: _company,
             decoration: InputDecoration(labelText: l.pfJobCompany),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('jobPosition'),
             controller: _position,
             decoration: InputDecoration(labelText: l.pfJobPosition),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('jobDepartment'),
             controller: _department,

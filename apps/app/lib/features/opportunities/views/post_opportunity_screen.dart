@@ -144,7 +144,9 @@ class _PostOpportunityScreenState extends ConsumerState<PostOpportunityScreen> {
                       ],
                     ),
                     TextField(key: const Key('pTitle'), controller: _title, decoration: InputDecoration(labelText: l.opFieldTitle)),
+                    const SizedBox(height: 12),
                     TextField(key: const Key('pOrg'), controller: _org, decoration: InputDecoration(labelText: l.opFieldOrganization)),
+                    const SizedBox(height: 12),
                     TextField(
                       key: const Key('pDesc'),
                       controller: _desc,
@@ -152,18 +154,22 @@ class _PostOpportunityScreenState extends ConsumerState<PostOpportunityScreen> {
                       maxLines: 10,
                       decoration: InputDecoration(labelText: l.opFieldDescription),
                     ),
+                    const SizedBox(height: 12),
                     TextField(
                       key: const Key('pSkills'),
                       controller: _skills,
                       decoration: InputDecoration(labelText: l.opFieldSkills, helperText: l.opFieldSkillsHelp),
                     ),
+                    const SizedBox(height: 12),
                     TextField(
                       key: const Key('pCgpa'),
                       controller: _cgpa,
                       keyboardType: const TextInputType.numberWithOptions(decimal: true),
                       decoration: InputDecoration(labelText: l.opFieldMinCgpa),
                     ),
+                    const SizedBox(height: 12),
                     TextField(key: const Key('pDegree'), controller: _degree, decoration: InputDecoration(labelText: l.opFieldDegree)),
+                    const SizedBox(height: 12),
                     TextField(key: const Key('pLocation'), controller: _location, decoration: InputDecoration(labelText: l.opLocation)),
                     SwitchListTile(
                       key: const Key('pRemote'),
@@ -183,6 +189,7 @@ class _PostOpportunityScreenState extends ConsumerState<PostOpportunityScreen> {
                       keyboardType: TextInputType.url,
                       decoration: InputDecoration(labelText: l.opFieldLink, helperText: l.opFieldLinkHelp),
                     ),
+                    const SizedBox(height: 12),
                     TextField(
                       key: const Key('pEmail'),
                       controller: _email,

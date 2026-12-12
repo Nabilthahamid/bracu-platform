@@ -3332,7 +3332,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get qzNoAttempts => 'No attempts yet.';
 
   @override
-  String get qzBankEmpty => 'No questions yet.';
+  String get qzBankEmpty =>
+      'Your question bank is empty. Add questions to the bank first, then pick them here.';
+
+  @override
+  String get qzOpenBank => 'Open question bank';
 
   @override
   String get qzAddQuestion => 'Add question';

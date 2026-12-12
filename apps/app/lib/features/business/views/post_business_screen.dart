@@ -100,6 +100,7 @@ class _PostBusinessScreenState extends ConsumerState<PostBusinessScreen> {
                       onChanged: (v) => c.edit((x) => x.copyWith(name: v)),
                       decoration: InputDecoration(labelText: l.bizFName),
                     ),
+                    const SizedBox(height: 12),
                     DropdownButtonFormField<String>(
                       key: const Key('bizFieldCategory'),
                       initialValue: d.categoryId,
@@ -124,6 +125,7 @@ class _PostBusinessScreenState extends ConsumerState<PostBusinessScreen> {
                           c.edit((x) => x.copyWith(shortDescription: v)),
                       decoration: InputDecoration(labelText: l.bizFShort),
                     ),
+                    const SizedBox(height: 12),
                     TextField(
                       key: const Key('bizFieldDetails'),
                       controller: _details,
@@ -187,6 +189,7 @@ class _PostBusinessScreenState extends ConsumerState<PostBusinessScreen> {
                       onChanged: (v) => c.edit((x) => x.copyWith(city: v)),
                       decoration: InputDecoration(labelText: l.bizFCity),
                     ),
+                    const SizedBox(height: 12),
                     TextField(
                       key: const Key('bizFieldEmail'),
                       controller: _email,
@@ -195,6 +198,7 @@ class _PostBusinessScreenState extends ConsumerState<PostBusinessScreen> {
                           c.edit((x) => x.copyWith(contactEmail: v)),
                       decoration: InputDecoration(labelText: l.bizFEmail),
                     ),
+                    const SizedBox(height: 12),
                     TextField(
                       key: const Key('bizFieldPhone'),
                       controller: _phone,
