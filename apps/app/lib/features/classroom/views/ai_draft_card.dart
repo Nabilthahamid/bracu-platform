@@ -87,13 +87,16 @@ class _State extends ConsumerState<AiDraftCard> {
           else ...[
             if (d.possibleInjection) Text(l.aiFlagInjection, key: const Key('aiInjection'), style: TextStyle(color: Theme.of(context).colorScheme.error)),
             if (d.flags.contains('clamped')) Text(l.aiFlagClamped),
+            const SizedBox(height: 12),
             TextField(
               key: const Key('aiPoints'),
               controller: _points,
               keyboardType: const TextInputType.numberWithOptions(decimal: true),
               decoration: InputDecoration(labelText: '${l.asgPointsField} (0 - ${formatPoints(widget.maxPoints)})'),
             ),
+            const SizedBox(height: 12),
             TextField(key: const Key('aiFeedback'), controller: _feedback, minLines: 2, maxLines: 6, decoration: InputDecoration(labelText: l.asgFeedback)),
+            const SizedBox(height: 12),
             AsgErrorLine(s.error),
             Row(children: [
               Expanded(

@@ -151,6 +151,7 @@ class _MeetingRequestScreenState extends ConsumerState<MeetingRequestScreen> {
                         onChanged: (v) => c.edit((x) => x.copyWith(message: v)),
                         decoration: InputDecoration(labelText: l.mtMessage),
                       ),
+                      const SizedBox(height: 12),
                       Text(
                         l.mtTimes,
                         style: Theme.of(context).textTheme.titleSmall,

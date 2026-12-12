@@ -160,7 +160,7 @@ class _PostBusinessScreenState extends ConsumerState<PostBusinessScreen> {
                     ),
                     const SizedBox(height: 8),
                     Wrap(
-                      spacing: 8,
+                      spacing: 8, runSpacing: 8,
                       children: [
                         OutlinedButton.icon(
                           key: const Key('bizLogoPick'),

@@ -62,7 +62,7 @@ class _ReferralInboxScreenState extends ConsumerState<ReferralInboxScreen> {
                               Chip(key: Key('rfiStatus-${r.id}'), label: Text(referralStatusText(l, r.status))),
                               ReferralTimeline(events: r.events),
                               Wrap(
-                                spacing: 6,
+                                spacing: 6, runSpacing: 6,
                                 children: [
                                   if (r.resumeFileId != null)
                                     OutlinedButton(

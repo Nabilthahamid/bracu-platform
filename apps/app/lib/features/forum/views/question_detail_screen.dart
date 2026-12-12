@@ -179,7 +179,7 @@ class _QuestionDetailScreenState extends ConsumerState<QuestionDetailScreen> {
                       if (q.tags.isNotEmpty) ...[
                         const SizedBox(height: 8),
                         Wrap(
-                          spacing: 6,
+                          spacing: 6, runSpacing: 6,
                           children: [
                             for (final t in q.tags)
                               Chip(

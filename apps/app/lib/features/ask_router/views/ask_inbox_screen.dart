@@ -72,9 +72,16 @@ class _State extends ConsumerState<AskInboxScreen> {
             if (!set.hasConsent)
               Card(
                 key: const Key('askNeedConsent'),
-                child: ListTile(
-                  title: Text(l.routerNeedConsent),
-                  trailing: TextButton(onPressed: () => context.push('/privacy'), child: Text(l.routerOpenPrivacy)),
+                child: Padding(
+                  padding: const EdgeInsets.all(16),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(l.routerNeedConsent),
+                      const SizedBox(height: 8),
+                      TextButton(onPressed: () => context.push('/privacy'), child: Text(l.routerOpenPrivacy)),
+                    ],
+                  ),
                 ),
               ),
             const Divider(height: 32),
@@ -108,7 +115,7 @@ class _State extends ConsumerState<AskInboxScreen> {
           ),
           const SizedBox(height: 8),
           Wrap(
-            spacing: 8,
+            spacing: 8, runSpacing: 8,
             children: [
               if (o.isOpen) ...[
                 FilledButton(

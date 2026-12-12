@@ -108,12 +108,14 @@ class _State extends ConsumerState<GradingScreen> {
                 enabled: ref.watch(aiSettingsControllerProvider(widget.classId)).settings.grading,
                 onAccepted: ctl.load,
               ),
+            const SizedBox(height: 12),
             TextField(
               key: const Key('gradePoints'),
               controller: _points,
               keyboardType: const TextInputType.numberWithOptions(decimal: true),
               decoration: InputDecoration(labelText: '${l.asgPointsField} (0 - ${formatPoints(a?.maxPoints ?? 0)})'),
             ),
+            const SizedBox(height: 12),
             TextField(
               key: const Key('gradeFeedback'),
               controller: _feedback,
@@ -122,6 +124,7 @@ class _State extends ConsumerState<GradingScreen> {
               maxLines: 8,
               decoration: InputDecoration(labelText: l.asgFeedback),
             ),
+            const SizedBox(height: 12),
             if (row.status == 'late' && (a?.latePenaltyPercent ?? 0) > 0)
               SwitchListTile(
                 value: _penalty,
@@ -155,6 +158,7 @@ class _State extends ConsumerState<GradingScreen> {
                 ),
               ],
             ),
+            const SizedBox(height: 12),
             TextField(controller: _note, maxLength: 500, decoration: InputDecoration(labelText: '${l.asgReturn}: ${l.asgFeedback}')),
           ],
           const SizedBox(height: 8),

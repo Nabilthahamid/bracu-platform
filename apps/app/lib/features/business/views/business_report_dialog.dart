@@ -75,6 +75,7 @@ class _ReportDialogState extends ConsumerState<_ReportDialog> {
                     maxLength: 300,
                     decoration: InputDecoration(labelText: l.bizReportDetail),
                   ),
+                  const SizedBox(height: 12),
                   if (state.error != null)
                     Text(
                       businessErrorText(l, state.error!),

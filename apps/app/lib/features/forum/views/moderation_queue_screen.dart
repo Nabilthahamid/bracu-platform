@@ -136,7 +136,7 @@ class _QueueState extends ConsumerState<_Queue> {
             ),
             const SizedBox(height: 8),
             Wrap(
-              spacing: 8,
+              spacing: 8, runSpacing: 8,
               children: [
                 for (final t in state.tags)
                   InputChip(
@@ -225,7 +225,7 @@ class _ReportCardState extends State<_ReportCard> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Wrap(
-              spacing: 8,
+              spacing: 8, runSpacing: 8,
               children: [
                 Text(l.modReportCount(r.reportCount)),
                 Text(r.reasons.map((x) => _reason(l, x)).join(', ')),

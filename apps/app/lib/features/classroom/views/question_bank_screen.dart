@@ -170,8 +170,10 @@ class _FormState extends State<_QuestionForm> {
               selected: {_tf},
               onSelectionChanged: (v) => setState(() => _tf = v.first),
             ),
+          const SizedBox(height: 12),
           if (_kind == QuestionKind.short)
             TextField(key: const Key('qModel'), controller: _model, maxLines: 2, decoration: InputDecoration(labelText: l.qzModelAnswer)),
+          const SizedBox(height: 12),
           TextField(key: const Key('qExplanation'), controller: _expl, decoration: InputDecoration(labelText: l.qzExplanation)),
           const SizedBox(height: 12),
           FilledButton(key: const Key('qSave'), onPressed: () => Navigator.pop(context, _draft()), child: Text(l.saveButton)),

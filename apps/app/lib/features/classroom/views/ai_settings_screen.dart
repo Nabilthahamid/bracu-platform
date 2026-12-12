@@ -50,10 +50,20 @@ class _State extends ConsumerState<AiSettingsScreen> {
           if (!consented)
             Card(
               key: const Key('aiNeedConsent'),
-              child: ListTile(
-                leading: const Icon(Icons.privacy_tip_outlined),
-                title: Text(l.aiNeedConsent),
-                trailing: TextButton(onPressed: () => context.push('/privacy'), child: Text(l.aiOpenPrivacy)),
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(children: [
+                      const Icon(Icons.privacy_tip_outlined),
+                      const SizedBox(width: 12),
+                      Expanded(child: Text(l.aiNeedConsent)),
+                    ]),
+                    const SizedBox(height: 8),
+                    TextButton(onPressed: () => context.push('/privacy'), child: Text(l.aiOpenPrivacy)),
+                  ],
+                ),
               ),
             ),
           AsgErrorLine(s.error),

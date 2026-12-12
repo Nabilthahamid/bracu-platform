@@ -126,7 +126,7 @@ class _MyBusinessesScreenState extends ConsumerState<MyBusinessesScreen> {
                               ),
                               const SizedBox(height: 8),
                               Wrap(
-                                spacing: 6,
+                                spacing: 6, runSpacing: 6,
                                 children: [
                                   Chip(
                                     key: Key('bizStatus-${b.id}'),
@@ -157,7 +157,7 @@ class _MyBusinessesScreenState extends ConsumerState<MyBusinessesScreen> {
                                 ),
                               const SizedBox(height: 4),
                               Wrap(
-                                spacing: 4,
+                                spacing: 4, runSpacing: 4,
                                 children: [
                                   TextButton.icon(
                                     key: Key('bizEditBtn-${b.id}'),

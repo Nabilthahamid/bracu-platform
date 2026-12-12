@@ -166,6 +166,7 @@ class _SignInViewState extends ConsumerState<SignInView> {
                                     : (_creating ? l.createAccount : l.signIn),
                               ),
                       ),
+                      const SizedBox(height: 12),
                       if (!_creating && !_forgot)
                         TextButton(
                           key: const Key('forgotButton'),
@@ -177,6 +178,7 @@ class _SignInViewState extends ConsumerState<SignInView> {
                           },
                           child: Text(l.forgotPassword),
                         ),
+                      const SizedBox(height: 12),
                       if (_forgot)
                         TextButton(
                           key: const Key('backToSignIn'),
@@ -188,6 +190,7 @@ class _SignInViewState extends ConsumerState<SignInView> {
                           },
                           child: Text(l.backToSignIn),
                         ),
+                      const SizedBox(height: 12),
                       if (!_forgot)
                         TextButton(
                           key: const Key('toggleModeButton'),

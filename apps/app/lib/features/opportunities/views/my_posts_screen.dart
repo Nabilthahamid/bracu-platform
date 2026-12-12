@@ -40,7 +40,7 @@ class _MyPostsScreenState extends ConsumerState<MyPostsScreen> {
           child: Column(
             children: [
               Wrap(
-                spacing: 6,
+                spacing: 6, runSpacing: 6,
                 children: [
                   for (final s in [PostStatus.pending, PostStatus.approved, PostStatus.rejected, PostStatus.closed])
                     FilterChip(

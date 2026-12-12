@@ -90,6 +90,7 @@ class _State extends ConsumerState<MaterialAddScreen> {
               keyboardType: TextInputType.url,
               decoration: InputDecoration(labelText: l.clsMatLink),
             ),
+          const SizedBox(height: 12),
           if (_kind == MaterialKind.text)
             TextField(
               key: const Key('matBody'),
@@ -99,6 +100,7 @@ class _State extends ConsumerState<MaterialAddScreen> {
               maxLines: 12,
               decoration: InputDecoration(labelText: l.clsMatText),
             ),
+          const SizedBox(height: 12),
           if (_kind == MaterialKind.file)
             OutlinedButton.icon(
               key: const Key('matPick'),
@@ -106,6 +108,7 @@ class _State extends ConsumerState<MaterialAddScreen> {
               icon: const Icon(Icons.attach_file),
               label: Text(_file?.name ?? l.clsPickFile),
             ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('matTopic'),
             controller: _topic,

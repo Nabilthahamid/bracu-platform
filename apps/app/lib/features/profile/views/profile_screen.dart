@@ -290,7 +290,7 @@ class _Completeness extends StatelessWidget {
           const SizedBox(height: 8),
           Text(l.pfMissing),
           Wrap(
-            spacing: 6,
+            spacing: 6, runSpacing: 6,
             children: [
               for (final m in missing)
                 ActionChip(

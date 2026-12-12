@@ -59,7 +59,7 @@ class OpportunityModerationScreen extends ConsumerWidget {
                             if ((q.applyEmail ?? '').isNotEmpty) Text(q.applyEmail!),
                             const SizedBox(height: 4),
                             Wrap(
-                              spacing: 6,
+                              spacing: 6, runSpacing: 6,
                               children: [
                                 if (q.status == PostStatus.flagged) Chip(label: Text(l.opStatusFlagged)),
                                 if (q.scamScore != null)
