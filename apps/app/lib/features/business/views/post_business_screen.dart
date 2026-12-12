@@ -207,6 +207,7 @@ class _PostBusinessScreenState extends ConsumerState<PostBusinessScreen> {
                           c.edit((x) => x.copyWith(contactPhone: v)),
                       decoration: InputDecoration(labelText: l.bizFPhone),
                     ),
+                    const SizedBox(height: 12),
                     SwitchListTile(
                       key: const Key('bizFieldShow'),
                       contentPadding: EdgeInsets.zero,

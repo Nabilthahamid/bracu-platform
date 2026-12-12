@@ -56,6 +56,7 @@ class _JoinClassScreenState extends ConsumerState<JoinClassScreen> {
             decoration: InputDecoration(labelText: l.clsCodeHint),
             onSubmitted: (_) => _join(),
           ),
+          const SizedBox(height: 12),
           ClassErrorLine(s.error),
           const SizedBox(height: 8),
           BusyButton(

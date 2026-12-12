@@ -53,6 +53,7 @@ class _ReferralRequestScreenState extends ConsumerState<ReferralRequestScreen> {
                     mainAxisSize: MainAxisSize.min,
                     children: [
                       Text(l.rfRequestSent, key: const Key('rfSent')),
+                      const SizedBox(height: 12),
                       FilledButton(
                         key: const Key('rfGoMine'),
                         onPressed: () => context.go('/referrals/mine'),
@@ -86,6 +87,7 @@ class _ReferralRequestScreenState extends ConsumerState<ReferralRequestScreen> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(l.rfNoResume, key: const Key('rfNoResume')),
+                          const SizedBox(height: 12),
                           TextButton(
                             onPressed: () => context.go('/profile/edit/cv'),
                             child: Text(l.rfUploadCv),

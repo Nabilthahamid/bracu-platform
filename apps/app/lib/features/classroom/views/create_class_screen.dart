@@ -65,6 +65,7 @@ class _CreateClassScreenState extends ConsumerState<CreateClassScreen> {
           field('section', _section, l.clsSection, max: 10),
           field('term', _term, l.clsTerm, max: 20),
           ClassErrorLine(s.error),
+          const SizedBox(height: 12),
           BusyButton(
             key: const Key('createSubmit'),
             label: l.clsCreate,

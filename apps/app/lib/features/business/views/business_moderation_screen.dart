@@ -143,6 +143,7 @@ class _Queue extends ConsumerWidget {
                             label: Text(l.bizCheckLink),
                             onPressed: () => c.checkLink(i),
                           ),
+                          const SizedBox(height: 12),
                           FilledButton(
                             key: Key('bizApprove-${i.id}'),
                             onPressed: state.busyId == i.id
@@ -150,6 +151,7 @@ class _Queue extends ConsumerWidget {
                                 : () => c.review(i.id, 'approve'),
                             child: Text(l.bizApprove),
                           ),
+                          const SizedBox(height: 12),
                           OutlinedButton(
                             key: Key('bizHold-${i.id}'),
                             onPressed: state.busyId == i.id
@@ -157,6 +159,7 @@ class _Queue extends ConsumerWidget {
                                 : () => c.review(i.id, 'hold'),
                             child: Text(l.bizHold),
                           ),
+                          const SizedBox(height: 12),
                           OutlinedButton(
                             key: Key('bizRejectBtn-${i.id}'),
                             onPressed: state.busyId == i.id

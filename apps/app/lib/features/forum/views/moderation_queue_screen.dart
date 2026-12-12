@@ -258,11 +258,13 @@ class _ReportCardState extends State<_ReportCard> {
                   onPressed: () => widget.onResolve('dismiss', _note.text),
                   child: Text(l.modDismiss),
                 ),
+                const SizedBox(height: 12),
                 FilledButton(
                   key: Key('remove-$id'),
                   onPressed: () => widget.onResolve('remove', _note.text),
                   child: Text(l.modRemove),
                 ),
+                const SizedBox(height: 12),
                 OutlinedButton(
                   key: Key('restore-$id'),
                   onPressed: () => widget.onResolve('restore', _note.text),

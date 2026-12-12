@@ -49,6 +49,7 @@ class _RequestState extends ConsumerState<_RequestSheet> {
         child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(l.aiDraftWithAi, style: Theme.of(context).textTheme.titleMedium),
           Text(l.aiDraftsNote),
+          const SizedBox(height: 12),
           TextField(key: const Key('aiTopic'), controller: _topic, maxLength: 300, decoration: InputDecoration(labelText: l.aiTopic)),
           const SizedBox(height: 12),
           TextField(key: const Key('aiCount'), controller: _count, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: l.aiCount)),
@@ -63,6 +64,7 @@ class _RequestState extends ConsumerState<_RequestSheet> {
             ],
             onChanged: (v) => setState(() => _kind = v ?? 'mixed'),
           ),
+          const SizedBox(height: 12),
           AsgErrorLine(s.error),
           const SizedBox(height: 8),
           BusyButton(
