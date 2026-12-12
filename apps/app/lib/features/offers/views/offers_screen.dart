@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../core/widgets/brand_widgets.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../opportunities/views/opportunity_text.dart';
 import '../controllers/offers_controller.dart';
@@ -50,7 +51,7 @@ class _OffersScreenState extends ConsumerState<OffersScreen> {
         leading: BackButton(onPressed: () => context.go('/account')),
       ),
       body: state.loading
-          ? const Center(child: CircularProgressIndicator())
+          ? const SkeletonList()
           : SingleChildScrollView(
               child: PageBody(
                 maxWidth: 720,

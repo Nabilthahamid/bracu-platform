@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../core/widgets/interactive_widgets.dart';
 import '../../../l10n/app_localizations.dart';
 import '../controllers/ask_controllers.dart';
 import '../models/ask_models.dart';
@@ -77,7 +78,7 @@ class _State extends ConsumerState<AskInboxScreen> {
                 ),
               ),
             const Divider(height: 32),
-            if (s.offers.isEmpty) Text(l.routerEmpty, key: const Key('askEmpty')),
+            if (s.offers.isEmpty) EmptyState(key: const Key('askEmpty'), icon: Icons.mark_email_unread_outlined, title: l.routerEmpty),
             for (final o in s.offers) _offer(l, o, s.busy, ctl),
           ],
         ],

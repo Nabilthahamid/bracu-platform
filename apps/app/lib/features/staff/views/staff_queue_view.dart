@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../core/widgets/failure_text.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 import '../../../core/widgets/verification_text.dart';
 import '../../../l10n/app_localizations.dart';
 import '../controllers/staff_controller.dart';
@@ -35,7 +36,7 @@ class _StaffQueueViewState extends ConsumerState<StaffQueueView> {
         AsyncData() || AsyncError() => Center(
           child: Text(l.staffOnly, key: const Key('staffOnly')),
         ),
-        _ => const Center(child: CircularProgressIndicator()),
+        _ => const SkeletonList(),
       },
     );
   }
@@ -48,7 +49,7 @@ class _Queue extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l = AppLocalizations.of(context);
     final state = ref.watch(staffControllerProvider);
-    if (state.loading) return const Center(child: CircularProgressIndicator());
+    if (state.loading) return const SkeletonList();
     return Center(
       child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: 640),
@@ -70,7 +71,7 @@ class _Queue extends ConsumerWidget {
                 child: Text(l.reviewDone, key: const Key('reviewDone')),
               ),
             if (state.pending.isEmpty)
-              Text(l.queueEmpty, key: const Key('queueEmpty')),
+              EmptyState(key: const Key('queueEmpty'), icon: Icons.verified_outlined, title: l.queueEmpty),
             for (final p in state.pending)
               _QueueRow(key: Key('pending-${p.id}'), item: p),
           ],

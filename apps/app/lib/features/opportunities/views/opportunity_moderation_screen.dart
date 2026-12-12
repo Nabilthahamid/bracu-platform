@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../core/widgets/interactive_widgets.dart';
 import '../../../l10n/app_localizations.dart';
 import '../controllers/opportunity_moderation_controller.dart';
 import '../models/opportunity.dart';
@@ -33,7 +34,7 @@ class OpportunityModerationScreen extends ConsumerWidget {
         builder: (context, ref, _) {
           final state = ref.watch(opportunityModerationControllerProvider);
           final ctrl = ref.read(opportunityModerationControllerProvider.notifier);
-          if (state.loading) return const Center(child: CircularProgressIndicator());
+          if (state.loading) return const SkeletonList();
           return Center(
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 720),
@@ -42,7 +43,7 @@ class OpportunityModerationScreen extends ConsumerWidget {
                 children: [
                   if (state.error != null)
                     Text(opportunityErrorText(l, state.error!), key: const Key('omError')),
-                  if (state.items.isEmpty) Center(child: Text(l.opQueueEmpty, key: const Key('omEmpty'))),
+                  if (state.items.isEmpty) EmptyState(key: const Key('omEmpty'), icon: Icons.fact_check_outlined, title: l.opQueueEmpty),
                   for (final q in state.items)
                     Card(
                       key: Key('om-${q.id}'),

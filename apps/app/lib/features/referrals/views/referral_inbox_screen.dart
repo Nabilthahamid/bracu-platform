@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../core/widgets/interactive_widgets.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../opportunities/views/opportunity_text.dart';
 import '../controllers/referral_inbox_controller.dart';
@@ -39,12 +40,12 @@ class _ReferralInboxScreenState extends ConsumerState<ReferralInboxScreen> {
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 720),
           child: state.loading
-              ? const Center(child: CircularProgressIndicator())
+              ? const SkeletonList()
               : ListView(
                   padding: const EdgeInsets.all(12),
                   children: [
                     if (state.error != null) Text(opportunityErrorText(l, state.error!), key: const Key('rfError')),
-                    if (state.items.isEmpty) Center(child: Text(l.rfInboxEmpty, key: const Key('rfInboxEmpty'))),
+                    if (state.items.isEmpty) EmptyState(key: const Key('rfInboxEmpty'), icon: Icons.inbox_outlined, title: l.rfInboxEmpty),
                     for (final r in state.items)
                       Card(
                         key: Key('rfi-${r.id}'),

@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../notifications/views/notification_bell.dart';
+import '../../../core/widgets/interactive_widgets.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../opportunities/views/opportunity_text.dart';
 import '../controllers/my_referrals_controller.dart';
@@ -39,12 +40,12 @@ class _MyReferralsScreenState extends ConsumerState<MyReferralsScreen> {
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 720),
           child: state.loading
-              ? const Center(child: CircularProgressIndicator())
+              ? const SkeletonList()
               : ListView(
                   padding: const EdgeInsets.all(12),
                   children: [
                     if (state.error != null) Text(opportunityErrorText(l, state.error!), key: const Key('rfError')),
-                    if (state.items.isEmpty) Center(child: Text(l.rfMineEmpty, key: const Key('rfMineEmpty'))),
+                    if (state.items.isEmpty) EmptyState(key: const Key('rfMineEmpty'), icon: Icons.handshake_outlined, title: l.rfMineEmpty),
                     for (final r in state.items)
                       Card(
                         key: Key('rf-${r.id}'),

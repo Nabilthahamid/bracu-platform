@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../core/widgets/interactive_widgets.dart';
 import '../../../l10n/app_localizations.dart';
 import '../controllers/my_posts_controller.dart';
 import '../models/opportunity.dart';
@@ -52,11 +53,11 @@ class _MyPostsScreenState extends ConsumerState<MyPostsScreen> {
               ),
               Expanded(
                 child: state.loading
-                    ? const Center(child: CircularProgressIndicator())
+                    ? const SkeletonList()
                     : state.error != null
                     ? Center(child: Text(opportunityErrorText(l, state.error!), key: const Key('opError')))
                     : items.isEmpty
-                    ? Center(child: Text(l.opMyPostsEmpty, key: const Key('mpEmpty')))
+                    ? EmptyState(key: const Key('mpEmpty'), icon: Icons.work_outline, title: l.opMyPostsEmpty)
                     : ListView(
                         padding: const EdgeInsets.all(12),
                         children: [
