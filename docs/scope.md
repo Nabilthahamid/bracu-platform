@@ -25,17 +25,16 @@ Built, a second product inside the app, **approved by OCSAR** (owner confirmed o
 
 | # | Phase | In plain words | Status |
 |---|---|---|---|
-| L1 | Classes | Staff approve teachers; a teacher creates a class with a join code; students join; announcements and materials. | being built |
-| L2 | Assignments, exams, grades | Assignments with due dates, submissions, grading, hidden until published, exams, reminders. | not built |
-| L3 | Quizzes and e-learning | Auto-graded timed quizzes, lesson modules with progress. | not built |
-| L4 | AI assignment support | AI drafts a grade or quiz questions; a teacher accepts, edits or rejects. Needs student consent (`ai_grading`). Off by default. | not built |
-| L5 | Reports and polish | Attendance, class summary, calendar, grade export, term archive, staff counts without names. | not built |
+| L1 | Classes | Staff approve teachers; a teacher creates a class with a join code; students join; announcements and materials. | built |
+| L2 | Assignments, exams, grades | Assignments with due dates, submissions, grading, hidden until published, exams, reminders. | built |
+| L3 | Quizzes and e-learning | Auto-graded timed quizzes, lesson modules with progress. | built |
+| L4 | AI assignment support | AI drafts a grade or quiz questions; a teacher accepts, edits or rejects. Needs student consent (`ai_grading`). Off by default. | built |
+| L5 | Reports and polish | Attendance, class summary, calendar, grade export, term archive, staff counts without names. | built |
 
 Not in the classroom module: payments, chat, parent access, proctoring, face or location attendance, ranking students, group work, peer review, cheating or plagiarism detection.
 
 ## Not in version 1
 
-- F5 career assistant, F8 resume/SOP/CV review and F9 admission results database (Cut by the owner on 2026-12-12; numbers kept so old documents still match)
 - Payments
 - In-app chat
 - Wellbeing features

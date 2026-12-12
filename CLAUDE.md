@@ -5,7 +5,7 @@ Read this at the start of every session.
 ## Project
 Mobile and web app (Flutter + Supabase + a FastAPI AI service) for BRAC University students, alumni and OCSAR staff. Pilot of 50 to 100 people. Schema source of truth: `bracu_platform_v2.dbml` (repo root). Do NOT use the old `bracu_platform.dbml` (129 tables). OCSAR-facing documents are in `docs/`.
 
-### The 7 features (F5, F8 and F9 were cut by the owner on 2026-12-12; numbers kept)
+### The 7 features (F1, F2, F3, F4, F6, F7, F10; the full list with inner features is in docs/features/00-feature-list.md)
 - F1 Verified identity and profile autofill
 - F2 Goal-based mentor matching
 - F3 Ask Router: sends a question to suitable alumni, weekly limit and pause
@@ -16,8 +16,8 @@ Mobile and web app (Flutter + Supabase + a FastAPI AI service) for BRAC Universi
 
 Built and approved by OCSAR (owner confirmed on 2026-12-12; the approval itself is not in the repo): F11 business showcase (docs/features/09-business.md), F3 Ask Router (docs/features/14-ask-router.md, migration 0030) and F2 mentor matching, SQL version without AI (docs/features/15-mentor-matching.md, migration 0033).
 Built and approved by OCSAR (owner confirmed on 2026-12-12; the approval itself is not in the repo): the Classroom & E-Learning module, a second product inside the app, built in five phases L1 to L5 (migrations 0022 and up, code in `apps/app/lib/features/classroom/`). L1 classes, L2 assignments/exams/grades, L3 quizzes/lessons, L4 AI assignment support and L5 reports/attendance are all built (migrations 0022 to 0029); L4 grade drafts stay off until the owner approves real-model eval numbers. Grades and submissions are student education records (to confirm with a lawyer). AI in L4 writes drafts only; a teacher accepts each one.
-Planned later, not yet approved by OCSAR: alumni search (P4). Pilot after P4 decides whether P5 to P8 (AI) are built.
-Not in v1: F5 career assistant, F8 document review, F9 admission results, payments, in-app chat, wellbeing, SMS, full calendar sync, job crawlers, fundraising.
+Planned later, not yet approved by OCSAR: alumni search (P4). Pilot after P4 decides whether the later AI phases (P6 and P8 in docs/build-plan.md) are built.
+Not in v1: payments, in-app chat, wellbeing, SMS, full calendar sync, job crawlers, fundraising.
 
 ## Working method
 - Make a short plan and wait for approval before writing code.

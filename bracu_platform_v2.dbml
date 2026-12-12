@@ -71,20 +71,6 @@ Enum referral_status {
   withdrawn
   declined
 }
-Enum review_kind {
-  resume
-  cv
-  sop
-  cover_letter
-}
-Enum review_status {
-  queued
-  ai_done
-  human_requested
-  human_in_review
-  human_done
-  failed
-}
 Enum moderation_status {
   pending
   approved
@@ -546,8 +532,7 @@ Table questions {
   is_anonymous boolean [default: false, note: 'author hidden from everyone but staff']
   visibility question_visibility [default: 'public', note: 'private = only the asker and routed alumni']
   status question_status [default: 'open']
-  origin varchar(20) [default: 'forum', note: 'forum | assistant (handed off by the career assistant)']
-  source_message_id uuid [ref: > assistant_messages.id, note: 'F5 handoff: the assistant message this came from']
+  origin varchar(20) [default: 'forum', note: 'forum']
   view_count int [default: 0]
   score int [default: 0]
   moderation moderation_status [default: 'approved']
@@ -729,45 +714,7 @@ Table scam_checks {
 }
 
 // ============================================================
-// 7. ADMISSION RESULTS  (F9)
-// ============================================================
-Table admission_results {
-  id uuid [pk, default: `gen_random_uuid()`]
-  alumni_id uuid [ref: > users.id, not null]
-  university varchar(200) [not null]
-  program varchar(200)
-  degree_level varchar(20)
-  intake_term varchar(20)
-  country varchar(60)
-  cgpa numeric(3,2)
-  gre_total smallint
-  ielts_overall numeric(2,1)
-  toefl_total smallint
-  publications smallint
-  work_experience_months smallint
-  funding_type varchar(30) [note: 'full | partial | none']
-  funding_amount_usd int
-  is_anonymous boolean [default: false]
-  verified boolean [default: false]
-  created_at timestamptz [default: `now()`]
-  indexes {
-    (university, program)
-  }
-  Note: 'Students read through a view that drops alumni_id when is_anonymous is true. Posting needs the admissions_sharing consent.'
-}
-
-Table admission_proofs {
-  id uuid [pk, default: `gen_random_uuid()`]
-  result_id uuid [ref: > admission_results.id, not null]
-  file_id uuid [ref: > files.id, not null]
-  reviewed_by uuid [ref: > users.id]
-  decision verification_status [default: 'pending']
-  reviewed_at timestamptz
-  Note: 'RLS: only reviewers (ocsar_staff) and the uploader can see this. Students never see proof files.'
-}
-
-// ============================================================
-// 8. CAREER ASSISTANT (RAG)  (F5)
+// 7. KNOWLEDGE SOURCES FOR THE AI SERVICE
 // ============================================================
 Table knowledge_sources {
   id uuid [pk, default: `gen_random_uuid()`]
@@ -792,63 +739,6 @@ Table knowledge_chunks {
   token_count int
 }
 
-Table assistant_conversations {
-  id uuid [pk, default: `gen_random_uuid()`]
-  user_id uuid [ref: > users.id]
-  title varchar(200)
-  created_at timestamptz [default: `now()`]
-}
-
-Table assistant_messages {
-  id uuid [pk, default: `gen_random_uuid()`]
-  conversation_id uuid [ref: > assistant_conversations.id]
-  role varchar(10) [note: 'user | assistant']
-  content text
-  confidence numeric(4,3)
-  needs_handoff boolean [default: false, note: 'low confidence: the user can send it to the Ask Router']
-  created_at timestamptz [default: `now()`]
-}
-
-Table message_citations {
-  message_id uuid [ref: > assistant_messages.id]
-  chunk_id uuid [ref: > knowledge_chunks.id]
-  rank smallint
-  indexes {
-    (message_id, chunk_id) [pk]
-  }
-}
-
-Table message_feedback {
-  message_id uuid [ref: > assistant_messages.id]
-  user_id uuid [ref: > users.id]
-  value smallint [note: '+1 up / -1 down']
-  comment text
-  created_at timestamptz [default: `now()`]
-  indexes {
-    (message_id, user_id) [pk]
-  }
-}
-
-Table ai_usage_logs {
-  id bigint [pk, increment]
-  user_id uuid [ref: > users.id]
-  feature ai_feature [not null]
-  model varchar(80)
-  prompt_tokens int
-  completion_tokens int
-  latency_ms int
-  cost_usd numeric(10,6)
-  created_at timestamptz [default: `now()`]
-  indexes {
-    (feature, created_at)
-    (user_id, created_at)
-  }
-  Note: 'Used for per-user daily limits and cost control. Never store the full prompt or document text here.'
-}
-
-// ============================================================
-// 9. RESUME / SOP / CV REVIEW  (F8)
-// ============================================================
 Table business_categories {
   id uuid [pk, default: `gen_random_uuid()`]
   name varchar(80) [unique, not null]
@@ -907,23 +797,6 @@ Table business_clicks {
     (listing_id, user_id, day) [pk]
   }
   Note: 'F11. Makes click_count honest: one count per member, listing and day.'
-}
-
-Table document_reviews {
-  id uuid [pk, default: `gen_random_uuid()`]
-  user_id uuid [ref: > users.id]
-  file_id uuid [ref: > files.id]
-  kind review_kind
-  target_opportunity_id uuid [ref: > opportunities.id]
-  ats_score smallint
-  skill_gaps text[]
-  ai_feedback jsonb
-  status review_status [default: 'queued']
-  human_reviewer_id uuid [ref: > users.id]
-  human_feedback text
-  queued_at timestamptz [default: `now()`]
-  created_at timestamptz [default: `now()`]
-  Note: 'RLS: only the owner and the chosen human reviewer. Needs ai_processing consent before the AI step runs.'
 }
 
 // ============================================================
@@ -1153,12 +1026,6 @@ TableGroup opportunities_referrals {
   placements
 }
 
-TableGroup admissions_documents {
-  admission_results
-  admission_proofs
-  document_reviews
-}
-
 TableGroup business_showcase {
   business_categories
   business_listings
@@ -1169,11 +1036,6 @@ TableGroup business_showcase {
 TableGroup ai_assistant {
   knowledge_sources
   knowledge_chunks
-  assistant_conversations
-  assistant_messages
-  message_citations
-  message_feedback
-  ai_usage_logs
 }
 
 TableGroup events_impact {

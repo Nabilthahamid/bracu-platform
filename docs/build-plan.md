@@ -6,7 +6,7 @@ Legend: `[x]` done and checked · `[~]` partly done · `[ ]` not started · **BL
 
 ---
 
-## 1. Current state (as of 2026-12-05)
+## 1. Current state (as of 2026-12-05; the 2026-12-12 status is in docs/features/00-feature-list.md: all 7 features, F11 and the classroom module are built)
 
 | Phase | Name | Status |
 |---|---|---|
@@ -16,9 +16,7 @@ Legend: `[x]` done and checked · `[~]` partly done · `[ ]` not started · **BL
 | P3 | Mentoring, booking, business showcase (F2 basic, F7, F11) | `[ ]` |
 | P4 | Community and opportunities (F6, F4, alumni search, events) | `[ ]` |
 | — | **PILOT GATE: decide what people really use** | `[ ]` |
-| P5 | AI plumbing and career assistant (F5) | CUT 2026-12-12 (AI core stays in `services/ai`, unused) |
 | P6 | AI matching and routing (F2 smart, F3) | `[ ]` |
-| P7 | Document review and admissions (F8, F9) | CUT 2026-12-12 |
 | P8 | Impact dashboard, hardening, release (F10, launch) | `[ ]` |
 
 **Numbers today:** 16 of 60 database tables built (the DBML has 60; the brief said 58). pgTAP 53 passing · AI service 55 unit + 5 integration tests · Flutter 52 tests. 11 git commits, pushed to https://github.com/Nabilthahamid/bracu-platform (private).
@@ -153,25 +151,7 @@ cd apps/app && flutter analyze && flutter test && cd ../.. && bash scripts/check
 - [ ] Staging project live; alumni list imported only to staging/production with approval.
 - [ ] 50 to 100 people invited; seed the forum with real pilot questions.
 - [ ] Agree what success means with OCSAR (for example requests answered, sessions completed).
-- [ ] Review after a set period. **Build P5 to P8 only for what people actually use.** F5 (career assistant) is cuttable.
-
----
-
-## P5: AI plumbing and career assistant (F5)  — size M
-
-**Goal:** turn the existing AI core into a real, safe feature on approved sources.
-
-**Tables (5):** assistant_conversations, assistant_messages, message_citations, message_feedback, ai_usage_logs.
-
-- [ ] Choose model and region (AWS Bedrock, model access enabled). **Costs money**: set a monthly budget alert first.
-- [ ] Daily limit stored in `ai_usage_logs` (replaces the in-memory limiter).
-- [ ] Admin screen: add knowledge sources, approve/retire (uses `set_knowledge_source_approval`), re-index.
-- [ ] Assistant chat screen with citations and a thumbs up/down. Show "answers come only from approved OCSAR sources".
-- [ ] Evals in `evals/`: question set, retrieval hit-rate, injection-resistance, refusal when no source.
-- [ ] Bangla questions: test retrieval quality; choose embeddings/model accordingly.
-- [ ] Retention for conversations (ASSUMPTION 90 days) and a delete job.
-
-**Done when:** evals meet the targets you set, injection tests pass, and a user without `ai_processing` consent gets no AI call (test proves the model is never invoked).
+- [ ] Review after a set period. **Build P6 and P8 only for what people actually use.**
 
 ---
 
@@ -186,19 +166,6 @@ cd apps/app && flutter analyze && flutter test && cd ../.. && bash scripts/check
 - [ ] Every AI step logged in `ai_usage_logs`; every AI call checks consent.
 
 **Done when:** matching beats the simple filter on your evals, and no AI path works without consent.
-
----
-
-## P7: Document review and admissions (F8, F9)  — size M
-
-**Tables (3):** document_reviews, admission_results, admission_proofs.
-
-- [ ] F8: upload resume/CV/SOP (private file), human reviewer assigned, feedback returned. AI pre-check optional and consent-gated. Review status via functions.
-- [ ] F9: student submits result + proof; staff verify; proof deleted after verification (ASSUMPTION 30 days); results shown only if `admissions_sharing` consent is on.
-- [ ] Proofs in a private bucket, signed links only, every staff view logged.
-- Removed: virus scanning of uploads (owner's decision, 2026-12-11).
-
-**Done when:** pgTAP proves proofs and documents are readable only by the owner and the assigned person.
 
 ---
 
@@ -217,11 +184,11 @@ cd apps/app && flutter analyze && flutter test && cd ../.. && bash scripts/check
 
 ---
 
-## 3. Table map (60 tables)
+## 3. Table map (the DBML as of 2026-12-12 has the tables for the 7 features, F11 and the classroom; the cut features' tables were removed)
 
-| Built (16) | P2 (10) | P3 (8) | P4 (13) | P5 (5) | P6 (3) | P7 (3) | P8 (2) |
-|---|---|---|---|---|---|---|---|
-| users, roles, user_roles, verifications, alumni_import_batches, alumni_records, schools, departments, devices, consents, data_subject_requests, profiles, files, audit_logs, knowledge_sources, knowledge_chunks | profile_suggestions, skills, user_skills, companies, education_entries, work_entries, notifications, notification_preferences, outbound_messages, jobs | user_goals, alumni_open_to, mentor_matches, availability_slots, bookings, calendar_connections, business_categories, business_listings | tags, questions, question_tags, answers, votes, comments, opportunities, referral_requests, referral_status_history, content_reports, events, event_registrations, announcements | assistant_conversations, assistant_messages, message_citations, message_feedback, ai_usage_logs | question_routes, opportunity_matches, scam_checks | document_reviews, admission_results, admission_proofs | metrics_snapshots, placements |
+| Built (16) | P2 (10) | P3 (8) | P4 (13) | P6 (3) | P8 (2) |
+|---|---|---|---|---|---|
+| users, roles, user_roles, verifications, alumni_import_batches, alumni_records, schools, departments, devices, consents, data_subject_requests, profiles, files, audit_logs, knowledge_sources, knowledge_chunks | profile_suggestions, skills, user_skills, companies, education_entries, work_entries, notifications, notification_preferences, outbound_messages, jobs | user_goals, alumni_open_to, mentor_matches, availability_slots, bookings, calendar_connections, business_categories, business_listings | tags, questions, question_tags, answers, votes, comments, opportunities, referral_requests, referral_status_history, content_reports, events, event_registrations, announcements | question_routes, opportunity_matches, scam_checks | metrics_snapshots, placements |
 
 ## 4. Feature map
 
@@ -231,13 +198,10 @@ cd apps/app && flutter analyze && flutter test && cd ../.. && bash scripts/check
 | F2 Mentor matching | P3 (filters) + P6 (smart) |
 | F3 Ask Router | P6 |
 | F4 Opportunities and referrals | P4 (+ ranking in P6) |
-| F5 Career assistant | P5 |
 | F6 Q&A forum | P4 |
 | F7 Office hours and mock interviews | P3 |
-| F8 Resume, SOP, CV review | P7 |
-| F9 Admission results | P7 |
 | F10 Dashboard, events, announcements | P4 (events, announcements) + P8 (dashboard) |
-| F11 Business showcase (needs OCSAR approval) | P3 |
+| F11 Business showcase (approved by OCSAR, owner confirmed 2026-12-12) | P3 |
 | Alumni search | P4 |
 
 ## 5. How to trace progress
@@ -251,16 +215,16 @@ cd apps/app && flutter analyze && flutter test && cd ../.. && bash scripts/check
 
 ---
 
-## Classroom & E-Learning module (L1 to L5), needs OCSAR approval (to confirm with OCSAR)
+## Classroom & E-Learning module (L1 to L5), approved by OCSAR (owner confirmed 2026-12-12)
 
 A second product inside the app. Migrations start at 0022. Code in `apps/app/lib/features/classroom/`. One branch per phase; each phase ends with the standard checks and a report.
 
 | Phase | Goal | Status |
 |---|---|---|
-| L1 | Classes, join code, announcements, materials, teacher approval | `[x]` built, awaiting OCSAR approval |
-| L2 | Assignments, exams, grades, reminders, gradebook | `[x]` built, awaiting OCSAR approval |
-| L3 | Quizzes and lessons | `[x]` built, awaiting OCSAR approval |
-| L4 | AI drafts for grading and quiz questions (teacher accepts) | `[x]` built, awaiting OCSAR approval |
-| L5 | Reports, attendance, calendar, export, archive | `[x]` built, awaiting OCSAR approval |
+| L1 | Classes, join code, announcements, materials, teacher approval | `[x]` built, approved by OCSAR (owner confirmed 2026-12-12) |
+| L2 | Assignments, exams, grades, reminders, gradebook | `[x]` built, approved by OCSAR (owner confirmed 2026-12-12) |
+| L3 | Quizzes and lessons | `[x]` built, approved by OCSAR (owner confirmed 2026-12-12) |
+| L4 | AI drafts for grading and quiz questions (teacher accepts) | `[x]` built, approved by OCSAR (owner confirmed 2026-12-12) |
+| L5 | Reports, attendance, calendar, export, archive | `[x]` built, approved by OCSAR (owner confirmed 2026-12-12) |
 
 Name note: F10 already owns `public.announcements`; the class table is `class_announcements`.

@@ -13,10 +13,6 @@ Roles: **Owner** = the person the data is about. **Staff** = OCSAR staff. **Mod*
 | Work history | Mentor matching, profile | F1, F2, F4 | Owner; others per profile_visibility | Life of account + 12 months | Supabase database |
 | Education history | Mentor matching, profile | F1, F2 | Owner; others per profile_visibility | Life of account + 12 months | Supabase database |
 | Goals / interests | Mentor matching | F2, F3 | Owner; matching logic; matched mentor | Life of account + 12 months | Supabase database |
-| CVs, resumes, SOPs (files) | Review feedback | F8 | Owner; assigned reviewer only. AI only with ai_processing consent | 90 days after review closes | Supabase private storage |
-| Review feedback | Return advice | F8 | Owner; the reviewer | 12 months | Supabase database |
-| Admission results | Help future applicants | F9 | Verified users, if admissions_sharing consent given; Staff | 3 years | Supabase database |
-| Admission proofs (images/PDF) | Check results are real | F9 | Staff/verifier only. Never public | Delete 30 days after verification | Supabase private storage |
 | Questions and answers | Forum, Ask Router | F3, F6 | Forum: logged-in users. Ask Router: chosen alumni. Anonymous author hidden from users and mods; see threat-model | 3 years | Supabase database |
 | Anonymous-author link | Allow abuse handling | F6 | Named admin only, with logged reason | Same as the post | Supabase database (restricted table) |
 | Ask Router: which question was sent to which alumni, their reply, a fit score and reason | Send a question to people who can answer it | F3 | The asker sees counts; an alumnus sees offers made to them, never who asked | Not decided (to confirm with a lawyer) | Supabase database; matching runs on a local model |
@@ -30,7 +26,6 @@ Roles: **Owner** = the person the data is about. **Staff** = OCSAR staff. **Mod*
 | Assignment submissions, grades, exam scores | Run a class (L2, not built). Education records, to confirm with a lawyer | Classroom L2 | The student sees their own; the class teacher sees the class; staff see counts and the grade audit trail, not submissions | To confirm with OCSAR and a lawyer | Supabase database |
 | Bookings, ratings | Run office hours | F7 | The two parties; Staff (counts only) | 12 months | Supabase database |
 | Referral and application status | Track opportunities | F4 | Owner; the referrer | 12 months after the posting closes | Supabase database |
-| AI conversations and sources | Career assistant | F5 | Owner. Needs ai_processing consent | 90 days | Supabase database |
 | Consent records (4 purposes, timestamp, version) | Prove consent; honour withdrawal | All | Owner; Staff (audit) | Life of account + 3 years | Supabase database |
 | Usage and impact counts | Dashboard | F10 | Staff (aggregates only). Needs analytics consent for per-person events | Aggregates: 3 years. Per-person events: 12 months | Supabase database |
 | Push tokens | Notifications | F10 | System only | Until sign-out or 90 days unused | Firebase (push only) |
@@ -43,5 +38,5 @@ Roles: **Owner** = the person the data is about. **Staff** = OCSAR staff. **Mod*
 | Classroom L5: attendance sessions and marks (present, late, excused, absent, who set it) | Class attendance. Student education record, to confirm with a lawyer | A student sees their own marks; the class teacher and ta see the class; staff see counts only (numbers under 5 hidden). The session code is never readable by clients | Retention not decided (to confirm with a lawyer). End of term archives, deletes nothing |
 
 Notes:
-- Data sent to the language-model provider (F5, F8 AI help) leaves our database. ASSUMPTION: only with ai_processing consent, and only the minimum text needed. Provider retention terms to confirm.
+- Data sent to the language-model provider (the local model for F3 and resume import; classroom AI stays off until approved) leaves our database. ASSUMPTION: only with ai_processing consent, and only the minimum text needed. Provider retention terms to confirm.
 - Alumni records imported from OCSAR's list: source still unknown (Q2).
