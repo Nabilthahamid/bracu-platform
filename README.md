@@ -187,6 +187,7 @@ Demo data: `supabase db reset` loads the seed users. Run `scripts/demo_teacher.s
 ```bash
 cd apps/app
 PHONE_WIDTH=1 flutter test    # every widget test on a 360 x 740 phone screen; an overflow fails the test
+TEST_SIZE=1000x480 flutter test # a wide but short window; an overflow or an unreachable button shows up as a failure
 LAYOUT_CHECK=1 flutter test   # prints a line when two fields or buttons are stacked with less than 6 px between them
 ```
 Both are off by default, so a plain `flutter test` is unchanged. The setup is in `apps/app/test/flutter_test_config.dart`.
