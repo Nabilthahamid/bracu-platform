@@ -274,13 +274,6 @@ class AppLocalizationsEn extends AppLocalizations {
       'Let AI helpers read your questions and documents. If off, AI features are disabled for you.';
 
   @override
-  String get consentAdmissionsTitle => 'Share admission results';
-
-  @override
-  String get consentAdmissionsDesc =>
-      'Show your admission result to other verified users. If off, it stays private.';
-
-  @override
   String get consentProfileTitle => 'Profile visibility';
 
   @override

@@ -34,7 +34,6 @@ class _PrivacyViewState extends ConsumerState<PrivacyView> {
   String _title(AppLocalizations l, ConsentPurpose p) => switch (p) {
     ConsentPurpose.aiProcessing => l.consentAiTitle,
     ConsentPurpose.aiGrading => l.consentAiGradingTitle,
-    ConsentPurpose.admissionsSharing => l.consentAdmissionsTitle,
     ConsentPurpose.profileVisibility => l.consentProfileTitle,
     ConsentPurpose.analytics => l.consentAnalyticsTitle,
   };
@@ -42,7 +41,6 @@ class _PrivacyViewState extends ConsumerState<PrivacyView> {
   String _desc(AppLocalizations l, ConsentPurpose p) => switch (p) {
     ConsentPurpose.aiProcessing => l.consentAiDesc,
     ConsentPurpose.aiGrading => l.consentAiGradingDesc,
-    ConsentPurpose.admissionsSharing => l.consentAdmissionsDesc,
     ConsentPurpose.profileVisibility => l.consentProfileDesc,
     ConsentPurpose.analytics => l.consentAnalyticsDesc,
   };

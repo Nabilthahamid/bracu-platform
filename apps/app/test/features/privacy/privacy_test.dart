@@ -129,7 +129,7 @@ void main() {
       return repo;
     }
 
-    testWidgets('all four consents start off and a switch saves', (t) async {
+    testWidgets('all consents start off and a switch saves', (t) async {
       final repo = await open(t);
       for (final p in ConsentPurpose.values) {
         final tile = t.widget<SwitchListTile>(

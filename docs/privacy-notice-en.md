@@ -4,30 +4,30 @@
 Last updated: [date]
 
 ## What we collect
-Your name, BRACU email, batch and department, work and education history, goals, CVs and documents you upload, admission results and proofs, questions and answers you post, bookings, and basic usage data.
+Your name, BRACU email, batch and department, work and education history, goals, CVs and files you upload, class work and grades (if you use the classroom), questions and answers you post, bookings, and basic usage data.
 
 ## Why
-To confirm you belong to the BRACU community, match you with mentors, run Q&A, bookings, reviews and opportunities, and show OCSAR how the program is doing.
+To confirm you belong to the BRACU community, match you with mentors, run Q&A, meetings, opportunities and classes, and show OCSAR how the program is doing.
 
 ## Who sees it
-- Only you see your private data (documents, AI conversations).
+- Only you see your private data (resume and other files).
 - Other users see your profile only if you agree (profile_visibility).
-- Reviewers see a document only when you send it to them.
-- OCSAR staff see account details and totals. They do not read your documents unless needed for a review or a complaint.
-- Admission proofs are seen only by the person who checks them, then deleted.
+- An alumnus sees your resume only when you attach it to a referral request, and only while the request is open.
+- A teacher sees the work you submit in their class. You see a grade only after the teacher publishes it.
+- OCSAR staff see account details and totals. They do not read your documents unless needed for a complaint.
 - Anonymous posts: other users and moderators cannot see who wrote them. A named administrator can look up the author only to handle serious abuse, and every lookup is logged.
 
 ## Business listings (to confirm with a lawyer)
 If you list a business, we show its name, category, description, city, link and logo to signed-in members after staff approve it. If you choose "show my contact details", members also see the email and phone you typed for the listing. The page says "Listed by a member, not verified by OCSAR": OCSAR does not check or guarantee any business. The link opens the owner's own website outside this app. We count one visit per member per listing per day; we do not show who visited. You can hide or delete your listing at any time.
 
 ## How long we keep it (ASSUMPTION)
-Account data: while your account is open, plus 12 months. Documents: 90 days after review. Admission proofs: 30 days after checking. Admission results and forum posts: 3 years. AI conversations: 90 days. Backups: 30 days. Full table: data-inventory.md.
+Account data: while your account is open, plus 12 months. Forum posts: 3 years. Classroom records: to confirm with a lawyer. Backups: 30 days. Full table: data-inventory.md.
 
 ## Your four separate choices
 Each is a separate yes/no. Saying no to one does not stop you using the rest of the app, except where the feature needs it.
 
-1. **ai_processing**: lets the AI assistant and AI helpers read your questions and documents. If no, AI features are off for you.
-2. **admissions_sharing**: lets us show your admission result to other verified users. If no, your result stays private.
+1. **ai_processing**: lets AI helpers (resume reading, question routing, class study help) read your text. If no, those AI features are off for you.
+2. **ai_grading**: for teachers only. Lets the AI draft a grade or quiz questions for you to accept or reject.
 3. **profile_visibility**: lets other users see your profile. If no, mentor matching and booking will be limited.
 4. **analytics**: lets us count your activity for OCSAR's dashboard. If no, you are left out of per-person counts.
 

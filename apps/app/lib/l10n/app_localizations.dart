@@ -595,18 +595,6 @@ abstract class AppLocalizations {
   /// **'Let AI helpers read your questions and documents. If off, AI features are disabled for you.'**
   String get consentAiDesc;
 
-  /// No description provided for @consentAdmissionsTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Share admission results'**
-  String get consentAdmissionsTitle;
-
-  /// No description provided for @consentAdmissionsDesc.
-  ///
-  /// In en, this message translates to:
-  /// **'Show your admission result to other verified users. If off, it stays private.'**
-  String get consentAdmissionsDesc;
-
   /// No description provided for @consentProfileTitle.
   ///
   /// In en, this message translates to:
