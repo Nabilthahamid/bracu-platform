@@ -131,6 +131,14 @@ class _AccountViewState extends ConsumerState<AccountView> {
         HubCategory.career,
       ),
       HubAction(
+        'hubMentors',
+        Icons.diversity_3_outlined,
+        l.hubMentors,
+        l.hubMentorsSub,
+        '/mentors',
+        HubCategory.career,
+      ),
+      HubAction(
         'hubClasses',
         Icons.school_outlined,
         l.hubClasses,

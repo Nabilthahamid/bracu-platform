@@ -4035,4 +4035,178 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get hubxStepAsk => 'Ask the community a question';
+
+  @override
+  String get hubMentors => 'Find a mentor';
+
+  @override
+  String get hubMentorsSub =>
+      'Tell us your goal; we suggest alumni who can help';
+
+  @override
+  String get mnTitle => 'Mentors';
+
+  @override
+  String get mnGoalsTitle => 'Your goals';
+
+  @override
+  String get mnAddGoal => 'Add a goal';
+
+  @override
+  String get mnGoalHint => 'What do you want to achieve?';
+
+  @override
+  String get mnGoalType => 'Type';
+
+  @override
+  String get mnTypeMsAbroad => 'Master\'s abroad';
+
+  @override
+  String get mnTypeSoftwareJob => 'Software job';
+
+  @override
+  String get mnTypeResearch => 'Research';
+
+  @override
+  String get mnTypeFintech => 'Fintech';
+
+  @override
+  String get mnTypeStartup => 'Startup';
+
+  @override
+  String get mnTypeOther => 'Other';
+
+  @override
+  String get mnGoalDate => 'Target date (optional)';
+
+  @override
+  String get mnSave => 'Save';
+
+  @override
+  String get mnCancel => 'Cancel';
+
+  @override
+  String get mnRemoveGoal => 'Remove this goal';
+
+  @override
+  String get mnNoGoals => 'Add a goal to see alumni who can help.';
+
+  @override
+  String get mnSuggested => 'Suggested mentors';
+
+  @override
+  String get mnNoSuggestions =>
+      'No mentor fits this goal yet. Try other words, or check back as more alumni join.';
+
+  @override
+  String mnMatch(int n) {
+    return '$n% match';
+  }
+
+  @override
+  String mnBatch(int year) {
+    return 'Batch $year';
+  }
+
+  @override
+  String get mnAsk => 'Ask to mentor me';
+
+  @override
+  String mnAskTitle(String name) {
+    return 'Ask $name';
+  }
+
+  @override
+  String get mnMessageHint => 'Say hello and what you hope to learn (optional)';
+
+  @override
+  String get mnSend => 'Send request';
+
+  @override
+  String get mnRequested => 'Requested';
+
+  @override
+  String get mnYourMentor => 'Your mentor';
+
+  @override
+  String get mnMyRequests => 'My mentoring requests';
+
+  @override
+  String get mnNoRequests => 'No requests yet.';
+
+  @override
+  String get mnStatusRequested => 'Waiting';
+
+  @override
+  String get mnStatusAccepted => 'Accepted';
+
+  @override
+  String get mnStatusDeclined => 'Declined';
+
+  @override
+  String get mnStatusCancelled => 'Withdrawn';
+
+  @override
+  String get mnStatusEnded => 'Ended';
+
+  @override
+  String get mnWithdraw => 'Withdraw';
+
+  @override
+  String get mnEnd => 'End mentoring';
+
+  @override
+  String get mnMentorTitle => 'Your mentees';
+
+  @override
+  String mnSpots(int taken, int max) {
+    return '$taken of $max mentee spots used';
+  }
+
+  @override
+  String get mnMentoringOff =>
+      'Mentoring is off. Turn it on so students can find you.';
+
+  @override
+  String get mnOpenSettings => 'Open settings';
+
+  @override
+  String get mnIncoming => 'Requests for you';
+
+  @override
+  String get mnNoIncoming => 'No requests for you yet.';
+
+  @override
+  String get mnAccept => 'Accept';
+
+  @override
+  String get mnDecline => 'Decline';
+
+  @override
+  String mnGoalLabel(String goal) {
+    return 'Goal: $goal';
+  }
+
+  @override
+  String get mnNotForYou => 'Mentor matching is for students and alumni.';
+
+  @override
+  String get mnErrFull => 'You have reached your mentee limit.';
+
+  @override
+  String get mnErrGoalText => 'Describe your goal in 3 to 255 characters.';
+
+  @override
+  String get mnErrGoalDate => 'Pick today or a later date.';
+
+  @override
+  String get mnErrLimit =>
+      'You can have 3 active goals and 3 open mentors at a time.';
+
+  @override
+  String get mnErrDuplicate =>
+      'You already have an open request with this mentor.';
+
+  @override
+  String get mnErrCandidate => 'This mentor cannot take requests right now.';
 }

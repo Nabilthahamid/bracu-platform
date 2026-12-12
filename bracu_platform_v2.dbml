@@ -44,11 +44,11 @@ Enum opportunity_type {
   hackathon
 }
 Enum match_status {
-  suggested
   requested
   accepted
   declined
-  expired
+  cancelled
+  ended
 }
 Enum booking_kind {
   office_hour
@@ -477,7 +477,7 @@ Table mentor_matches {
   fit_score numeric(5,4)
   reasons jsonb [note: 'plain-language reasons shown to both sides']
   request_message text
-  status match_status [default: 'suggested']
+  status match_status [default: 'requested']
   created_at timestamptz [default: `now()`]
   responded_at timestamptz
   indexes {

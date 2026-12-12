@@ -49,6 +49,7 @@ import '../../features/events/views/events_screen.dart';
 import '../../features/events/views/impact_screen.dart';
 import '../../features/meetings/views/meeting_request_screen.dart';
 import '../../features/meetings/views/meetings_screen.dart';
+import '../../features/mentors/views/mentors_screen.dart';
 import '../../features/business/models/business_models.dart';
 import '../../features/business/views/business_category_screen.dart';
 import '../../features/business/views/business_detail.dart';
@@ -137,6 +138,7 @@ GoRouter buildRouter(Ref ref) {
           path.startsWith('/notifications') ||
           path.startsWith('/events') ||
           path.startsWith('/meetings') ||
+          path.startsWith('/mentors') ||
           path.startsWith('/business') ||
           path.startsWith('/announcements') ||
           path.startsWith('/opportunities') ||
@@ -471,6 +473,10 @@ GoRouter buildRouter(Ref ref) {
           GoRoute(
             path: '/meetings',
             builder: (context, state) => const MeetingsScreen(),
+          ),
+          GoRoute(
+            path: '/mentors',
+            builder: (context, state) => const MentorsScreen(),
           ),
           GoRoute(
             path: '/meetings/new',

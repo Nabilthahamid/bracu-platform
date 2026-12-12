@@ -7602,6 +7602,324 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Ask the community a question'**
   String get hubxStepAsk;
+
+  /// No description provided for @hubMentors.
+  ///
+  /// In en, this message translates to:
+  /// **'Find a mentor'**
+  String get hubMentors;
+
+  /// No description provided for @hubMentorsSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Tell us your goal; we suggest alumni who can help'**
+  String get hubMentorsSub;
+
+  /// No description provided for @mnTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Mentors'**
+  String get mnTitle;
+
+  /// No description provided for @mnGoalsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your goals'**
+  String get mnGoalsTitle;
+
+  /// No description provided for @mnAddGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a goal'**
+  String get mnAddGoal;
+
+  /// No description provided for @mnGoalHint.
+  ///
+  /// In en, this message translates to:
+  /// **'What do you want to achieve?'**
+  String get mnGoalHint;
+
+  /// No description provided for @mnGoalType.
+  ///
+  /// In en, this message translates to:
+  /// **'Type'**
+  String get mnGoalType;
+
+  /// No description provided for @mnTypeMsAbroad.
+  ///
+  /// In en, this message translates to:
+  /// **'Master\'s abroad'**
+  String get mnTypeMsAbroad;
+
+  /// No description provided for @mnTypeSoftwareJob.
+  ///
+  /// In en, this message translates to:
+  /// **'Software job'**
+  String get mnTypeSoftwareJob;
+
+  /// No description provided for @mnTypeResearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Research'**
+  String get mnTypeResearch;
+
+  /// No description provided for @mnTypeFintech.
+  ///
+  /// In en, this message translates to:
+  /// **'Fintech'**
+  String get mnTypeFintech;
+
+  /// No description provided for @mnTypeStartup.
+  ///
+  /// In en, this message translates to:
+  /// **'Startup'**
+  String get mnTypeStartup;
+
+  /// No description provided for @mnTypeOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other'**
+  String get mnTypeOther;
+
+  /// No description provided for @mnGoalDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Target date (optional)'**
+  String get mnGoalDate;
+
+  /// No description provided for @mnSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get mnSave;
+
+  /// No description provided for @mnCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get mnCancel;
+
+  /// No description provided for @mnRemoveGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove this goal'**
+  String get mnRemoveGoal;
+
+  /// No description provided for @mnNoGoals.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a goal to see alumni who can help.'**
+  String get mnNoGoals;
+
+  /// No description provided for @mnSuggested.
+  ///
+  /// In en, this message translates to:
+  /// **'Suggested mentors'**
+  String get mnSuggested;
+
+  /// No description provided for @mnNoSuggestions.
+  ///
+  /// In en, this message translates to:
+  /// **'No mentor fits this goal yet. Try other words, or check back as more alumni join.'**
+  String get mnNoSuggestions;
+
+  /// No description provided for @mnMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'{n}% match'**
+  String mnMatch(int n);
+
+  /// No description provided for @mnBatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Batch {year}'**
+  String mnBatch(int year);
+
+  /// No description provided for @mnAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask to mentor me'**
+  String get mnAsk;
+
+  /// No description provided for @mnAskTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask {name}'**
+  String mnAskTitle(String name);
+
+  /// No description provided for @mnMessageHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Say hello and what you hope to learn (optional)'**
+  String get mnMessageHint;
+
+  /// No description provided for @mnSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send request'**
+  String get mnSend;
+
+  /// No description provided for @mnRequested.
+  ///
+  /// In en, this message translates to:
+  /// **'Requested'**
+  String get mnRequested;
+
+  /// No description provided for @mnYourMentor.
+  ///
+  /// In en, this message translates to:
+  /// **'Your mentor'**
+  String get mnYourMentor;
+
+  /// No description provided for @mnMyRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'My mentoring requests'**
+  String get mnMyRequests;
+
+  /// No description provided for @mnNoRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'No requests yet.'**
+  String get mnNoRequests;
+
+  /// No description provided for @mnStatusRequested.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting'**
+  String get mnStatusRequested;
+
+  /// No description provided for @mnStatusAccepted.
+  ///
+  /// In en, this message translates to:
+  /// **'Accepted'**
+  String get mnStatusAccepted;
+
+  /// No description provided for @mnStatusDeclined.
+  ///
+  /// In en, this message translates to:
+  /// **'Declined'**
+  String get mnStatusDeclined;
+
+  /// No description provided for @mnStatusCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Withdrawn'**
+  String get mnStatusCancelled;
+
+  /// No description provided for @mnStatusEnded.
+  ///
+  /// In en, this message translates to:
+  /// **'Ended'**
+  String get mnStatusEnded;
+
+  /// No description provided for @mnWithdraw.
+  ///
+  /// In en, this message translates to:
+  /// **'Withdraw'**
+  String get mnWithdraw;
+
+  /// No description provided for @mnEnd.
+  ///
+  /// In en, this message translates to:
+  /// **'End mentoring'**
+  String get mnEnd;
+
+  /// No description provided for @mnMentorTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your mentees'**
+  String get mnMentorTitle;
+
+  /// No description provided for @mnSpots.
+  ///
+  /// In en, this message translates to:
+  /// **'{taken} of {max} mentee spots used'**
+  String mnSpots(int taken, int max);
+
+  /// No description provided for @mnMentoringOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Mentoring is off. Turn it on so students can find you.'**
+  String get mnMentoringOff;
+
+  /// No description provided for @mnOpenSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Open settings'**
+  String get mnOpenSettings;
+
+  /// No description provided for @mnIncoming.
+  ///
+  /// In en, this message translates to:
+  /// **'Requests for you'**
+  String get mnIncoming;
+
+  /// No description provided for @mnNoIncoming.
+  ///
+  /// In en, this message translates to:
+  /// **'No requests for you yet.'**
+  String get mnNoIncoming;
+
+  /// No description provided for @mnAccept.
+  ///
+  /// In en, this message translates to:
+  /// **'Accept'**
+  String get mnAccept;
+
+  /// No description provided for @mnDecline.
+  ///
+  /// In en, this message translates to:
+  /// **'Decline'**
+  String get mnDecline;
+
+  /// No description provided for @mnGoalLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal: {goal}'**
+  String mnGoalLabel(String goal);
+
+  /// No description provided for @mnNotForYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Mentor matching is for students and alumni.'**
+  String get mnNotForYou;
+
+  /// No description provided for @mnErrFull.
+  ///
+  /// In en, this message translates to:
+  /// **'You have reached your mentee limit.'**
+  String get mnErrFull;
+
+  /// No description provided for @mnErrGoalText.
+  ///
+  /// In en, this message translates to:
+  /// **'Describe your goal in 3 to 255 characters.'**
+  String get mnErrGoalText;
+
+  /// No description provided for @mnErrGoalDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick today or a later date.'**
+  String get mnErrGoalDate;
+
+  /// No description provided for @mnErrLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'You can have 3 active goals and 3 open mentors at a time.'**
+  String get mnErrLimit;
+
+  /// No description provided for @mnErrDuplicate.
+  ///
+  /// In en, this message translates to:
+  /// **'You already have an open request with this mentor.'**
+  String get mnErrDuplicate;
+
+  /// No description provided for @mnErrCandidate.
+  ///
+  /// In en, this message translates to:
+  /// **'This mentor cannot take requests right now.'**
+  String get mnErrCandidate;
 }
 
 class _AppLocalizationsDelegate

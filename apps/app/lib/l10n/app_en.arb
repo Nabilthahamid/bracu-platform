@@ -1826,5 +1826,96 @@
   },
   "hubxStepProfile": "Complete your profile",
   "hubxStepVerify": "Get verified",
-  "hubxStepAsk": "Ask the community a question"
+  "hubxStepAsk": "Ask the community a question",
+  "hubMentors": "Find a mentor",
+  "hubMentorsSub": "Tell us your goal; we suggest alumni who can help",
+  "mnTitle": "Mentors",
+  "mnGoalsTitle": "Your goals",
+  "mnAddGoal": "Add a goal",
+  "mnGoalHint": "What do you want to achieve?",
+  "mnGoalType": "Type",
+  "mnTypeMsAbroad": "Master's abroad",
+  "mnTypeSoftwareJob": "Software job",
+  "mnTypeResearch": "Research",
+  "mnTypeFintech": "Fintech",
+  "mnTypeStartup": "Startup",
+  "mnTypeOther": "Other",
+  "mnGoalDate": "Target date (optional)",
+  "mnSave": "Save",
+  "mnCancel": "Cancel",
+  "mnRemoveGoal": "Remove this goal",
+  "mnNoGoals": "Add a goal to see alumni who can help.",
+  "mnSuggested": "Suggested mentors",
+  "mnNoSuggestions": "No mentor fits this goal yet. Try other words, or check back as more alumni join.",
+  "mnMatch": "{n}% match",
+  "@mnMatch": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mnBatch": "Batch {year}",
+  "@mnBatch": {
+    "placeholders": {
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "mnAsk": "Ask to mentor me",
+  "mnAskTitle": "Ask {name}",
+  "@mnAskTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mnMessageHint": "Say hello and what you hope to learn (optional)",
+  "mnSend": "Send request",
+  "mnRequested": "Requested",
+  "mnYourMentor": "Your mentor",
+  "mnMyRequests": "My mentoring requests",
+  "mnNoRequests": "No requests yet.",
+  "mnStatusRequested": "Waiting",
+  "mnStatusAccepted": "Accepted",
+  "mnStatusDeclined": "Declined",
+  "mnStatusCancelled": "Withdrawn",
+  "mnStatusEnded": "Ended",
+  "mnWithdraw": "Withdraw",
+  "mnEnd": "End mentoring",
+  "mnMentorTitle": "Your mentees",
+  "mnSpots": "{taken} of {max} mentee spots used",
+  "@mnSpots": {
+    "placeholders": {
+      "taken": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "mnMentoringOff": "Mentoring is off. Turn it on so students can find you.",
+  "mnOpenSettings": "Open settings",
+  "mnIncoming": "Requests for you",
+  "mnNoIncoming": "No requests for you yet.",
+  "mnAccept": "Accept",
+  "mnDecline": "Decline",
+  "mnGoalLabel": "Goal: {goal}",
+  "@mnGoalLabel": {
+    "placeholders": {
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "mnNotForYou": "Mentor matching is for students and alumni.",
+  "mnErrFull": "You have reached your mentee limit.",
+  "mnErrGoalText": "Describe your goal in 3 to 255 characters.",
+  "mnErrGoalDate": "Pick today or a later date.",
+  "mnErrLimit": "You can have 3 active goals and 3 open mentors at a time.",
+  "mnErrDuplicate": "You already have an open request with this mentor.",
+  "mnErrCandidate": "This mentor cannot take requests right now."
 }
