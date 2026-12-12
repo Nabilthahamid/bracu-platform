@@ -304,6 +304,14 @@ void main() {
       expect(find.byKey(const Key('openQuestionBank')), findsOneWidget);
     });
 
+    testWidgets('the new quiz form tells a teacher with no questions where to add them', (t) async {
+      final repo = FakeQuizRepository();
+      await open(t, '/classes/c1/quiz/new', repo, role: 'teacher');
+      await t.scrollUntilVisible(find.byKey(const Key('qzOpenBank')), 200, scrollable: find.byType(Scrollable).first);
+      expect(find.byKey(const Key('qzOpenBank')), findsOneWidget);
+      expect(find.textContaining('question bank is empty'), findsOneWidget);
+    });
+
     testWidgets('a student does not see them', (t) async {
       final repo = FakeQuizRepository()..quizList = [fakeQuiz('z1')];
       await open(t, '/classes/c1/quizzes', repo);

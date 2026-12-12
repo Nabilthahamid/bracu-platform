@@ -52,6 +52,7 @@ class _State extends ConsumerState<AnnouncementComposeScreen> {
             maxLength: 200,
             decoration: InputDecoration(labelText: l.clsAnnTitle),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('annBody'),
             controller: _body,

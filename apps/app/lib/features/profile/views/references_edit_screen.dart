@@ -84,21 +84,25 @@ class _ReferenceFormState extends ConsumerState<_ReferenceForm> {
             controller: _name,
             decoration: InputDecoration(labelText: l.pfRefName),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('refPosition'),
             controller: _position,
             decoration: InputDecoration(labelText: l.pfJobPosition),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('refOrg'),
             controller: _org,
             decoration: InputDecoration(labelText: l.pfRefOrganization),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('refRelation'),
             controller: _relation,
             decoration: InputDecoration(labelText: l.pfRefRelation),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('refContact'),
             controller: _contact,

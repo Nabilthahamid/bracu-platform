@@ -6346,8 +6346,14 @@ abstract class AppLocalizations {
   /// No description provided for @qzBankEmpty.
   ///
   /// In en, this message translates to:
-  /// **'No questions yet.'**
+  /// **'Your question bank is empty. Add questions to the bank first, then pick them here.'**
   String get qzBankEmpty;
+
+  /// No description provided for @qzOpenBank.
+  ///
+  /// In en, this message translates to:
+  /// **'Open question bank'**
+  String get qzOpenBank;
 
   /// No description provided for @qzAddQuestion.
   ///

@@ -49,7 +49,7 @@ class _State extends ConsumerState<QuestionBankScreen> {
     final l = AppLocalizations.of(context);
     final s = ref.watch(questionBankControllerProvider(widget.classId));
     return Scaffold(
-      appBar: AppBar(leading: BackButton(onPressed: () => context.go('/classes/${widget.classId}/quizzes')), title: Text(l.clsQuestionBank),
+      appBar: AppBar(leading: BackButton(onPressed: () => context.canPop() ? context.pop() : context.go('/classes/${widget.classId}/quizzes')), title: Text(l.clsQuestionBank),
         actions: [
           if (ref.watch(aiSettingsControllerProvider(widget.classId)).settings.quiz)
             IconButton(

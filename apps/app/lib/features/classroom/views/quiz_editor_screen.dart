@@ -69,7 +69,9 @@ class _State extends ConsumerState<QuizEditorScreen> {
         padding: const EdgeInsets.all(16),
         children: [
           TextField(key: const Key('qzTitle'), controller: _title, maxLength: 200, decoration: InputDecoration(labelText: l.qzFieldTitle)),
+          const SizedBox(height: 12),
           TextField(key: const Key('qzInstr'), controller: _instr, maxLines: 3, decoration: InputDecoration(labelText: l.qzFieldInstr)),
+          const SizedBox(height: 12),
           TextField(key: const Key('qzMinutes'), controller: _minutes, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: l.qzDuration)),
           ListTile(
             key: const Key('qzOpens'),
@@ -98,7 +100,19 @@ class _State extends ConsumerState<QuizEditorScreen> {
           SwitchListTile(key: const Key('qzShow'), title: Text(l.qzShowAnswers), value: _show, onChanged: (v) => setState(() => _show = v)),
           const Divider(),
           Text(l.qzPick, style: Theme.of(context).textTheme.titleMedium),
-          if (bank.items.isEmpty) Padding(padding: const EdgeInsets.all(8), child: Text(l.qzBankEmpty)),
+          if (bank.items.isEmpty) Padding(padding: const EdgeInsets.symmetric(vertical: 8), child: Text(l.qzBankEmpty)),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: TextButton.icon(
+              key: const Key('qzOpenBank'),
+              icon: const Icon(Icons.library_add_outlined),
+              label: Text(l.qzOpenBank),
+              onPressed: () async {
+                await context.push('/classes/${widget.classId}/questions');
+                if (mounted) ref.read(questionBankControllerProvider(widget.classId).notifier).load();
+              },
+            ),
+          ),
           for (final q in bank.items)
             ListTile(
               key: Key('pick-${q.id}'),
