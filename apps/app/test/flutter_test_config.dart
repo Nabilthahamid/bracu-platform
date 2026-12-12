@@ -10,6 +10,8 @@ import 'package:material_ui/material_ui.dart';
 /// `PHONE_WIDTH=1 flutter test` runs every widget test on a 360 x 740 phone screen (pixel ratio 3),
 /// so a row or form that only fits a wide window shows up as a RenderFlex overflow error.
 ///
+/// `TEST_SIZE=1000x480 flutter test` runs them in a window of that size (width x height, logical pixels).
+///
 /// `LAYOUT_CHECK=1 flutter test` fails a test when two form fields or buttons sit one above the other
 /// with less than 6 logical pixels between them (a floating label then runs into the box above).
 Future<void> testExecutable(FutureOr<void> Function() testMain) async {
@@ -20,6 +22,15 @@ Future<void> testExecutable(FutureOr<void> Function() testMain) async {
       binding.platformDispatcher.views.first
         ..physicalSize = const Size(1080, 2220)
         ..devicePixelRatio = 3;
+    });
+  }
+  final size = RegExp(r'^(\d+)x(\d+)$').firstMatch(env['TEST_SIZE'] ?? '');
+  if (size != null) {
+    // For example TEST_SIZE=1000x480: a wide window that is short, to find panes that do not scroll.
+    setUp(() {
+      binding.platformDispatcher.views.first
+        ..physicalSize = Size(double.parse(size.group(1)!), double.parse(size.group(2)!))
+        ..devicePixelRatio = 1;
     });
   }
   if (env['LAYOUT_CHECK'] == '1') {

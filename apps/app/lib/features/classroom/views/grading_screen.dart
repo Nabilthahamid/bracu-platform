@@ -84,7 +84,7 @@ class _State extends ConsumerState<GradingScreen> {
                     final submission = _SubmissionPane(s: s, ctl: ctl);
                     final form = _form(context, l, s, ctl);
                     return c.maxWidth >= 800
-                        ? Row(children: [Expanded(child: submission), const VerticalDivider(width: 1), Expanded(child: form)])
+                        ? Row(children: [Expanded(child: SingleChildScrollView(child: submission)), const VerticalDivider(width: 1), Expanded(child: SingleChildScrollView(child: form))])
                         : ListView(children: [submission, const Divider(), form]);
                   },
                 ),
