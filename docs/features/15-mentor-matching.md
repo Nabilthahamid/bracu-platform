@@ -1,6 +1,6 @@
 # F2: Goal-based mentor matching (SQL version)
 
-Built, awaiting OCSAR approval (to confirm with OCSAR). Migration 0033, code in `apps/app/lib/features/mentors/`.
+Built and approved by OCSAR (owner confirmed on 2026-12-12). Migration 0033, code in `apps/app/lib/features/mentors/`.
 No AI: the ranking is a plain score computed in SQL, and every reason is shown to both sides. A later AI step
 could re-rank the same candidates, as F3 does (not built; needs consent, eval numbers and OCSAR approval).
 

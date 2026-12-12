@@ -2,7 +2,7 @@
 
 A small shelf of member businesses. An active member (student or alumnus) lists up to 3 businesses. After staff approve, a card appears under its category. Tapping the card opens the owner's own website or page **outside the app**, after a "you are leaving the app" notice. The app only sends visitors out: no payments, orders, prices, cart, reviews, ratings, in-app chat, WebView or AI.
 
-Status: built and tested locally (pgTAP and Flutter). **Not yet approved by OCSAR (to confirm with OCSAR).** Bangla text is a draft and needs a native reader. Not clicked through in a browser or on an emulator.
+Status: built and tested locally (pgTAP and Flutter). **Approved by OCSAR (owner confirmed on 2026-12-12).** Bangla text is a draft and needs a native reader. Not clicked through in a browser or on an emulator.
 
 Every card says "Listed by a member, not verified by OCSAR".
 

@@ -15,7 +15,7 @@ OCSAR contact: [NAME AND ROLE — not yet provided, see open-questions.md Q1]
 | F7 | Meeting requests | A student asks an alumnus for a meeting; both sides offer times until one accepts; both get an in-app notification 1 hour before. Changed from slot booking (to confirm with OCSAR). |
 | F10 | Impact dashboard, events, announcements | OCSAR sees usage and outcomes; users see events and news. |
 
-Planned, built on request, **not yet approved by OCSAR (to confirm with OCSAR)**:
+Built, **approved by OCSAR** (owner confirmed on 2026-12-12; approval not recorded in the repo):
 
 | # | Feature | In plain words |
 |---|---|---|

@@ -1,6 +1,6 @@
 # F3 Ask Router
 
-Status: built and tested locally on branch `feature-f3-ask-router`. Not approved by OCSAR (to confirm with OCSAR). Migration 0030.
+Status: built and tested locally on branch `feature-f3-ask-router`. Approved by OCSAR (owner confirmed on 2026-12-12). Migration 0030.
 
 ## What it does
 A student opens their own forum question and presses **Send to alumni**. The AI ranks suitable alumni; up to 3 are asked. Each accepts or declines. An accepted alumnus answers in the forum.
