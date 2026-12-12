@@ -38,6 +38,23 @@ def build_study_llm(settings: Settings) -> BaseChatModel:
     return build_chat_model(settings)
 
 
+def build_drafts_llm(settings: Settings) -> BaseChatModel:
+    """Model for grade and quiz drafts. "ollama" is local, so no student answer leaves the machine."""
+    if settings.drafts_llm == "ollama":
+        from langchain_ollama import ChatOllama
+
+        return ChatOllama(
+            model=settings.ollama_model,
+            base_url=settings.ollama_base_url,
+            temperature=0,
+            format="json",
+            keep_alive="12h",
+            num_predict=900,
+            num_ctx=4096,
+        )
+    return build_chat_model(settings)
+
+
 def build_embeddings(settings: Settings) -> Embeddings:
     if settings.ai_provider == "bedrock":
         from langchain_aws import BedrockEmbeddings

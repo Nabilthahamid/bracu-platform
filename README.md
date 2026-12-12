@@ -144,7 +144,7 @@ Set `SUPABASE_JWKS_URL` (local: `http://127.0.0.1:54321/auth/v1/.well-known/jwks
 
 Integration tests against local Supabase (needs `supabase start`): `RUN_INTEGRATION=1 SUPABASE_PUBLISHABLE_KEY=<key> uv run pytest -m integration --no-cov`.
 The daily AI limit is counted in memory per process.
-The resume and classroom AI jobs are picked up by a worker: `python -m app.workers.run` (set `OLLAMA_MODEL`, for example `qwen2.5:7b`, to use a local model). Without the worker running, a resume import waits and then times out.
+The resume and classroom AI jobs are picked up by a worker: `python -m app.workers.run` (set `OLLAMA_MODEL`, for example `qwen2.5:7b`, to use a local model). Without the worker running, a resume import waits and then times out. `scripts/run_resume_worker.ps1` starts the worker with the local Qwen model for everything: `RESUME_LLM`, `STUDY_LLM`, `DRAFTS_LLM` (grade and quiz drafts) and `ASK_EMBEDDINGS` (Ask Router, with `mxbai-embed-large`), all set to `ollama`. Without those settings every AI feature uses a fake model that returns placeholder text.
 
 ## 2. Flutter app
 ```bash

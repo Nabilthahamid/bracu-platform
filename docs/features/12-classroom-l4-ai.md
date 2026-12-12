@@ -26,7 +26,7 @@ SQL `request_*` function (login, role, class setting, consent, limit) -> queued 
 ## Study help
 Keyword retrieval over published materials and lessons of that class only. It answers only with citations and refuses with a fixed text when nothing matches.
 
-To use a local model, start the worker with `STUDY_LLM=ollama` (model from `OLLAMA_MODEL`). This changes the study helper only; grade and quiz drafts still follow `AI_PROVIDER`. With the default fake model every answer is "I could not find this", because the fake reply has no citation.
+Grade and quiz drafts can use the local model with `DRAFTS_LLM=ollama` (JSON output; `scripts/run_resume_worker.ps1` sets it). To use a local model for the study helper, start the worker with `STUDY_LLM=ollama` (model from `OLLAMA_MODEL`). This changes the study helper only; grade and quiz drafts still follow `AI_PROVIDER`. With the default fake model every answer is "I could not find this", because the fake reply has no citation.
 
 ## Tests
 pgTAP `0017_l4_ai.test.sql`; pytest `services/ai/tests/test_classroom.py` (fakes, injection cases); Flutter `test/features/classroom/ai_test.dart`.

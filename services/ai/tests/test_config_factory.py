@@ -2,7 +2,7 @@ import pytest
 from langchain_core.embeddings import DeterministicFakeEmbedding
 
 from app.config import Settings, get_settings
-from app.providers.factory import build_chat_model, build_embeddings
+from app.providers.factory import build_chat_model, build_drafts_llm, build_embeddings
 
 
 def test_defaults_are_safe():
@@ -65,3 +65,13 @@ def test_study_helper_uses_ollama_only_when_asked():
     assert type(build_study_llm(Settings(study_llm="ollama"))).__name__ == "ChatOllama"
     # grade and quiz drafts are not switched by this setting
     assert type(build_chat_model(Settings(study_llm="ollama"))).__name__ == "FakeListChatModel"
+
+
+def test_drafts_llm_follows_the_provider_by_default() -> None:
+    assert build_drafts_llm(Settings()).invoke("hi").content == "This is a fake answer."
+
+
+def test_drafts_llm_can_be_the_local_model() -> None:
+    llm = build_drafts_llm(Settings(drafts_llm="ollama", ollama_model="qwen2.5:7b"))
+    assert type(llm).__name__ == "ChatOllama"
+    assert llm.model == "qwen2.5:7b"
