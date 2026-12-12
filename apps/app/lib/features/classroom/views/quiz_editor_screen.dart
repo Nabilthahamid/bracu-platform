@@ -73,6 +73,7 @@ class _State extends ConsumerState<QuizEditorScreen> {
           TextField(key: const Key('qzInstr'), controller: _instr, maxLines: 3, decoration: InputDecoration(labelText: l.qzFieldInstr)),
           const SizedBox(height: 12),
           TextField(key: const Key('qzMinutes'), controller: _minutes, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: l.qzDuration)),
+          const SizedBox(height: 12),
           ListTile(
             key: const Key('qzOpens'),
             title: Text(l.qzOpens),
@@ -91,12 +92,14 @@ class _State extends ConsumerState<QuizEditorScreen> {
               if (d != null) setState(() => _closes = d);
             },
           ),
+          const SizedBox(height: 12),
           DropdownButtonFormField<int>(
             initialValue: _attempts,
             decoration: InputDecoration(labelText: l.qzAttemptsField),
             items: [for (var i = 1; i <= 5; i++) DropdownMenuItem(value: i, child: Text('$i'))],
             onChanged: (v) => setState(() => _attempts = v ?? 1),
           ),
+          const SizedBox(height: 12),
           SwitchListTile(key: const Key('qzShow'), title: Text(l.qzShowAnswers), value: _show, onChanged: (v) => setState(() => _show = v)),
           const Divider(),
           Text(l.qzPick, style: Theme.of(context).textTheme.titleMedium),

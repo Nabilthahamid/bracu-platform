@@ -78,6 +78,7 @@ class _ProjectFormState extends ConsumerState<_ProjectForm> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           SectionMessages(fieldError: state.fieldError, failure: state.failure),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('prTitle'),
             controller: _title,
@@ -106,6 +107,7 @@ class _ProjectFormState extends ConsumerState<_ProjectForm> {
             keyboardType: TextInputType.number,
             decoration: InputDecoration(labelText: l.pfYear),
           ),
+          const SizedBox(height: 12),
           FormActions(onSave: _save, saving: state.saving),
         ],
       ),

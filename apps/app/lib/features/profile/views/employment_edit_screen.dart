@@ -95,6 +95,7 @@ class _EmploymentFormState extends ConsumerState<_EmploymentForm> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           SectionMessages(fieldError: state.fieldError, failure: state.failure),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('jobCompany'),
             controller: _company,
@@ -140,6 +141,7 @@ class _EmploymentFormState extends ConsumerState<_EmploymentForm> {
               ),
             ],
           ),
+          const SizedBox(height: 12),
           CheckboxListTile(
             key: const Key('jobCurrent'),
             contentPadding: EdgeInsets.zero,
@@ -148,6 +150,7 @@ class _EmploymentFormState extends ConsumerState<_EmploymentForm> {
             value: _current,
             onChanged: (v) => setState(() => _current = v ?? false),
           ),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('jobDuties'),
             controller: _duties,
@@ -156,6 +159,7 @@ class _EmploymentFormState extends ConsumerState<_EmploymentForm> {
             maxLength: 500,
             decoration: InputDecoration(labelText: l.pfJobDuties),
           ),
+          const SizedBox(height: 12),
           FormActions(onSave: _save, saving: state.saving),
         ],
       ),

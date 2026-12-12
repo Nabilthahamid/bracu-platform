@@ -68,6 +68,7 @@ class _ReportDialogState extends ConsumerState<_ReportDialog> {
                       ],
                     ),
                   ),
+                  const SizedBox(height: 12),
                   TextField(
                     key: const Key('bizReportDetail'),
                     controller: _detail,

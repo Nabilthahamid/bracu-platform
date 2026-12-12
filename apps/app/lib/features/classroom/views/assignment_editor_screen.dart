@@ -113,6 +113,7 @@ class _State extends ConsumerState<AssignmentEditorScreen> {
             selected: {_kind},
             onSelectionChanged: (v) => setState(() => _kind = v.first),
           ),
+          const SizedBox(height: 12),
           SwitchListTile(value: _late, onChanged: (v) => setState(() => _late = v), title: Text(l.asgAllowLate)),
           if (_late)
             TextField(
@@ -148,6 +149,7 @@ class _State extends ConsumerState<AssignmentEditorScreen> {
           ),
           if (_rubric.isNotEmpty) Text(l.asgRubricTotal(formatPoints(d.rubricTotal), formatPoints(d.maxPoints)), key: const Key('rubricTotal')),
           AsgErrorLine(s.error),
+          const SizedBox(height: 12),
           BusyButton(key: const Key('asgSave'), label: l.asgSave, busy: s.busy, onPressed: _save),
         ],
       ),

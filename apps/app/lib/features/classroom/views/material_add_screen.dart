@@ -72,6 +72,7 @@ class _State extends ConsumerState<MaterialAddScreen> {
             maxLength: 200,
             decoration: InputDecoration(labelText: l.clsMatTitle),
           ),
+          const SizedBox(height: 12),
           SegmentedButton<MaterialKind>(
             segments: [
               ButtonSegment(value: MaterialKind.link, label: Text(l.clsMatKindLink)),
@@ -111,12 +112,15 @@ class _State extends ConsumerState<MaterialAddScreen> {
             maxLength: 80,
             decoration: InputDecoration(labelText: l.clsMatTopic),
           ),
+          const SizedBox(height: 12),
           SwitchListTile(
             value: _publish,
             onChanged: (v) => setState(() => _publish = v),
             title: Text(l.clsMatPublish),
           ),
+          const SizedBox(height: 12),
           ClassErrorLine(s.error),
+          const SizedBox(height: 12),
           BusyButton(key: const Key('matSave'), label: l.clsAddMaterial, busy: s.busy, onPressed: _save),
         ],
       ),

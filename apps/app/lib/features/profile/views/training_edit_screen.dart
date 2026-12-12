@@ -90,6 +90,7 @@ class _TrainingFormState extends ConsumerState<_TrainingForm> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           SectionMessages(fieldError: state.fieldError, failure: state.failure),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('trTitle'),
             controller: _title,

@@ -101,6 +101,7 @@ class _EducationFormState extends ConsumerState<_EducationForm> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           SectionMessages(fieldError: state.fieldError, failure: state.failure),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('eduDegree'),
             controller: _degree,
@@ -164,6 +165,7 @@ class _EducationFormState extends ConsumerState<_EducationForm> {
             enabled: !_ongoing,
             decoration: InputDecoration(labelText: l.pfEduPassingYear),
           ),
+          const SizedBox(height: 12),
           CheckboxListTile(
             key: const Key('eduOngoing'),
             contentPadding: EdgeInsets.zero,
@@ -172,6 +174,7 @@ class _EducationFormState extends ConsumerState<_EducationForm> {
             value: _ongoing,
             onChanged: (v) => setState(() => _ongoing = v ?? false),
           ),
+          const SizedBox(height: 12),
           Text(l.pfEduVerifyNote, style: Theme.of(context).textTheme.bodySmall),
           const SizedBox(height: 8),
           FormActions(onSave: _save, saving: state.saving),

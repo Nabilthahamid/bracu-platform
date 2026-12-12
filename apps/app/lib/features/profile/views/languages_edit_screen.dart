@@ -99,11 +99,13 @@ class _LanguageFormState extends ConsumerState<_LanguageForm> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           SectionMessages(fieldError: state.fieldError, failure: state.failure),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('langName'),
             controller: _name,
             decoration: InputDecoration(labelText: l.pfLangName),
           ),
+          const SizedBox(height: 12),
           _level('langRead', l.pfLangRead, _read, (v) => setState(() => _read = v)),
           _level('langWrite', l.pfLangWrite, _write, (v) => setState(() => _write = v)),
           _level('langSpeak', l.pfLangSpeak, _speak, (v) => setState(() => _speak = v)),

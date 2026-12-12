@@ -57,6 +57,7 @@ class _State extends ConsumerState<AiSettingsScreen> {
               ),
             ),
           AsgErrorLine(s.error),
+          const SizedBox(height: 12),
           SwitchListTile(
             key: const Key('aiGradingSwitch'),
             title: Text(l.aiGrading),
@@ -64,6 +65,7 @@ class _State extends ConsumerState<AiSettingsScreen> {
             value: v.grading,
             onChanged: s.busy ? null : (x) => ctl.change(v.copyWith(grading: x)),
           ),
+          const SizedBox(height: 12),
           SwitchListTile(
             key: const Key('aiQuizSwitch'),
             title: Text(l.aiQuizOpt),
@@ -71,6 +73,7 @@ class _State extends ConsumerState<AiSettingsScreen> {
             value: v.quiz,
             onChanged: s.busy ? null : (x) => ctl.change(v.copyWith(quiz: x)),
           ),
+          const SizedBox(height: 12),
           SwitchListTile(
             key: const Key('aiStudySwitch'),
             title: Text(l.aiStudyOpt),

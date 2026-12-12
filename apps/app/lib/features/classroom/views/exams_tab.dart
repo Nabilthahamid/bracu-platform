@@ -134,6 +134,7 @@ class _EditorState extends ConsumerState<ExamEditorScreen> {
         padding: const EdgeInsets.all(16),
         children: [
           TextField(key: const Key('examTitle'), controller: _title, maxLength: 200, decoration: InputDecoration(labelText: l.asgFieldTitle)),
+          const SizedBox(height: 12),
           SegmentedButton<ExamKind>(
             segments: [for (final k in ExamKind.values) ButtonSegment(value: k, label: Text(examKindLabel(l, k)))],
             selected: {_kind},
@@ -149,6 +150,7 @@ class _EditorState extends ConsumerState<ExamEditorScreen> {
             icon: const Icon(Icons.event),
             label: Text(_at == null ? l.asgPickDate : formatWhen(context, _at!)),
           ),
+          const SizedBox(height: 12),
           TextField(key: const Key('examDuration'), controller: _duration, keyboardType: TextInputType.number, decoration: InputDecoration(labelText: l.examDuration)),
           const SizedBox(height: 12),
           TextField(key: const Key('examRoom'), controller: _room, maxLength: 100, decoration: InputDecoration(labelText: l.examRoom)),
@@ -159,7 +161,9 @@ class _EditorState extends ConsumerState<ExamEditorScreen> {
             keyboardType: const TextInputType.numberWithOptions(decimal: true),
             decoration: InputDecoration(labelText: l.asgFieldMax),
           ),
+          const SizedBox(height: 12),
           AsgErrorLine(s.error),
+          const SizedBox(height: 12),
           BusyButton(
             key: const Key('examSave'),
             label: l.asgSave,

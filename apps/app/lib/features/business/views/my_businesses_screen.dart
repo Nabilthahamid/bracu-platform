@@ -166,6 +166,7 @@ class _MyBusinessesScreenState extends ConsumerState<MyBusinessesScreen> {
                                     onPressed: () =>
                                         context.go('/business/edit', extra: b),
                                   ),
+                                  const SizedBox(height: 12),
                                   TextButton.icon(
                                     key: Key('bizHideBtn-${b.id}'),
                                     icon: Icon(
@@ -180,6 +181,7 @@ class _MyBusinessesScreenState extends ConsumerState<MyBusinessesScreen> {
                                         ? null
                                         : () => c.setHidden(b.id, !b.isHidden),
                                   ),
+                                  const SizedBox(height: 12),
                                   TextButton.icon(
                                     key: Key('bizDeleteBtn-${b.id}'),
                                     icon: const Icon(Icons.delete_outline),

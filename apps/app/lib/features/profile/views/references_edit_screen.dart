@@ -79,6 +79,7 @@ class _ReferenceFormState extends ConsumerState<_ReferenceForm> {
         children: [
           Text(l.pfRefPrivateNote, style: Theme.of(context).textTheme.bodySmall),
           SectionMessages(fieldError: state.fieldError, failure: state.failure),
+          const SizedBox(height: 12),
           TextField(
             key: const Key('refName'),
             controller: _name,
@@ -108,6 +109,7 @@ class _ReferenceFormState extends ConsumerState<_ReferenceForm> {
             controller: _contact,
             decoration: InputDecoration(labelText: l.pfRefContact),
           ),
+          const SizedBox(height: 12),
           FormActions(onSave: _save, saving: state.saving),
         ],
       ),
