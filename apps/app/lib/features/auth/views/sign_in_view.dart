@@ -2,7 +2,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../core/widgets/brand_widgets.dart';
-import '../../../core/widgets/language_switch.dart';
 import '../../../l10n/app_localizations.dart';
 import '../controllers/auth_controller.dart';
 import 'auth_messages.dart';
@@ -202,8 +201,6 @@ class _SignInViewState extends ConsumerState<SignInView> {
                             _creating ? l.switchToSignIn : l.switchToCreate,
                           ),
                         ),
-                      const SizedBox(height: 16),
-                      const Center(child: LanguageSwitch()),
                     ],
                   ),
                 ),

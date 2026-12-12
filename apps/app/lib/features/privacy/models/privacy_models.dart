@@ -4,9 +4,10 @@ import '../../../core/errors.dart';
 
 part 'privacy_models.freezed.dart';
 
-/// The four separate consents named in the privacy notice.
+/// The separate consents named in the privacy notice.
 enum ConsentPurpose {
   aiProcessing('ai_processing'),
+  aiGrading('ai_grading'),
   admissionsSharing('admissions_sharing'),
   profileVisibility('profile_visibility'),
   analytics('analytics');

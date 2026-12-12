@@ -67,7 +67,7 @@ All are `SECURITY DEFINER` with `search_path = ''`. "Member" means a signed-in u
 | `referral_resume_file(id)` | the alumnus, only while open | where to sign a 60-second link |
 | `create_placement_from_referral(id)`, `verify_placement(id)`, `placement_review_queue()` | staff | only an `outcome_offer` becomes a placement; created unverified |
 
-`request_referral` rules: student role; the post is visible; the person is a candidate; the file is the student's own PDF or DOCX in `user-files` with `scan_status` `pending` or `clean` (your decision: infected is refused); no duplicate; at most 3 open requests (requested, referred, interview); message up to 500 characters.
+`request_referral` rules: student role; the post is visible; the person is a candidate; the file is the student's own PDF or DOCX in `user-files` (not scanned for viruses, migration 0032); no duplicate; at most 3 open requests (requested, referred, interview); message up to 500 characters.
 
 ## Referral move table, as built
 
@@ -112,7 +112,7 @@ The six fake test posts and their scores:
 
 ## Decisions I made (to confirm)
 
-1. Resume check accepts `pending` or `clean` (your decision). The spec said `clean` only.
+1. Resumes are not scanned for viruses (your decision, migration 0032). The spec asked for a scan.
 2. Both `ocsar_staff` and `admin` can change the posting setting (the spec says "staff" and "admin" in two places).
 3. `hold` keeps the post `pending` and in the queue and records who looked. The status list has no separate "held" value.
 4. A change to the organization also sends an approved post back to review (the spec lists title, description, link, email). The scam rules read the organization.

@@ -55,3 +55,13 @@ def test_bedrock_models_are_configured_without_network(monkeypatch):
     assert type(emb).__name__ == "BedrockEmbeddings"
     assert emb.model_id == "amazon.titan-embed-text-v2:0"
     assert emb.model_kwargs == {"dimensions": 1024}
+
+
+def test_study_helper_uses_ollama_only_when_asked():
+    from app.config import Settings
+    from app.providers.factory import build_chat_model, build_study_llm
+
+    assert type(build_study_llm(Settings())) is type(build_chat_model(Settings()))
+    assert type(build_study_llm(Settings(study_llm="ollama"))).__name__ == "ChatOllama"
+    # grade and quiz drafts are not switched by this setting
+    assert type(build_chat_model(Settings(study_llm="ollama"))).__name__ == "FakeListChatModel"

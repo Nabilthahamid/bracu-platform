@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../l10n/app_localizations.dart';
+import '../../ask_router/views/ask_alumni_card.dart';
 import '../controllers/question_detail_controller.dart';
 import '../models/answer.dart';
 import '../models/comment.dart';
@@ -205,6 +206,7 @@ class _QuestionDetailScreenState extends ConsumerState<QuestionDetailScreen> {
                 ),
               ],
             ),
+            if (q.isMine) AskAlumniCard(questionId: q.id),
             CommentSection(
               targetKind: 'question',
               targetId: q.id,

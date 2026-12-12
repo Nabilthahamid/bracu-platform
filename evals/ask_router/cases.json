@@ -1,0 +1,26 @@
+{
+  "alumni": [
+    {"alumni_id": "backend", "headline": "Backend engineer", "skills": ["Python", "PostgreSQL", "REST APIs"], "jobs": ["Software engineer at Fake Soft"], "topics": ["technical interviews"]},
+    {"alumni_id": "mobile", "headline": "Mobile app developer", "skills": ["Flutter", "Dart", "Kotlin"], "jobs": ["App developer at Fake Apps"], "topics": ["building a portfolio"]},
+    {"alumni_id": "data", "headline": "Data analyst", "skills": ["SQL", "Excel", "Power BI", "Statistics"], "jobs": ["Data analyst at Fake Bank"], "topics": ["data careers"]},
+    {"alumni_id": "ml", "headline": "Machine learning researcher", "skills": ["Machine learning", "PyTorch"], "jobs": ["Research assistant at Fake Lab"], "topics": ["PhD applications", "graduate school abroad"]},
+    {"alumni_id": "marketing", "headline": "Marketing manager", "skills": ["Digital marketing", "Branding", "SEO"], "jobs": ["Marketing manager at Fake Foods"], "topics": ["careers in marketing"]},
+    {"alumni_id": "finance", "headline": "Investment analyst", "skills": ["Accounting", "Financial modelling"], "jobs": ["Analyst at Fake Capital"], "topics": ["CFA exam", "banking jobs"]},
+    {"alumni_id": "hr", "headline": "HR and recruitment lead", "skills": ["Recruitment", "CV review"], "jobs": ["HR lead at Fake Group"], "topics": ["writing a CV", "HR interviews"]},
+    {"alumni_id": "civil", "headline": "Civil engineer", "skills": ["AutoCAD", "Structural design"], "jobs": ["Site engineer at Fake Build"], "topics": ["construction industry"]}
+  ],
+  "questions": [
+    {"title": "How do I prepare for a backend developer interview?", "expect": "backend"},
+    {"title": "What should I learn to build apps for phones?", "expect": "mobile"},
+    {"title": "I like working with numbers and dashboards, how do I start?", "expect": "data"},
+    {"title": "How can I get funding for a PhD in artificial intelligence abroad?", "expect": "ml"},
+    {"title": "How do companies grow their audience on social media?", "expect": "marketing"},
+    {"title": "Is the CFA worth it if I want to work at a bank?", "expect": "finance"},
+    {"title": "Can someone tell me what is wrong with my resume?", "expect": "hr"},
+    {"title": "What is it like to work on a building site after graduation?", "expect": "civil"},
+    {"title": "Which database should I know for server side work?", "expect": "backend"},
+    {"title": "How do I make my Flutter project impress employers?", "expect": "mobile"},
+    {"title": "What do recruiters look for in a fresh graduate?", "expect": "hr"},
+    {"title": "How should I study neural networks seriously?", "expect": "ml"}
+  ]
+}

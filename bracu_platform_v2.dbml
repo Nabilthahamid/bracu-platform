@@ -44,11 +44,11 @@ Enum opportunity_type {
   hackathon
 }
 Enum match_status {
-  suggested
   requested
   accepted
   declined
-  expired
+  cancelled
+  ended
 }
 Enum booking_kind {
   office_hour
@@ -182,15 +182,15 @@ Table users {
 
 Table roles {
   id smallint [pk, increment]
-  code varchar(30) [unique, not null, note: 'student | alumni | club_admin | ocsar_staff | admin']
+  code varchar(30) [unique, not null, note: 'student | alumni | teacher | ocsar_staff | admin']
   description varchar(255)
 }
 
 Table user_roles {
   user_id uuid [ref: > users.id]
   role_id smallint [ref: > roles.id]
-  scope_type varchar(30) [note: 'club | department | global']
-  scope_id uuid [note: 'e.g. club id for club_admin']
+  scope_type varchar(30) [note: 'department | global']
+  scope_id uuid [note: 'e.g. department id']
   granted_by uuid [ref: > users.id]
   granted_at timestamptz [default: `now()`]
   indexes {
@@ -477,7 +477,7 @@ Table mentor_matches {
   fit_score numeric(5,4)
   reasons jsonb [note: 'plain-language reasons shown to both sides']
   request_message text
-  status match_status [default: 'suggested']
+  status match_status [default: 'requested']
   created_at timestamptz [default: `now()`]
   responded_at timestamptz
   indexes {
@@ -963,7 +963,7 @@ Table announcements {
   channels notification_channel[]
   scheduled_at timestamptz
   sent_at timestamptz
-  Note: 'Only ocsar_staff and club_admin (within their scope) can create. SMS is sent only to users with the sms_announcements consent.'
+  Note: 'Only ocsar_staff can create. SMS is sent only to users with the sms_announcements consent.'
 }
 
 Table metrics_snapshots {
@@ -1009,9 +1009,8 @@ Table files {
   mime_type varchar(100)
   size_bytes bigint
   checksum varchar(64)
-  scan_status varchar(20) [default: 'pending', note: 'pending | clean | infected. Files are not served until clean.']
   created_at timestamptz [default: `now()`]
-  Note: 'All buckets are private. Files are opened only through short-lived signed links. Allowed types: pdf, docx, png, jpg. Size limit enforced on upload.'
+  Note: 'All buckets are private. Files are opened only through short-lived signed links. Allowed types: pdf, docx, png, jpg. Size limit enforced on upload. No virus scan.'
 }
 
 Table notifications {
@@ -1192,4 +1191,399 @@ TableGroup platform_core {
   content_reports
   jobs
   audit_logs
+}
+
+// ---------------------------------------------------------------------------
+// Classroom module L1 (migrations 0022, 0023). Planned, needs OCSAR approval (to confirm with OCSAR).
+// F10 owns `announcements`; the class table is `class_announcements`.
+// ---------------------------------------------------------------------------
+Table courses {
+  id uuid [pk, default: `gen_random_uuid()`]
+  code varchar(20) [unique, not null]
+  title varchar(200) [not null]
+  department_id uuid [ref: > departments.id]
+  created_by uuid [ref: > users.id]
+  is_active boolean [not null, default: true]
+  created_at timestamptz [not null, default: `now()`]
+}
+
+Table classes {
+  id uuid [pk, default: `gen_random_uuid()`]
+  course_id uuid [not null, ref: > courses.id]
+  teacher_id uuid [not null, ref: > users.id]
+  section varchar(10) [not null]
+  term varchar(20) [not null]
+  join_code varchar(8) [unique, not null, note: 'Not readable by clients; the teacher gets it from my_classes().']
+  join_enabled boolean [not null, default: true]
+  status varchar(10) [not null, default: 'active', note: 'active | archived. Changed only by archive_class().']
+  created_at timestamptz [not null, default: `now()`]
+  archived_at timestamptz
+}
+
+Table class_members {
+  class_id uuid [not null, ref: > classes.id]
+  user_id uuid [not null, ref: > users.id]
+  role varchar(10) [not null, note: 'teacher | ta | student']
+  status varchar(10) [not null, default: 'active', note: 'active | removed']
+  joined_at timestamptz [not null, default: `now()`]
+  removed_at timestamptz
+  removed_by uuid [ref: > users.id]
+  last_seen_at timestamptz [not null, default: `now()`]
+  indexes { (class_id, user_id) [pk] }
+}
+
+Table class_announcements {
+  id uuid [pk, default: `gen_random_uuid()`]
+  class_id uuid [not null, ref: > classes.id]
+  author_id uuid [not null, ref: > users.id]
+  title varchar(200) [not null]
+  body varchar(4000) [not null]
+  is_pinned boolean [not null, default: false]
+  created_at timestamptz [not null, default: `now()`]
+  edited_at timestamptz
+  deleted_at timestamptz
+}
+
+Table class_materials {
+  id uuid [pk, default: `gen_random_uuid()`]
+  class_id uuid [not null, ref: > classes.id]
+  author_id uuid [not null, ref: > users.id]
+  title varchar(200) [not null]
+  kind varchar(10) [not null, note: 'file | link | text']
+  file_id uuid [ref: > files.id]
+  url varchar(500) [note: 'https only']
+  body varchar(10000)
+  topic varchar(80)
+  is_published boolean [not null, default: false]
+  created_at timestamptz [not null, default: `now()`]
+  deleted_at timestamptz
+}
+
+Table teacher_requests {
+  id uuid [pk, default: `gen_random_uuid()`]
+  user_id uuid [not null, ref: > users.id]
+  department_id uuid [ref: > departments.id]
+  note varchar(500)
+  status varchar(10) [not null, default: 'pending', note: 'pending | approved | rejected. One pending per user.']
+  reviewed_by uuid [ref: > users.id]
+  reviewed_at timestamptz
+  reject_reason varchar(300)
+  created_at timestamptz [not null, default: `now()`]
+}
+
+Table class_join_attempts {
+  id bigint [pk, increment]
+  user_id uuid [not null, ref: > users.id]
+  attempted_at timestamptz [not null, default: `now()`]
+  Note: 'Wrong join-code tries. 10 per user per hour. No client access.'
+}
+
+TableGroup classroom_l1 {
+  courses
+  classes
+  class_members
+  class_announcements
+  class_materials
+  teacher_requests
+  class_join_attempts
+}
+
+// ---------------------------------------------------------------- Classroom L2 (migrations 0024, 0025)
+// Planned, not yet approved by OCSAR (to confirm with OCSAR). Submissions and grades are student education records (to confirm with a lawyer).
+Table assignments {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  author_id uuid [not null, ref: > users.id]
+  title varchar(200) [not null]
+  instructions varchar(6000) [not null, default: '']
+  due_at timestamptz [not null]
+  max_points numeric(6,2) [not null]
+  allow_late boolean [not null, default: false]
+  late_penalty_percent smallint [not null, default: 0]
+  allow_resubmit boolean [not null, default: false]
+  kind varchar(5) [not null, default: 'text', note: 'text | file | both']
+  status varchar(10) [not null, default: 'draft', note: 'draft | published | closed. Changed only by SQL functions.']
+  published_at timestamptz
+  created_at timestamptz [not null, default: `now()`]
+  deleted_at timestamptz
+}
+
+Table assignment_rubric_items {
+  id uuid [pk]
+  assignment_id uuid [not null, ref: > assignments.id]
+  label varchar(200) [not null]
+  max_points numeric(6,2) [not null]
+  sort_order smallint [not null, default: 0]
+}
+
+Table submissions {
+  id uuid [pk]
+  assignment_id uuid [not null, ref: > assignments.id]
+  student_id uuid [not null, ref: > users.id]
+  body varchar(10000)
+  status varchar(10) [not null, note: 'submitted | late | returned. Late is decided by the server clock.']
+  submitted_at timestamptz [not null, default: `now()`]
+  version smallint [not null, default: 1]
+  return_note varchar(500)
+  indexes { (assignment_id, student_id) [unique] }
+}
+
+Table submission_files {
+  submission_id uuid [not null, ref: > submissions.id]
+  file_id uuid [not null, ref: > files.id]
+  indexes { (submission_id, file_id) [pk] }
+}
+
+Table submission_history {
+  id uuid [pk]
+  submission_id uuid [not null, ref: > submissions.id]
+  version smallint [not null]
+  body varchar(10000)
+  status varchar(10) [not null]
+  submitted_at timestamptz [not null]
+  file_ids uuid[] [not null]
+  saved_at timestamptz [not null, default: `now()`]
+}
+
+Table grades {
+  id uuid [pk]
+  submission_id uuid [not null, unique, ref: - submissions.id]
+  points numeric(6,2) [not null]
+  feedback varchar(3000)
+  rubric_scores jsonb
+  graded_by uuid [not null, ref: > users.id]
+  graded_at timestamptz [not null, default: `now()`]
+  is_published boolean [not null, default: false, note: 'A student sees the grade only when true.']
+  published_at timestamptz
+}
+
+Table exams {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  title varchar(200) [not null]
+  kind varchar(10) [not null, note: 'midterm | final | quiz | viva']
+  scheduled_at timestamptz [not null]
+  duration_minutes int [not null]
+  room varchar(100)
+  max_points numeric(6,2) [not null]
+  status varchar(20) [not null, default: 'scheduled', note: 'scheduled | held | scores_published']
+  created_by uuid [not null, ref: > users.id]
+  created_at timestamptz [not null, default: `now()`]
+}
+
+Table exam_scores {
+  exam_id uuid [not null, ref: > exams.id]
+  student_id uuid [not null, ref: > users.id]
+  points numeric(6,2) [not null]
+  remarks varchar(300)
+  is_published boolean [not null, default: false]
+  indexes { (exam_id, student_id) [pk] }
+}
+
+TableGroup classroom_l2 {
+  assignments
+  assignment_rubric_items
+  submissions
+  submission_files
+  submission_history
+  grades
+  exams
+  exam_scores
+}
+
+// ---------------------------------------------------------------- Classroom L3 (migrations 0026, 0027)
+// Planned, not yet approved by OCSAR (to confirm with OCSAR). Quiz answers and scores are student education records (to confirm with a lawyer).
+Table lesson_modules {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  title varchar(200) [not null]
+  sort_order smallint [not null, default: 0]
+  created_at timestamptz [not null, default: `now()`]
+  deleted_at timestamptz
+}
+
+Table lessons {
+  id uuid [pk]
+  module_id uuid [not null, ref: > lesson_modules.id]
+  class_id uuid [not null, ref: > classes.id]
+  title varchar(200) [not null]
+  kind varchar(5) [not null, note: 'text | link (https only)']
+  body varchar(20000)
+  url varchar(500)
+  is_published boolean [not null, default: false]
+  sort_order smallint [not null, default: 0]
+  created_at timestamptz [not null, default: `now()`]
+  deleted_at timestamptz
+}
+
+Table lesson_progress {
+  lesson_id uuid [not null, ref: > lessons.id]
+  student_id uuid [not null, ref: > users.id]
+  done_at timestamptz [not null, default: `now()`]
+  indexes { (lesson_id, student_id) [pk] }
+}
+
+Table quiz_questions {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  author_id uuid [not null, ref: > users.id]
+  kind varchar(10) [not null, note: 'mcq | true_false | short']
+  prompt varchar(2000) [not null]
+  options jsonb
+  correct varchar(2000) [note: 'Holds the right answer. Only the class teacher or ta can read this table.']
+  explanation varchar(1000)
+  created_at timestamptz [not null, default: `now()`]
+  deleted_at timestamptz
+}
+
+Table quizzes {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  title varchar(200) [not null]
+  instructions varchar(3000) [not null, default: '']
+  duration_minutes int [not null]
+  opens_at timestamptz [not null]
+  closes_at timestamptz [not null]
+  max_attempts smallint [not null, default: 1]
+  show_answers boolean [not null, default: false]
+  status varchar(10) [not null, default: 'draft', note: 'draft | published | closed. Changed only by SQL functions.']
+  created_by uuid [not null, ref: > users.id]
+  created_at timestamptz [not null, default: `now()`]
+  deleted_at timestamptz
+}
+
+Table quiz_items {
+  quiz_id uuid [not null, ref: > quizzes.id]
+  question_id uuid [not null, ref: > quiz_questions.id]
+  points numeric(6,2) [not null]
+  sort_order smallint [not null, default: 0]
+  indexes { (quiz_id, question_id) [pk] }
+}
+
+Table quiz_attempts {
+  id uuid [pk]
+  quiz_id uuid [not null, ref: > quizzes.id]
+  student_id uuid [not null, ref: > users.id]
+  attempt_no smallint [not null]
+  started_at timestamptz [not null, default: `now()`]
+  due_at timestamptz [not null, note: 'Set by the server: start + duration, never later than closes_at.']
+  submitted_at timestamptz
+  status varchar(12) [not null, default: 'in_progress', note: 'in_progress | submitted | graded']
+  auto_points numeric(6,2) [note: 'Not readable by clients; scores come from functions.']
+  manual_points numeric(6,2)
+  is_published boolean [not null, default: false]
+  indexes { (quiz_id, student_id, attempt_no) [unique] }
+}
+
+Table quiz_answers {
+  attempt_id uuid [not null, ref: > quiz_attempts.id]
+  question_id uuid [not null, ref: > quiz_questions.id]
+  answer varchar(4000)
+  points numeric(6,2)
+  feedback varchar(1000)
+  saved_at timestamptz [not null, default: `now()`]
+  indexes { (attempt_id, question_id) [pk] }
+}
+
+TableGroup classroom_l3 {
+  lesson_modules
+  lessons
+  lesson_progress
+  quiz_questions
+  quizzes
+  quiz_items
+  quiz_attempts
+  quiz_answers
+}
+
+Table class_ai_settings {
+  class_id uuid [pk, ref: - classes.id]
+  grading_enabled boolean [not null, default: false]
+  quiz_enabled boolean [not null, default: false]
+  study_enabled boolean [not null, default: false]
+  updated_by uuid [ref: > users.id]
+  updated_at timestamptz [not null, default: `now()`]
+}
+
+Table ai_grade_drafts {
+  id uuid [pk]
+  submission_id uuid [not null, ref: > submissions.id]
+  requested_by uuid [not null, ref: > users.id]
+  status varchar(10) [not null, default: 'queued', note: 'queued, running, ready, failed, accepted, rejected']
+  points numeric(6,2)
+  feedback varchar(3000)
+  flags "text[]" [not null]
+  created_at timestamptz [not null, default: `now()`]
+}
+
+Table ai_quiz_drafts {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  requested_by uuid [not null, ref: > users.id]
+  topic varchar(300) [not null]
+  status varchar(10) [not null, default: 'queued']
+  questions jsonb
+  created_at timestamptz [not null, default: `now()`]
+}
+
+Table ai_study_asks {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  user_id uuid [not null, ref: > users.id]
+  question varchar(500) [not null]
+  status varchar(10) [not null, default: 'queued']
+  answer varchar(4000)
+  sources jsonb
+  created_at timestamptz [not null, default: `now()`]
+}
+
+Table ai_usage {
+  id uuid [pk]
+  user_id uuid [not null, ref: > users.id]
+  class_id uuid [not null, ref: > classes.id]
+  kind varchar(10) [not null, note: 'grade, quiz, study']
+  created_at timestamptz [not null, default: `now()`]
+}
+
+TableGroup classroom_l4 {
+  class_ai_settings
+  ai_grade_drafts
+  ai_quiz_drafts
+  ai_study_asks
+  ai_usage
+}
+
+Table attendance_sessions {
+  id uuid [pk]
+  class_id uuid [not null, ref: > classes.id]
+  opened_by uuid [not null, ref: > users.id]
+  title varchar(120) [not null]
+  code varchar(5) [not null, note: 'never granted to clients']
+  opened_at timestamptz [not null, default: `now()`]
+  closes_at timestamptz [not null]
+  closed_at timestamptz
+}
+
+Table attendance_marks {
+  session_id uuid [not null, ref: > attendance_sessions.id]
+  student_id uuid [not null, ref: > users.id]
+  status varchar(10) [not null, note: 'present, late, absent, excused']
+  marked_by uuid [ref: > users.id, note: 'null: the student marked themself']
+  marked_at timestamptz [not null, default: `now()`]
+  indexes { (session_id, student_id) [pk] }
+}
+
+TableGroup classroom_l5 {
+  attendance_sessions
+  attendance_marks
+}
+
+Table ask_requests {
+  question_id uuid [pk, ref: - questions.id]
+  asker_id uuid [not null, ref: > users.id]
+  status varchar(10) [not null, default: 'queued', note: 'queued, matched, no_match, failed']
+  round_no smallint [not null, default: 1]
+  error_code varchar(60)
+  created_at timestamptz [not null, default: `now()`]
+  Note: 'F3: one row per question sent to alumni; 3 per asker per 7 days.'
 }

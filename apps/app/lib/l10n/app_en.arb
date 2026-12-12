@@ -4,9 +4,6 @@
   "homeWelcome": "Welcome",
   "homeTagline": "Connect students, alumni and OCSAR in one place.",
   "homeSignedOut": "You are signed out. Sign-in is coming in the next phase.",
-  "languageLabel": "Language",
-  "languageEnglish": "English",
-  "languageBangla": "বাংলা",
   "signIn": "Sign in",
   "createAccount": "Create account",
   "emailLabel": "BRACU email",
@@ -144,64 +141,6 @@
   "newPasswordLabel": "New password",
   "updatePasswordButton": "Update password",
   "passwordUpdated": "Password updated.",
-  "landingHeroTitle": "Your BRAC University network, in one place",
-  "landingHeroSub": "Students, alumni and OCSAR staff: verified profiles, mentoring, a Q&A forum and real opportunities. Pilot version.",
-  "landingCtaCreate": "Create account",
-  "landingCtaExplore": "Explore features",
-  "landingBrand": "BRACU Alumni & Student Platform",
-  "audienceTitle": "Pick your role to see what is in it for you",
-  "audAll": "Everyone",
-  "audStudent": "Student",
-  "audAlumni": "Alumni",
-  "audStaff": "OCSAR staff",
-  "audAllDesc": "One verified community: students find guidance, alumni give back, OCSAR sees what works.",
-  "audStudentDesc": "Find a mentor, ask alumni for a meeting, get your CV reviewed and learn from real admission results.",
-  "audAlumniDesc": "Share your experience on your terms: meet students, answer questions, post opportunities and give referrals. Pause any time.",
-  "audStaffDesc": "Verify alumni, moderate the community, post events and announcements, and see the impact in one dashboard.",
-  "featuresTitle": "What you can do",
-  "statusLive": "Available now",
-  "statusSoon": "Coming soon",
-  "featureAudiences": "Best for",
-  "feature1Title": "Verified identity and profiles",
-  "feature1Desc": "Sign up with your BRACU email or claim your alumni record. Keep your profile, education, work and skills in one place and choose who sees it.",
-  "feature2Title": "Mentor matching",
-  "feature2Desc": "Tell us your goal, such as MS abroad or a software job, and meet alumni who have done it. Mentors can set a limit and pause.",
-  "feature3Title": "Ask Router",
-  "feature3Desc": "Send one question and it goes to the right alumni for you. Fair weekly limits keep alumni from being overloaded.",
-  "feature4Title": "Opportunities and referrals",
-  "feature4Desc": "Jobs, internships and scholarships posted by verified alumni, with referral tracking. Every post is checked for scams.",
-  "feature5Title": "Career assistant",
-  "feature5Desc": "An AI helper that answers career questions using only OCSAR-approved sources, and shows you where each answer came from.",
-  "feature6Title": "Q&A forum",
-  "feature6Desc": "Ask in public or privately, even anonymously. Moderators keep it respectful.",
-  "feature7Title": "Meetings with alumni",
-  "feature7Desc": "Ask an alumnus for a meeting, agree a time together and get a notification an hour before.",
-  "feature8Title": "Resume, SOP and CV review",
-  "feature8Desc": "Upload a document and get human feedback from an alumnus. Your files stay private.",
-  "feature9Title": "Admission results",
-  "feature9Desc": "See where people were admitted and what worked, with proof checked by staff. Shared only with consent.",
-  "feature10Title": "Events, announcements and impact",
-  "feature10Desc": "Stay informed, join events and let OCSAR see what is helping people.",
-  "stepsTitle": "How it works",
-  "step1Title": "1. Sign up",
-  "step1Desc": "Use your BRACU email, or the claim code OCSAR sent to alumni.",
-  "step2Title": "2. Get verified",
-  "step2Desc": "Add your details and you are in at once. Staff check the rest by hand when needed.",
-  "step3Title": "3. Connect and grow",
-  "step3Desc": "Fill in your profile and start using the features as they open.",
-  "trustTitle": "Your data, your choice",
-  "trustBody": "We ask for four separate permissions. You can change any of them at any time, and you can ask for a copy of your data or for it to be deleted.",
-  "faqTitle": "Questions",
-  "faq1Q": "Who can join?",
-  "faq1A": "Current students and alumni of BRAC University. Students sign up with a BRACU email. Alumni use the claim code from OCSAR.",
-  "faq2Q": "Is it free?",
-  "faq2A": "Yes. There are no payments in this version.",
-  "faq3Q": "Who can see my profile?",
-  "faq3A": "Only you, unless you allow it. You choose between everyone signed in, verified BRACU members, or only you.",
-  "faq4Q": "What happens to my data?",
-  "faq4A": "It is stored securely and used only for the purposes you agree to. Read the privacy notice or ask OCSAR to delete it.",
-  "landingFooter": "Pilot version for OCSAR, BRAC University. Features open step by step.",
-  "landingCtaBottom": "Ready to join?",
   "importResumeButton": "Import from resume",
   "resumeTitle": "Import from resume",
   "resumeIntro": "Upload your resume as a PDF, a Word file (.docx) or a photo. It is read on our own server and we suggest profile fields. You review everything before anything is saved.",
@@ -724,50 +663,12 @@
   "hubOppModeration": "Review opportunities",
   "hubPlacements": "Placements",
   "hubOppSettings": "Who can post",
-  "lpNavFeatures": "Features",
-  "lpNavHow": "How it works",
-  "lpNavFaq": "FAQ",
-  "lpHeroBadge": "Pilot · BRAC University",
-  "lpTabOpps": "Opportunities",
-  "lpTabReferral": "Referrals",
-  "lpTabForum": "Q&A forum",
-  "lpTabProfile": "Profile",
-  "lpSample": "Sample data, not real people",
-  "lpTryIt": "Tap a tab to preview the app",
-  "lpFit": "Fit score",
-  "lpMockJob": "Junior backend developer",
-  "lpMockOrg": "Sample Company Ltd · Dhaka",
-  "lpMockMatch": "Matches your skills: Python, SQL",
-  "lpMockApply": "Apply",
-  "lpMockAsk": "Ask for a referral",
-  "lpStep1": "Requested",
-  "lpStep2": "Referred",
-  "lpStep3": "Interview",
-  "lpStep4": "Offer",
-  "lpMockRefTitle": "Your referral request",
-  "lpMockRefNote": "An alumna passed your CV to her team.",
-  "lpMockQuestion": "How do I prepare for a software internship interview?",
-  "lpMockAnswers": "3 answers · 1 from an alumna",
-  "lpMockName": "Fake Student",
-  "lpMockHeadline": "CSE student · Python, Flutter",
-  "lpMockStrength": "Profile strength",
-  "lpPill1": "Verified members only",
-  "lpPill2": "Staff-approved posts",
-  "lpPill3": "You choose who sees your data",
   "navHome": "Home",
   "navOpportunities": "Opportunities",
   "navForum": "Forum",
   "navReferrals": "Referrals",
   "navProfile": "Profile",
   "navDarkMode": "Dark mode",
-  "dashGreeting": "Welcome back, {name}",
-  "@dashGreeting": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
   "dashSubtitle": "Here is what is happening on your network.",
   "dashStrength": "Profile strength",
   "dashComplete": "Complete your profile",
@@ -1110,5 +1011,911 @@
   "hubBizReview": "Review business listings",
   "hubBizCats": "Business categories",
   "bizClose": "Close",
-  "bizMore": "Show more"
+  "bizMore": "Show more",
+  "hubClasses": "Classes",
+  "hubClassesSub": "Join a class or teach one",
+  "hubTeacherReview": "Review teacher requests",
+  "clsTitle": "Classes",
+  "clsJoin": "Join a class",
+  "clsTeaching": "Teaching",
+  "clsEnrolled": "Enrolled",
+  "clsCreate": "Create class",
+  "clsEmptyEnrolled": "You have not joined a class yet.",
+  "clsEmptyEnrolledMsg": "Ask your teacher for the 8-character code.",
+  "clsEmptyTeaching": "You are not teaching a class.",
+  "clsCodeHint": "8-character code",
+  "clsJoinBtn": "Join",
+  "clsJoined": "You joined the class.",
+  "clsErrInvalidCode": "That code did not work. Check it and try again.",
+  "clsErrTooMany": "Too many wrong codes. Try again in an hour.",
+  "clsErrNotAllowed": "You are not allowed to do that.",
+  "clsErrNotFound": "This class was not found.",
+  "clsErrArchived": "This class is archived and read-only.",
+  "clsErrNetwork": "No connection. Try again.",
+  "clsErrUnknown": "Something went wrong.",
+  "clsErrInvalid": "Please check what you entered.",
+  "clsErrLink": "Use a link that starts with https://",
+  "clsErrFile": "This file cannot be used. Please choose another file.",
+  "clsErrAlreadyRequested": "You already have a request waiting.",
+  "clsErrReason": "Give a reason of at least 3 characters.",
+  "clsCourseCode": "Course code (for example CSE111)",
+  "clsCourseTitle": "Course title",
+  "clsSection": "Section",
+  "clsTerm": "Term (for example Spring 2027)",
+  "clsTabAnnouncements": "Announcements",
+  "clsTabMaterials": "Materials",
+  "clsTabPeople": "People",
+  "clsNoAnnouncements": "No announcements yet.",
+  "clsNoMaterials": "No materials yet.",
+  "clsPost": "Post",
+  "clsNewAnnouncement": "New announcement",
+  "clsAnnTitle": "Title",
+  "clsAnnBody": "Message",
+  "clsPinned": "Pin to top",
+  "clsAddMaterial": "Add material",
+  "clsMatTitle": "Title",
+  "clsMatKindFile": "File",
+  "clsMatKindLink": "Link",
+  "clsMatKindText": "Text",
+  "clsMatLink": "Link (https)",
+  "clsMatText": "Text",
+  "clsMatTopic": "Topic (optional)",
+  "clsMatPublish": "Publish now",
+  "clsPickFile": "Choose a file",
+  "clsPublish": "Publish",
+  "clsUnpublish": "Hide",
+  "clsDraft": "Draft",
+  "clsOpen": "Open",
+  "clsDelete": "Delete",
+  "clsJoinCodeLabel": "Join code: {code}",
+  "@clsJoinCodeLabel": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "clsJoinOn": "Students can join with the code",
+  "clsResetCode": "New code",
+  "clsArchive": "Archive class",
+  "clsArchiveBody": "An archived class becomes read-only.",
+  "clsLeave": "Leave class",
+  "clsLeaveBody": "You can join again with the code.",
+  "clsRemove": "Remove",
+  "clsRemoveBody": "Remove {name} from the class?",
+  "@clsRemoveBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "clsRoleTeacher": "Teacher",
+  "clsRoleTa": "Teaching assistant",
+  "clsRoleStudent": "Student",
+  "clsArchivedBanner": "Archived: read-only",
+  "clsUnread": "{n} new",
+  "@clsUnread": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "clsTeacherLine": "Teacher: {name}",
+  "@clsTeacherLine": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "clsRequestTeacher": "Become a teacher",
+  "clsRequestBody": "Staff approve every teacher. Tell us a little about yourself.",
+  "clsRequestNote": "Note (optional)",
+  "clsRequestSend": "Send request",
+  "clsRequestPending": "Your request is waiting for staff.",
+  "clsRequestApproved": "Approved. You can create classes.",
+  "clsRequestRejected": "Not approved: {reason}",
+  "@clsRequestRejected": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "clsStaffTitle": "Teacher requests",
+  "clsApprove": "Approve",
+  "clsReject": "Reject",
+  "clsRejectReason": "Reason",
+  "clsNoRequests": "No requests waiting.",
+  "clsCancel": "Cancel",
+  "clsYes": "Yes",
+  "clsClose": "Close",
+  "clsTabAssignments": "Assignments",
+  "clsTabExams": "Exams",
+  "asgNew": "New assignment",
+  "asgEdit": "Edit assignment",
+  "asgEmpty": "No assignments yet.",
+  "asgDraftTag": "Draft",
+  "asgClosedTag": "Closed",
+  "asgDue": "Due {when}",
+  "@asgDue": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "asgPointsOf": "{n} points",
+  "@asgPointsOf": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "asgInstructions": "Instructions",
+  "asgRubric": "Rubric",
+  "asgAddRubric": "Add a rubric line",
+  "asgRubricLabel": "Line",
+  "asgRubricPoints": "Points",
+  "asgRubricTotal": "Rubric total {t} of {m}",
+  "@asgRubricTotal": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "asgFieldTitle": "Title",
+  "asgFieldInstr": "Instructions",
+  "asgFieldMax": "Maximum points",
+  "asgFieldDue": "Due date and time",
+  "asgPickDate": "Pick date and time",
+  "asgAllowLate": "Allow late work",
+  "asgPenalty": "Late penalty (percent)",
+  "asgResubmit": "Allow resubmitting",
+  "asgKindText": "Text answer",
+  "asgKindFile": "File upload",
+  "asgKindBoth": "Text or file",
+  "asgSave": "Save",
+  "asgPublish": "Publish",
+  "asgClose": "Close",
+  "asgDelete": "Delete",
+  "asgSubmit": "Submit",
+  "asgYourAnswer": "Your answer",
+  "asgAddFile": "Add a file",
+  "asgFilesHint": "Up to 5 files (PDF, DOCX, images, zip), 20 MB each",
+  "asgReceipt": "Submitted at {time}, version {v}",
+  "@asgReceipt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "v": {
+        "type": "int"
+      }
+    }
+  },
+  "asgReceiptLate": "Submitted late at {time}, version {v}",
+  "@asgReceiptLate": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "v": {
+        "type": "int"
+      }
+    }
+  },
+  "asgTimeLeft": "Time left: {t}",
+  "@asgTimeLeft": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "asgPastDue": "The deadline has passed",
+  "asgClosedMsg": "This assignment is closed.",
+  "asgGradeHidden": "Your grade appears here when your teacher publishes it.",
+  "asgGradeLine": "Grade: {points} of {max}",
+  "@asgGradeLine": {
+    "placeholders": {
+      "points": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "asgFeedback": "Feedback",
+  "asgReturned": "Your teacher asked you to redo this: {note}",
+  "@asgReturned": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "asgGradingTitle": "Grading",
+  "asgNoSubmission": "No submission",
+  "asgPointsField": "Points",
+  "asgSaveGrade": "Save grade",
+  "asgApplyPenalty": "Apply the late penalty",
+  "asgReturn": "Ask for a redo",
+  "asgPublishGrades": "Publish all grades",
+  "asgPublishedCount": "Grades published: {n}",
+  "@asgPublishedCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "asgPrev": "Previous",
+  "asgNext": "Next",
+  "asgSaved": "Saved",
+  "asgStatusMissing": "Missing",
+  "asgStatusSubmitted": "Submitted",
+  "asgStatusLate": "Late",
+  "asgStatusReturned": "Returned",
+  "asgGraded": "Graded",
+  "asgScanPending": "Waiting for the file scan",
+  "asgErrClosed": "This assignment is closed.",
+  "asgErrLate": "The deadline passed and late work is not allowed.",
+  "asgErrFile": "A file was rejected. Use PDF, DOCX, image or zip, up to 20 MB.",
+  "asgErrAlready": "You already submitted this.",
+  "asgErrSubmission": "Add your answer or file as the assignment asks.",
+  "asgErrPoints": "Points must be a number from 0 to the maximum.",
+  "asgErrRubric": "The rubric lines must add up to the maximum points.",
+  "asgErrDue": "Choose a due date in the future.",
+  "asgErrTitle": "Add a title.",
+  "asgErrMax": "Maximum points must be above 0.",
+  "asgErrDate": "Choose a date in the future.",
+  "asgErrDuration": "Duration must be 5 to 600 minutes.",
+  "asgErrGeneric": "Please check what you entered.",
+  "examNew": "New exam",
+  "examEdit": "Edit exam",
+  "examEmpty": "No exams yet.",
+  "examKindMidterm": "Midterm",
+  "examKindFinal": "Final",
+  "examKindQuiz": "Quiz",
+  "examKindViva": "Viva",
+  "examRoom": "Room",
+  "examDuration": "Duration (minutes)",
+  "examWhen": "Date and time",
+  "examScores": "Enter scores",
+  "examPublish": "Publish scores",
+  "examScoresPublished": "Scores published",
+  "examScoreOf": "Score (max {max})",
+  "@examScoreOf": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "gbTitle": "Gradebook",
+  "gbExport": "Export CSV",
+  "gbClassAverage": "Class average {avg}",
+  "@gbClassAverage": {
+    "placeholders": {
+      "avg": {
+        "type": "String"
+      }
+    }
+  },
+  "gbNoGrade": "Not published yet",
+  "gbStudent": "Student",
+  "upTitle": "Upcoming",
+  "upEmpty": "Nothing due in the next 30 days.",
+  "upDone": "Done",
+  "upExam": "Exam",
+  "upAssignment": "Assignment",
+  "hubUpcoming": "Upcoming",
+  "hubUpcomingSub": "Due dates and exams",
+  "clsLessons": "Lessons",
+  "clsQuizzes": "Quizzes",
+  "clsQuestionBank": "Question bank",
+  "lzTitle": "Lessons",
+  "lzEmpty": "No lessons yet.",
+  "lzAddModule": "Add module",
+  "lzModuleName": "Module name",
+  "lzAddLesson": "Add lesson",
+  "lzLessonTitle": "Lesson title",
+  "lzKindText": "Text",
+  "lzKindLink": "Link",
+  "lzBody": "Lesson text",
+  "lzUrl": "Link (https://...)",
+  "lzPublish": "Publish",
+  "lzUnpublish": "Hide",
+  "lzDraft": "Draft",
+  "lzMarkDone": "Mark as done",
+  "lzOpenLink": "Open link",
+  "lzDeleteModule": "Delete module",
+  "lzProgress": "{done} of {total} lessons done",
+  "@lzProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "qzProgress": "{done} of {total} quizzes done",
+  "@qzProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "qzTitle": "Quizzes",
+  "qzEmpty": "No quizzes yet.",
+  "qzNew": "New quiz",
+  "qzFieldTitle": "Title",
+  "qzFieldInstr": "Instructions",
+  "qzDuration": "Minutes allowed",
+  "qzOpens": "Opens",
+  "qzCloses": "Closes",
+  "qzAttemptsField": "Attempts allowed",
+  "qzShowAnswers": "Show correct answers after the quiz closes",
+  "qzPick": "Questions in this quiz",
+  "qzPointsEach": "Points",
+  "qzSaveDraft": "Save as draft",
+  "qzSavePublish": "Save and publish",
+  "qzPublish": "Publish quiz",
+  "qzClose": "Close quiz",
+  "qzDelete": "Delete quiz",
+  "qzStatusDraft": "Draft",
+  "qzStatusPublished": "Open",
+  "qzStatusClosed": "Closed",
+  "qzStart": "Start quiz",
+  "qzResume": "Continue attempt",
+  "qzNotOpenYet": "Not open now",
+  "qzOpensAt": "Opens {when}",
+  "@qzOpensAt": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "qzClosesAt": "Closes {when}",
+  "@qzClosesAt": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "qzMinutes": "{n} minutes",
+  "@qzMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "qzAttemptLine": "Attempt {n}",
+  "@qzAttemptLine": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "qzScore": "{a} / {b}",
+  "@qzScore": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "qzPending": "Waiting for your teacher",
+  "qzInProgress": "In progress",
+  "qzReview": "Review",
+  "qzTimeLeft": "Time left: {t}",
+  "@qzTimeLeft": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "qzSubmit": "Submit quiz",
+  "qzSubmitConfirm": "Submit now? You cannot change your answers afterwards.",
+  "qzSubmitted": "Submitted",
+  "qzSaveFailed": "The last answer could not be saved. Check your connection.",
+  "qzTimeUp": "Time is up. Your saved answers were submitted.",
+  "qzResultHidden": "Your result will show when your teacher publishes it.",
+  "qzTrue": "True",
+  "qzFalse": "False",
+  "qzYourAnswer": "Your answer",
+  "qzCorrectAnswer": "Correct answer",
+  "qzNeedsGrading": "Needs grading",
+  "qzSavePoints": "Save points",
+  "qzPoints": "Points",
+  "qzFeedback": "Feedback",
+  "qzPublishResults": "Publish results",
+  "qzPublishedN": "Results published to {n} students",
+  "@qzPublishedN": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "qzAttemptsList": "Attempts",
+  "qzNoAttempts": "No attempts yet.",
+  "qzBankEmpty": "No questions yet.",
+  "qzAddQuestion": "Add question",
+  "qzQKind": "Type",
+  "qzKindMcq": "Multiple choice",
+  "qzKindTf": "True or false",
+  "qzKindShort": "Short answer",
+  "qzPrompt": "Question",
+  "qzOption": "Option {n}",
+  "@qzOption": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "qzAddOption": "Add option",
+  "qzModelAnswer": "Model answer (only you see it)",
+  "qzExplanation": "Explanation (shown after the quiz, if allowed)",
+  "qzErrNotOpen": "This quiz is not open right now.",
+  "qzErrAttempts": "You have used all your attempts.",
+  "qzErrInUse": "This cannot change because students already answered.",
+  "qzErrNotPublished": "The result is not published yet.",
+  "qzErrOptions": "Give 2 to 6 options, none empty.",
+  "qzErrCorrect": "Choose the correct answer.",
+  "qzErrPrompt": "Write the question.",
+  "qzErrWindow": "The closing time must be after the opening time, and in the future.",
+  "qzErrItems": "Pick at least one question and give each some points.",
+  "qzErrLink": "The link must start with https://",
+  "upQuiz": "Quiz",
+  "clsAiHelp": "AI help",
+  "clsStudy": "Study helper",
+  "consentAiGradingTitle": "AI drafts for teachers",
+  "consentAiGradingDesc": "Lets an AI model read students' answers (without names) to suggest grades and quiz questions. You always decide.",
+  "aiTitle": "AI help for this class",
+  "aiIntro": "All three are off until you turn them on. The AI only writes drafts. You accept or reject each one.",
+  "aiGrading": "Grade drafts",
+  "aiGradingDesc": "Suggests points and feedback for a text answer. Names are never sent.",
+  "aiQuizOpt": "Question drafts",
+  "aiQuizDesc": "Drafts quiz questions. Nothing is added until you approve it.",
+  "aiStudyOpt": "Study helper for students",
+  "aiStudyDesc": "Students can ask about this class's published notes and lessons.",
+  "aiNeedConsent": "You need to give the \"AI drafts for teachers\" consent first.",
+  "aiOpenPrivacy": "Open privacy settings",
+  "aiUsageLine": "{kind}: {used} of {limit} used today",
+  "@aiUsageLine": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      },
+      "used": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "aiKindGrade": "Grade drafts",
+  "aiKindQuiz": "Question drafts",
+  "aiKindStudy": "Study questions",
+  "aiDraftBanner": "AI draft. It is only a suggestion. You decide.",
+  "aiRequestDraft": "Ask AI for a draft",
+  "aiWaiting": "The AI is working. This can take a minute.",
+  "aiRefresh": "Check again",
+  "aiAccept": "Use this grade",
+  "aiReject": "Discard draft",
+  "aiFailed": "The AI could not make a draft. Please grade it yourself.",
+  "aiFlagInjection": "This answer contains text that tries to give orders to the AI. Read it carefully.",
+  "aiFlagClamped": "The AI's points were out of range and were corrected.",
+  "aiAcceptedNote": "Saved as an unpublished grade. Students see it only after you publish.",
+  "aiDraftWithAi": "Draft with AI",
+  "aiTopic": "Topic",
+  "aiCount": "How many questions (1 to 10)",
+  "aiKindMixed": "Mixed",
+  "aiRequest": "Ask",
+  "aiQuizDraftTitle": "Question drafts",
+  "aiApprove": "Add to question bank",
+  "aiApproved": "Added",
+  "aiDiscardAll": "Discard all",
+  "aiDraftsNote": "Nothing is added until you approve a question. Check each answer yourself.",
+  "aiStudyTitle": "Study helper",
+  "aiStudyNote": "Answers come only from this class's notes and lessons. They can be wrong. Check with your teacher.",
+  "aiStudyOff": "Your teacher has not turned this on for the class.",
+  "aiYourQuestion": "Your question",
+  "aiAsk": "Ask",
+  "aiSources": "Sources",
+  "aiNoAsks": "No questions yet.",
+  "aiErrDisabled": "AI help is turned off for this class.",
+  "aiErrConsent": "This needs your consent in Privacy settings first.",
+  "aiErrLimit": "You have used today's limit. Try again tomorrow.",
+  "aiErrAlready": "There is already a draft waiting for this.",
+  "aiErrTopic": "Write a topic of 3 to 300 characters.",
+  "aiErrCount": "Choose 1 to 10 questions.",
+  "aiErrQuestion": "Write a question of 3 to 500 characters.",
+  "attTitle": "Attendance",
+  "attSessionTitle": "Session title (for example \"Week 3\")",
+  "attMinutes": "Minutes open (1 to 120)",
+  "attOpen": "Open attendance",
+  "attClose": "Close now",
+  "attCodeIs": "Tell the class this code:",
+  "attCounts": "{n} of {total} marked",
+  "@attCounts": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "attSummaryLine": "Present {p}, late {l}, excused {e}, absent {a}",
+  "@attSummaryLine": {
+    "placeholders": {
+      "p": {
+        "type": "String"
+      },
+      "l": {
+        "type": "String"
+      },
+      "e": {
+        "type": "String"
+      },
+      "a": {
+        "type": "String"
+      }
+    }
+  },
+  "attPresent": "Present",
+  "attLate": "Late",
+  "attExcused": "Excused",
+  "attAbsent": "Absent",
+  "attPending": "Not yet",
+  "attEnterCode": "Code from your teacher",
+  "attMarkMe": "Mark me present",
+  "attMarkedDone": "You are marked present.",
+  "attNone": "No sessions yet.",
+  "attErrCode": "That code is not right.",
+  "attErrOpen": "A session is already open.",
+  "attErrMinutes": "Choose 1 to 120 minutes.",
+  "progTitle": "Progress",
+  "progNote": "Only published grades are counted. Attendance counts closed sessions.",
+  "progAssignments": "Assignments handed in: {n} of {total}",
+  "@progAssignments": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "progNoGrades": "No published grades yet.",
+  "progAverage": "Average of published grades: {pct}%",
+  "@progAverage": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "progNoSessions": "No attendance sessions yet.",
+  "progAttendance": "Attendance: {n} of {total} ({pct}%)",
+  "@progAttendance": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "progLessons": "Lessons done: {n} of {total}",
+  "@progLessons": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "eotTitle": "End of term",
+  "eotBody": "This archives the class and stops its reminders. Nothing is deleted.",
+  "hubClassroomCounts": "Classroom numbers",
+  "scTitle": "Classroom numbers",
+  "scNote": "Counts only. No names and no grades. A number under 5 is hidden.",
+  "scFewer": "fewer than 5",
+  "scClassesActive": "Active classes",
+  "scClassesArchived": "Archived classes",
+  "scStudents": "Students in classes",
+  "scTeachers": "Teachers",
+  "scAssignments": "Published assignments",
+  "scQuizzes": "Published quizzes",
+  "scSessions": "Attendance sessions",
+  "homeBrand": "OCSAR · BRAC University",
+  "homeNavAbout": "About us",
+  "homeNavFaq": "Questions",
+  "homeNotices": "Notice",
+  "homeNews": "News",
+  "homeKicker": "OCSAR · BRAC UNIVERSITY",
+  "homeTitleStart": "Keep your ",
+  "homeTitleStrong": "BRACU connection",
+  "homeTitleEnd": " alive.",
+  "homeIAmAlumni": "I am an alumnus",
+  "homeIAmStudent": "I am a student",
+  "homeIntroAlumni": "We welcome all BRAC University alumni to reconnect with the university. Log in and complete your alumni profile to keep your information updated and stay connected with the BRACU alumni community.",
+  "homeIntroStudent": "Get ready for the world of work you are about to enter. Create your account and stay connected with the BRACU community from your student days onward.",
+  "homeCtaAlumni": "Complete your alumni profile",
+  "homeCtaStudent": "Create your student account",
+  "homePosterTitle": "ACTIVATE YOUR BRACU PROFILE TODAY!",
+  "homePosterSub": "Stay connected with your university.",
+  "homeEventKicker": "READY FOR SILVER JUBILEE",
+  "homeEventTitle": "RS Alumni Picnic 2027",
+  "homeEventSub": "Let's relive the memories once again",
+  "homeEventToday": "It is today!",
+  "homeEventDays": "Days to go: {days}",
+  "homeEventDetails": "Event details",
+  "homeEventBody": "Friday, 8 January 2027, 8:30 AM to 5:30 PM\nResidential Campus, Savar\nOpen to all departments, 1st to 18th Convocation attendees",
+  "homeAboutTitle": "OCSAR helps students move into their professional life",
+  "homeAboutBody": "Our objective is to prepare graduates well for the world of work they are about to enter. We are there to help whether you need to write a CV, structure a cover letter, win an internship, improve your interview technique, or gain the confidence to show your strengths to recruiters.",
+  "homeJourneyTitle": "Your journey with us",
+  "homeStep1": "Join",
+  "homeStep1Body": "Create an account with your BRAC University email.",
+  "homeStep2": "Verify",
+  "homeStep2Body": "We check that you belong to the BRACU family, so everyone knows the community is real.",
+  "homeStep3": "Connect",
+  "homeStep3Body": "Get back in touch with your university and the people who studied here.",
+  "homeStep4": "Give back",
+  "homeStep4Body": "Share your time and experience with the students coming after you.",
+  "homeFaqTitle": "Common questions",
+  "homeFaq1Q": "Who can join?",
+  "homeFaq1A": "BRAC University students, alumni and OCSAR staff.",
+  "homeFaq2Q": "Does it cost anything?",
+  "homeFaq2A": "No. There are no payments in this app.",
+  "homeFaq3Q": "Who can see my information?",
+  "homeFaq3A": "You choose what other members can see, and you can change it at any time in your privacy settings.",
+  "homeFooter": "Office of Career Services & Alumni Relations, BRAC University. Pilot version.",
+  "@homeEventDays": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "routerTitle": "Ask alumni directly",
+  "routerIntro": "The app picks up to 3 alumni whose skills fit your question and asks them to answer. Your name is not shown if you posted anonymously.",
+  "routerSend": "Send to alumni",
+  "routerLeft": "Questions you can still send this week: {n}",
+  "@routerLeft": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "routerQueued": "Looking for the right people. This can take a minute.",
+  "routerWaiting": "Sent. Alumni still to reply: {n}",
+  "@routerWaiting": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "routerAccepted": "Alumni who agreed to answer: {n}",
+  "@routerAccepted": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "routerNoMatch": "No one is free right now. Your question stays in the forum.",
+  "routerFailed": "Something went wrong while looking. Your question stays in the forum.",
+  "routerRefresh": "Check again",
+  "routerOpenPrivacy": "Open privacy settings",
+  "routerInboxTitle": "Questions for you",
+  "routerInboxSub": "Students who need your advice",
+  "routerMentoring": "Send me student questions",
+  "routerMentoringSub": "Matched to your skills and work. AI is used to match.",
+  "routerPause": "Pause for now",
+  "routerWeekly": "At most {n} questions a week",
+  "@routerWeekly": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "routerNeedConsent": "Give the AI processing consent to receive questions.",
+  "routerEmpty": "No questions yet.",
+  "routerHoursLeft": "Hours left to reply: {n}",
+  "@routerHoursLeft": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "routerYouAccepted": "You agreed to answer.",
+  "routerYouDeclined": "You said no.",
+  "routerExpired": "This offer has expired.",
+  "routerAccept": "I will answer",
+  "routerDecline": "Not me",
+  "routerRead": "Open question",
+  "routerErrNotAllowed": "You are not allowed to do that.",
+  "routerErrConsent": "This needs your AI processing consent in Privacy settings.",
+  "routerErrLimit": "You have used this week's limit. Try again later.",
+  "routerErrAlready": "This question was already sent.",
+  "routerErrNotOpen": "This offer is no longer open.",
+  "routerErrNetwork": "No connection. Check your internet.",
+  "routerErrUnknown": "Something went wrong. Try again.",
+  "hubxMorning": "Good morning, {name}",
+  "@hubxMorning": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hubxAfternoon": "Good afternoon, {name}",
+  "@hubxAfternoon": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hubxEvening": "Good evening, {name}",
+  "@hubxEvening": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hubxAll": "All",
+  "hubxCareer": "Career",
+  "hubxLearning": "Learning",
+  "hubxCommunity": "Community",
+  "hubxAccount": "My account",
+  "hubxStaff": "Staff",
+  "hubxSearch": "Search, for example \"class\" or \"job\"",
+  "hubxNothing": "Nothing matches. Try another word.",
+  "hubxPin": "Pin to the top",
+  "hubxUnpin": "Unpin",
+  "hubxSteps": "Next steps: {done} of 2 done",
+  "@hubxSteps": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      }
+    }
+  },
+  "hubxStepProfile": "Complete your profile",
+  "hubxStepVerify": "Get verified",
+  "hubxStepAsk": "Ask the community a question",
+  "hubMentors": "Find a mentor",
+  "hubMentorsSub": "Tell us your goal; we suggest alumni who can help",
+  "mnTitle": "Mentors",
+  "mnGoalsTitle": "Your goals",
+  "mnAddGoal": "Add a goal",
+  "mnGoalHint": "What do you want to achieve?",
+  "mnGoalType": "Type",
+  "mnTypeMsAbroad": "Master's abroad",
+  "mnTypeSoftwareJob": "Software job",
+  "mnTypeResearch": "Research",
+  "mnTypeFintech": "Fintech",
+  "mnTypeStartup": "Startup",
+  "mnTypeOther": "Other",
+  "mnGoalDate": "Target date (optional)",
+  "mnSave": "Save",
+  "mnCancel": "Cancel",
+  "mnRemoveGoal": "Remove this goal",
+  "mnNoGoals": "Add a goal to see alumni who can help.",
+  "mnSuggested": "Suggested mentors",
+  "mnNoSuggestions": "No mentor fits this goal yet. Try other words, or check back as more alumni join.",
+  "mnMatch": "{n}% match",
+  "@mnMatch": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mnBatch": "Batch {year}",
+  "@mnBatch": {
+    "placeholders": {
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "mnAsk": "Ask to mentor me",
+  "mnAskTitle": "Ask {name}",
+  "@mnAskTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mnMessageHint": "Say hello and what you hope to learn (optional)",
+  "mnSend": "Send request",
+  "mnRequested": "Requested",
+  "mnYourMentor": "Your mentor",
+  "mnMyRequests": "My mentoring requests",
+  "mnNoRequests": "No requests yet.",
+  "mnStatusRequested": "Waiting",
+  "mnStatusAccepted": "Accepted",
+  "mnStatusDeclined": "Declined",
+  "mnStatusCancelled": "Withdrawn",
+  "mnStatusEnded": "Ended",
+  "mnWithdraw": "Withdraw",
+  "mnEnd": "End mentoring",
+  "mnMentorTitle": "Your mentees",
+  "mnSpots": "{taken} of {max} mentee spots used",
+  "@mnSpots": {
+    "placeholders": {
+      "taken": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "mnMentoringOff": "Mentoring is off. Turn it on so students can find you.",
+  "mnOpenSettings": "Open settings",
+  "mnIncoming": "Requests for you",
+  "mnNoIncoming": "No requests for you yet.",
+  "mnAccept": "Accept",
+  "mnDecline": "Decline",
+  "mnGoalLabel": "Goal: {goal}",
+  "@mnGoalLabel": {
+    "placeholders": {
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "mnNotForYou": "Mentor matching is for students and alumni.",
+  "mnErrFull": "You have reached your mentee limit.",
+  "mnErrGoalText": "Describe your goal in 3 to 255 characters.",
+  "mnErrGoalDate": "Pick today or a later date.",
+  "mnErrLimit": "You can have 3 active goals and 3 open mentors at a time.",
+  "mnErrDuplicate": "You already have an open request with this mentor.",
+  "mnErrCandidate": "This mentor cannot take requests right now."
 }

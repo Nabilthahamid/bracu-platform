@@ -22,6 +22,22 @@ def build_chat_model(settings: Settings) -> BaseChatModel:
     return FakeListChatModel(responses=["This is a fake answer."])
 
 
+def build_study_llm(settings: Settings) -> BaseChatModel:
+    """Model for the class study helper."""
+    if settings.study_llm == "ollama":
+        from langchain_ollama import ChatOllama
+
+        return ChatOllama(
+            model=settings.ollama_model,
+            base_url=settings.ollama_base_url,
+            temperature=0,
+            keep_alive="12h",
+            num_predict=500,
+            num_ctx=4096,
+        )
+    return build_chat_model(settings)
+
+
 def build_embeddings(settings: Settings) -> Embeddings:
     if settings.ai_provider == "bedrock":
         from langchain_aws import BedrockEmbeddings
@@ -51,3 +67,14 @@ def build_resume_llm(settings: Settings) -> BaseChatModel:
     if settings.resume_llm == "bedrock":
         return build_chat_model(settings.model_copy(update={"ai_provider": "bedrock"}))
     return FakeListChatModel(responses=["{}"])
+
+
+def build_ask_embeddings(settings: Settings) -> Embeddings:
+    """Embeddings for the Ask Router."""
+    if settings.ask_embeddings == "ollama":
+        from langchain_ollama import OllamaEmbeddings
+
+        return OllamaEmbeddings(model=settings.ollama_embedding_model, base_url=settings.ollama_base_url)
+    if settings.ask_embeddings == "bedrock":
+        return build_embeddings(settings.model_copy(update={"ai_provider": "bedrock"}))
+    return DeterministicFakeEmbedding(size=settings.embedding_dimensions)

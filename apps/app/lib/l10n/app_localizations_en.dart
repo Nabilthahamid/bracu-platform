@@ -23,15 +23,6 @@ class AppLocalizationsEn extends AppLocalizations {
       'You are signed out. Sign-in is coming in the next phase.';
 
   @override
-  String get languageLabel => 'Language';
-
-  @override
-  String get languageEnglish => 'English';
-
-  @override
-  String get languageBangla => 'বাংলা';
-
-  @override
   String get signIn => 'Sign in';
 
   @override
@@ -439,203 +430,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get passwordUpdated => 'Password updated.';
-
-  @override
-  String get landingHeroTitle => 'Your BRAC University network, in one place';
-
-  @override
-  String get landingHeroSub =>
-      'Students, alumni and OCSAR staff: verified profiles, mentoring, a Q&A forum and real opportunities. Pilot version.';
-
-  @override
-  String get landingCtaCreate => 'Create account';
-
-  @override
-  String get landingCtaExplore => 'Explore features';
-
-  @override
-  String get landingBrand => 'BRACU Alumni & Student Platform';
-
-  @override
-  String get audienceTitle => 'Pick your role to see what is in it for you';
-
-  @override
-  String get audAll => 'Everyone';
-
-  @override
-  String get audStudent => 'Student';
-
-  @override
-  String get audAlumni => 'Alumni';
-
-  @override
-  String get audStaff => 'OCSAR staff';
-
-  @override
-  String get audAllDesc =>
-      'One verified community: students find guidance, alumni give back, OCSAR sees what works.';
-
-  @override
-  String get audStudentDesc =>
-      'Find a mentor, ask alumni for a meeting, get your CV reviewed and learn from real admission results.';
-
-  @override
-  String get audAlumniDesc =>
-      'Share your experience on your terms: meet students, answer questions, post opportunities and give referrals. Pause any time.';
-
-  @override
-  String get audStaffDesc =>
-      'Verify alumni, moderate the community, post events and announcements, and see the impact in one dashboard.';
-
-  @override
-  String get featuresTitle => 'What you can do';
-
-  @override
-  String get statusLive => 'Available now';
-
-  @override
-  String get statusSoon => 'Coming soon';
-
-  @override
-  String get featureAudiences => 'Best for';
-
-  @override
-  String get feature1Title => 'Verified identity and profiles';
-
-  @override
-  String get feature1Desc =>
-      'Sign up with your BRACU email or claim your alumni record. Keep your profile, education, work and skills in one place and choose who sees it.';
-
-  @override
-  String get feature2Title => 'Mentor matching';
-
-  @override
-  String get feature2Desc =>
-      'Tell us your goal, such as MS abroad or a software job, and meet alumni who have done it. Mentors can set a limit and pause.';
-
-  @override
-  String get feature3Title => 'Ask Router';
-
-  @override
-  String get feature3Desc =>
-      'Send one question and it goes to the right alumni for you. Fair weekly limits keep alumni from being overloaded.';
-
-  @override
-  String get feature4Title => 'Opportunities and referrals';
-
-  @override
-  String get feature4Desc =>
-      'Jobs, internships and scholarships posted by verified alumni, with referral tracking. Every post is checked for scams.';
-
-  @override
-  String get feature5Title => 'Career assistant';
-
-  @override
-  String get feature5Desc =>
-      'An AI helper that answers career questions using only OCSAR-approved sources, and shows you where each answer came from.';
-
-  @override
-  String get feature6Title => 'Q&A forum';
-
-  @override
-  String get feature6Desc =>
-      'Ask in public or privately, even anonymously. Moderators keep it respectful.';
-
-  @override
-  String get feature7Title => 'Meetings with alumni';
-
-  @override
-  String get feature7Desc =>
-      'Ask an alumnus for a meeting, agree a time together and get a notification an hour before.';
-
-  @override
-  String get feature8Title => 'Resume, SOP and CV review';
-
-  @override
-  String get feature8Desc =>
-      'Upload a document and get human feedback from an alumnus. Your files stay private.';
-
-  @override
-  String get feature9Title => 'Admission results';
-
-  @override
-  String get feature9Desc =>
-      'See where people were admitted and what worked, with proof checked by staff. Shared only with consent.';
-
-  @override
-  String get feature10Title => 'Events, announcements and impact';
-
-  @override
-  String get feature10Desc =>
-      'Stay informed, join events and let OCSAR see what is helping people.';
-
-  @override
-  String get stepsTitle => 'How it works';
-
-  @override
-  String get step1Title => '1. Sign up';
-
-  @override
-  String get step1Desc =>
-      'Use your BRACU email, or the claim code OCSAR sent to alumni.';
-
-  @override
-  String get step2Title => '2. Get verified';
-
-  @override
-  String get step2Desc =>
-      'Add your details and you are in at once. Staff check the rest by hand when needed.';
-
-  @override
-  String get step3Title => '3. Connect and grow';
-
-  @override
-  String get step3Desc =>
-      'Fill in your profile and start using the features as they open.';
-
-  @override
-  String get trustTitle => 'Your data, your choice';
-
-  @override
-  String get trustBody =>
-      'We ask for four separate permissions. You can change any of them at any time, and you can ask for a copy of your data or for it to be deleted.';
-
-  @override
-  String get faqTitle => 'Questions';
-
-  @override
-  String get faq1Q => 'Who can join?';
-
-  @override
-  String get faq1A =>
-      'Current students and alumni of BRAC University. Students sign up with a BRACU email. Alumni use the claim code from OCSAR.';
-
-  @override
-  String get faq2Q => 'Is it free?';
-
-  @override
-  String get faq2A => 'Yes. There are no payments in this version.';
-
-  @override
-  String get faq3Q => 'Who can see my profile?';
-
-  @override
-  String get faq3A =>
-      'Only you, unless you allow it. You choose between everyone signed in, verified BRACU members, or only you.';
-
-  @override
-  String get faq4Q => 'What happens to my data?';
-
-  @override
-  String get faq4A =>
-      'It is stored securely and used only for the purposes you agree to. Read the privacy notice or ask OCSAR to delete it.';
-
-  @override
-  String get landingFooter =>
-      'Pilot version for OCSAR, BRAC University. Features open step by step.';
-
-  @override
-  String get landingCtaBottom => 'Ready to join?';
 
   @override
   String get importResumeButton => 'Import from resume';
@@ -1874,97 +1668,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get hubOppSettings => 'Who can post';
 
   @override
-  String get lpNavFeatures => 'Features';
-
-  @override
-  String get lpNavHow => 'How it works';
-
-  @override
-  String get lpNavFaq => 'FAQ';
-
-  @override
-  String get lpHeroBadge => 'Pilot · BRAC University';
-
-  @override
-  String get lpTabOpps => 'Opportunities';
-
-  @override
-  String get lpTabReferral => 'Referrals';
-
-  @override
-  String get lpTabForum => 'Q&A forum';
-
-  @override
-  String get lpTabProfile => 'Profile';
-
-  @override
-  String get lpSample => 'Sample data, not real people';
-
-  @override
-  String get lpTryIt => 'Tap a tab to preview the app';
-
-  @override
-  String get lpFit => 'Fit score';
-
-  @override
-  String get lpMockJob => 'Junior backend developer';
-
-  @override
-  String get lpMockOrg => 'Sample Company Ltd · Dhaka';
-
-  @override
-  String get lpMockMatch => 'Matches your skills: Python, SQL';
-
-  @override
-  String get lpMockApply => 'Apply';
-
-  @override
-  String get lpMockAsk => 'Ask for a referral';
-
-  @override
-  String get lpStep1 => 'Requested';
-
-  @override
-  String get lpStep2 => 'Referred';
-
-  @override
-  String get lpStep3 => 'Interview';
-
-  @override
-  String get lpStep4 => 'Offer';
-
-  @override
-  String get lpMockRefTitle => 'Your referral request';
-
-  @override
-  String get lpMockRefNote => 'An alumna passed your CV to her team.';
-
-  @override
-  String get lpMockQuestion =>
-      'How do I prepare for a software internship interview?';
-
-  @override
-  String get lpMockAnswers => '3 answers · 1 from an alumna';
-
-  @override
-  String get lpMockName => 'Fake Student';
-
-  @override
-  String get lpMockHeadline => 'CSE student · Python, Flutter';
-
-  @override
-  String get lpMockStrength => 'Profile strength';
-
-  @override
-  String get lpPill1 => 'Verified members only';
-
-  @override
-  String get lpPill2 => 'Staff-approved posts';
-
-  @override
-  String get lpPill3 => 'You choose who sees your data';
-
-  @override
   String get navHome => 'Home';
 
   @override
@@ -1981,11 +1684,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get navDarkMode => 'Dark mode';
-
-  @override
-  String dashGreeting(String name) {
-    return 'Welcome back, $name';
-  }
 
   @override
   String get dashSubtitle => 'Here is what is happening on your network.';
@@ -2812,4 +2510,1703 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get bizMore => 'Show more';
+
+  @override
+  String get hubClasses => 'Classes';
+
+  @override
+  String get hubClassesSub => 'Join a class or teach one';
+
+  @override
+  String get hubTeacherReview => 'Review teacher requests';
+
+  @override
+  String get clsTitle => 'Classes';
+
+  @override
+  String get clsJoin => 'Join a class';
+
+  @override
+  String get clsTeaching => 'Teaching';
+
+  @override
+  String get clsEnrolled => 'Enrolled';
+
+  @override
+  String get clsCreate => 'Create class';
+
+  @override
+  String get clsEmptyEnrolled => 'You have not joined a class yet.';
+
+  @override
+  String get clsEmptyEnrolledMsg =>
+      'Ask your teacher for the 8-character code.';
+
+  @override
+  String get clsEmptyTeaching => 'You are not teaching a class.';
+
+  @override
+  String get clsCodeHint => '8-character code';
+
+  @override
+  String get clsJoinBtn => 'Join';
+
+  @override
+  String get clsJoined => 'You joined the class.';
+
+  @override
+  String get clsErrInvalidCode =>
+      'That code did not work. Check it and try again.';
+
+  @override
+  String get clsErrTooMany => 'Too many wrong codes. Try again in an hour.';
+
+  @override
+  String get clsErrNotAllowed => 'You are not allowed to do that.';
+
+  @override
+  String get clsErrNotFound => 'This class was not found.';
+
+  @override
+  String get clsErrArchived => 'This class is archived and read-only.';
+
+  @override
+  String get clsErrNetwork => 'No connection. Try again.';
+
+  @override
+  String get clsErrUnknown => 'Something went wrong.';
+
+  @override
+  String get clsErrInvalid => 'Please check what you entered.';
+
+  @override
+  String get clsErrLink => 'Use a link that starts with https://';
+
+  @override
+  String get clsErrFile =>
+      'This file cannot be used. Please choose another file.';
+
+  @override
+  String get clsErrAlreadyRequested => 'You already have a request waiting.';
+
+  @override
+  String get clsErrReason => 'Give a reason of at least 3 characters.';
+
+  @override
+  String get clsCourseCode => 'Course code (for example CSE111)';
+
+  @override
+  String get clsCourseTitle => 'Course title';
+
+  @override
+  String get clsSection => 'Section';
+
+  @override
+  String get clsTerm => 'Term (for example Spring 2027)';
+
+  @override
+  String get clsTabAnnouncements => 'Announcements';
+
+  @override
+  String get clsTabMaterials => 'Materials';
+
+  @override
+  String get clsTabPeople => 'People';
+
+  @override
+  String get clsNoAnnouncements => 'No announcements yet.';
+
+  @override
+  String get clsNoMaterials => 'No materials yet.';
+
+  @override
+  String get clsPost => 'Post';
+
+  @override
+  String get clsNewAnnouncement => 'New announcement';
+
+  @override
+  String get clsAnnTitle => 'Title';
+
+  @override
+  String get clsAnnBody => 'Message';
+
+  @override
+  String get clsPinned => 'Pin to top';
+
+  @override
+  String get clsAddMaterial => 'Add material';
+
+  @override
+  String get clsMatTitle => 'Title';
+
+  @override
+  String get clsMatKindFile => 'File';
+
+  @override
+  String get clsMatKindLink => 'Link';
+
+  @override
+  String get clsMatKindText => 'Text';
+
+  @override
+  String get clsMatLink => 'Link (https)';
+
+  @override
+  String get clsMatText => 'Text';
+
+  @override
+  String get clsMatTopic => 'Topic (optional)';
+
+  @override
+  String get clsMatPublish => 'Publish now';
+
+  @override
+  String get clsPickFile => 'Choose a file';
+
+  @override
+  String get clsPublish => 'Publish';
+
+  @override
+  String get clsUnpublish => 'Hide';
+
+  @override
+  String get clsDraft => 'Draft';
+
+  @override
+  String get clsOpen => 'Open';
+
+  @override
+  String get clsDelete => 'Delete';
+
+  @override
+  String clsJoinCodeLabel(String code) {
+    return 'Join code: $code';
+  }
+
+  @override
+  String get clsJoinOn => 'Students can join with the code';
+
+  @override
+  String get clsResetCode => 'New code';
+
+  @override
+  String get clsArchive => 'Archive class';
+
+  @override
+  String get clsArchiveBody => 'An archived class becomes read-only.';
+
+  @override
+  String get clsLeave => 'Leave class';
+
+  @override
+  String get clsLeaveBody => 'You can join again with the code.';
+
+  @override
+  String get clsRemove => 'Remove';
+
+  @override
+  String clsRemoveBody(String name) {
+    return 'Remove $name from the class?';
+  }
+
+  @override
+  String get clsRoleTeacher => 'Teacher';
+
+  @override
+  String get clsRoleTa => 'Teaching assistant';
+
+  @override
+  String get clsRoleStudent => 'Student';
+
+  @override
+  String get clsArchivedBanner => 'Archived: read-only';
+
+  @override
+  String clsUnread(int n) {
+    return '$n new';
+  }
+
+  @override
+  String clsTeacherLine(String name) {
+    return 'Teacher: $name';
+  }
+
+  @override
+  String get clsRequestTeacher => 'Become a teacher';
+
+  @override
+  String get clsRequestBody =>
+      'Staff approve every teacher. Tell us a little about yourself.';
+
+  @override
+  String get clsRequestNote => 'Note (optional)';
+
+  @override
+  String get clsRequestSend => 'Send request';
+
+  @override
+  String get clsRequestPending => 'Your request is waiting for staff.';
+
+  @override
+  String get clsRequestApproved => 'Approved. You can create classes.';
+
+  @override
+  String clsRequestRejected(String reason) {
+    return 'Not approved: $reason';
+  }
+
+  @override
+  String get clsStaffTitle => 'Teacher requests';
+
+  @override
+  String get clsApprove => 'Approve';
+
+  @override
+  String get clsReject => 'Reject';
+
+  @override
+  String get clsRejectReason => 'Reason';
+
+  @override
+  String get clsNoRequests => 'No requests waiting.';
+
+  @override
+  String get clsCancel => 'Cancel';
+
+  @override
+  String get clsYes => 'Yes';
+
+  @override
+  String get clsClose => 'Close';
+
+  @override
+  String get clsTabAssignments => 'Assignments';
+
+  @override
+  String get clsTabExams => 'Exams';
+
+  @override
+  String get asgNew => 'New assignment';
+
+  @override
+  String get asgEdit => 'Edit assignment';
+
+  @override
+  String get asgEmpty => 'No assignments yet.';
+
+  @override
+  String get asgDraftTag => 'Draft';
+
+  @override
+  String get asgClosedTag => 'Closed';
+
+  @override
+  String asgDue(String when) {
+    return 'Due $when';
+  }
+
+  @override
+  String asgPointsOf(String n) {
+    return '$n points';
+  }
+
+  @override
+  String get asgInstructions => 'Instructions';
+
+  @override
+  String get asgRubric => 'Rubric';
+
+  @override
+  String get asgAddRubric => 'Add a rubric line';
+
+  @override
+  String get asgRubricLabel => 'Line';
+
+  @override
+  String get asgRubricPoints => 'Points';
+
+  @override
+  String asgRubricTotal(String t, String m) {
+    return 'Rubric total $t of $m';
+  }
+
+  @override
+  String get asgFieldTitle => 'Title';
+
+  @override
+  String get asgFieldInstr => 'Instructions';
+
+  @override
+  String get asgFieldMax => 'Maximum points';
+
+  @override
+  String get asgFieldDue => 'Due date and time';
+
+  @override
+  String get asgPickDate => 'Pick date and time';
+
+  @override
+  String get asgAllowLate => 'Allow late work';
+
+  @override
+  String get asgPenalty => 'Late penalty (percent)';
+
+  @override
+  String get asgResubmit => 'Allow resubmitting';
+
+  @override
+  String get asgKindText => 'Text answer';
+
+  @override
+  String get asgKindFile => 'File upload';
+
+  @override
+  String get asgKindBoth => 'Text or file';
+
+  @override
+  String get asgSave => 'Save';
+
+  @override
+  String get asgPublish => 'Publish';
+
+  @override
+  String get asgClose => 'Close';
+
+  @override
+  String get asgDelete => 'Delete';
+
+  @override
+  String get asgSubmit => 'Submit';
+
+  @override
+  String get asgYourAnswer => 'Your answer';
+
+  @override
+  String get asgAddFile => 'Add a file';
+
+  @override
+  String get asgFilesHint =>
+      'Up to 5 files (PDF, DOCX, images, zip), 20 MB each';
+
+  @override
+  String asgReceipt(String time, int v) {
+    return 'Submitted at $time, version $v';
+  }
+
+  @override
+  String asgReceiptLate(String time, int v) {
+    return 'Submitted late at $time, version $v';
+  }
+
+  @override
+  String asgTimeLeft(String t) {
+    return 'Time left: $t';
+  }
+
+  @override
+  String get asgPastDue => 'The deadline has passed';
+
+  @override
+  String get asgClosedMsg => 'This assignment is closed.';
+
+  @override
+  String get asgGradeHidden =>
+      'Your grade appears here when your teacher publishes it.';
+
+  @override
+  String asgGradeLine(String points, String max) {
+    return 'Grade: $points of $max';
+  }
+
+  @override
+  String get asgFeedback => 'Feedback';
+
+  @override
+  String asgReturned(String note) {
+    return 'Your teacher asked you to redo this: $note';
+  }
+
+  @override
+  String get asgGradingTitle => 'Grading';
+
+  @override
+  String get asgNoSubmission => 'No submission';
+
+  @override
+  String get asgPointsField => 'Points';
+
+  @override
+  String get asgSaveGrade => 'Save grade';
+
+  @override
+  String get asgApplyPenalty => 'Apply the late penalty';
+
+  @override
+  String get asgReturn => 'Ask for a redo';
+
+  @override
+  String get asgPublishGrades => 'Publish all grades';
+
+  @override
+  String asgPublishedCount(int n) {
+    return 'Grades published: $n';
+  }
+
+  @override
+  String get asgPrev => 'Previous';
+
+  @override
+  String get asgNext => 'Next';
+
+  @override
+  String get asgSaved => 'Saved';
+
+  @override
+  String get asgStatusMissing => 'Missing';
+
+  @override
+  String get asgStatusSubmitted => 'Submitted';
+
+  @override
+  String get asgStatusLate => 'Late';
+
+  @override
+  String get asgStatusReturned => 'Returned';
+
+  @override
+  String get asgGraded => 'Graded';
+
+  @override
+  String get asgScanPending => 'Waiting for the file scan';
+
+  @override
+  String get asgErrClosed => 'This assignment is closed.';
+
+  @override
+  String get asgErrLate => 'The deadline passed and late work is not allowed.';
+
+  @override
+  String get asgErrFile =>
+      'A file was rejected. Use PDF, DOCX, image or zip, up to 20 MB.';
+
+  @override
+  String get asgErrAlready => 'You already submitted this.';
+
+  @override
+  String get asgErrSubmission =>
+      'Add your answer or file as the assignment asks.';
+
+  @override
+  String get asgErrPoints => 'Points must be a number from 0 to the maximum.';
+
+  @override
+  String get asgErrRubric =>
+      'The rubric lines must add up to the maximum points.';
+
+  @override
+  String get asgErrDue => 'Choose a due date in the future.';
+
+  @override
+  String get asgErrTitle => 'Add a title.';
+
+  @override
+  String get asgErrMax => 'Maximum points must be above 0.';
+
+  @override
+  String get asgErrDate => 'Choose a date in the future.';
+
+  @override
+  String get asgErrDuration => 'Duration must be 5 to 600 minutes.';
+
+  @override
+  String get asgErrGeneric => 'Please check what you entered.';
+
+  @override
+  String get examNew => 'New exam';
+
+  @override
+  String get examEdit => 'Edit exam';
+
+  @override
+  String get examEmpty => 'No exams yet.';
+
+  @override
+  String get examKindMidterm => 'Midterm';
+
+  @override
+  String get examKindFinal => 'Final';
+
+  @override
+  String get examKindQuiz => 'Quiz';
+
+  @override
+  String get examKindViva => 'Viva';
+
+  @override
+  String get examRoom => 'Room';
+
+  @override
+  String get examDuration => 'Duration (minutes)';
+
+  @override
+  String get examWhen => 'Date and time';
+
+  @override
+  String get examScores => 'Enter scores';
+
+  @override
+  String get examPublish => 'Publish scores';
+
+  @override
+  String get examScoresPublished => 'Scores published';
+
+  @override
+  String examScoreOf(String max) {
+    return 'Score (max $max)';
+  }
+
+  @override
+  String get gbTitle => 'Gradebook';
+
+  @override
+  String get gbExport => 'Export CSV';
+
+  @override
+  String gbClassAverage(String avg) {
+    return 'Class average $avg';
+  }
+
+  @override
+  String get gbNoGrade => 'Not published yet';
+
+  @override
+  String get gbStudent => 'Student';
+
+  @override
+  String get upTitle => 'Upcoming';
+
+  @override
+  String get upEmpty => 'Nothing due in the next 30 days.';
+
+  @override
+  String get upDone => 'Done';
+
+  @override
+  String get upExam => 'Exam';
+
+  @override
+  String get upAssignment => 'Assignment';
+
+  @override
+  String get hubUpcoming => 'Upcoming';
+
+  @override
+  String get hubUpcomingSub => 'Due dates and exams';
+
+  @override
+  String get clsLessons => 'Lessons';
+
+  @override
+  String get clsQuizzes => 'Quizzes';
+
+  @override
+  String get clsQuestionBank => 'Question bank';
+
+  @override
+  String get lzTitle => 'Lessons';
+
+  @override
+  String get lzEmpty => 'No lessons yet.';
+
+  @override
+  String get lzAddModule => 'Add module';
+
+  @override
+  String get lzModuleName => 'Module name';
+
+  @override
+  String get lzAddLesson => 'Add lesson';
+
+  @override
+  String get lzLessonTitle => 'Lesson title';
+
+  @override
+  String get lzKindText => 'Text';
+
+  @override
+  String get lzKindLink => 'Link';
+
+  @override
+  String get lzBody => 'Lesson text';
+
+  @override
+  String get lzUrl => 'Link (https://...)';
+
+  @override
+  String get lzPublish => 'Publish';
+
+  @override
+  String get lzUnpublish => 'Hide';
+
+  @override
+  String get lzDraft => 'Draft';
+
+  @override
+  String get lzMarkDone => 'Mark as done';
+
+  @override
+  String get lzOpenLink => 'Open link';
+
+  @override
+  String get lzDeleteModule => 'Delete module';
+
+  @override
+  String lzProgress(String done, String total) {
+    return '$done of $total lessons done';
+  }
+
+  @override
+  String qzProgress(String done, String total) {
+    return '$done of $total quizzes done';
+  }
+
+  @override
+  String get qzTitle => 'Quizzes';
+
+  @override
+  String get qzEmpty => 'No quizzes yet.';
+
+  @override
+  String get qzNew => 'New quiz';
+
+  @override
+  String get qzFieldTitle => 'Title';
+
+  @override
+  String get qzFieldInstr => 'Instructions';
+
+  @override
+  String get qzDuration => 'Minutes allowed';
+
+  @override
+  String get qzOpens => 'Opens';
+
+  @override
+  String get qzCloses => 'Closes';
+
+  @override
+  String get qzAttemptsField => 'Attempts allowed';
+
+  @override
+  String get qzShowAnswers => 'Show correct answers after the quiz closes';
+
+  @override
+  String get qzPick => 'Questions in this quiz';
+
+  @override
+  String get qzPointsEach => 'Points';
+
+  @override
+  String get qzSaveDraft => 'Save as draft';
+
+  @override
+  String get qzSavePublish => 'Save and publish';
+
+  @override
+  String get qzPublish => 'Publish quiz';
+
+  @override
+  String get qzClose => 'Close quiz';
+
+  @override
+  String get qzDelete => 'Delete quiz';
+
+  @override
+  String get qzStatusDraft => 'Draft';
+
+  @override
+  String get qzStatusPublished => 'Open';
+
+  @override
+  String get qzStatusClosed => 'Closed';
+
+  @override
+  String get qzStart => 'Start quiz';
+
+  @override
+  String get qzResume => 'Continue attempt';
+
+  @override
+  String get qzNotOpenYet => 'Not open now';
+
+  @override
+  String qzOpensAt(String when) {
+    return 'Opens $when';
+  }
+
+  @override
+  String qzClosesAt(String when) {
+    return 'Closes $when';
+  }
+
+  @override
+  String qzMinutes(String n) {
+    return '$n minutes';
+  }
+
+  @override
+  String qzAttemptLine(String n) {
+    return 'Attempt $n';
+  }
+
+  @override
+  String qzScore(String a, String b) {
+    return '$a / $b';
+  }
+
+  @override
+  String get qzPending => 'Waiting for your teacher';
+
+  @override
+  String get qzInProgress => 'In progress';
+
+  @override
+  String get qzReview => 'Review';
+
+  @override
+  String qzTimeLeft(String t) {
+    return 'Time left: $t';
+  }
+
+  @override
+  String get qzSubmit => 'Submit quiz';
+
+  @override
+  String get qzSubmitConfirm =>
+      'Submit now? You cannot change your answers afterwards.';
+
+  @override
+  String get qzSubmitted => 'Submitted';
+
+  @override
+  String get qzSaveFailed =>
+      'The last answer could not be saved. Check your connection.';
+
+  @override
+  String get qzTimeUp => 'Time is up. Your saved answers were submitted.';
+
+  @override
+  String get qzResultHidden =>
+      'Your result will show when your teacher publishes it.';
+
+  @override
+  String get qzTrue => 'True';
+
+  @override
+  String get qzFalse => 'False';
+
+  @override
+  String get qzYourAnswer => 'Your answer';
+
+  @override
+  String get qzCorrectAnswer => 'Correct answer';
+
+  @override
+  String get qzNeedsGrading => 'Needs grading';
+
+  @override
+  String get qzSavePoints => 'Save points';
+
+  @override
+  String get qzPoints => 'Points';
+
+  @override
+  String get qzFeedback => 'Feedback';
+
+  @override
+  String get qzPublishResults => 'Publish results';
+
+  @override
+  String qzPublishedN(String n) {
+    return 'Results published to $n students';
+  }
+
+  @override
+  String get qzAttemptsList => 'Attempts';
+
+  @override
+  String get qzNoAttempts => 'No attempts yet.';
+
+  @override
+  String get qzBankEmpty => 'No questions yet.';
+
+  @override
+  String get qzAddQuestion => 'Add question';
+
+  @override
+  String get qzQKind => 'Type';
+
+  @override
+  String get qzKindMcq => 'Multiple choice';
+
+  @override
+  String get qzKindTf => 'True or false';
+
+  @override
+  String get qzKindShort => 'Short answer';
+
+  @override
+  String get qzPrompt => 'Question';
+
+  @override
+  String qzOption(String n) {
+    return 'Option $n';
+  }
+
+  @override
+  String get qzAddOption => 'Add option';
+
+  @override
+  String get qzModelAnswer => 'Model answer (only you see it)';
+
+  @override
+  String get qzExplanation => 'Explanation (shown after the quiz, if allowed)';
+
+  @override
+  String get qzErrNotOpen => 'This quiz is not open right now.';
+
+  @override
+  String get qzErrAttempts => 'You have used all your attempts.';
+
+  @override
+  String get qzErrInUse =>
+      'This cannot change because students already answered.';
+
+  @override
+  String get qzErrNotPublished => 'The result is not published yet.';
+
+  @override
+  String get qzErrOptions => 'Give 2 to 6 options, none empty.';
+
+  @override
+  String get qzErrCorrect => 'Choose the correct answer.';
+
+  @override
+  String get qzErrPrompt => 'Write the question.';
+
+  @override
+  String get qzErrWindow =>
+      'The closing time must be after the opening time, and in the future.';
+
+  @override
+  String get qzErrItems =>
+      'Pick at least one question and give each some points.';
+
+  @override
+  String get qzErrLink => 'The link must start with https://';
+
+  @override
+  String get upQuiz => 'Quiz';
+
+  @override
+  String get clsAiHelp => 'AI help';
+
+  @override
+  String get clsStudy => 'Study helper';
+
+  @override
+  String get consentAiGradingTitle => 'AI drafts for teachers';
+
+  @override
+  String get consentAiGradingDesc =>
+      'Lets an AI model read students\' answers (without names) to suggest grades and quiz questions. You always decide.';
+
+  @override
+  String get aiTitle => 'AI help for this class';
+
+  @override
+  String get aiIntro =>
+      'All three are off until you turn them on. The AI only writes drafts. You accept or reject each one.';
+
+  @override
+  String get aiGrading => 'Grade drafts';
+
+  @override
+  String get aiGradingDesc =>
+      'Suggests points and feedback for a text answer. Names are never sent.';
+
+  @override
+  String get aiQuizOpt => 'Question drafts';
+
+  @override
+  String get aiQuizDesc =>
+      'Drafts quiz questions. Nothing is added until you approve it.';
+
+  @override
+  String get aiStudyOpt => 'Study helper for students';
+
+  @override
+  String get aiStudyDesc =>
+      'Students can ask about this class\'s published notes and lessons.';
+
+  @override
+  String get aiNeedConsent =>
+      'You need to give the \"AI drafts for teachers\" consent first.';
+
+  @override
+  String get aiOpenPrivacy => 'Open privacy settings';
+
+  @override
+  String aiUsageLine(String kind, String used, String limit) {
+    return '$kind: $used of $limit used today';
+  }
+
+  @override
+  String get aiKindGrade => 'Grade drafts';
+
+  @override
+  String get aiKindQuiz => 'Question drafts';
+
+  @override
+  String get aiKindStudy => 'Study questions';
+
+  @override
+  String get aiDraftBanner => 'AI draft. It is only a suggestion. You decide.';
+
+  @override
+  String get aiRequestDraft => 'Ask AI for a draft';
+
+  @override
+  String get aiWaiting => 'The AI is working. This can take a minute.';
+
+  @override
+  String get aiRefresh => 'Check again';
+
+  @override
+  String get aiAccept => 'Use this grade';
+
+  @override
+  String get aiReject => 'Discard draft';
+
+  @override
+  String get aiFailed =>
+      'The AI could not make a draft. Please grade it yourself.';
+
+  @override
+  String get aiFlagInjection =>
+      'This answer contains text that tries to give orders to the AI. Read it carefully.';
+
+  @override
+  String get aiFlagClamped =>
+      'The AI\'s points were out of range and were corrected.';
+
+  @override
+  String get aiAcceptedNote =>
+      'Saved as an unpublished grade. Students see it only after you publish.';
+
+  @override
+  String get aiDraftWithAi => 'Draft with AI';
+
+  @override
+  String get aiTopic => 'Topic';
+
+  @override
+  String get aiCount => 'How many questions (1 to 10)';
+
+  @override
+  String get aiKindMixed => 'Mixed';
+
+  @override
+  String get aiRequest => 'Ask';
+
+  @override
+  String get aiQuizDraftTitle => 'Question drafts';
+
+  @override
+  String get aiApprove => 'Add to question bank';
+
+  @override
+  String get aiApproved => 'Added';
+
+  @override
+  String get aiDiscardAll => 'Discard all';
+
+  @override
+  String get aiDraftsNote =>
+      'Nothing is added until you approve a question. Check each answer yourself.';
+
+  @override
+  String get aiStudyTitle => 'Study helper';
+
+  @override
+  String get aiStudyNote =>
+      'Answers come only from this class\'s notes and lessons. They can be wrong. Check with your teacher.';
+
+  @override
+  String get aiStudyOff => 'Your teacher has not turned this on for the class.';
+
+  @override
+  String get aiYourQuestion => 'Your question';
+
+  @override
+  String get aiAsk => 'Ask';
+
+  @override
+  String get aiSources => 'Sources';
+
+  @override
+  String get aiNoAsks => 'No questions yet.';
+
+  @override
+  String get aiErrDisabled => 'AI help is turned off for this class.';
+
+  @override
+  String get aiErrConsent =>
+      'This needs your consent in Privacy settings first.';
+
+  @override
+  String get aiErrLimit => 'You have used today\'s limit. Try again tomorrow.';
+
+  @override
+  String get aiErrAlready => 'There is already a draft waiting for this.';
+
+  @override
+  String get aiErrTopic => 'Write a topic of 3 to 300 characters.';
+
+  @override
+  String get aiErrCount => 'Choose 1 to 10 questions.';
+
+  @override
+  String get aiErrQuestion => 'Write a question of 3 to 500 characters.';
+
+  @override
+  String get attTitle => 'Attendance';
+
+  @override
+  String get attSessionTitle => 'Session title (for example \"Week 3\")';
+
+  @override
+  String get attMinutes => 'Minutes open (1 to 120)';
+
+  @override
+  String get attOpen => 'Open attendance';
+
+  @override
+  String get attClose => 'Close now';
+
+  @override
+  String get attCodeIs => 'Tell the class this code:';
+
+  @override
+  String attCounts(String n, String total) {
+    return '$n of $total marked';
+  }
+
+  @override
+  String attSummaryLine(String p, String l, String e, String a) {
+    return 'Present $p, late $l, excused $e, absent $a';
+  }
+
+  @override
+  String get attPresent => 'Present';
+
+  @override
+  String get attLate => 'Late';
+
+  @override
+  String get attExcused => 'Excused';
+
+  @override
+  String get attAbsent => 'Absent';
+
+  @override
+  String get attPending => 'Not yet';
+
+  @override
+  String get attEnterCode => 'Code from your teacher';
+
+  @override
+  String get attMarkMe => 'Mark me present';
+
+  @override
+  String get attMarkedDone => 'You are marked present.';
+
+  @override
+  String get attNone => 'No sessions yet.';
+
+  @override
+  String get attErrCode => 'That code is not right.';
+
+  @override
+  String get attErrOpen => 'A session is already open.';
+
+  @override
+  String get attErrMinutes => 'Choose 1 to 120 minutes.';
+
+  @override
+  String get progTitle => 'Progress';
+
+  @override
+  String get progNote =>
+      'Only published grades are counted. Attendance counts closed sessions.';
+
+  @override
+  String progAssignments(String n, String total) {
+    return 'Assignments handed in: $n of $total';
+  }
+
+  @override
+  String get progNoGrades => 'No published grades yet.';
+
+  @override
+  String progAverage(String pct) {
+    return 'Average of published grades: $pct%';
+  }
+
+  @override
+  String get progNoSessions => 'No attendance sessions yet.';
+
+  @override
+  String progAttendance(String n, String total, String pct) {
+    return 'Attendance: $n of $total ($pct%)';
+  }
+
+  @override
+  String progLessons(String n, String total) {
+    return 'Lessons done: $n of $total';
+  }
+
+  @override
+  String get eotTitle => 'End of term';
+
+  @override
+  String get eotBody =>
+      'This archives the class and stops its reminders. Nothing is deleted.';
+
+  @override
+  String get hubClassroomCounts => 'Classroom numbers';
+
+  @override
+  String get scTitle => 'Classroom numbers';
+
+  @override
+  String get scNote =>
+      'Counts only. No names and no grades. A number under 5 is hidden.';
+
+  @override
+  String get scFewer => 'fewer than 5';
+
+  @override
+  String get scClassesActive => 'Active classes';
+
+  @override
+  String get scClassesArchived => 'Archived classes';
+
+  @override
+  String get scStudents => 'Students in classes';
+
+  @override
+  String get scTeachers => 'Teachers';
+
+  @override
+  String get scAssignments => 'Published assignments';
+
+  @override
+  String get scQuizzes => 'Published quizzes';
+
+  @override
+  String get scSessions => 'Attendance sessions';
+
+  @override
+  String get homeBrand => 'OCSAR · BRAC University';
+
+  @override
+  String get homeNavAbout => 'About us';
+
+  @override
+  String get homeNavFaq => 'Questions';
+
+  @override
+  String get homeNotices => 'Notice';
+
+  @override
+  String get homeNews => 'News';
+
+  @override
+  String get homeKicker => 'OCSAR · BRAC UNIVERSITY';
+
+  @override
+  String get homeTitleStart => 'Keep your ';
+
+  @override
+  String get homeTitleStrong => 'BRACU connection';
+
+  @override
+  String get homeTitleEnd => ' alive.';
+
+  @override
+  String get homeIAmAlumni => 'I am an alumnus';
+
+  @override
+  String get homeIAmStudent => 'I am a student';
+
+  @override
+  String get homeIntroAlumni =>
+      'We welcome all BRAC University alumni to reconnect with the university. Log in and complete your alumni profile to keep your information updated and stay connected with the BRACU alumni community.';
+
+  @override
+  String get homeIntroStudent =>
+      'Get ready for the world of work you are about to enter. Create your account and stay connected with the BRACU community from your student days onward.';
+
+  @override
+  String get homeCtaAlumni => 'Complete your alumni profile';
+
+  @override
+  String get homeCtaStudent => 'Create your student account';
+
+  @override
+  String get homePosterTitle => 'ACTIVATE YOUR BRACU PROFILE TODAY!';
+
+  @override
+  String get homePosterSub => 'Stay connected with your university.';
+
+  @override
+  String get homeEventKicker => 'READY FOR SILVER JUBILEE';
+
+  @override
+  String get homeEventTitle => 'RS Alumni Picnic 2027';
+
+  @override
+  String get homeEventSub => 'Let\'s relive the memories once again';
+
+  @override
+  String get homeEventToday => 'It is today!';
+
+  @override
+  String homeEventDays(String days) {
+    return 'Days to go: $days';
+  }
+
+  @override
+  String get homeEventDetails => 'Event details';
+
+  @override
+  String get homeEventBody =>
+      'Friday, 8 January 2027, 8:30 AM to 5:30 PM\nResidential Campus, Savar\nOpen to all departments, 1st to 18th Convocation attendees';
+
+  @override
+  String get homeAboutTitle =>
+      'OCSAR helps students move into their professional life';
+
+  @override
+  String get homeAboutBody =>
+      'Our objective is to prepare graduates well for the world of work they are about to enter. We are there to help whether you need to write a CV, structure a cover letter, win an internship, improve your interview technique, or gain the confidence to show your strengths to recruiters.';
+
+  @override
+  String get homeJourneyTitle => 'Your journey with us';
+
+  @override
+  String get homeStep1 => 'Join';
+
+  @override
+  String get homeStep1Body =>
+      'Create an account with your BRAC University email.';
+
+  @override
+  String get homeStep2 => 'Verify';
+
+  @override
+  String get homeStep2Body =>
+      'We check that you belong to the BRACU family, so everyone knows the community is real.';
+
+  @override
+  String get homeStep3 => 'Connect';
+
+  @override
+  String get homeStep3Body =>
+      'Get back in touch with your university and the people who studied here.';
+
+  @override
+  String get homeStep4 => 'Give back';
+
+  @override
+  String get homeStep4Body =>
+      'Share your time and experience with the students coming after you.';
+
+  @override
+  String get homeFaqTitle => 'Common questions';
+
+  @override
+  String get homeFaq1Q => 'Who can join?';
+
+  @override
+  String get homeFaq1A => 'BRAC University students, alumni and OCSAR staff.';
+
+  @override
+  String get homeFaq2Q => 'Does it cost anything?';
+
+  @override
+  String get homeFaq2A => 'No. There are no payments in this app.';
+
+  @override
+  String get homeFaq3Q => 'Who can see my information?';
+
+  @override
+  String get homeFaq3A =>
+      'You choose what other members can see, and you can change it at any time in your privacy settings.';
+
+  @override
+  String get homeFooter =>
+      'Office of Career Services & Alumni Relations, BRAC University. Pilot version.';
+
+  @override
+  String get routerTitle => 'Ask alumni directly';
+
+  @override
+  String get routerIntro =>
+      'The app picks up to 3 alumni whose skills fit your question and asks them to answer. Your name is not shown if you posted anonymously.';
+
+  @override
+  String get routerSend => 'Send to alumni';
+
+  @override
+  String routerLeft(String n) {
+    return 'Questions you can still send this week: $n';
+  }
+
+  @override
+  String get routerQueued =>
+      'Looking for the right people. This can take a minute.';
+
+  @override
+  String routerWaiting(String n) {
+    return 'Sent. Alumni still to reply: $n';
+  }
+
+  @override
+  String routerAccepted(String n) {
+    return 'Alumni who agreed to answer: $n';
+  }
+
+  @override
+  String get routerNoMatch =>
+      'No one is free right now. Your question stays in the forum.';
+
+  @override
+  String get routerFailed =>
+      'Something went wrong while looking. Your question stays in the forum.';
+
+  @override
+  String get routerRefresh => 'Check again';
+
+  @override
+  String get routerOpenPrivacy => 'Open privacy settings';
+
+  @override
+  String get routerInboxTitle => 'Questions for you';
+
+  @override
+  String get routerInboxSub => 'Students who need your advice';
+
+  @override
+  String get routerMentoring => 'Send me student questions';
+
+  @override
+  String get routerMentoringSub =>
+      'Matched to your skills and work. AI is used to match.';
+
+  @override
+  String get routerPause => 'Pause for now';
+
+  @override
+  String routerWeekly(String n) {
+    return 'At most $n questions a week';
+  }
+
+  @override
+  String get routerNeedConsent =>
+      'Give the AI processing consent to receive questions.';
+
+  @override
+  String get routerEmpty => 'No questions yet.';
+
+  @override
+  String routerHoursLeft(String n) {
+    return 'Hours left to reply: $n';
+  }
+
+  @override
+  String get routerYouAccepted => 'You agreed to answer.';
+
+  @override
+  String get routerYouDeclined => 'You said no.';
+
+  @override
+  String get routerExpired => 'This offer has expired.';
+
+  @override
+  String get routerAccept => 'I will answer';
+
+  @override
+  String get routerDecline => 'Not me';
+
+  @override
+  String get routerRead => 'Open question';
+
+  @override
+  String get routerErrNotAllowed => 'You are not allowed to do that.';
+
+  @override
+  String get routerErrConsent =>
+      'This needs your AI processing consent in Privacy settings.';
+
+  @override
+  String get routerErrLimit =>
+      'You have used this week\'s limit. Try again later.';
+
+  @override
+  String get routerErrAlready => 'This question was already sent.';
+
+  @override
+  String get routerErrNotOpen => 'This offer is no longer open.';
+
+  @override
+  String get routerErrNetwork => 'No connection. Check your internet.';
+
+  @override
+  String get routerErrUnknown => 'Something went wrong. Try again.';
+
+  @override
+  String hubxMorning(String name) {
+    return 'Good morning, $name';
+  }
+
+  @override
+  String hubxAfternoon(String name) {
+    return 'Good afternoon, $name';
+  }
+
+  @override
+  String hubxEvening(String name) {
+    return 'Good evening, $name';
+  }
+
+  @override
+  String get hubxAll => 'All';
+
+  @override
+  String get hubxCareer => 'Career';
+
+  @override
+  String get hubxLearning => 'Learning';
+
+  @override
+  String get hubxCommunity => 'Community';
+
+  @override
+  String get hubxAccount => 'My account';
+
+  @override
+  String get hubxStaff => 'Staff';
+
+  @override
+  String get hubxSearch => 'Search, for example \"class\" or \"job\"';
+
+  @override
+  String get hubxNothing => 'Nothing matches. Try another word.';
+
+  @override
+  String get hubxPin => 'Pin to the top';
+
+  @override
+  String get hubxUnpin => 'Unpin';
+
+  @override
+  String hubxSteps(String done) {
+    return 'Next steps: $done of 2 done';
+  }
+
+  @override
+  String get hubxStepProfile => 'Complete your profile';
+
+  @override
+  String get hubxStepVerify => 'Get verified';
+
+  @override
+  String get hubxStepAsk => 'Ask the community a question';
+
+  @override
+  String get hubMentors => 'Find a mentor';
+
+  @override
+  String get hubMentorsSub =>
+      'Tell us your goal; we suggest alumni who can help';
+
+  @override
+  String get mnTitle => 'Mentors';
+
+  @override
+  String get mnGoalsTitle => 'Your goals';
+
+  @override
+  String get mnAddGoal => 'Add a goal';
+
+  @override
+  String get mnGoalHint => 'What do you want to achieve?';
+
+  @override
+  String get mnGoalType => 'Type';
+
+  @override
+  String get mnTypeMsAbroad => 'Master\'s abroad';
+
+  @override
+  String get mnTypeSoftwareJob => 'Software job';
+
+  @override
+  String get mnTypeResearch => 'Research';
+
+  @override
+  String get mnTypeFintech => 'Fintech';
+
+  @override
+  String get mnTypeStartup => 'Startup';
+
+  @override
+  String get mnTypeOther => 'Other';
+
+  @override
+  String get mnGoalDate => 'Target date (optional)';
+
+  @override
+  String get mnSave => 'Save';
+
+  @override
+  String get mnCancel => 'Cancel';
+
+  @override
+  String get mnRemoveGoal => 'Remove this goal';
+
+  @override
+  String get mnNoGoals => 'Add a goal to see alumni who can help.';
+
+  @override
+  String get mnSuggested => 'Suggested mentors';
+
+  @override
+  String get mnNoSuggestions =>
+      'No mentor fits this goal yet. Try other words, or check back as more alumni join.';
+
+  @override
+  String mnMatch(int n) {
+    return '$n% match';
+  }
+
+  @override
+  String mnBatch(int year) {
+    return 'Batch $year';
+  }
+
+  @override
+  String get mnAsk => 'Ask to mentor me';
+
+  @override
+  String mnAskTitle(String name) {
+    return 'Ask $name';
+  }
+
+  @override
+  String get mnMessageHint => 'Say hello and what you hope to learn (optional)';
+
+  @override
+  String get mnSend => 'Send request';
+
+  @override
+  String get mnRequested => 'Requested';
+
+  @override
+  String get mnYourMentor => 'Your mentor';
+
+  @override
+  String get mnMyRequests => 'My mentoring requests';
+
+  @override
+  String get mnNoRequests => 'No requests yet.';
+
+  @override
+  String get mnStatusRequested => 'Waiting';
+
+  @override
+  String get mnStatusAccepted => 'Accepted';
+
+  @override
+  String get mnStatusDeclined => 'Declined';
+
+  @override
+  String get mnStatusCancelled => 'Withdrawn';
+
+  @override
+  String get mnStatusEnded => 'Ended';
+
+  @override
+  String get mnWithdraw => 'Withdraw';
+
+  @override
+  String get mnEnd => 'End mentoring';
+
+  @override
+  String get mnMentorTitle => 'Your mentees';
+
+  @override
+  String mnSpots(int taken, int max) {
+    return '$taken of $max mentee spots used';
+  }
+
+  @override
+  String get mnMentoringOff =>
+      'Mentoring is off. Turn it on so students can find you.';
+
+  @override
+  String get mnOpenSettings => 'Open settings';
+
+  @override
+  String get mnIncoming => 'Requests for you';
+
+  @override
+  String get mnNoIncoming => 'No requests for you yet.';
+
+  @override
+  String get mnAccept => 'Accept';
+
+  @override
+  String get mnDecline => 'Decline';
+
+  @override
+  String mnGoalLabel(String goal) {
+    return 'Goal: $goal';
+  }
+
+  @override
+  String get mnNotForYou => 'Mentor matching is for students and alumni.';
+
+  @override
+  String get mnErrFull => 'You have reached your mentee limit.';
+
+  @override
+  String get mnErrGoalText => 'Describe your goal in 3 to 255 characters.';
+
+  @override
+  String get mnErrGoalDate => 'Pick today or a later date.';
+
+  @override
+  String get mnErrLimit =>
+      'You can have 3 active goals and 3 open mentors at a time.';
+
+  @override
+  String get mnErrDuplicate =>
+      'You already have an open request with this mentor.';
+
+  @override
+  String get mnErrCandidate => 'This mentor cannot take requests right now.';
 }

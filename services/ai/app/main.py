@@ -9,7 +9,7 @@ from langchain_core.language_models import BaseChatModel
 from app.config import Settings, get_settings
 from app.providers.factory import build_chat_model, build_embeddings
 from app.providers.vectorstore import InMemoryVectorStore, PgVectorStore, VectorStore
-from app.routers import admin, assistant, health
+from app.routers import admin, assistant, classroom, health
 from app.services.access import (
     ConsentStore,
     DailyLimiter,
@@ -20,6 +20,7 @@ from app.services.access import (
     StaffStore,
 )
 from app.services.graph import build_graph
+from app.workers.classroom_job import PgClassroomStore
 
 
 @dataclass
@@ -32,6 +33,7 @@ class Deps:
     staff: StaffStore
     limiter: DailyLimiter
     graph: object
+    classroom: object | None = None  # a ClassroomStore; None without a database
 
 
 def build_deps(settings: Settings) -> Deps:
@@ -52,7 +54,8 @@ def build_deps(settings: Settings) -> Deps:
         staff = InMemoryStaffStore()
     limiter = DailyLimiter(settings.ai_daily_limit)
     graph = build_graph(llm, embeddings, store, consents, limiter, settings.retrieval_top_k)
-    return Deps(settings, llm, embeddings, store, consents, staff, limiter, graph)
+    classroom = PgClassroomStore(settings.database_url) if settings.database_url else None
+    return Deps(settings, llm, embeddings, store, consents, staff, limiter, graph, classroom)
 
 
 def create_app(deps: Deps | None = None) -> FastAPI:
@@ -61,4 +64,5 @@ def create_app(deps: Deps | None = None) -> FastAPI:
     app.include_router(health.router)
     app.include_router(assistant.router)
     app.include_router(admin.router)
+    app.include_router(classroom.router)
     return app

@@ -16,14 +16,14 @@ Legend: `[x]` done and checked · `[~]` partly done · `[ ]` not started · **BL
 | P3 | Mentoring, booking, business showcase (F2 basic, F7, F11) | `[ ]` |
 | P4 | Community and opportunities (F6, F4, alumni search, events) | `[ ]` |
 | — | **PILOT GATE: decide what people really use** | `[ ]` |
-| P5 | AI plumbing and career assistant (F5) | `[ ]` AI core exists, not connected to real data |
+| P5 | AI plumbing and career assistant (F5) | CUT 2026-12-12 (AI core stays in `services/ai`, unused) |
 | P6 | AI matching and routing (F2 smart, F3) | `[ ]` |
-| P7 | Document review and admissions (F8, F9) | `[ ]` |
+| P7 | Document review and admissions (F8, F9) | CUT 2026-12-12 |
 | P8 | Impact dashboard, hardening, release (F10, launch) | `[ ]` |
 
 **Numbers today:** 16 of 60 database tables built (the DBML has 60; the brief said 58). pgTAP 53 passing · AI service 55 unit + 5 integration tests · Flutter 52 tests. 11 git commits, pushed to https://github.com/Nabilthahamid/bracu-platform (private).
 
-**What works now:** run the app, create an account with a BRACU email, confirm by email, sign in and out, switch English/Bangla. The AI service answers questions from approved sources with citations, after a login check and a consent check (tested with a fake model; real Bedrock never called).
+**What works now:** run the app, create an account with a BRACU email, confirm by email, sign in and out (English only; the Bangla UI was removed). The AI service answers questions from approved sources with citations, after a login check and a consent check (tested with a fake model; real Bedrock never called).
 
 **Open items from P1:** GitHub workflows have not run yet; password reset not built; Android and iOS not tried (no Android SDK; iOS needs a Mac); gitleaks not run; Bangla text needs a native speaker; CI for the Supabase job untested on GitHub.
 
@@ -73,7 +73,7 @@ cd apps/app && flutter analyze && flutter test && cd ../.. && bash scripts/check
 **Goal:** a safe skeleton that later phases build on.
 
 - [x] `CLAUDE.md`, repo layout, `.gitignore`, `.env.example`, license placeholder.
-- [x] Flutter app: Riverpod, go_router, supabase_flutter, freezed, secure session storage, English + Bangla, fails loudly without `--dart-define` values.
+- [x] Flutter app: Riverpod, go_router, supabase_flutter, freezed, secure session storage, English only (Bangla UI removed), fails loudly without `--dart-define` values.
 - [x] Migration 0001: users, roles, user_roles, verifications, alumni_import_batches, alumni_records, schools, departments, devices, consents, data_subject_requests, profiles, files, audit_logs, with RLS, policies, helper functions, append-only audit log.
 - [x] Migration 0002: knowledge_sources, knowledge_chunks (pgvector, 1024 dims), staff-only approval function, `match_chunks()`.
 - [x] Migration 0003: only BRACU emails can sign up, `users` row created, email confirmation activates the account and records a verification.
@@ -193,10 +193,10 @@ cd apps/app && flutter analyze && flutter test && cd ../.. && bash scripts/check
 
 **Tables (3):** document_reviews, admission_results, admission_proofs.
 
-- [ ] F8: upload resume/CV/SOP (private file, scanned), human reviewer assigned, feedback returned. AI pre-check optional and consent-gated. Review status via functions.
+- [ ] F8: upload resume/CV/SOP (private file), human reviewer assigned, feedback returned. AI pre-check optional and consent-gated. Review status via functions.
 - [ ] F9: student submits result + proof; staff verify; proof deleted after verification (ASSUMPTION 30 days); results shown only if `admissions_sharing` consent is on.
 - [ ] Proofs in a private bucket, signed links only, every staff view logged.
-- [ ] File scanning (`scan_status`) before anything is served.
+- Removed: virus scanning of uploads (owner's decision, 2026-12-11).
 
 **Done when:** pgTAP proves proofs and documents are readable only by the owner and the assigned person.
 
@@ -247,3 +247,20 @@ cd apps/app && flutter analyze && flutter test && cd ../.. && bash scripts/check
 - Run the standard checks (section 2) any time; the numbers should only go up.
 - Unanswered questions: `docs/open-questions.md`. Run instructions: `README.md`. Rules for Claude sessions: `CLAUDE.md`.
 - Start every new session by telling Claude: "Read CLAUDE.md and docs/build-plan.md, then continue with the next unchecked step of the current phase, and show a short plan first."
+
+
+---
+
+## Classroom & E-Learning module (L1 to L5), needs OCSAR approval (to confirm with OCSAR)
+
+A second product inside the app. Migrations start at 0022. Code in `apps/app/lib/features/classroom/`. One branch per phase; each phase ends with the standard checks and a report.
+
+| Phase | Goal | Status |
+|---|---|---|
+| L1 | Classes, join code, announcements, materials, teacher approval | `[x]` built, awaiting OCSAR approval |
+| L2 | Assignments, exams, grades, reminders, gradebook | `[x]` built, awaiting OCSAR approval |
+| L3 | Quizzes and lessons | `[x]` built, awaiting OCSAR approval |
+| L4 | AI drafts for grading and quiz questions (teacher accepts) | `[x]` built, awaiting OCSAR approval |
+| L5 | Reports, attendance, calendar, export, archive | `[x]` built, awaiting OCSAR approval |
+
+Name note: F10 already owns `public.announcements`; the class table is `class_announcements`.
