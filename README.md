@@ -5,21 +5,110 @@ A mobile and web app for BRAC University students, alumni and OCSAR staff. Flutt
 **Status (2026-12-12): finished and submitted.** Everything listed below is built and tested locally. Nothing has been used by real people yet, and the app has not been through an outside security or legal review.
 
 ## What it does
-7 core features, plus a business directory and a classroom module. The full list of 59 inner features is in [docs/features/00-feature-list.md](docs/features/00-feature-list.md).
 
-| | Feature |
-|---|---|
-| F1 | Verified identity and profile autofill (BRACU sign-up, alumni record claim, 11-section profile, resume import) |
-| F2 | Goal-based mentor matching (a plain SQL score, no AI) |
-| F3 | Ask Router: send one question to suitable alumni, weekly limit, alumni can pause |
-| F4 | Opportunities and referral tracking, with scam checks and verified placements |
-| F6 | Q&A forum with anonymous posts and moderation |
-| F7 | Meeting requests with time offers and reminders |
-| F10 | Events, announcements and an impact dashboard for staff |
-| F11 | Business showcase (member-listed directory) |
-| L1 to L5 | Classroom and e-learning: classes, assignments, grades, quizzes, lessons, attendance, AI drafts (off by default) |
+The app has 9 main features. Together they hold 59 inner features, listed below. One document per feature is in [docs/features/](docs/features/); the same list is in [docs/features/00-feature-list.md](docs/features/00-feature-list.md).
 
-Features that were planned and then cut by the owner (career assistant, document review, admission results) are not part of the project. Not in this version: payments, in-app chat, SMS, full calendar sync, job crawlers.
+### 1. Verified identity and profile autofill
+
+- Sign up with a BRACU email (no email confirmation step), sign in, sign out, password reset
+- Claim an alumni record and get verified (`/verify`)
+- Staff verification queue: approve or reject claims
+- Profile builder with 11 sections (personal, contact, objective, education, employment, skills, languages, projects, training, references, CV upload)
+- Resume import with autofill: upload a PDF or DOCX, a local model reads it, the person reviews and accepts each field
+- Public member profile page, shown according to the person's visibility choice
+- Privacy centre: consents (AI processing, profile visibility, analytics) and data-rights requests (copy, correct, delete, withdraw)
+- Notification bell and notification preferences (in-app)
+
+### 2. Goal-based mentor matching (plain SQL scoring, no AI)
+
+- Set up to 3 goals (topic words, department, batch)
+- Scored mentor suggestions with a plain-language reason for each
+- Request a mentor, accept, decline, cancel, end a mentoring link
+- Alumni choose to offer mentoring: topics and maximum mentees
+- Limits enforced in SQL (3 goals, 3 mentors per student, mentor capacity)
+
+### 3. Ask Router
+
+- Send one question to suitable alumni, matched by a local model
+- Weekly limit per student
+- Alumni pause switch
+- Alumni inbox: one-tap accept, anonymous asker (the alumnus never sees who asked)
+
+### 4. Opportunities and referral tracking
+
+- Post an opportunity (job, internship and more) with automatic scam checks
+- Staff moderation queue for opportunities, plus scam keyword list and posting settings
+- Search and filter opportunities with a fit score; share link
+- My posts: edit and manage
+- Request a referral from an alumnus with a resume attached
+- Referral inbox for alumni and a status timeline for both sides
+- Placement review: staff verify outcomes that OCSAR counts
+
+### 5. Q&A forum
+
+- Ask a question, optionally anonymous (author hidden by design)
+- Answer, comment, vote and accept an answer
+- Report content and staff moderation
+- Search and tags
+
+### 6. Meeting requests with time offers
+
+- Student requests a meeting with up to 3 times that suit them
+- Both sides offer times; accept, decline or withdraw; overlap blocked
+- Reminder one hour before, in-app
+
+### 7. Impact dashboard, events and announcements
+
+- Events with registration and capacity
+- Announcements
+- Impact dashboard for staff (aggregates only)
+
+### 8. Business showcase
+
+- Directory by category
+- List up to 3 businesses, edit and hide them
+- Staff approval queue and category admin
+- Report a listing; leave-the-app notice and honest click counts
+
+### 9. Classroom and e-learning (a second product inside the app)
+
+**L1 classes**
+
+- Teacher request and staff approval
+- Create a class with a join code; students join
+- Class announcements
+- Class materials
+
+**L2 assignments, exams, grades**
+
+- Assignments with due dates, rubric and late rules
+- Student submissions (text or files)
+- Grading, published only when the teacher chooses
+- Exams with hand-entered scores
+- Gradebook and CSV export
+- Upcoming deadlines and reminders
+
+**L3 quizzes and lessons**
+
+- Lesson modules with progress
+- Question bank (multiple choice, true/false, short answer)
+- Timed quizzes, auto-marked, with review
+
+**L4 AI assistance (drafts only, a teacher accepts each)**
+
+- Per-class AI settings, off by default
+- Study helper for students, answers only from the class materials, with citations
+- AI quiz question drafts
+- AI grade drafts (stays off until the owner approves real-model numbers)
+
+**L5 reports**
+
+- Attendance with a short-lived code
+- Progress report for students, teachers and a class summary
+- Staff counts with no names (small numbers hidden)
+- End of term archive
+
+Not in this version: payments, in-app chat, SMS, full calendar sync, job crawlers.
 
 ## Where to read more
 `CLAUDE.md` rules and architecture · `docs/scope.md` scope · `docs/features/` one document per feature · `docs/data-inventory.md`, `docs/threat-model.md`, `docs/privacy-notice-en.md` · `docs/open-questions.md` decisions OCSAR still has to make · `bracu_platform_v2.dbml` the schema.

@@ -8,7 +8,7 @@ Checks run at the last full run: `flutter analyze` clean, `flutter test` 529 pas
 
 **Total: 59 inner features across 9 headline features** (counted as separate things a person can do; a screen with several fields is one).
 
-1. Sign up with a BRACU email, email confirmation, sign in, sign out, password reset
+1. Sign up with a BRACU email (no email confirmation step), sign in, sign out, password reset
 2. Claim an alumni record and get verified (`/verify`)
 3. Staff verification queue: approve or reject claims
 4. Profile builder with 11 sections (personal, contact, objective, education, employment, skills, languages, projects, training, references, CV upload)
