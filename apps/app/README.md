@@ -1,13 +1,6 @@
 # BRACU Platform: Flutter app (`apps/app`)
 
-The mobile and web client for students, alumni and OCSAR staff. It talks to **Supabase** (login, data, files) and, later, to the **AI service** in `services/ai`. Project-wide rules are in `../../CLAUDE.md`; the phase plan is in `../../docs/build-plan.md`.
-
-## What works today (phase P1)
-- Signed-out home screen (English only).
-- Create account (BRACU email only), confirm by email, sign in, sign out.
-- Protected `/account` page; signed-out visitors are sent to `/sign-in`.
-- Login session kept in secure storage (Keychain / Keystore; on web the browser's storage).
-- No other feature screens yet (mentoring, forum, etc. come in P2 to P8).
+The mobile and web client for students, alumni and OCSAR staff. It talks to **Supabase** (login, data, files) and, through it and the worker in `services/ai`, to the AI features. Setup of the whole project, the feature list and check results are in the [root README](../../README.md). Project-wide rules are in `../../CLAUDE.md`.
 
 ## Requirements
 - Flutter stable (3.50 used; Dart 3.14). Check with `flutter --version`.
@@ -26,10 +19,10 @@ flutter run -d chrome --web-port=8080 `
   --dart-define=SUPABASE_PUBLISHABLE_KEY=<publishable key from `supabase status`>
 ```
 
-- **Use `--web-port=8080`.** After someone clicks the email confirmation link, Supabase sends the browser to `http://127.0.0.1:8080` (`site_url` in `supabase/config.jsonc`).
+- **Use `--web-port=8080`.** It is the `site_url` in `supabase/config.jsonc`, so password-reset links come back to it.
 - The app **refuses to start** if `SUPABASE_URL` or `SUPABASE_PUBLISHABLE_KEY` is missing, malformed, or looks like a secret key (`sb_secret_...`). Use the **publishable** key only; never the `service_role` or secret key.
-- Confirmation emails arrive in the local inbox at http://127.0.0.1:54324 (Mailpit).
-- Fake seed users (already confirmed): `student.one@example.test`, `alumna.one@example.test`, `staff.one@example.test`, password `dev-only-password`.
+- There is no email confirmation: a new account is signed in at once. Password-reset emails arrive in the local inbox at http://127.0.0.1:54324 (Mailpit).
+- Fake seed users: `student.one@example.test`, `student.two@example.test`, `alumna.one@example.test`, `staff.one@example.test`, password `dev-only-password`.
 
 ### Sign-up rules
 - Email must end in `@g.bracu.ac.bd` or `@bracu.ac.bd` (ASSUMPTION, to confirm with OCSAR).
@@ -39,25 +32,16 @@ flutter run -d chrome --web-port=8080 `
 ## Folder layout
 ```
 lib/
-  main.dart                  start-up: read config, init Supabase, run the app
-  app.dart                   MaterialApp.router, theme, locale, localisation
-  core/                      code shared by all features
-    config/app_config.dart       reads and validates --dart-define values
-    router/app_router.dart       routes and the login redirect
-    supabase/                    client provider, secure session storage
-    theme/app_theme.dart
-    widgets/language_switch.dart
-  features/
-    home/views/                  signed-out / signed-in landing screen
-    auth/
-      views/                     sign_in_view, account_view, auth_messages
-      controllers/               auth_controller, auth_validators
-      models/                    SessionUser, AuthState, AuthFailure (freezed)
-      repositories/              auth_repository (the only Supabase Auth caller)
-  l10n/                      app_en.arb (+ generated localisation code)
-test/                        mirrors lib/; helpers/ holds fakes
+  main.dart        start-up: read config, init Supabase, run the app
+  app.dart         MaterialApp.router, theme, localisation
+  core/            shared code: config, router, supabase, theme, widgets, files, links, share, errors
+  features/        one folder per feature, each with views/, controllers/, models/, repositories/
+    auth, verification, privacy, profile, resume, staff
+    mentors, ask_router, opportunities, referrals, offers
+    forum, meetings, events, business, classroom, notifications, home
+  l10n/            app_en.arb (+ generated localisation code)
+test/              mirrors lib/; helpers/ holds fakes
 ```
-Each future feature gets its own folder with `views/`, `controllers/`, `models/`, `repositories/`.
 
 ## Architecture rules (checked by `scripts/check_layers.sh`)
 Dependencies point one way: **View → Controller → Repository → Supabase / AI service**.
@@ -74,7 +58,7 @@ Dependencies point one way: **View → Controller → Repository → Supabase / 
 3. `SupabaseAuthRepository` calls Supabase Auth and turns any error into an `AuthFailure` (`mapAuthError`).
 4. The controller puts the result in `AuthState` (`user`, `busy`, `failure`, `notice`). The view shows a translated message for each `AuthFailure`.
 5. `app_router.dart` watches the signed-in user and redirects: `/account` needs a login; `/sign-in` skips ahead if you are already signed in.
-6. In the database, a trigger creates the `users` row (status `pending`); confirming the email makes it `active` and records a verification.
+6. In the database, a trigger creates the `users` row, active at once (no email confirmation).
 
 ## Languages
 - English only: `lib/l10n/app_en.arb`. Bangla was removed from the app on request.
@@ -89,25 +73,25 @@ dart run build_runner build --delete-conflicting-outputs
 ## Tests and checks
 ```
 flutter analyze
-flutter test                      # 52 tests
+flutter test
 bash ../../scripts/check_layers.sh
 ```
-- Controller tests use `test/helpers/fake_auth_repository.dart`, so no network is needed.
-- Widget tests run the whole app with a fake repository and a fake login.
+- Tests use fake repositories (`test/helpers/`), so no network is needed.
+- Optional layout checks (`PHONE_WIDTH`, `TEST_SIZE`, `LAYOUT_CHECK`) are described in the [root README](../../README.md).
 - Add a test with every change; do not skip a failing test.
 
 ## Build
 ```
 flutter build web --dart-define=SUPABASE_URL=... --dart-define=SUPABASE_PUBLISHABLE_KEY=...
+flutter build apk --dart-define=SUPABASE_URL=... --dart-define=SUPABASE_PUBLISHABLE_KEY=...
 ```
-Android and iOS builds are not set up yet (no SDK or Mac on the dev machine). Apple Developer and Google Play accounts are listed in `../../docs/accounts-checklist.md`.
+A release Android build needs an HTTPS Supabase URL, because plain http is not allowed. iOS needs a Mac.
 
 ## Troubleshooting
 | Problem | Cause and fix |
 |---|---|
 | App shows a `ConfigError` at start-up | Pass both `--dart-define` values (see above). |
-| Confirmation link opens another site or "can't connect" | The app must run on port 8080: add `--web-port=8080`. |
-| No email in Mailpit | Sign-up was refused (non-BRACU address or weak password), or the app is not running. |
-| "Email or password is wrong" for a new account | Confirm the email first (click the link in Mailpit). |
+| Password-reset link "can't connect" | The app must run on port 8080: add `--web-port=8080`. |
+| Sign-up is refused | The address is not a BRACU address, or the password is too weak. |
 | Text shows "ConfigError: A secret key was given" | You passed a `sb_secret_...` key. Use the publishable key. |
 | `AppLocalizations` not found | Run `flutter gen-l10n`. |
