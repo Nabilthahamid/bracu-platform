@@ -59,7 +59,7 @@ class _SectionListScaffoldState<T> extends ConsumerState<SectionListScaffold<T>>
           failure: state.failure,
           fieldError: null,
         ),
-        if (state.loading)
+        if (state.loading && state.items.isEmpty)
           const Center(child: CircularProgressIndicator())
         else if (state.items.isEmpty)
           Text(l.pfListEmpty, key: const Key('listEmpty'))

@@ -98,7 +98,7 @@ class _QueueState extends ConsumerState<_Queue> {
     final l = AppLocalizations.of(context);
     final state = ref.watch(moderationControllerProvider);
     final c = ref.read(moderationControllerProvider.notifier);
-    if (state.loading) return const SkeletonList();
+    if (state.loading && state.items.isEmpty) return const SkeletonList();
     return Center(
       child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: 720),

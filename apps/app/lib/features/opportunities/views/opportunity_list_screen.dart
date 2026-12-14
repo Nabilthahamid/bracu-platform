@@ -224,7 +224,7 @@ class _OpportunityListScreenState extends ConsumerState<OpportunityListScreen> {
     OpportunityListState state,
     OpportunityListController ctrl,
   ) {
-    if (state.loading) return const SkeletonList();
+    if (state.loading && state.items.isEmpty) return const SkeletonList();
     if (state.error != null && state.items.isEmpty) {
       return Center(
         child: Column(

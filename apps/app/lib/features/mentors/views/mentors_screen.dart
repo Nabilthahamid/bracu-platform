@@ -66,7 +66,7 @@ class _MentorsScreenState extends ConsumerState<MentorsScreen> {
                     ),
                   ),
                 ),
-              if (s.loading)
+              if (s.loading && s.goals.isEmpty && s.matches.isEmpty)
                 const SkeletonList(count: 3, shrinkWrap: true)
               else if (!s.asStudent && !s.asMentor)
                 EmptyState(

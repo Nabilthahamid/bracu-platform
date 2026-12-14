@@ -22,9 +22,12 @@ class MentorsController extends Notifier<MentorsState> {
       asMentor: asMentor,
     );
     try {
-      final matches = await _repo.matches();
-      final summary = asMentor ? await _repo.summary() : null;
-      final goals = asStudent ? await _repo.goals() : <Goal>[];
+      final matchesF = _repo.matches();
+      final summaryF = asMentor ? (_repo.summary()..ignore()) : null;
+      final goalsF = asStudent ? (_repo.goals()..ignore()) : null;
+      final matches = await matchesF;
+      final summary = summaryF == null ? null : await summaryF;
+      final goals = goalsF == null ? <Goal>[] : await goalsF;
       if (!ref.mounted) return;
       final keep = goals.any((g) => g.id == state.selectedGoalId);
       final selected = keep

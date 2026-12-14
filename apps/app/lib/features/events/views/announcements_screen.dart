@@ -106,7 +106,7 @@ class _AnnouncementsScreenState extends ConsumerState<AnnouncementsScreen> {
                   key: const Key('opError'),
                   style: TextStyle(color: Theme.of(context).colorScheme.error),
                 ),
-              if (state.loading)
+              if (state.loading && state.items.isEmpty)
                 const SkeletonList(count: 3, shrinkWrap: true)
               else if (state.items.isEmpty)
                 EmptyState(key: const Key('anEmpty'), icon: Icons.inbox_outlined, title: l.anEmpty)

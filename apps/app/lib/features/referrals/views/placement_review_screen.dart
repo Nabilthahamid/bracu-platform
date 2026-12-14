@@ -22,7 +22,7 @@ class PlacementReviewScreen extends ConsumerWidget {
         builder: (context, ref, _) {
           final state = ref.watch(placementReviewControllerProvider);
           final ctrl = ref.read(placementReviewControllerProvider.notifier);
-          if (state.loading) return const SkeletonList();
+          if (state.loading && state.items.isEmpty) return const SkeletonList();
           return Center(
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 720),
