@@ -72,7 +72,7 @@ class _Queue extends ConsumerWidget {
     final l = AppLocalizations.of(context);
     final state = ref.watch(businessModerationControllerProvider);
     final c = ref.read(businessModerationControllerProvider.notifier);
-    if (state.loading) {
+    if (state.loading && state.items.isEmpty) {
       return const SkeletonList();
     }
     return SingleChildScrollView(

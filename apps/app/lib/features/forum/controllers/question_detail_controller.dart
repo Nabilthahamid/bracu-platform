@@ -27,8 +27,10 @@ class QuestionDetailController extends Notifier<QuestionDetailState> {
 
   Future<void> _fetchAll() async {
     try {
-      final question = await _repo.question(questionId);
-      final answers = await _repo.answers(questionId);
+      final questionF = _repo.question(questionId);
+      final answersF = _repo.answers(questionId)..ignore();
+      final question = await questionF;
+      final answers = await answersF;
       final comments = await _repo.comments([
         questionId,
         ...answers.map((a) => a.id),

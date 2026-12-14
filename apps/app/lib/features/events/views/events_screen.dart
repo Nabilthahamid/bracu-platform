@@ -81,7 +81,7 @@ class _EventsScreenState extends ConsumerState<EventsScreen> {
                     ),
                   ),
                 ),
-              if (state.loading)
+              if (state.loading && state.items.isEmpty)
                 const SkeletonList(count: 3, shrinkWrap: true)
               else if (state.items.isEmpty)
                 EmptyState(key: const Key('evEmpty'), icon: Icons.inbox_outlined, title: l.evEmpty)

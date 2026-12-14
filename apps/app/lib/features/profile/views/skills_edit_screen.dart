@@ -81,7 +81,7 @@ class _SkillsEditScreenState extends ConsumerState<SkillsEditScreen> {
             },
           ),
         const Divider(height: 24),
-        if (state.loading)
+        if (state.loading && state.items.isEmpty)
           const Center(child: CircularProgressIndicator())
         else if (state.items.isEmpty)
           Text(l.pfListEmpty, key: const Key('listEmpty'))

@@ -142,7 +142,7 @@ class _ForumHomeScreenState extends ConsumerState<ForumHomeScreen>
     ForumListState state,
     ForumListController notifier,
   ) {
-    if (state.loading) return const SkeletonList();
+    if (state.loading && state.items.isEmpty) return const SkeletonList();
     if (state.error != null && state.items.isEmpty) {
       return Center(
         child: Column(

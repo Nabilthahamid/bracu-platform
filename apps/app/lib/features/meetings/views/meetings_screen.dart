@@ -68,7 +68,7 @@ class _MeetingsScreenState extends ConsumerState<MeetingsScreen> {
                     ),
                   ),
                 ),
-              if (state.loading)
+              if (state.loading && state.items.isEmpty)
                 const SkeletonList(count: 3, shrinkWrap: true)
               else if (state.items.isEmpty)
                 EmptyState(key: const Key('mtEmpty'), icon: Icons.inbox_outlined, title: l.mtEmpty)

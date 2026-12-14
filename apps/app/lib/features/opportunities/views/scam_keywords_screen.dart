@@ -44,7 +44,7 @@ class _ScamKeywordsScreenState extends ConsumerState<ScamKeywordsScreen> {
         builder: (context, ref, _) {
           final state = ref.watch(scamKeywordControllerProvider);
           final c = ref.read(scamKeywordControllerProvider.notifier);
-          if (state.loading) {
+          if (state.loading && state.items.isEmpty) {
             return const Center(child: CircularProgressIndicator());
           }
           return SingleChildScrollView(

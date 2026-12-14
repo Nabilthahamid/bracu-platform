@@ -120,7 +120,7 @@ class _BusinessCategoryScreenState
                   key: const Key('bizError'),
                   style: TextStyle(color: Theme.of(context).colorScheme.error),
                 ),
-              if (state.loading)
+              if (state.loading && state.items.isEmpty)
                 const Center(child: CircularProgressIndicator())
               else if (state.items.isEmpty && state.error == null)
                 EmptyState(key: const Key('bizEmpty'), icon: Icons.inbox_outlined, title: l.bizEmpty)

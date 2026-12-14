@@ -80,7 +80,7 @@ class _BodyState extends ConsumerState<_Body> {
     final l = AppLocalizations.of(context);
     final state = ref.watch(categoryAdminControllerProvider);
     final c = ref.read(categoryAdminControllerProvider.notifier);
-    if (state.loading) {
+    if (state.loading && state.categories.isEmpty) {
       return const SkeletonList();
     }
     final cats = [...state.categories]

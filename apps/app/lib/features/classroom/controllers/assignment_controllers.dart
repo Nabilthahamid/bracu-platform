@@ -193,9 +193,13 @@ class SubmissionController extends Notifier<SubmissionState> {
   Future<void> load() async {
     state = state.copyWith(loading: true, error: null);
     try {
-      final a = await _repo.assignment(assignmentId);
-      final rubric = await _repo.rubric(assignmentId);
-      final mine = await _repo.mySubmission(assignmentId);
+      // Ask for everything at once: each request is a round trip to the server.
+      final aF = _repo.assignment(assignmentId);
+      final rubricF = _repo.rubric(assignmentId)..ignore();
+      final mineF = _repo.mySubmission(assignmentId)..ignore();
+      final a = await aF;
+      final rubric = await rubricF;
+      final mine = await mineF;
       if (!ref.mounted) return;
       state = state.copyWith(loading: false, assignment: a, rubric: rubric, mine: mine);
     } on AssignmentError catch (e) {
@@ -306,8 +310,10 @@ class GradingController extends Notifier<GradingState> {
   Future<void> load() async {
     state = state.copyWith(loading: true, error: null);
     try {
-      final a = await _repo.assignment(assignmentId);
-      final rows = await _repo.submissionRows(assignmentId);
+      final aF = _repo.assignment(assignmentId);
+      final rowsF = _repo.submissionRows(assignmentId)..ignore();
+      final a = await aF;
+      final rows = await rowsF;
       if (!ref.mounted) return;
       state = state.copyWith(loading: false, assignment: a, rows: rows, index: state.index.clamp(0, rows.isEmpty ? 0 : rows.length - 1));
       await _loadFiles();

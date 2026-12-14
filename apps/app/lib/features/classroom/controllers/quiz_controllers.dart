@@ -59,8 +59,10 @@ class LessonsController extends Notifier<LessonsState> {
   Future<void> load() async {
     state = state.copyWith(loading: true, error: null);
     try {
-      final r = await _repo(ref).lessons(classId);
-      final p = await _repo(ref).progress(classId).catchError((_) => const Progress());
+      final rF = _repo(ref).lessons(classId);
+      final pF = _repo(ref).progress(classId).catchError((_) => const Progress());
+      final r = await rF;
+      final p = await pF;
       if (!ref.mounted) return;
       state = state.copyWith(loading: false, modules: r.modules, lessons: r.lessons, done: r.done, progress: p);
     } on AssignmentError catch (e) {
