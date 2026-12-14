@@ -2,7 +2,7 @@
 
 A mobile and web app for BRAC University students, alumni and OCSAR staff. Flutter app, Supabase (Postgres, Auth, Storage) and a FastAPI service for the AI parts. Course project for CSE 489. Pilot size: 50 to 100 people.
 
-**Status (2026-12-12): finished and submitted.** Everything listed below is built and tested locally. Nothing has been used by real people yet, and the app has not been through an outside security or legal review.
+**Status (2026-12-14): finished and submitted.** Everything listed below is built and tested locally. Nothing has been used by real people yet, and the app has not been through an outside security or legal review.
 
 ## What it does
 
@@ -110,6 +110,14 @@ The app has 9 main features. Together they hold 59 inner features, listed below.
 
 Not in this version: payments, in-app chat, SMS, full calendar sync, job crawlers.
 
+## How it fits together
+```
+Flutter app (apps/app):  View -> Controller (Riverpod) -> Repository
+Repository -> Supabase:  Auth, Postgres with Row Level Security, Storage
+Repository -> services/ai (FastAPI):  login check, consent check, model
+```
+Rules that must not be bypassed are in SQL functions and Row Level Security. Slow AI jobs (resume reading, classroom drafts, Ask Router matching) are queued in the database and picked up by a worker.
+
 ## Where to read more
 `CLAUDE.md` rules and architecture · `docs/scope.md` scope · `docs/features/` one document per feature · `docs/data-inventory.md`, `docs/threat-model.md`, `docs/privacy-notice-en.md` · `docs/open-questions.md` decisions OCSAR still has to make · `bracu_platform_v2.dbml` the schema.
 
@@ -160,6 +168,12 @@ Sign-up needs a BRACU address (`@g.bracu.ac.bd` or `@bracu.ac.bd`; ASSUMPTION, t
 
 Without both `--dart-define` values the app stops at start-up with a clear error. Use the publishable key only, never the `service_role`/secret key. Android: add `-d <emulator>`. iOS needs a Mac.
 
+To try a release web build without the browser keeping an old one in its cache:
+```bash
+flutter build web --dart-define=SUPABASE_URL=... --dart-define=SUPABASE_PUBLISHABLE_KEY=...
+python ../../scripts/serve_web.py      # http://127.0.0.1:8080
+```
+
 ## 3. Supabase (local only)
 ```bash
 supabase start       # needs Docker running
@@ -170,16 +184,31 @@ docker exec -i supabase_db_bracu-platform psql -U postgres -d postgres < scripts
 ```
 Every database change is a migration file (33 so far). One hosted demo project is allowed by the owner's decision (fake data only; the owner runs `supabase link` and `supabase db push` themselves; see `CLAUDE.md`). Any other hosted project is forbidden.
 
-Demo data: `supabase db reset` loads the seed users. Run `scripts/demo_teacher.sql` after a reset to add a demo teacher and a mentoring alumna (local, fake data).
+Demo data (local, fake): `supabase db reset` loads the seed users. The extra scripts are run like the RLS check above, with `docker exec -i ... psql`, in this order:
 
-## 4. Check results (2026-12-12)
+| Script | Adds |
+|---|---|
+| `scripts/demo_teacher.sql` | a demo teacher and a mentoring alumna |
+| `scripts/demo_students.sql` | 8 fake students, joined to the classes that exist |
+| `scripts/demo_submissions.sql` | 3 assignments per class with fake submissions to grade |
+| `scripts/demo_attendance.sql` | 5 past attendance sessions per class |
+
+`supabase test db` expects a freshly reset database. With demo data loaded, some tests fail; run `supabase db reset` first (this deletes your local data).
+
+### Hosted demo (optional, owner only, fake data only)
+1. `supabase link`, then `supabase db push`.
+2. Open `scripts/hosted_demo_accounts.sql` in the Supabase SQL editor, replace `CHANGE-ME` with your own password, and run it. Do not commit the password.
+3. Run or build the app with the hosted project's URL and publishable key in the two `--dart-define` values.
+
+## 4. Check results (2026-12-14, database checks on a fresh local database)
 | Check | Result |
 |---|---|
 | `flutter analyze` | no issues |
-| `flutter test` | all pass |
+| `flutter test` | 530 passed |
 | `supabase test db` (pgTAP) | 1110 tests pass, 20 files |
 | `check_rls.sql` | 0 rows |
-| AI service `pytest` | 154 passed |
+| `supabase db lint` | warnings only (unused or shadowed variables) |
+| AI service `pytest` | 156 passed, 8 integration tests not run |
 | AI service `ruff check` | clean |
 | `check_layers.sh` | layers ok |
 
